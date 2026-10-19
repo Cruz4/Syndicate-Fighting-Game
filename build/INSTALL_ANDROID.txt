@@ -3,26 +3,29 @@ Install Syndicate on Android (sideload)
 
 Do NOT install by opening build/syndicate.apk from the GitHub file browser.
 That link is Git LFS and often downloads a tiny text/HTML file (~100–300 KB).
-Android will refuse that with errors like "App not installed" or
-"Can't install app on your device".
+Android then says **App not installed** or **Package is invalid**.
 
-Use a GitHub Release instead (real APK file):
+Use a GitHub Release (real APK file):
 
   https://github.com/Cruz4/Syndicate-Fighting-Game/releases
 
-1. Open the latest release (e.g. v0.0.4-android).
-2. Download syndicate.apk (must be about 500 MB or larger, not kilobytes).
-3. If you had an older Syndicate build installed, uninstall it first
-   (Settings → Apps → Syndicate → Uninstall). Different signing keys block updates.
-4. Open the downloaded APK and allow "Install unknown apps" for Chrome/Files if asked.
+1. Open the latest release (e.g. v0.0.7-android).
+2. Download **syndicate.apk** only (NOT syndicate.apk.idsig or any .idsig file).
+3. Wait until the download fully finishes (~590–610 MB). If it stops early, delete it and retry on Wi‑Fi.
+4. In your file manager, check the file size before installing:
+   - Good: about **590 MB or larger**
+   - Bad: a few KB or MB → delete and download again from Releases
+5. Uninstall any older Syndicate build first (Settings → Apps → Syndicate).
+6. Open the APK with **Package installer** / **Files**. Allow install from unknown apps if asked.
 
-If install still fails, tell us your phone model and Android version.
-Most phones need arm64-v8a; very old 32-bit-only phones may not be supported.
+If Chrome says the file is "not commonly downloaded", choose **Download anyway**.
 
 Controls (character select & menus)
 ---------------------------------
 - Left stick: move
-- A (bottom-right face): confirm / lock fighter
+- A (bottom-right face): confirm / lock fighter / pick menu item
 - B (next face): back / undo lock
-- START: begin the fight only after you locked with A (both sides in Versus)
+- START: begin the fight only after you locked with A
 - Tap a roster portrait twice to move there and lock
+
+If install still fails with **package is invalid**, note your phone model, Android version, and the **exact downloaded file size** (from file properties).

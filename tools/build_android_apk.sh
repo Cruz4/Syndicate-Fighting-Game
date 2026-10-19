@@ -43,5 +43,16 @@ EOF
 fi
 
 "$ANDROID_SDK/platform-tools/adb" start-server >/dev/null 2>&1 || true
-"$GODOT" --headless --path "$GAME" --export-debug "Android" "$OUT"
+"$GODOT" --headless --path "$GAME" --export-release "Android" "$OUT"
+BT="$ANDROID_SDK/build-tools/35.0.0"
+if [[ -x "$BT/zipalign" && -x "$BT/apksigner" ]]; then
+  AL="$OUT.aligned"
+  "$BT/zipalign" -f -p 4 "$OUT" "$AL"
+  mv "$AL" "$OUT"
+  "$BT/apksigner" sign \
+    --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true \
+    --ks "$ROOT/tools/android-debug.keystore" --ks-pass pass:android \
+    --ks-key-alias androiddebugkey --key-pass pass:android "$OUT"
+fi
+"$ROOT/tools/check_apk.sh" "$OUT"
 ls -lh "$OUT"
