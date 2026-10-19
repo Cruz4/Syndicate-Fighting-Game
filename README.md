@@ -26,7 +26,7 @@ Godot 4.7 project in `game/`. Fighters come from the sprite packs in `Characters
 
 Plug in a USB / Bluetooth pad: Xbox / PlayStation / Switch layouts in Godot's database are **recognized** as P1 (second pad as P2). An unknown pad opens a **remap prompt** — press each action, tap **Use defaults** to keep Xbox binds, Skip, or Cancel. **F8** remaps anytime. Binds save to `user://controls.cfg`.
 
-Phone / Android: landscape, on-screen stick + L/M/H/K / Dash / Parry / Y / Charge (hides itself when a real pad is P1). Tap a roster tile to pick, Start to lock, Back to undo. **F9** toggles the overlay on desktop. Export preset: Project → Export → Android.
+Phone / Android: landscape, on-screen stick + **A** (confirm) / **B** (back) / L / M / H / Dash / Parry / Y / Charge (hidden when a Bluetooth pad is P1). Character select: stick moves cursor, **A** locks, **B** undo, tap a tile twice to lock, **START** locks then starts the fight. **F9** toggles the overlay on desktop.
 
 **Android APK:** For your phone, use **[GitHub Releases](https://github.com/Cruz4/Syndicate-Fighting-Game/releases)** — download `syndicate.apk` there (~500MB+). Do **not** use the repo file browser link for `build/syndicate.apk`; that is Git LFS and often saves a tiny invalid file, which Android rejects. See `build/INSTALL_ANDROID.txt`. Developers: `git lfs pull` or `tools/build_android_apk.bat` / `tools/build_android_apk.sh` (keystore `tools/android-debug.keystore`, password `android`).
 

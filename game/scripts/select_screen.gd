@@ -190,7 +190,15 @@ func handle_menu(act: String, player: int) -> void:
 				p2_cpu = not p2_cpu
 				sfx.play("blip")
 		"start":
-			_start()
+			var tgt2 := _target(0)
+			if locked[tgt2] < 0:
+				_lock(tgt2)
+			elif play_mode == "versus" and not p2_cpu and locked[1] < 0:
+				_lock(1)
+			elif locked[0] >= 0 and (play_mode != "versus" or p2_cpu or locked[1] >= 0):
+				_start()
+			else:
+				_lock(tgt2)
 
 func _gui_input(ev: InputEvent) -> void:
 	var pos := Vector2.ZERO

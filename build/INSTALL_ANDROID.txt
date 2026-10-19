@@ -18,3 +18,11 @@ Use a GitHub Release instead (real APK file):
 
 If install still fails, tell us your phone model and Android version.
 Most phones need arm64-v8a; very old 32-bit-only phones may not be supported.
+
+Controls (character select & menus)
+---------------------------------
+- Left stick: move
+- A (bottom-right face): confirm / lock fighter
+- B (next face): back / undo lock
+- START: lock your pick, then start when both sides are ready
+- Tap a roster portrait twice to move there and lock

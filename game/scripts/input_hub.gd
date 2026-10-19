@@ -95,6 +95,11 @@ func _menu_poll() -> void:
 		_hold_dir(pre + "right", "right", p)
 		_hold_dir(pre + "up", "up", p)
 		_hold_dir(pre + "down", "down", p)
+		# Phone overlay (and keyboard) use fight binds; menus listen on the same faces as Xbox A/B/X/Y.
+		_fire_edge(pre + "kick", "confirm", p)
+		_fire_edge(pre + "heavy", "back", p)
+		_fire_edge(pre + "light", "alt_down", p)
+		_fire_edge(pre + "medium", "alt_up", p)
 	for d in Input.get_connected_joypads():
 		var who := _player_of(d)
 		_joy_edge(d, JOY_BUTTON_START, "start", who)
@@ -409,8 +414,8 @@ class TouchOverlay extends Control:
 			_stick(L["stick"])
 			_btn(L["l"], "L", "p1_l")
 			_btn(L["m"], "M", "p1_m")
-			_btn(L["h"], "H", "p1_h")
-			_btn(L["k"], "K", "p1_k")
+			_btn(L["h"], "B", "p1_h")
+			_btn(L["k"], "A", "p1_k")
 			_btn(L["dash"], "DASH", "p1_dash", 44.0)
 			_btn(L["parry"], "PARRY", "p1_parry", 44.0)
 			_btn(L["style"], "Y", "p1_style", 44.0)
