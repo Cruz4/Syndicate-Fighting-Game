@@ -190,6 +190,10 @@ func handle_menu(act: String, player: int) -> void:
 				p2_cpu = not p2_cpu
 				sfx.play("blip")
 		"start":
+			if locked[0] < 0:
+				return
+			if play_mode == "versus" and not p2_cpu and locked[1] < 0:
+				return
 			_start()
 
 func _gui_input(ev: InputEvent) -> void:
@@ -455,7 +459,7 @@ func paint_fg(c: Control) -> void:
 			continue
 		_paint_panel(c, p)
 	# footer
-	var foot := "stick / WASD move   X/Y colour   A lock   B undo          START  fight          SELECT / F8  remap pad"
+	var foot := "stick move   L/M colour   A lock   B undo          START when both locked          F8 remap pad"
 	if play_mode != "versus":
 		foot = "WASD move   X/Y colour   A lock   B menu          START fight          SELECT / F8 remap pad"
 	elif p2_cpu:

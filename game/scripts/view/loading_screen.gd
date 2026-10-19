@@ -4,6 +4,7 @@ extends CanvasLayer
 
 const W := 1920.0
 const H := 1080.0
+const LITE := OS.has_feature("mobile") or OS.has_feature("android") or OS.has_feature("ios")
 const GROUND := 820.0
 const REST0 := 380.0
 const REST1 := W - 380.0
@@ -105,7 +106,7 @@ func _prep(sp: Sprite2D, d: FighterDef, alt: int, flip: bool) -> void:
 	sp.centered = false
 	sp.offset = Vector2(-256, -430)
 	sp.flip_h = flip
-	sp.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	sp.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR if LITE else CanvasItem.TEXTURE_FILTER_NEAREST
 	sp.texture_repeat = CanvasItem.TEXTURE_REPEAT_DISABLED
 	sp.texture = d.texture("idle", 0)
 	sp.material = Palettes.make_material(alt, d.id)
@@ -193,17 +194,19 @@ func paint(c: Control) -> void:
 	c.draw_rect(Rect2(0, 0, W, H), Color(0.01, 0.012, 0.03))
 	var c0 := d0.theme_color() if d0 else UiKit.P1
 	var c1 := d1.theme_color() if d1 else UiKit.P2
-	for k in range(10):
+	var glow_n := 4 if LITE else 10
+	for k in range(glow_n):
 		c.draw_circle(Vector2(360, 520), 640.0 - k * 48.0, UiKit.alpha(c0, 0.03))
 		c.draw_circle(Vector2(W - 360, 520), 640.0 - k * 48.0, UiKit.alpha(c1, 0.03))
-	for i in range(10):
-		var x := fmod(float(i) * 240.0 + t * 28.0, W + 400.0) - 200.0
-		var pts := PackedVector2Array([Vector2(x, 0), Vector2(x + 70, 0), Vector2(x - 380, H), Vector2(x - 450, H)])
-		c.draw_polygon(pts, PackedColorArray([
-			Color(1.0, 0.75, 0.3, 0.04), Color(1.0, 0.75, 0.3, 0.04),
-			Color(1.0, 0.75, 0.3, 0.0), Color(1.0, 0.75, 0.3, 0.0)
-		]))
-	UiKit.vignette(c, W, H, 0.72)
+	if not LITE:
+		for i in range(10):
+			var x := fmod(float(i) * 240.0 + t * 28.0, W + 400.0) - 200.0
+			var pts := PackedVector2Array([Vector2(x, 0), Vector2(x + 70, 0), Vector2(x - 380, H), Vector2(x - 450, H)])
+			c.draw_polygon(pts, PackedColorArray([
+				Color(1.0, 0.75, 0.3, 0.04), Color(1.0, 0.75, 0.3, 0.04),
+				Color(1.0, 0.75, 0.3, 0.0), Color(1.0, 0.75, 0.3, 0.0)
+			]))
+	UiKit.vignette(c, W, H, 0.55 if LITE else 0.72)
 	UiKit.gold_text(c, F, Vector2(W * 0.5, 118), "SYNDICATE", 92, 1, 0.55)
 	UiKit.hline_glow(c, 520, 780, 148, UiKit.GOLD, 2.0)
 	UiKit.hline_glow(c, 1140, 1400, 148, UiKit.GOLD, 2.0)
