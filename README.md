@@ -28,6 +28,8 @@ Plug in a USB / Bluetooth pad: Xbox / PlayStation / Switch layouts in Godot's da
 
 Phone / Android: landscape, on-screen stick + L/M/H/K / Dash / Parry / Y / Charge (hides itself when a real pad is P1). Tap a roster tile to pick, Start to lock, Back to undo. **F9** toggles the overlay on desktop. Export preset: Project → Export → Android.
 
+**Android APK:** `build/syndicate.apk` is stored with Git LFS (~500MB). After clone, run `git lfs pull` — if you only see a tiny pointer file, LFS did not download. Rebuild from current sources: `tools/build_android_apk.bat` (Windows, uses `tools/godot_path.txt`) or `tools/build_android_apk.sh` (Linux). Debug keystore: `tools/android-debug.keystore` (password `android`).
+
 Character select: stick / D-pad / WASD move on the roster grid, X/Y cycle colour, A lock, B undo, **Start** begins the match, Tab / Select toggles P2 human/CPU.
 
 **Settings → Combo / move list prompts:** Auto, Controller, or Keyboard. The in-fight list (Start or Tab) prints your real binds — if Light is A, Pixel Pop starts `↓+A  >  A  >  …` instead of `2L > 5L`.
