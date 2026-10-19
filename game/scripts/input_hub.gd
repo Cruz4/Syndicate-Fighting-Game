@@ -30,6 +30,7 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	if OS.has_feature("mobile") or OS.has_feature("android") or OS.has_feature("ios"):
 		DisplayServer.screen_set_keep_on(true)
+		Engine.max_fps = 60
 	Inp.setup()
 	BindLabels.load()
 	_load()
@@ -360,6 +361,20 @@ func pad_name(p: int) -> String:
 		return "none"
 	return Input.get_joy_name(assigned[p])
 
+## On-screen fight buttons (A/B/X/Y faces). Menus do not read InputMap from touch reliably.
+func touch_menu_from_fight_action(fight_action: String) -> void:
+	match fight_action:
+		"p1_k":
+			_fire_raw("confirm", 0)
+		"p1_h":
+			_fire_raw("back", 0)
+		"p1_l":
+			_fire_raw("alt_down", 0)
+		"p1_m":
+			_fire_raw("alt_up", 0)
+		_:
+			pass
+
 # ---------------------------------------------------------------------------------------------
 class TouchOverlay extends Control:
 	var hub: InputHub
@@ -370,10 +385,13 @@ class TouchOverlay extends Control:
 	const DEAD := 28.0
 
 	func _ready() -> void:
-		mouse_filter = Control.MOUSE_FILTER_IGNORE
+		mouse_filter = Control.MOUSE_FILTER_STOP
 		z_index = 80
 		_fit()
 		get_viewport().size_changed.connect(_fit)
+
+	func _process(_delta: float) -> void:
+		mouse_filter = Control.MOUSE_FILTER_STOP if wanted() else Control.MOUSE_FILTER_IGNORE
 
 	func _fit() -> void:
 		position = Vector2.ZERO
@@ -458,32 +476,40 @@ class TouchOverlay extends Control:
 				return true
 		return pos.distance_to(L["start"]) < 80.0 or pos.distance_to(L["back"]) < 80.0
 
-	func _input(ev: InputEvent) -> void:
+	func _gui_input(ev: InputEvent) -> void:
 		if not wanted() or (hub != null and hub.mapper.visible):
 			return
+		if _feed(ev):
+			accept_event()
+
+	func _feed(ev: InputEvent) -> bool:
 		if ev is InputEventScreenTouch:
 			if ev.pressed:
 				if not _hit_any(ev.position):
-					return
+					return false
 				_down(ev.index, ev.position)
 			else:
 				_up(ev.index)
-			get_viewport().set_input_as_handled()
-		elif ev is InputEventScreenDrag:
+			return true
+		if ev is InputEventScreenDrag:
 			if ev.index != stick_id and not held.has(ev.index):
-				return
+				return false
 			_drag(ev.index, ev.position)
-			get_viewport().set_input_as_handled()
-		elif ev is InputEventMouseButton and ev.button_index == MOUSE_BUTTON_LEFT:
+			return true
+		if ev is InputEventMouseButton and ev.button_index == MOUSE_BUTTON_LEFT:
+			if OS.has_feature("android") or OS.has_feature("ios"):
+				return false
 			if ev.pressed:
 				if not _hit_any(ev.position):
-					return
+					return false
 				_down(0, ev.position)
 			else:
 				_up(0)
-			get_viewport().set_input_as_handled()
-		elif ev is InputEventMouseMotion and stick_id == 0 and (ev.button_mask & MOUSE_BUTTON_MASK_LEFT) != 0:
+			return true
+		if ev is InputEventMouseMotion and stick_id == 0 and (ev.button_mask & MOUSE_BUTTON_MASK_LEFT) != 0:
 			_drag(0, ev.position)
+			return true
+		return false
 
 	func _down(id: int, pos: Vector2) -> void:
 		var L: Dictionary = _layout()
@@ -497,16 +523,19 @@ class TouchOverlay extends Control:
 			["dash", "p1_dash"], ["parry", "p1_parry"], ["style", "p1_style"], ["charge", "p1_charge"]]
 		for h in hits:
 			if pos.distance_to(L[h[0]]) < 60.0:
-				_press(String(h[1]), true)
-				held[id] = h[1]
+				var fa := String(h[1])
+				_press(fa, true)
+				held[id] = fa
+				if hub != null:
+					hub.touch_menu_from_fight_action(fa)
 				return
 		if pos.distance_to(L["start"]) < 80.0:
 			if hub != null:
-				hub.menu_action.emit("start", 0)
+				hub._fire_raw("start", 0)
 			return
 		if pos.distance_to(L["back"]) < 80.0:
 			if hub != null:
-				hub.menu_action.emit("back", 0)
+				hub._fire_raw("back", 0)
 
 	func _drag(id: int, pos: Vector2) -> void:
 		if id == stick_id:

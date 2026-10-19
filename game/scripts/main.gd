@@ -278,11 +278,18 @@ func _start_fight(id0: String, id1: String, p2_cpu: bool, p1_cpu: bool, alts: Ar
 	if fight.sim != null:
 		paths.append_array(fight.sim.fighters[0].def.tex_paths())
 		paths.append_array(fight.sim.fighters[1].def.tex_paths())
+	var phone := OS.has_feature("mobile") or OS.has_feature("android") or OS.has_feature("ios")
+	if phone:
+		for rid in FighterDef.roster_ids():
+			var rs := String(rid)
+			if rs != id0 and rs != id1:
+				FighterDef.drop_textures(rs)
 	var i := 0
 	var n: int = maxi(paths.size(), 1)
+	var batch := 1 if phone else 2
 	while i < paths.size():
 		var step := 0
-		while step < 2 and i < paths.size():
+		while step < batch and i < paths.size():
 			FighterDef.load_tex(String(paths[i]))
 			i += 1
 			step += 1

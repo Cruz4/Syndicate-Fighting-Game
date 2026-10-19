@@ -24,5 +24,5 @@ Controls (character select & menus)
 - Left stick: move
 - A (bottom-right face): confirm / lock fighter
 - B (next face): back / undo lock
-- START: lock your pick, then start when both sides are ready
+- START: begin the fight only after you locked with A (both sides in Versus)
 - Tap a roster portrait twice to move there and lock
