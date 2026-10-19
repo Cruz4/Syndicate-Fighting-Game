@@ -1,0 +1,20 @@
+Install Syndicate on Android (sideload)
+======================================
+
+Do NOT install by opening build/syndicate.apk from the GitHub file browser.
+That link is Git LFS and often downloads a tiny text/HTML file (~100–300 KB).
+Android will refuse that with errors like "App not installed" or
+"Can't install app on your device".
+
+Use a GitHub Release instead (real APK file):
+
+  https://github.com/Cruz4/Syndicate-Fighting-Game/releases
+
+1. Open the latest release (e.g. v0.0.4-android).
+2. Download syndicate.apk (must be about 500 MB or larger, not kilobytes).
+3. If you had an older Syndicate build installed, uninstall it first
+   (Settings → Apps → Syndicate → Uninstall). Different signing keys block updates.
+4. Open the downloaded APK and allow "Install unknown apps" for Chrome/Files if asked.
+
+If install still fails, tell us your phone model and Android version.
+Most phones need arm64-v8a; very old 32-bit-only phones may not be supported.

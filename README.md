@@ -28,7 +28,7 @@ Plug in a USB / Bluetooth pad: Xbox / PlayStation / Switch layouts in Godot's da
 
 Phone / Android: landscape, on-screen stick + L/M/H/K / Dash / Parry / Y / Charge (hides itself when a real pad is P1). Tap a roster tile to pick, Start to lock, Back to undo. **F9** toggles the overlay on desktop. Export preset: Project → Export → Android.
 
-**Android APK:** `build/syndicate.apk` is stored with Git LFS (~500MB). After clone, run `git lfs pull` — if you only see a tiny pointer file, LFS did not download. Rebuild from current sources: `tools/build_android_apk.bat` (Windows, uses `tools/godot_path.txt`) or `tools/build_android_apk.sh` (Linux). Debug keystore: `tools/android-debug.keystore` (password `android`).
+**Android APK:** For your phone, use **[GitHub Releases](https://github.com/Cruz4/Syndicate-Fighting-Game/releases)** — download `syndicate.apk` there (~500MB+). Do **not** use the repo file browser link for `build/syndicate.apk`; that is Git LFS and often saves a tiny invalid file, which Android rejects. See `build/INSTALL_ANDROID.txt`. Developers: `git lfs pull` or `tools/build_android_apk.bat` / `tools/build_android_apk.sh` (keystore `tools/android-debug.keystore`, password `android`).
 
 Character select: stick / D-pad / WASD move on the roster grid, X/Y cycle colour, A lock, B undo, **Start** begins the match, Tab / Select toggles P2 human/CPU.
 
