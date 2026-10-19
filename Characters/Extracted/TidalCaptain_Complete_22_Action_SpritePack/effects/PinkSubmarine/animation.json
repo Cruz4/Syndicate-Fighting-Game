@@ -1,0 +1,25 @@
+{
+  "name": "PinkSubmarine",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_001.png",
+    "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_002.png",
+    "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_003.png",
+    "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_004.png",
+    "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_005.png",
+    "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_006.png",
+    "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_007.png",
+    "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_008.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn in front of fighter after TheYachtParty launch gesture; slowly traverse stage. Screen-control setup requires collision."
+}

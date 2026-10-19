@@ -1,0 +1,33 @@
+{
+  "action": "Dash",
+  "folder": "05-dash",
+  "cel_count": 6,
+  "description": "very fast low forward burst, compressed anticipation, explosive toe push, low long stride with cape trailing LEFT, brake, settle guard; animate in place root fixed",
+  "loop": false,
+  "suggested_fps": 16,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    2,
+    2,
+    2,
+    3,
+    4
+  ],
+  "frames": [
+    "05-dash/frames/Nocturne_Dash_001.png",
+    "05-dash/frames/Nocturne_Dash_002.png",
+    "05-dash/frames/Nocturne_Dash_003.png",
+    "05-dash/frames/Nocturne_Dash_004.png",
+    "05-dash/frames/Nocturne_Dash_005.png",
+    "05-dash/frames/Nocturne_Dash_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

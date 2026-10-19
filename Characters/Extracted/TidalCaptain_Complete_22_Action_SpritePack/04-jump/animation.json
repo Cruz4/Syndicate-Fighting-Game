@@ -1,0 +1,33 @@
+{
+  "action": "Jump",
+  "folder": "04-jump",
+  "cel_count": 6,
+  "description": "knee load, spring upward, knees tucked at apex with wheel secure, descent, boot landing compression, return sea legs",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    4,
+    7,
+    4,
+    5,
+    6
+  ],
+  "frames": [
+    "04-jump/frames/TidalCaptain_Jump_001.png",
+    "04-jump/frames/TidalCaptain_Jump_002.png",
+    "04-jump/frames/TidalCaptain_Jump_003.png",
+    "04-jump/frames/TidalCaptain_Jump_004.png",
+    "04-jump/frames/TidalCaptain_Jump_005.png",
+    "04-jump/frames/TidalCaptain_Jump_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

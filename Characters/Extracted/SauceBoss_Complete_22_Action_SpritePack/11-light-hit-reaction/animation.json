@@ -1,0 +1,14 @@
+{
+  "action": "LightHitReaction",
+  "folder": "11-light-hit-reaction",
+  "frame_count": 4,
+  "description": "minor chest hit recoil, shoulder twist, flinch, regain guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_001.png",
+    "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_002.png",
+    "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_003.png",
+    "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_004.png"
+  ]
+}

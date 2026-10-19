@@ -1,0 +1,20 @@
+{
+  "action": "LightQuick",
+  "folder": "06-light-quick",
+  "frame_count": 4,
+  "description": "fast precise open-hand jab: guard, extend, contact, retract; locs react subtly",
+  "loop": false,
+  "suggested_fps": 16,
+  "frame_durations_ms": [
+    50,
+    35,
+    65,
+    70
+  ],
+  "frames": [
+    "06-light-quick/frames/CommodiousSpells_LightQuick_001.png",
+    "06-light-quick/frames/CommodiousSpells_LightQuick_002.png",
+    "06-light-quick/frames/CommodiousSpells_LightQuick_003.png",
+    "06-light-quick/frames/CommodiousSpells_LightQuick_004.png"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "GlobalSyncMonitor",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_001.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_002.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_003.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_004.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_005.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_006.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_007.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_008.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_009.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_010.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_011.png",
+    "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_012.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn around confirmed opponent at GlobalSync cel 6. Composite opponent inside screen, lock cinematic, play capture and collapse."
+}

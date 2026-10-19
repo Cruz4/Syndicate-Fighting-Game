@@ -1,0 +1,44 @@
+{
+  "action": "ToyToss",
+  "folder": "16-toy-toss",
+  "cel_count": 8,
+  "description": "signature throws small rubber toy boat: one hand secures wheel, free hand draws compact yellow pink boat, winds back, releases right underhand, followthrough, retract and guard. No detached flying boat in cels",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    4,
+    5,
+    3,
+    2,
+    4,
+    5,
+    8
+  ],
+  "frames": [
+    "16-toy-toss/frames/TidalCaptain_ToyToss_001.png",
+    "16-toy-toss/frames/TidalCaptain_ToyToss_002.png",
+    "16-toy-toss/frames/TidalCaptain_ToyToss_003.png",
+    "16-toy-toss/frames/TidalCaptain_ToyToss_004.png",
+    "16-toy-toss/frames/TidalCaptain_ToyToss_005.png",
+    "16-toy-toss/frames/TidalCaptain_ToyToss_006.png",
+    "16-toy-toss/frames/TidalCaptain_ToyToss_007.png",
+    "16-toy-toss/frames/TidalCaptain_ToyToss_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236L",
+  "gameplay_timing_proposal": {
+    "startup": 10,
+    "active": 4,
+    "recovery": 20,
+    "verified_in_engine": false
+  }
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "name": "FocusGuardFlash",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_001.png",
+      "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_002.png",
+      "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_003.png",
+      "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_004.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "sustain_loop_frame_range": null,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn at forward wrapped hand on successful FocusGuard perfect parry; trigger meter gain separately in engine."
+  },
+  {
+    "name": "MasterpieceImpactWords",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_001.png",
+      "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_002.png",
+      "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_003.png",
+      "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_004.png",
+      "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_005.png",
+      "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_006.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "sustain_loop_frame_range": null,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn at confirmed opponent hit location on TheMasterpiece cel 10; word impact and opponent recoil are separate actors."
+  },
+  {
+    "name": "NarrativeSlowAura",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_001.png",
+      "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_002.png",
+      "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_003.png",
+      "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_004.png",
+      "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_005.png",
+      "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_006.png",
+      "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_007.png",
+      "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_008.png"
+    ],
+    "suggested_fps": 12,
+    "loop": true,
+    "sustain_loop_frame_range": [
+      3,
+      6
+    ],
+    "layer": "separate from character",
+    "spawn_instructions": "Attach to fighter center on ControlTheNarrative activation; loop field pattern while active, lifetime exactly 240 simulation ticks (4 seconds)."
+  },
+  {
+    "name": "VerseShiftLetters",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_001.png",
+      "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_002.png",
+      "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_003.png",
+      "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_004.png",
+      "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_005.png",
+      "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_006.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "sustain_loop_frame_range": null,
+    "layer": "separate from character",
+    "spawn_instructions": "Attach to fighter origin during VerseShift cels 3\u20136; remove when body reforms."
+  },
+  {
+    "name": "ZenPalmBlast",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_001.png",
+      "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_002.png",
+      "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_003.png",
+      "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_004.png",
+      "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_005.png",
+      "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_006.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "sustain_loop_frame_range": null,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn at lead palm on ZenPalm cel 4, travel a short distance toward facing direction; collision is separate."
+  }
+]

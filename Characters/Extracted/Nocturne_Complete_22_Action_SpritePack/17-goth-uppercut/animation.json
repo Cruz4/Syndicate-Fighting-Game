@@ -1,0 +1,44 @@
+{
+  "action": "GothUppercut",
+  "folder": "17-goth-uppercut",
+  "cel_count": 8,
+  "description": "deep crouch windup, claw fist rises, launching rising uppercut surrounded by tight violet-black energy, airborne full extension, apex twist, descend, landing, guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    4,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "frames": [
+    "17-goth-uppercut/frames/Nocturne_GothUppercut_001.png",
+    "17-goth-uppercut/frames/Nocturne_GothUppercut_002.png",
+    "17-goth-uppercut/frames/Nocturne_GothUppercut_003.png",
+    "17-goth-uppercut/frames/Nocturne_GothUppercut_004.png",
+    "17-goth-uppercut/frames/Nocturne_GothUppercut_005.png",
+    "17-goth-uppercut/frames/Nocturne_GothUppercut_006.png",
+    "17-goth-uppercut/frames/Nocturne_GothUppercut_007.png",
+    "17-goth-uppercut/frames/Nocturne_GothUppercut_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "623H",
+  "gameplay_timing_proposal": {
+    "startup": 7,
+    "active": 5,
+    "recovery": 23,
+    "verified_in_engine": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "action": "WalkBackward",
+  "folder": "02-walk/backward",
+  "cel_count": 6,
+  "description": "in-place backward guarded shuffle facing right, rear foot retreats first and front follows, cautious head tilt, full loop",
+  "loop": true,
+  "suggested_fps": 10,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "frames": [
+    "02-walk/backward/frames/ByteBrawler_WalkBackward_001.png",
+    "02-walk/backward/frames/ByteBrawler_WalkBackward_002.png",
+    "02-walk/backward/frames/ByteBrawler_WalkBackward_003.png",
+    "02-walk/backward/frames/ByteBrawler_WalkBackward_004.png",
+    "02-walk/backward/frames/ByteBrawler_WalkBackward_005.png",
+    "02-walk/backward/frames/ByteBrawler_WalkBackward_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

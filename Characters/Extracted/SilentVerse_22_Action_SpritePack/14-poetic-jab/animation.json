@@ -1,0 +1,36 @@
+{
+  "action": "PoeticJab",
+  "folder": "14-poetic-jab",
+  "cel_count": 4,
+  "description": "signature lightning-fast LONG lead straight punch to right: quiet guarded anticipation, full fast straight extension from shoulder with wrapped fist aligned, crisp contact, tight recoil. No magic or weapon",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    2,
+    2,
+    8
+  ],
+  "frames": [
+    "14-poetic-jab/frames/SilentVerse_PoeticJab_001.png",
+    "14-poetic-jab/frames/SilentVerse_PoeticJab_002.png",
+    "14-poetic-jab/frames/SilentVerse_PoeticJab_003.png",
+    "14-poetic-jab/frames/SilentVerse_PoeticJab_004.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236L",
+  "gameplay_timing_proposal": {
+    "startup": 4,
+    "active": 4,
+    "recovery": 8,
+    "verified_in_engine": false
+  }
+}

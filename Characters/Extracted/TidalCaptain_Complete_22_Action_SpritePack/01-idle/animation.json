@@ -1,0 +1,37 @@
+{
+  "action": "Idle",
+  "folder": "01-idle",
+  "cel_count": 8,
+  "description": "unique sea-legs idle: relaxed wide knees and gentle rhythmic torso sway, toy wheel turns slightly left right as if steering a rocking ship, coat hems and locs lag, both boots planted, seamless loop",
+  "loop": true,
+  "suggested_fps": 10,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    10,
+    11,
+    10,
+    9,
+    10,
+    11,
+    10,
+    9
+  ],
+  "frames": [
+    "01-idle/frames/TidalCaptain_Idle_001.png",
+    "01-idle/frames/TidalCaptain_Idle_002.png",
+    "01-idle/frames/TidalCaptain_Idle_003.png",
+    "01-idle/frames/TidalCaptain_Idle_004.png",
+    "01-idle/frames/TidalCaptain_Idle_005.png",
+    "01-idle/frames/TidalCaptain_Idle_006.png",
+    "01-idle/frames/TidalCaptain_Idle_007.png",
+    "01-idle/frames/TidalCaptain_Idle_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

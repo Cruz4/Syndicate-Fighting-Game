@@ -1,0 +1,64 @@
+{
+  "action": "TheNarcissist",
+  "folder": "22-the-narcissist",
+  "cel_count": 18,
+  "description": "FINISHER character-only performance in temporal order: prowls, forward grab of unseen victim, pulls empty hand back, sweeping cape gesture, opens arms summoning cathedral, raises claw, points conducting vinyl storm, conducts left then right, turns wrist, snaps fingers, arms raised, cape spins, crouch finish, straightens, victorious head tilt, cape settles, lowers claws, guard. No opponent, cathedral or flying records in character cels: separate effects follow; no gore",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    6,
+    6,
+    6,
+    6,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    6,
+    6,
+    8,
+    12
+  ],
+  "frames": [
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_001.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_002.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_003.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_004.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_005.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_006.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_007.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_008.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_009.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_010.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_011.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_012.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_013.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_014.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_015.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_016.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_017.png",
+    "22-the-narcissist/frames/Nocturne_TheNarcissist_018.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "2141236H",
+  "gameplay_timing_proposal": {
+    "startup": 24,
+    "active": 4,
+    "recovery": 40,
+    "verified_in_engine": false
+  }
+}

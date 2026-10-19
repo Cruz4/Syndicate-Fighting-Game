@@ -1,0 +1,40 @@
+{
+  "action": "LowStance",
+  "folder": "15-low-stance",
+  "cel_count": 6,
+  "description": "special high-evading martial stance: sinks into very deep long stance, rear knee bends fully, front leg stretches low toward right, open palm guards face, other hand close to ground, hips rotate preparing instant sweep, returns ready. Distinct from ordinary crouch",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    4,
+    10,
+    5,
+    7
+  ],
+  "frames": [
+    "15-low-stance/frames/SilentVerse_LowStance_001.png",
+    "15-low-stance/frames/SilentVerse_LowStance_002.png",
+    "15-low-stance/frames/SilentVerse_LowStance_003.png",
+    "15-low-stance/frames/SilentVerse_LowStance_004.png",
+    "15-low-stance/frames/SilentVerse_LowStance_005.png",
+    "15-low-stance/frames/SilentVerse_LowStance_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "214K",
+  "gameplay_timing_proposal": {
+    "startup": 6,
+    "active": 0,
+    "recovery": 26,
+    "verified_in_engine": false
+  }
+}

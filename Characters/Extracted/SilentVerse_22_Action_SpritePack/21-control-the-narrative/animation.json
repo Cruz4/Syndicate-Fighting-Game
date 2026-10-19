@@ -1,0 +1,59 @@
+{
+  "action": "ControlTheNarrative",
+  "folder": "21-control-the-narrative",
+  "cel_count": 12,
+  "description": "SUPER four-second slowing field activation character-only: rooted guard, palms gather at abdomen, hands rise slowly, palms separate, fingers open, calm exhale, palms push outward, arms settle horizontal, focus locks, one hand returns chest, rear hand returns guard, composed ready pose. Aura field separate effect, never draw opponent",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    4,
+    4,
+    7
+  ],
+  "frames": [
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_001.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_002.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_003.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_004.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_005.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_006.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_007.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_008.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_009.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_010.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_011.png",
+    "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_012.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "214214H",
+  "gameplay_timing_proposal": {
+    "startup": 18,
+    "active": 0,
+    "recovery": 38,
+    "verified_in_engine": false
+  },
+  "field": {
+    "duration_seconds": 4,
+    "duration_ticks": 240,
+    "opponent_movement_speed_multiplier": 0.5,
+    "multiplier_status": "proposed for playtesting",
+    "affects": "opponent movement only; no automatic combo damage"
+  }
+}

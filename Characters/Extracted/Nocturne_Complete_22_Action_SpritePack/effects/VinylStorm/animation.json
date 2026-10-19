@@ -1,0 +1,25 @@
+{
+  "name": "VinylStorm",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_001.png",
+    "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_002.png",
+    "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_003.png",
+    "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_004.png",
+    "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_005.png",
+    "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_006.png",
+    "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_007.png",
+    "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_008.png"
+  ],
+  "suggested_fps": 12,
+  "loop": true,
+  "layer": "separate from character",
+  "spawn_instructions": "Attach storm center to victim during TheNarcissist cels 7\u201313; victim is separate actor."
+}

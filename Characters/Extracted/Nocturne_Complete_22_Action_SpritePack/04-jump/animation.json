@@ -1,0 +1,37 @@
+{
+  "action": "Jump",
+  "folder": "04-jump",
+  "cel_count": 8,
+  "description": "coiled crouch, spring from toes, rise knees tucked, apex cape spread compactly like wings, descend, soft toe landing, knee absorption, guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    3,
+    4,
+    6,
+    4,
+    3,
+    3,
+    5
+  ],
+  "frames": [
+    "04-jump/frames/Nocturne_Jump_001.png",
+    "04-jump/frames/Nocturne_Jump_002.png",
+    "04-jump/frames/Nocturne_Jump_003.png",
+    "04-jump/frames/Nocturne_Jump_004.png",
+    "04-jump/frames/Nocturne_Jump_005.png",
+    "04-jump/frames/Nocturne_Jump_006.png",
+    "04-jump/frames/Nocturne_Jump_007.png",
+    "04-jump/frames/Nocturne_Jump_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

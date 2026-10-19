@@ -1,0 +1,41 @@
+{
+  "action": "ConsoleParry",
+  "folder": "16-console-parry",
+  "cel_count": 6,
+  "description": "signature defensive mirror stance, both gloved hands hold small retro handheld console chest-high facing right as shield, precise timed outward tilt, mirrored glint, retract and guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    2,
+    2,
+    4,
+    4,
+    8
+  ],
+  "frames": [
+    "16-console-parry/frames/ByteBrawler_ConsoleParry_001.png",
+    "16-console-parry/frames/ByteBrawler_ConsoleParry_002.png",
+    "16-console-parry/frames/ByteBrawler_ConsoleParry_003.png",
+    "16-console-parry/frames/ByteBrawler_ConsoleParry_004.png",
+    "16-console-parry/frames/ByteBrawler_ConsoleParry_005.png",
+    "16-console-parry/frames/ByteBrawler_ConsoleParry_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "214M",
+  "gameplay_timing_proposal": {
+    "startup": 5,
+    "active": 2,
+    "recovery": 20,
+    "verified_in_engine": false
+  },
+  "perfect_parry_window_ticks": 2
+}

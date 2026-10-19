@@ -1,0 +1,29 @@
+{
+  "action": "Crouch",
+  "folder": "03-crouch",
+  "cel_count": 4,
+  "description": "standing prowl guard lowers into deep narrow vampire crouch, one claw guards face, other near floor, cape folds compactly, hold",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    3,
+    4,
+    12
+  ],
+  "frames": [
+    "03-crouch/frames/Nocturne_Crouch_001.png",
+    "03-crouch/frames/Nocturne_Crouch_002.png",
+    "03-crouch/frames/Nocturne_Crouch_003.png",
+    "03-crouch/frames/Nocturne_Crouch_004.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

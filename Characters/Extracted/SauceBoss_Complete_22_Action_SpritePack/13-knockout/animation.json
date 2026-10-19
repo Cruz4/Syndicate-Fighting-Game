@@ -1,0 +1,18 @@
+{
+  "action": "Knockout",
+  "folder": "13-knockout",
+  "frame_count": 8,
+  "description": "stagger, buckle, fall sideways, hit floor, settle fully prone defeated; no recovery",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "13-knockout/frames/SauceBoss_Knockout_001.png",
+    "13-knockout/frames/SauceBoss_Knockout_002.png",
+    "13-knockout/frames/SauceBoss_Knockout_003.png",
+    "13-knockout/frames/SauceBoss_Knockout_004.png",
+    "13-knockout/frames/SauceBoss_Knockout_005.png",
+    "13-knockout/frames/SauceBoss_Knockout_006.png",
+    "13-knockout/frames/SauceBoss_Knockout_007.png",
+    "13-knockout/frames/SauceBoss_Knockout_008.png"
+  ]
+}

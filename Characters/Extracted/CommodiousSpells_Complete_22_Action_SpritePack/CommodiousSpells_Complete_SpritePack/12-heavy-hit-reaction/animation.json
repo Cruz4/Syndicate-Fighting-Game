@@ -1,0 +1,24 @@
+{
+  "action": "HeavyHitReaction",
+  "folder": "12-heavy-hit-reaction",
+  "frame_count": 6,
+  "description": "strong chest hit stagger, head back and locs fly, body folds, catch balance, straighten and regain guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    70,
+    85,
+    90,
+    100,
+    100,
+    120
+  ],
+  "frames": [
+    "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_001.png",
+    "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_002.png",
+    "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_003.png",
+    "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_004.png",
+    "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_005.png",
+    "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_006.png"
+  ]
+}

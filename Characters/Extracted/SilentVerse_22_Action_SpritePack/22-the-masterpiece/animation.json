@@ -1,0 +1,64 @@
+{
+  "action": "TheMasterpiece",
+  "folder": "22-the-masterpiece",
+  "cel_count": 18,
+  "description": "FINISHER single devastating precise punch: serene guard, front foot sets, body sinks, fist chambers, breath held, rear heel pivots, hip initiates, shoulder drives, long straight punch extends right, ONE massive contact and brief golden knuckle spark, extended impact hold with distinct cloth followthrough, hip settles, fist slowly retracts, chest straightens, open palm lowers, closes fist, calm breathing, guard. No extra punch barrage. Comic words emitted at victim separately; no opponent or text in these cels",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    7,
+    7,
+    6,
+    6,
+    7,
+    4,
+    3,
+    3,
+    2,
+    10,
+    8,
+    6,
+    6,
+    6,
+    5,
+    5,
+    7,
+    10
+  ],
+  "frames": [
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_001.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_002.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_003.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_004.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_005.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_006.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_007.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_008.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_009.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_010.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_011.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_012.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_013.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_014.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_015.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_016.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_017.png",
+    "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_018.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236236H",
+  "gameplay_timing_proposal": {
+    "startup": 43,
+    "active": 12,
+    "recovery": 53,
+    "verified_in_engine": false
+  }
+}

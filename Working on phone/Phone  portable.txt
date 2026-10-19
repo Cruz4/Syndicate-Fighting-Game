@@ -1,0 +1,17 @@
+From the game (admin only)
+Title → SPRITE STUDIO (or Pause → Settings → Sprite Studio):
+
+Set a password (at least 4 characters).
+Start studio.
+Open on this PC, or Copy phone URL.
+On Android (same wifi), open that URL in Chrome and unlock with the same password. No password = phones stay locked out.
+
+Taking the whole folder
+Copy the Syndicate folder. On the other PC:
+
+Run the game from this copy (game).
+Double-click Start Sprite Studio.bat in the folder root (installs Python bits if needed).
+Open Sprite Studio from the title screen, then use your phone.
+Push clip / Push fighter writes into that folder’s game/assets and game/data/fighters. A fight running from the same copy picks it up. If the phone cannot load the page, allow Python through Windows Firewall on that PC.
+
+That Sprite Studio restart was stopped on purpose when the server was relaunched later. Studio is still running on this PC at http://127.0.0.1:8765/ (phone, same wifi: http://192.168.68.66:8765/).

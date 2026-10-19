@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Pixel Pop",
+    "sequence": "2L > 5L > 5H xx [Byte Kick]",
+    "starting_condition": "",
+    "timing_and_requirements": "link 4f; cancel \u22647f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 2,
+    "name": "Popup Skip",
+    "sequence": "66 > 6L > 5H xx [Web Dash] > 2L xx [Grid Sweep]",
+    "starting_condition": "",
+    "timing_and_requirements": "dash contact \u22649f; sweep cancel \u22646f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 3,
+    "name": "Mirror Buffer",
+    "sequence": "[Console Parry] > 66 > 5H xx [Retro Uppercut]",
+    "starting_condition": "perfect",
+    "timing_and_requirements": "parry window 2f; dash follow-up \u22645f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 4,
+    "name": "Arcade Launcher",
+    "sequence": "2H xx [Retro Uppercut] > j.H > j.L",
+    "starting_condition": "",
+    "timing_and_requirements": "jump-cancel \u22644f; air link 5f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 5,
+    "name": "Backdoor Cross",
+    "sequence": "j.H > 5L > 6H xx [Data Stream] > 2L",
+    "starting_condition": "",
+    "timing_and_requirements": "landing link 4f; teleport follow-up \u22643f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 6,
+    "name": "Glitch Sweep",
+    "sequence": "44 > 2L > 5L xx [Grid Sweep] > 66 > 5H",
+    "starting_condition": "",
+    "timing_and_requirements": "re-enter after sweep at 6f; dash link \u22645f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 7,
+    "name": "Lag Spike",
+    "sequence": "[Web Dash] > 5L > 5H xx [Byte Kick]",
+    "starting_condition": "",
+    "timing_and_requirements": "dash hit-confirm \u22646f; kick cancel \u22647f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 8,
+    "name": "Viral Payload",
+    "sequence": "2L > 5H xx SP-[Viral Upload]",
+    "starting_condition": "",
+    "timing_and_requirements": "cancel during hit-confirm \u22645f; spend 1 super bar.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 9,
+    "name": "Drone Screen",
+    "sequence": "j.L > 5L > 5H xx SP-[The Trendsetter]",
+    "starting_condition": "",
+    "timing_and_requirements": "air-to-ground link 5f; confirm super \u22646f; drone becomes a setup, not a guaranteed extra hit.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 10,
+    "name": "Global Sync Lock",
+    "sequence": "2L > 5L > 5H xx ULT-[Global Sync]",
+    "starting_condition": "",
+    "timing_and_requirements": "confirm \u22645f; finisher meter and cinematic lock required.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  }
+]

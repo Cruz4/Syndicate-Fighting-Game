@@ -1,0 +1,33 @@
+{
+  "action": "LowSweep",
+  "folder": "08-low-sweep",
+  "cel_count": 6,
+  "description": "ordinary short low boot kick to right shin, weight dip, extend boot, retract, guard; no full spin",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "08-low-sweep/frames/TidalCaptain_LowSweep_001.png",
+    "08-low-sweep/frames/TidalCaptain_LowSweep_002.png",
+    "08-low-sweep/frames/TidalCaptain_LowSweep_003.png",
+    "08-low-sweep/frames/TidalCaptain_LowSweep_004.png",
+    "08-low-sweep/frames/TidalCaptain_LowSweep_005.png",
+    "08-low-sweep/frames/TidalCaptain_LowSweep_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "action": "Crouch",
+  "folder": "03-crouch",
+  "cel_count": 4,
+  "description": "guard to compact knees-bent crouch, elbows protect visor, holds low",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "03-crouch/frames/ByteBrawler_Crouch_001.png",
+    "03-crouch/frames/ByteBrawler_Crouch_002.png",
+    "03-crouch/frames/ByteBrawler_Crouch_003.png",
+    "03-crouch/frames/ByteBrawler_Crouch_004.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

@@ -1,0 +1,6352 @@
+{
+ "id": "tidal_captain",
+ "name": "Tidal Captain",
+ "identity": "Black male eccentric sea captain",
+ "archetype": "Playful Zoner / Trapper",
+ "appearance": "Dark-brown skin, long gold-tied locs, salt-and-pepper beard, blue round glasses, white anchor captain hat, bright red rubber raincoat, striped sailor shirt, black rolled trousers, mismatched orange rain boots, glowing translucent aqua toy steering wheel.",
+ "stats": {
+  "STR": 2,
+  "SPD": 4,
+  "DEF": 2,
+  "TECH": 5
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.0526,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/idle/00.png",
+    "res://assets/fighters/tidal_captain/idle/01.png",
+    "res://assets/fighters/tidal_captain/idle/02.png",
+    "res://assets/fighters/tidal_captain/idle/03.png",
+    "res://assets/fighters/tidal_captain/idle/04.png",
+    "res://assets/fighters/tidal_captain/idle/05.png",
+    "res://assets/fighters/tidal_captain/idle/06.png",
+    "res://assets/fighters/tidal_captain/idle/07.png"
+   ],
+   "ticks": [
+    10,
+    11,
+    10,
+    9,
+    10,
+    11,
+    10,
+    9
+   ],
+   "loop": true,
+   "total": 80,
+   "boxes": [
+    {
+     "bbox": [
+      -117,
+      0,
+      98,
+      320
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      4,
+      98,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      0,
+      107,
+      320
+     ],
+     "core": [
+      -60,
+      10,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      5,
+      107,
+      211
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      0,
+      113,
+      321
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      321
+     ],
+     "front": [
+      72,
+      5,
+      113,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      115,
+      320
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      4,
+      115,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      109,
+      322
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      109,
+      216
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      0,
+      110,
+      324
+     ],
+     "core": [
+      -60,
+      10,
+      60,
+      324
+     ],
+     "front": [
+      72,
+      4,
+      110,
+      213
+     ],
+     "top": [
+      2,
+      324,
+      8,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      112,
+      320
+     ],
+     "core": [
+      -60,
+      10,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      112,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      115,
+      321
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      321
+     ],
+     "front": [
+      72,
+      4,
+      115,
+      220
+     ],
+     "top": null
+    }
+   ],
+   "desc": "unique sea-legs idle: relaxed wide knees and gentle rhythmic torso sway, toy wheel turns slightly left right as if steering a rocking ship, coat hems and locs lag, both boots planted, seamless loop"
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/walk_forward/00.png",
+    "res://assets/fighters/tidal_captain/walk_forward/01.png",
+    "res://assets/fighters/tidal_captain/walk_forward/02.png",
+    "res://assets/fighters/tidal_captain/walk_forward/03.png",
+    "res://assets/fighters/tidal_captain/walk_forward/04.png",
+    "res://assets/fighters/tidal_captain/walk_forward/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 26,
+   "boxes": [
+    {
+     "bbox": [
+      -125,
+      0,
+      145,
+      326
+     ],
+     "core": [
+      -60,
+      4,
+      60,
+      326
+     ],
+     "front": [
+      72,
+      0,
+      145,
+      298
+     ],
+     "top": [
+      46,
+      324,
+      63,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      107,
+      325
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      325
+     ],
+     "front": [
+      72,
+      9,
+      107,
+      228
+     ],
+     "top": [
+      22,
+      324,
+      33,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      109,
+      328
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      328
+     ],
+     "front": [
+      72,
+      0,
+      109,
+      228
+     ],
+     "top": [
+      1,
+      324,
+      23,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      128,
+      318
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      0,
+      128,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      140,
+      318
+     ],
+     "core": [
+      -60,
+      42,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      0,
+      140,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      0,
+      128,
+      322
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      322
+     ],
+     "front": [
+      72,
+      0,
+      128,
+      224
+     ],
+     "top": null
+    }
+   ],
+   "desc": "in-place forward sailor shuffle, rolling heel-to-toe boots, wide sea legs, toy wheel held chest height, relaxed shoulders, full gait cycle"
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/walk_backward/00.png",
+    "res://assets/fighters/tidal_captain/walk_backward/01.png",
+    "res://assets/fighters/tidal_captain/walk_backward/02.png",
+    "res://assets/fighters/tidal_captain/walk_backward/03.png",
+    "res://assets/fighters/tidal_captain/walk_backward/04.png",
+    "res://assets/fighters/tidal_captain/walk_backward/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 26,
+   "boxes": [
+    {
+     "bbox": [
+      -103,
+      0,
+      112,
+      320
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      112,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      0,
+      87,
+      322
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      322
+     ],
+     "front": [
+      72,
+      4,
+      87,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      81,
+      324
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      81,
+      224
+     ],
+     "top": [
+      10,
+      324,
+      26,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -91,
+      0,
+      118,
+      310
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      310
+     ],
+     "front": [
+      72,
+      0,
+      118,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      0,
+      106,
+      309
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      309
+     ],
+     "front": [
+      72,
+      23,
+      106,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      0,
+      66,
+      314
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      314
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "in-place backward cautious sailor shuffle facing right, rear boot retreats first, rocking balance, toy wheel guarded, full cycle"
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/crouch/00.png",
+    "res://assets/fighters/tidal_captain/crouch/01.png",
+    "res://assets/fighters/tidal_captain/crouch/02.png",
+    "res://assets/fighters/tidal_captain/crouch/03.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 17,
+   "boxes": [
+    {
+     "bbox": [
+      -101,
+      0,
+      96,
+      300
+     ],
+     "core": [
+      -60,
+      11,
+      60,
+      300
+     ],
+     "front": [
+      72,
+      6,
+      96,
+      208
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      0,
+      77,
+      265
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      265
+     ],
+     "front": [
+      72,
+      129,
+      77,
+      155
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      106,
+      225
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      225
+     ],
+     "front": [
+      72,
+      13,
+      106,
+      173
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      0,
+      88,
+      204
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      204
+     ],
+     "front": [
+      72,
+      4,
+      88,
+      108
+     ],
+     "top": null
+    }
+   ],
+   "desc": "knees bend into compact guarded squat, wheel held close chest, coat bunches, settles low"
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/jump/00.png",
+    "res://assets/fighters/tidal_captain/jump/01.png",
+    "res://assets/fighters/tidal_captain/jump/02.png",
+    "res://assets/fighters/tidal_captain/jump/03.png",
+    "res://assets/fighters/tidal_captain/jump/04.png",
+    "res://assets/fighters/tidal_captain/jump/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    7,
+    4,
+    5,
+    6
+   ],
+   "loop": false,
+   "total": 31,
+   "boxes": [
+    {
+     "bbox": [
+      -137,
+      0,
+      132,
+      216
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      215
+     ],
+     "front": [
+      72,
+      51,
+      132,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      108,
+      286
+     ],
+     "core": [
+      -60,
+      46,
+      60,
+      286
+     ],
+     "front": [
+      72,
+      120,
+      108,
+      214
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      -1,
+      102,
+      234
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      234
+     ],
+     "front": [
+      72,
+      46,
+      102,
+      147
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      -1,
+      128,
+      274
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      273
+     ],
+     "front": [
+      72,
+      74,
+      128,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      140,
+      240
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      240
+     ],
+     "front": [
+      72,
+      21,
+      140,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      -1,
+      114,
+      310
+     ],
+     "core": [
+      -60,
+      15,
+      60,
+      310
+     ],
+     "front": [
+      72,
+      11,
+      114,
+      223
+     ],
+     "top": null
+    }
+   ],
+   "desc": "knee load, spring upward, knees tucked at apex with wheel secure, descent, boot landing compression, return sea legs"
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/dash/00.png",
+    "res://assets/fighters/tidal_captain/dash/01.png",
+    "res://assets/fighters/tidal_captain/dash/02.png",
+    "res://assets/fighters/tidal_captain/dash/03.png",
+    "res://assets/fighters/tidal_captain/dash/04.png",
+    "res://assets/fighters/tidal_captain/dash/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -113,
+      0,
+      144,
+      285
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      276
+     ],
+     "front": [
+      72,
+      68,
+      144,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      -1,
+      136,
+      287
+     ],
+     "core": [
+      -60,
+      35,
+      60,
+      282
+     ],
+     "front": [
+      72,
+      -1,
+      136,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      178,
+      278
+     ],
+     "core": [
+      -60,
+      66,
+      60,
+      266
+     ],
+     "front": [
+      72,
+      0,
+      178,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      -1,
+      145,
+      288
+     ],
+     "core": [
+      -60,
+      45,
+      60,
+      274
+     ],
+     "front": [
+      72,
+      -1,
+      145,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      0,
+      136,
+      282
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      277
+     ],
+     "front": [
+      72,
+      105,
+      136,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      0,
+      130,
+      289
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      288
+     ],
+     "front": [
+      72,
+      0,
+      130,
+      289
+     ],
+     "top": null
+    }
+   ],
+   "desc": "quick upright sailor sprint burst in place, short pumping steps and forward lean while clutching wheel, brake recover; no slide"
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/light_quick/00.png",
+    "res://assets/fighters/tidal_captain/light_quick/01.png",
+    "res://assets/fighters/tidal_captain/light_quick/02.png",
+    "res://assets/fighters/tidal_captain/light_quick/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -125,
+      0,
+      125,
+      315
+     ],
+     "core": [
+      -60,
+      12,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      5,
+      125,
+      201
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -175,
+      0,
+      110,
+      315
+     ],
+     "core": [
+      -60,
+      5,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      10,
+      110,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -96,
+      0,
+      167,
+      316
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      316
+     ],
+     "front": [
+      72,
+      5,
+      167,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      123,
+      316
+     ],
+     "core": [
+      -60,
+      11,
+      60,
+      316
+     ],
+     "front": [
+      72,
+      5,
+      123,
+      206
+     ],
+     "top": null
+    }
+   ],
+   "desc": "fast open-palm slap right with free hand while other grips toy wheel at waist, immediate recoil"
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/heavy_normal/00.png",
+    "res://assets/fighters/tidal_captain/heavy_normal/01.png",
+    "res://assets/fighters/tidal_captain/heavy_normal/02.png",
+    "res://assets/fighters/tidal_captain/heavy_normal/03.png",
+    "res://assets/fighters/tidal_captain/heavy_normal/04.png",
+    "res://assets/fighters/tidal_captain/heavy_normal/05.png",
+    "res://assets/fighters/tidal_captain/heavy_normal/06.png",
+    "res://assets/fighters/tidal_captain/heavy_normal/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -133,
+      0,
+      137,
+      320
+     ],
+     "core": [
+      -60,
+      56,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      6,
+      137,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      0,
+      143,
+      314
+     ],
+     "core": [
+      -60,
+      63,
+      60,
+      314
+     ],
+     "front": [
+      72,
+      6,
+      143,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      0,
+      147,
+      320
+     ],
+     "core": [
+      -60,
+      63,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      6,
+      147,
+      253
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      0,
+      166,
+      310
+     ],
+     "core": [
+      -60,
+      70,
+      60,
+      310
+     ],
+     "front": [
+      72,
+      7,
+      166,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      170,
+      302
+     ],
+     "core": [
+      -60,
+      56,
+      60,
+      301
+     ],
+     "front": [
+      72,
+      10,
+      170,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      151,
+      307
+     ],
+     "core": [
+      -60,
+      47,
+      60,
+      306
+     ],
+     "front": [
+      72,
+      9,
+      151,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      0,
+      145,
+      322
+     ],
+     "core": [
+      -60,
+      50,
+      60,
+      322
+     ],
+     "front": [
+      72,
+      10,
+      145,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      0,
+      125,
+      327
+     ],
+     "core": [
+      -60,
+      17,
+      60,
+      327
+     ],
+     "front": [
+      72,
+      13,
+      125,
+      237
+     ],
+     "top": [
+      18,
+      324,
+      46,
+      327
+     ]
+    }
+   ],
+   "desc": "big shoulder-and-hip windup, drives toy steering wheel forward with both hands for heavy body bash, recoil and guard"
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/low_sweep/00.png",
+    "res://assets/fighters/tidal_captain/low_sweep/01.png",
+    "res://assets/fighters/tidal_captain/low_sweep/02.png",
+    "res://assets/fighters/tidal_captain/low_sweep/03.png",
+    "res://assets/fighters/tidal_captain/low_sweep/04.png",
+    "res://assets/fighters/tidal_captain/low_sweep/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -109,
+      0,
+      110,
+      324
+     ],
+     "core": [
+      -60,
+      12,
+      60,
+      324
+     ],
+     "front": [
+      72,
+      9,
+      110,
+      243
+     ],
+     "top": [
+      29,
+      324,
+      36,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      0,
+      103,
+      269
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      269
+     ],
+     "front": [
+      72,
+      76,
+      103,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      0,
+      146,
+      286
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      286
+     ],
+     "front": [
+      72,
+      74,
+      146,
+      136
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -102,
+      0,
+      110,
+      309
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      309
+     ],
+     "front": [
+      72,
+      1,
+      110,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      125,
+      309
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      309
+     ],
+     "front": [
+      72,
+      10,
+      125,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      0,
+      116,
+      310
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      310
+     ],
+     "front": [
+      72,
+      8,
+      116,
+      225
+     ],
+     "top": null
+    }
+   ],
+   "desc": "ordinary short low boot kick to right shin, weight dip, extend boot, retract, guard; no full spin"
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/teleport/00.png",
+    "res://assets/fighters/tidal_captain/teleport/01.png",
+    "res://assets/fighters/tidal_captain/teleport/02.png",
+    "res://assets/fighters/tidal_captain/teleport/03.png",
+    "res://assets/fighters/tidal_captain/teleport/04.png",
+    "res://assets/fighters/tidal_captain/teleport/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -121,
+      0,
+      106,
+      323
+     ],
+     "core": [
+      -60,
+      5,
+      60,
+      323
+     ],
+     "front": [
+      72,
+      2,
+      106,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      110,
+      311
+     ],
+     "core": [
+      -60,
+      6,
+      60,
+      311
+     ],
+     "front": [
+      72,
+      6,
+      110,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      110,
+      318
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      6,
+      110,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      115,
+      311
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      311
+     ],
+     "front": [
+      72,
+      5,
+      115,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      109,
+      315
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      6,
+      109,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      0,
+      101,
+      322
+     ],
+     "core": [
+      -60,
+      10,
+      60,
+      322
+     ],
+     "front": [
+      72,
+      7,
+      101,
+      225
+     ],
+     "top": null
+    }
+   ],
+   "desc": "generic salt-spray blink character-only, wheel rotates at chest, body becomes watery pale silhouette then sparse droplets, reforms and guard; no giant bubble"
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/counter_parry/00.png",
+    "res://assets/fighters/tidal_captain/counter_parry/01.png",
+    "res://assets/fighters/tidal_captain/counter_parry/02.png",
+    "res://assets/fighters/tidal_captain/counter_parry/03.png",
+    "res://assets/fighters/tidal_captain/counter_parry/04.png",
+    "res://assets/fighters/tidal_captain/counter_parry/05.png"
+   ],
+   "ticks": [
+    4,
+    2,
+    2,
+    4,
+    4,
+    8
+   ],
+   "loop": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -121,
+      0,
+      123,
+      308
+     ],
+     "core": [
+      -60,
+      14,
+      60,
+      308
+     ],
+     "front": [
+      72,
+      7,
+      123,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      0,
+      157,
+      300
+     ],
+     "core": [
+      -60,
+      10,
+      60,
+      300
+     ],
+     "front": [
+      72,
+      6,
+      157,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      0,
+      118,
+      300
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      300
+     ],
+     "front": [
+      72,
+      3,
+      118,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      0,
+      145,
+      300
+     ],
+     "core": [
+      -60,
+      60,
+      60,
+      300
+     ],
+     "front": [
+      72,
+      10,
+      145,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      0,
+      131,
+      292
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      292
+     ],
+     "front": [
+      72,
+      9,
+      131,
+      241
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      115,
+      302
+     ],
+     "core": [
+      -60,
+      12,
+      60,
+      302
+     ],
+     "front": [
+      72,
+      7,
+      115,
+      217
+     ],
+     "top": null
+    }
+   ],
+   "desc": "wheel raised to deflect right, quick wrist rotation catches imagined strike, free hand backfist punish, guard"
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/light_hit_reaction/00.png",
+    "res://assets/fighters/tidal_captain/light_hit_reaction/01.png",
+    "res://assets/fighters/tidal_captain/light_hit_reaction/02.png",
+    "res://assets/fighters/tidal_captain/light_hit_reaction/03.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 17,
+   "boxes": [
+    {
+     "bbox": [
+      -123,
+      0,
+      117,
+      325
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      325
+     ],
+     "front": [
+      72,
+      5,
+      117,
+      233
+     ],
+     "top": [
+      17,
+      324,
+      38,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      117,
+      318
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      5,
+      117,
+      95
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      0,
+      125,
+      292
+     ],
+     "core": [
+      -60,
+      14,
+      60,
+      292
+     ],
+     "front": [
+      72,
+      9,
+      125,
+      213
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      118,
+      282
+     ],
+     "core": [
+      -60,
+      13,
+      60,
+      282
+     ],
+     "front": [
+      72,
+      10,
+      118,
+      278
+     ],
+     "top": null
+    }
+   ],
+   "desc": "small shoulder recoil and head flinch, hands tighten on wheel, knees catch balance, guard"
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/heavy_hit_reaction/00.png",
+    "res://assets/fighters/tidal_captain/heavy_hit_reaction/01.png",
+    "res://assets/fighters/tidal_captain/heavy_hit_reaction/02.png",
+    "res://assets/fighters/tidal_captain/heavy_hit_reaction/03.png",
+    "res://assets/fighters/tidal_captain/heavy_hit_reaction/04.png",
+    "res://assets/fighters/tidal_captain/heavy_hit_reaction/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -110,
+      0,
+      101,
+      322
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      322
+     ],
+     "front": [
+      72,
+      6,
+      101,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      109,
+      312
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      302
+     ],
+     "front": [
+      72,
+      6,
+      109,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -180,
+      0,
+      152,
+      296
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      291
+     ],
+     "front": [
+      72,
+      44,
+      152,
+      176
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      153,
+      281
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      281
+     ],
+     "front": [
+      72,
+      0,
+      153,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      0,
+      124,
+      280
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      278
+     ],
+     "front": [
+      72,
+      6,
+      124,
+      280
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      105,
+      315
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      7,
+      105,
+      222
+     ],
+     "top": null
+    }
+   ],
+   "desc": "heavy chest impact bends torso backward then forward, boot stumbles to catch balance, wheel clutched, recover"
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/knockout/00.png",
+    "res://assets/fighters/tidal_captain/knockout/01.png",
+    "res://assets/fighters/tidal_captain/knockout/02.png",
+    "res://assets/fighters/tidal_captain/knockout/03.png",
+    "res://assets/fighters/tidal_captain/knockout/04.png",
+    "res://assets/fighters/tidal_captain/knockout/05.png",
+    "res://assets/fighters/tidal_captain/knockout/06.png",
+    "res://assets/fighters/tidal_captain/knockout/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    5,
+    5,
+    6,
+    8,
+    12,
+    30
+   ],
+   "loop": false,
+   "total": 74,
+   "boxes": [
+    {
+     "bbox": [
+      -110,
+      -1,
+      98,
+      389
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      389
+     ],
+     "front": [
+      72,
+      6,
+      98,
+      291
+     ],
+     "top": [
+      -95,
+      324,
+      64,
+      389
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      112,
+      366
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      366
+     ],
+     "front": [
+      72,
+      5,
+      112,
+      271
+     ],
+     "top": [
+      -61,
+      324,
+      25,
+      366
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      185,
+      349
+     ],
+     "core": [
+      -60,
+      13,
+      60,
+      349
+     ],
+     "front": [
+      72,
+      0,
+      185,
+      256
+     ],
+     "top": [
+      -86,
+      324,
+      5,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      110,
+      258
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      258
+     ],
+     "front": [
+      72,
+      50,
+      110,
+      183
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -129,
+      -1,
+      165,
+      156
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      156
+     ],
+     "front": [
+      72,
+      -1,
+      165,
+      144
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      -1,
+      153,
+      152
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      152
+     ],
+     "front": [
+      72,
+      -1,
+      153,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -170,
+      0,
+      151,
+      127
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      127
+     ],
+     "front": [
+      72,
+      0,
+      151,
+      115
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      -1,
+      164,
+      114
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      114
+     ],
+     "front": [
+      72,
+      -1,
+      164,
+      106
+     ],
+     "top": null
+    }
+   ],
+   "desc": "knees buckle, tips sideways clutching wheel, falls on side, full head hat and both boots visible, coat settles prone defeated hold"
+  },
+  "anchor_kick": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/anchor_kick/00.png",
+    "res://assets/fighters/tidal_captain/anchor_kick/01.png",
+    "res://assets/fighters/tidal_captain/anchor_kick/02.png",
+    "res://assets/fighters/tidal_captain/anchor_kick/03.png",
+    "res://assets/fighters/tidal_captain/anchor_kick/04.png",
+    "res://assets/fighters/tidal_captain/anchor_kick/05.png",
+    "res://assets/fighters/tidal_captain/anchor_kick/06.png",
+    "res://assets/fighters/tidal_captain/anchor_kick/07.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    9
+   ],
+   "loop": false,
+   "total": 39,
+   "boxes": [
+    {
+     "bbox": [
+      -118,
+      0,
+      115,
+      315
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      6,
+      115,
+      234
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      130,
+      311
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      311
+     ],
+     "front": [
+      72,
+      102,
+      130,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      140,
+      309
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      309
+     ],
+     "front": [
+      72,
+      103,
+      140,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -187,
+      0,
+      149,
+      306
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      306
+     ],
+     "front": [
+      72,
+      191,
+      149,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      197,
+      301
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      298
+     ],
+     "front": [
+      72,
+      137,
+      197,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      158,
+      294
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      294
+     ],
+     "front": [
+      72,
+      116,
+      158,
+      224
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      0,
+      122,
+      298
+     ],
+     "core": [
+      -60,
+      11,
+      60,
+      298
+     ],
+     "front": [
+      72,
+      5,
+      122,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      120,
+      303
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      303
+     ],
+     "front": [
+      72,
+      3,
+      120,
+      229
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature heavy spinning kick: wheel tucked one hand, pivots supporting boot, torso spins, sweeping rear heel extends right with strong hip rotation, full spin completes, retract and guard"
+  },
+  "slide_deck": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/slide_deck/00.png",
+    "res://assets/fighters/tidal_captain/slide_deck/01.png",
+    "res://assets/fighters/tidal_captain/slide_deck/02.png",
+    "res://assets/fighters/tidal_captain/slide_deck/03.png",
+    "res://assets/fighters/tidal_captain/slide_deck/04.png",
+    "res://assets/fighters/tidal_captain/slide_deck/05.png"
+   ],
+   "ticks": [
+    4,
+    3,
+    5,
+    7,
+    4,
+    8
+   ],
+   "loop": false,
+   "total": 31,
+   "boxes": [
+    {
+     "bbox": [
+      -122,
+      0,
+      125,
+      296
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      296
+     ],
+     "front": [
+      72,
+      0,
+      125,
+      186
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -129,
+      0,
+      177,
+      267
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      267
+     ],
+     "front": [
+      72,
+      1,
+      177,
+      169
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      0,
+      181,
+      223
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      223
+     ],
+     "front": [
+      72,
+      0,
+      181,
+      63
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      240,
+      209
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      209
+     ],
+     "front": [
+      72,
+      0,
+      240,
+      147
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      0,
+      217,
+      257
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      257
+     ],
+     "front": [
+      72,
+      0,
+      217,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -82,
+      0,
+      167,
+      292
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      292
+     ],
+     "front": [
+      72,
+      2,
+      167,
+      242
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature slippery low slide: drops hip, extends one boot far right along floor other knee tucked, wheel braced at torso, low travel pose, friction brake, rises; root in place engine handles travel"
+  },
+  "toy_toss": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/toy_toss/00.png",
+    "res://assets/fighters/tidal_captain/toy_toss/01.png",
+    "res://assets/fighters/tidal_captain/toy_toss/02.png",
+    "res://assets/fighters/tidal_captain/toy_toss/03.png",
+    "res://assets/fighters/tidal_captain/toy_toss/04.png",
+    "res://assets/fighters/tidal_captain/toy_toss/05.png",
+    "res://assets/fighters/tidal_captain/toy_toss/06.png",
+    "res://assets/fighters/tidal_captain/toy_toss/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    5,
+    3,
+    2,
+    4,
+    5,
+    8
+   ],
+   "loop": false,
+   "total": 35,
+   "boxes": [
+    {
+     "bbox": [
+      -113,
+      0,
+      114,
+      316
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      316
+     ],
+     "front": [
+      72,
+      4,
+      114,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      122,
+      314
+     ],
+     "core": [
+      -60,
+      50,
+      60,
+      314
+     ],
+     "front": [
+      72,
+      2,
+      122,
+      232
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      131,
+      316
+     ],
+     "core": [
+      -60,
+      49,
+      60,
+      316
+     ],
+     "front": [
+      72,
+      7,
+      131,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      138,
+      313
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      313
+     ],
+     "front": [
+      72,
+      5,
+      138,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      184,
+      314
+     ],
+     "core": [
+      -60,
+      52,
+      60,
+      309
+     ],
+     "front": [
+      72,
+      11,
+      184,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -129,
+      0,
+      160,
+      311
+     ],
+     "core": [
+      -60,
+      15,
+      60,
+      309
+     ],
+     "front": [
+      72,
+      11,
+      160,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      117,
+      315
+     ],
+     "core": [
+      -60,
+      13,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      10,
+      117,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      125,
+      313
+     ],
+     "core": [
+      -60,
+      10,
+      60,
+      313
+     ],
+     "front": [
+      72,
+      5,
+      125,
+      224
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature throws small rubber toy boat: one hand secures wheel, free hand draws compact yellow pink boat, winds back, releases right underhand, followthrough, retract and guard. No detached flying boat in cels"
+  },
+  "rising_wave": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/rising_wave/00.png",
+    "res://assets/fighters/tidal_captain/rising_wave/01.png",
+    "res://assets/fighters/tidal_captain/rising_wave/02.png",
+    "res://assets/fighters/tidal_captain/rising_wave/03.png",
+    "res://assets/fighters/tidal_captain/rising_wave/04.png",
+    "res://assets/fighters/tidal_captain/rising_wave/05.png",
+    "res://assets/fighters/tidal_captain/rising_wave/06.png",
+    "res://assets/fighters/tidal_captain/rising_wave/07.png"
+   ],
+   "ticks": [
+    5,
+    3,
+    3,
+    5,
+    4,
+    4,
+    5,
+    9
+   ],
+   "loop": false,
+   "total": 38,
+   "boxes": [
+    {
+     "bbox": [
+      -105,
+      0,
+      92,
+      200
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      200
+     ],
+     "front": [
+      72,
+      34,
+      92,
+      149
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      -1,
+      60,
+      280
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      280
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      106,
+      265
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      265
+     ],
+     "front": [
+      72,
+      176,
+      106,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      114,
+      217
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      217
+     ],
+     "front": [
+      72,
+      117,
+      114,
+      208
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      0,
+      92,
+      277
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      277
+     ],
+     "front": [
+      72,
+      129,
+      92,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      -1,
+      89,
+      270
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      270
+     ],
+     "front": [
+      72,
+      123,
+      89,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      0,
+      111,
+      251
+     ],
+     "core": [
+      -60,
+      13,
+      60,
+      251
+     ],
+     "front": [
+      72,
+      11,
+      111,
+      201
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      108,
+      245
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      245
+     ],
+     "front": [
+      72,
+      4,
+      108,
+      183
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature anti-air vertical jump kick: crouch load, rising knee chamber, boot extends sharply upward right, airborne kick peak, retract knee, descend land and guard; wheel secured"
+  },
+  "bubble_warp": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/bubble_warp/00.png",
+    "res://assets/fighters/tidal_captain/bubble_warp/01.png",
+    "res://assets/fighters/tidal_captain/bubble_warp/02.png",
+    "res://assets/fighters/tidal_captain/bubble_warp/03.png",
+    "res://assets/fighters/tidal_captain/bubble_warp/04.png",
+    "res://assets/fighters/tidal_captain/bubble_warp/05.png",
+    "res://assets/fighters/tidal_captain/bubble_warp/06.png",
+    "res://assets/fighters/tidal_captain/bubble_warp/07.png"
+   ],
+   "ticks": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    5,
+    8
+   ],
+   "loop": false,
+   "total": 39,
+   "boxes": [
+    {
+     "bbox": [
+      -132,
+      0,
+      121,
+      315
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      0,
+      121,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      169,
+      316
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      316
+     ],
+     "front": [
+      72,
+      3,
+      169,
+      262
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      -1,
+      137,
+      254
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      254
+     ],
+     "front": [
+      72,
+      57,
+      137,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      -1,
+      143,
+      282
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      282
+     ],
+     "front": [
+      72,
+      30,
+      143,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      0,
+      147,
+      251
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      251
+     ],
+     "front": [
+      72,
+      7,
+      147,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      132,
+      289
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      283
+     ],
+     "front": [
+      72,
+      9,
+      132,
+      289
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      0,
+      128,
+      314
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      314
+     ],
+     "front": [
+      72,
+      2,
+      128,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      129,
+      313
+     ],
+     "core": [
+      -60,
+      11,
+      60,
+      313
+     ],
+     "front": [
+      72,
+      5,
+      129,
+      235
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature bubble teleport body-only: wheel rotates, knees tuck, body becomes translucent watery silhouette, sparse tiny droplets where body disappears, reforms crouched then pops upright guard. Giant soap bubble supplied separately"
+  },
+  "harpoon_hook": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/harpoon_hook/00.png",
+    "res://assets/fighters/tidal_captain/harpoon_hook/01.png",
+    "res://assets/fighters/tidal_captain/harpoon_hook/02.png",
+    "res://assets/fighters/tidal_captain/harpoon_hook/03.png",
+    "res://assets/fighters/tidal_captain/harpoon_hook/04.png",
+    "res://assets/fighters/tidal_captain/harpoon_hook/05.png",
+    "res://assets/fighters/tidal_captain/harpoon_hook/06.png",
+    "res://assets/fighters/tidal_captain/harpoon_hook/07.png"
+   ],
+   "ticks": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    6,
+    5,
+    8
+   ],
+   "loop": false,
+   "total": 39,
+   "boxes": [
+    {
+     "bbox": [
+      -122,
+      0,
+      116,
+      315
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      4,
+      116,
+      221
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      135,
+      307
+     ],
+     "core": [
+      -60,
+      50,
+      60,
+      307
+     ],
+     "front": [
+      72,
+      5,
+      135,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -145,
+      0,
+      183,
+      307
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      307
+     ],
+     "front": [
+      72,
+      5,
+      183,
+      280
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      142,
+      306
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      306
+     ],
+     "front": [
+      72,
+      5,
+      142,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      0,
+      138,
+      316
+     ],
+     "core": [
+      -60,
+      63,
+      60,
+      316
+     ],
+     "front": [
+      72,
+      7,
+      138,
+      241
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      147,
+      309
+     ],
+     "core": [
+      -60,
+      51,
+      60,
+      309
+     ],
+     "front": [
+      72,
+      8,
+      147,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      125,
+      314
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      314
+     ],
+     "front": [
+      72,
+      4,
+      125,
+      224
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      0,
+      116,
+      315
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      4,
+      116,
+      212
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature command grab cast-and-reel: wheel secured left hand, right hand reaches forward with small blunt toy hook handle, casts gesture right, arm extends, braces boots and pulls fist back strongly, recovers. No detached hook or long rope in body cels"
+  },
+  "the_yacht_party": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/the_yacht_party/00.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/01.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/02.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/03.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/04.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/05.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/06.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/07.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/08.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/09.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/10.png",
+    "res://assets/fighters/tidal_captain/the_yacht_party/11.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    4,
+    4,
+    5,
+    6,
+    5,
+    4,
+    5,
+    6,
+    5,
+    8
+   ],
+   "loop": false,
+   "total": 62,
+   "boxes": [
+    {
+     "bbox": [
+      -97,
+      0,
+      93,
+      318
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      6,
+      93,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      124,
+      308
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      308
+     ],
+     "front": [
+      72,
+      8,
+      124,
+      222
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      0,
+      84,
+      285
+     ],
+     "core": [
+      -60,
+      10,
+      60,
+      285
+     ],
+     "front": [
+      72,
+      10,
+      84,
+      173
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      0,
+      121,
+      315
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      249,
+      121,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      0,
+      156,
+      301
+     ],
+     "core": [
+      -60,
+      48,
+      60,
+      301
+     ],
+     "front": [
+      72,
+      16,
+      156,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      0,
+      167,
+      315
+     ],
+     "core": [
+      -60,
+      21,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      0,
+      167,
+      286
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      0,
+      83,
+      321
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      321
+     ],
+     "front": [
+      72,
+      18,
+      83,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      81,
+      325
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      325
+     ],
+     "front": [
+      72,
+      92,
+      81,
+      130
+     ],
+     "top": [
+      3,
+      324,
+      18,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      138,
+      317
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      317
+     ],
+     "front": [
+      72,
+      10,
+      138,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      0,
+      153,
+      298
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      297
+     ],
+     "front": [
+      72,
+      14,
+      153,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      0,
+      131,
+      290
+     ],
+     "core": [
+      -60,
+      17,
+      60,
+      290
+     ],
+     "front": [
+      72,
+      10,
+      131,
+      234
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      106,
+      321
+     ],
+     "core": [
+      -60,
+      4,
+      60,
+      321
+     ],
+     "front": [
+      72,
+      12,
+      106,
+      214
+     ],
+     "top": null
+    }
+   ],
+   "desc": "SUPER submarine summon character-only: sea legs guard, cranks toy wheel, points right grandly, plants boots, sweeps free arm forward like launching ship, salutes, gives exuberant thumbs-up, returns wheel guard. NO submarine or detached object in cels"
+  },
+  "neon_aquarium": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/neon_aquarium/00.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/01.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/02.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/03.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/04.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/05.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/06.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/07.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/08.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/09.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/10.png",
+    "res://assets/fighters/tidal_captain/neon_aquarium/11.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    4,
+    5,
+    6,
+    7,
+    6,
+    5,
+    4,
+    5,
+    5,
+    8
+   ],
+   "loop": false,
+   "total": 65,
+   "boxes": [
+    {
+     "bbox": [
+      -103,
+      0,
+      96,
+      320
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      96,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      98,
+      320
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      98,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      101,
+      320
+     ],
+     "core": [
+      -60,
+      5,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      101,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      105,
+      320
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      105,
+      230
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      101,
+      320
+     ],
+     "core": [
+      -60,
+      4,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      101,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      182,
+      252
+     ],
+     "core": [
+      -60,
+      11,
+      60,
+      252
+     ],
+     "front": [
+      72,
+      10,
+      182,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      160,
+      235
+     ],
+     "core": [
+      -60,
+      11,
+      60,
+      235
+     ],
+     "front": [
+      72,
+      10,
+      160,
+      226
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      118,
+      318
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      3,
+      118,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      97,
+      317
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      317
+     ],
+     "front": [
+      72,
+      2,
+      97,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      100,
+      322
+     ],
+     "core": [
+      -60,
+      4,
+      60,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      100,
+      213
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      102,
+      318
+     ],
+     "core": [
+      -60,
+      4,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      2,
+      102,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      103,
+      320
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      103,
+      233
+     ],
+     "top": null
+    }
+   ],
+   "desc": "SUPER slick spill character-only: wheel held one hand, draws small neon canister from coat, uncaps, crouches and tilts spout toward floor right, pours gesture, lifts empty canister, stows, stands guard. NO puddle/oil stream in cels, effect separate"
+  },
+  "deep_dive": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/deep_dive/00.png",
+    "res://assets/fighters/tidal_captain/deep_dive/01.png",
+    "res://assets/fighters/tidal_captain/deep_dive/02.png",
+    "res://assets/fighters/tidal_captain/deep_dive/03.png",
+    "res://assets/fighters/tidal_captain/deep_dive/04.png",
+    "res://assets/fighters/tidal_captain/deep_dive/05.png",
+    "res://assets/fighters/tidal_captain/deep_dive/06.png",
+    "res://assets/fighters/tidal_captain/deep_dive/07.png",
+    "res://assets/fighters/tidal_captain/deep_dive/08.png",
+    "res://assets/fighters/tidal_captain/deep_dive/09.png",
+    "res://assets/fighters/tidal_captain/deep_dive/10.png",
+    "res://assets/fighters/tidal_captain/deep_dive/11.png",
+    "res://assets/fighters/tidal_captain/deep_dive/12.png",
+    "res://assets/fighters/tidal_captain/deep_dive/13.png",
+    "res://assets/fighters/tidal_captain/deep_dive/14.png",
+    "res://assets/fighters/tidal_captain/deep_dive/15.png",
+    "res://assets/fighters/tidal_captain/deep_dive/16.png",
+    "res://assets/fighters/tidal_captain/deep_dive/17.png"
+   ],
+   "ticks": [
+    6,
+    5,
+    5,
+    4,
+    4,
+    6,
+    5,
+    5,
+    4,
+    10,
+    6,
+    6,
+    5,
+    4,
+    5,
+    5,
+    6,
+    9
+   ],
+   "loop": false,
+   "total": 100,
+   "boxes": [
+    {
+     "bbox": [
+      -108,
+      -1,
+      97,
+      312
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      312
+     ],
+     "front": [
+      72,
+      4,
+      97,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      109,
+      321
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      311
+     ],
+     "front": [
+      72,
+      5,
+      109,
+      321
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      0,
+      96,
+      296
+     ],
+     "core": [
+      -60,
+      6,
+      60,
+      296
+     ],
+     "front": [
+      72,
+      4,
+      96,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      0,
+      100,
+      292
+     ],
+     "core": [
+      -60,
+      6,
+      60,
+      292
+     ],
+     "front": [
+      72,
+      4,
+      100,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      0,
+      146,
+      301
+     ],
+     "core": [
+      -60,
+      6,
+      60,
+      301
+     ],
+     "front": [
+      72,
+      3,
+      146,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      112,
+      323
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      304
+     ],
+     "front": [
+      72,
+      4,
+      112,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      121,
+      322
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      294
+     ],
+     "front": [
+      72,
+      7,
+      121,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      0,
+      117,
+      296
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      296
+     ],
+     "front": [
+      72,
+      7,
+      117,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      112,
+      298
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      298
+     ],
+     "front": [
+      72,
+      4,
+      112,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      109,
+      294
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      294
+     ],
+     "front": [
+      72,
+      5,
+      109,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      111,
+      298
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      298
+     ],
+     "front": [
+      72,
+      4,
+      111,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      0,
+      111,
+      293
+     ],
+     "core": [
+      -60,
+      9,
+      60,
+      293
+     ],
+     "front": [
+      72,
+      5,
+      111,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      0,
+      126,
+      275
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      275
+     ],
+     "front": [
+      72,
+      6,
+      126,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      0,
+      116,
+      283
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      283
+     ],
+     "front": [
+      72,
+      6,
+      116,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      0,
+      114,
+      295
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      295
+     ],
+     "front": [
+      72,
+      5,
+      114,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      108,
+      294
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      294
+     ],
+     "front": [
+      72,
+      5,
+      108,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      109,
+      294
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      294
+     ],
+     "front": [
+      72,
+      5,
+      109,
+      248
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      -1,
+      101,
+      292
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      292
+     ],
+     "front": [
+      72,
+      5,
+      101,
+      182
+     ],
+     "top": null
+    }
+   ],
+   "desc": "FINISHER lava lamp trap command character-only: sea legs guard, raises wheel like sonic control, rotates wheel deliberately, points to victim right, arms frame tall imaginary lamp, palms press inward increasing pressure, turns wheel abruptly, snaps fingers commanding sonic bass, braces for shatter, shields face, coat settles, tips captain hat, smiles and returns guard. No lamp/opponent/shards/giant effect in character cels"
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/light_b/00.png",
+    "res://assets/fighters/tidal_captain/light_b/01.png",
+    "res://assets/fighters/tidal_captain/light_b/02.png",
+    "res://assets/fighters/tidal_captain/light_b/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -104,
+      -1,
+      194,
+      326
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      326
+     ],
+     "front": [
+      72,
+      45,
+      194,
+      256
+     ],
+     "top": [
+      20,
+      324,
+      32,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -136,
+      0,
+      142,
+      331
+     ],
+     "core": [
+      -60,
+      64,
+      60,
+      331
+     ],
+     "front": [
+      72,
+      46,
+      142,
+      316
+     ],
+     "top": [
+      -15,
+      324,
+      11,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -57,
+      0,
+      237,
+      327
+     ],
+     "core": [
+      -57,
+      0,
+      60,
+      327
+     ],
+     "front": [
+      72,
+      48,
+      237,
+      308
+     ],
+     "top": [
+      48,
+      324,
+      65,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      0,
+      191,
+      327
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      327
+     ],
+     "front": [
+      72,
+      45,
+      191,
+      255
+     ],
+     "top": [
+      10,
+      324,
+      27,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/light_c/00.png",
+    "res://assets/fighters/tidal_captain/light_c/01.png",
+    "res://assets/fighters/tidal_captain/light_c/02.png",
+    "res://assets/fighters/tidal_captain/light_c/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -177,
+      0,
+      74,
+      310
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      310
+     ],
+     "front": [
+      72,
+      161,
+      74,
+      176
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -233,
+      0,
+      107,
+      303
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      303
+     ],
+     "front": [
+      72,
+      195,
+      107,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      118,
+      314
+     ],
+     "core": [
+      -60,
+      14,
+      60,
+      314
+     ],
+     "front": [
+      72,
+      0,
+      118,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -177,
+      0,
+      68,
+      312
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      312
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/elbow/00.png",
+    "res://assets/fighters/tidal_captain/elbow/01.png",
+    "res://assets/fighters/tidal_captain/elbow/02.png",
+    "res://assets/fighters/tidal_captain/elbow/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -113,
+      0,
+      189,
+      355
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      355
+     ],
+     "front": [
+      72,
+      57,
+      189,
+      268
+     ],
+     "top": [
+      -38,
+      324,
+      22,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      -1,
+      140,
+      364
+     ],
+     "core": [
+      -60,
+      7,
+      60,
+      364
+     ],
+     "front": [
+      72,
+      58,
+      140,
+      354
+     ],
+     "top": [
+      -66,
+      324,
+      105,
+      364
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      -1,
+      228,
+      356
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      356
+     ],
+     "front": [
+      72,
+      63,
+      228,
+      315
+     ],
+     "top": [
+      -9,
+      324,
+      50,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -95,
+      0,
+      186,
+      356
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      356
+     ],
+     "front": [
+      72,
+      58,
+      186,
+      265
+     ],
+     "top": [
+      -43,
+      324,
+      16,
+      356
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/crouch_light/00.png",
+    "res://assets/fighters/tidal_captain/crouch_light/01.png",
+    "res://assets/fighters/tidal_captain/crouch_light/02.png",
+    "res://assets/fighters/tidal_captain/crouch_light/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -141,
+      -1,
+      116,
+      274
+     ],
+     "core": [
+      -60,
+      6,
+      60,
+      274
+     ],
+     "front": [
+      72,
+      -1,
+      116,
+      183
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -202,
+      0,
+      122,
+      271
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      271
+     ],
+     "front": [
+      72,
+      182,
+      122,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      161,
+      278
+     ],
+     "core": [
+      -60,
+      26,
+      60,
+      278
+     ],
+     "front": [
+      72,
+      0,
+      161,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      0,
+      114,
+      277
+     ],
+     "core": [
+      -60,
+      8,
+      60,
+      277
+     ],
+     "front": [
+      72,
+      0,
+      114,
+      190
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/air_l/00.png",
+    "res://assets/fighters/tidal_captain/air_l/01.png",
+    "res://assets/fighters/tidal_captain/air_l/02.png",
+    "res://assets/fighters/tidal_captain/air_l/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -155,
+      0,
+      92,
+      316
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      316
+     ],
+     "front": [
+      72,
+      0,
+      92,
+      192
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -214,
+      0,
+      117,
+      311
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      311
+     ],
+     "front": [
+      72,
+      206,
+      117,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      134,
+      320
+     ],
+     "core": [
+      -60,
+      77,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      134,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -157,
+      0,
+      89,
+      318
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      0,
+      89,
+      201
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/heavy_b/00.png",
+    "res://assets/fighters/tidal_captain/heavy_b/01.png",
+    "res://assets/fighters/tidal_captain/heavy_b/02.png",
+    "res://assets/fighters/tidal_captain/heavy_b/03.png",
+    "res://assets/fighters/tidal_captain/heavy_b/04.png",
+    "res://assets/fighters/tidal_captain/heavy_b/05.png",
+    "res://assets/fighters/tidal_captain/heavy_b/06.png",
+    "res://assets/fighters/tidal_captain/heavy_b/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -211,
+      0,
+      73,
+      306
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      306
+     ],
+     "front": [
+      72,
+      3,
+      73,
+      208
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -220,
+      0,
+      89,
+      316
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      316
+     ],
+     "front": [
+      72,
+      0,
+      89,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -227,
+      0,
+      133,
+      307
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      307
+     ],
+     "front": [
+      72,
+      126,
+      133,
+      218
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -238,
+      -1,
+      157,
+      290
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      290
+     ],
+     "front": [
+      72,
+      0,
+      157,
+      233
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -223,
+      0,
+      156,
+      294
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      294
+     ],
+     "front": [
+      72,
+      0,
+      156,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -208,
+      -1,
+      113,
+      300
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      300
+     ],
+     "front": [
+      72,
+      -1,
+      113,
+      284
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -193,
+      -1,
+      85,
+      302
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      302
+     ],
+     "front": [
+      72,
+      -1,
+      85,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -191,
+      0,
+      82,
+      302
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      302
+     ],
+     "front": [
+      72,
+      155,
+      82,
+      207
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/crouch_heavy/00.png",
+    "res://assets/fighters/tidal_captain/crouch_heavy/01.png",
+    "res://assets/fighters/tidal_captain/crouch_heavy/02.png",
+    "res://assets/fighters/tidal_captain/crouch_heavy/03.png",
+    "res://assets/fighters/tidal_captain/crouch_heavy/04.png",
+    "res://assets/fighters/tidal_captain/crouch_heavy/05.png",
+    "res://assets/fighters/tidal_captain/crouch_heavy/06.png",
+    "res://assets/fighters/tidal_captain/crouch_heavy/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -83,
+      0,
+      216,
+      295
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      292
+     ],
+     "front": [
+      72,
+      45,
+      216,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -89,
+      0,
+      222,
+      295
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      288
+     ],
+     "front": [
+      72,
+      47,
+      222,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      -1,
+      209,
+      295
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      295
+     ],
+     "front": [
+      72,
+      45,
+      209,
+      273
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      0,
+      213,
+      294
+     ],
+     "core": [
+      -60,
+      5,
+      60,
+      288
+     ],
+     "front": [
+      72,
+      49,
+      213,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      220,
+      289
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      273
+     ],
+     "front": [
+      72,
+      51,
+      220,
+      289
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      0,
+      224,
+      290
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      277
+     ],
+     "front": [
+      72,
+      49,
+      224,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -73,
+      -1,
+      215,
+      296
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      293
+     ],
+     "front": [
+      72,
+      46,
+      215,
+      296
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      0,
+      191,
+      298
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      298
+     ],
+     "front": [
+      72,
+      46,
+      191,
+      277
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/air_m/00.png",
+    "res://assets/fighters/tidal_captain/air_m/01.png",
+    "res://assets/fighters/tidal_captain/air_m/02.png",
+    "res://assets/fighters/tidal_captain/air_m/03.png",
+    "res://assets/fighters/tidal_captain/air_m/04.png",
+    "res://assets/fighters/tidal_captain/air_m/05.png",
+    "res://assets/fighters/tidal_captain/air_m/06.png",
+    "res://assets/fighters/tidal_captain/air_m/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -88,
+      0,
+      203,
+      328
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      328
+     ],
+     "front": [
+      72,
+      37,
+      203,
+      323
+     ],
+     "top": [
+      47,
+      324,
+      71,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      209,
+      326
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      322
+     ],
+     "front": [
+      72,
+      40,
+      209,
+      326
+     ],
+     "top": [
+      64,
+      324,
+      89,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -96,
+      0,
+      198,
+      328
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      328
+     ],
+     "front": [
+      72,
+      38,
+      198,
+      280
+     ],
+     "top": [
+      32,
+      324,
+      55,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      205,
+      324
+     ],
+     "core": [
+      -60,
+      5,
+      60,
+      320
+     ],
+     "front": [
+      72,
+      42,
+      205,
+      324
+     ],
+     "top": [
+      70,
+      324,
+      77,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      211,
+      318
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      304
+     ],
+     "front": [
+      72,
+      44,
+      211,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      217,
+      320
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      308
+     ],
+     "front": [
+      72,
+      42,
+      217,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      210,
+      329
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      327
+     ],
+     "front": [
+      72,
+      40,
+      210,
+      329
+     ],
+     "top": [
+      51,
+      324,
+      82,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      188,
+      331
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      331
+     ],
+     "front": [
+      72,
+      40,
+      188,
+      318
+     ],
+     "top": [
+      34,
+      324,
+      70,
+      331
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/air_h/00.png",
+    "res://assets/fighters/tidal_captain/air_h/01.png",
+    "res://assets/fighters/tidal_captain/air_h/02.png",
+    "res://assets/fighters/tidal_captain/air_h/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -187,
+      0,
+      80,
+      301
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      300
+     ],
+     "front": [
+      72,
+      146,
+      80,
+      176
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -247,
+      0,
+      115,
+      290
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      290
+     ],
+     "front": [
+      72,
+      181,
+      115,
+      222
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      0,
+      126,
+      304
+     ],
+     "core": [
+      -60,
+      16,
+      60,
+      304
+     ],
+     "front": [
+      72,
+      0,
+      126,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -188,
+      0,
+      72,
+      302
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      302
+     ],
+     "front": [
+      72,
+      157,
+      72,
+      163
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/air_k/00.png",
+    "res://assets/fighters/tidal_captain/air_k/01.png",
+    "res://assets/fighters/tidal_captain/air_k/02.png",
+    "res://assets/fighters/tidal_captain/air_k/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -120,
+      -1,
+      200,
+      307
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      307
+     ],
+     "front": [
+      72,
+      71,
+      200,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      -1,
+      148,
+      327
+     ],
+     "core": [
+      -60,
+      11,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      74,
+      148,
+      327
+     ],
+     "top": [
+      92,
+      324,
+      103,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      0,
+      241,
+      308
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      308
+     ],
+     "front": [
+      72,
+      77,
+      241,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      -1,
+      197,
+      307
+     ],
+     "core": [
+      -60,
+      -1,
+      60,
+      307
+     ],
+     "front": [
+      72,
+      71,
+      197,
+      250
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/run/00.png",
+    "res://assets/fighters/tidal_captain/run/01.png",
+    "res://assets/fighters/tidal_captain/run/02.png",
+    "res://assets/fighters/tidal_captain/run/03.png",
+    "res://assets/fighters/tidal_captain/run/04.png",
+    "res://assets/fighters/tidal_captain/run/05.png"
+   ],
+   "ticks": [
+    4,
+    3,
+    3,
+    4,
+    3,
+    3
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -125,
+      0,
+      145,
+      326
+     ],
+     "core": [
+      -60,
+      4,
+      60,
+      326
+     ],
+     "front": [
+      72,
+      0,
+      145,
+      298
+     ],
+     "top": [
+      46,
+      324,
+      63,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      107,
+      325
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      325
+     ],
+     "front": [
+      72,
+      9,
+      107,
+      228
+     ],
+     "top": [
+      22,
+      324,
+      33,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      109,
+      328
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      328
+     ],
+     "front": [
+      72,
+      0,
+      109,
+      228
+     ],
+     "top": [
+      1,
+      324,
+      23,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      128,
+      318
+     ],
+     "core": [
+      -60,
+      2,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      0,
+      128,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      140,
+      318
+     ],
+     "core": [
+      -60,
+      42,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      0,
+      140,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      0,
+      128,
+      322
+     ],
+     "core": [
+      -60,
+      3,
+      60,
+      322
+     ],
+     "front": [
+      72,
+      0,
+      128,
+      224
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/charge/00.png",
+    "res://assets/fighters/tidal_captain/charge/01.png",
+    "res://assets/fighters/tidal_captain/charge/02.png",
+    "res://assets/fighters/tidal_captain/charge/03.png",
+    "res://assets/fighters/tidal_captain/charge/04.png",
+    "res://assets/fighters/tidal_captain/charge/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -92,
+      0,
+      88,
+      204
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      204
+     ],
+     "front": [
+      72,
+      4,
+      88,
+      108
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      86,
+      198
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      198
+     ],
+     "front": [
+      72,
+      5,
+      86,
+      103
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      0,
+      90,
+      192
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      192
+     ],
+     "front": [
+      72,
+      3,
+      90,
+      105
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      86,
+      198
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      198
+     ],
+     "front": [
+      72,
+      5,
+      86,
+      103
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      0,
+      90,
+      204
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      204
+     ],
+     "front": [
+      72,
+      4,
+      90,
+      111
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      0,
+      88,
+      198
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      198
+     ],
+     "front": [
+      72,
+      4,
+      88,
+      105
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  }
+ },
+ "specials": [
+  {
+   "clip": "anchor_kick",
+   "name": "Anchor Kick",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 10,
+   "active": 7,
+   "recovery": 18,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 10,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "slide_deck",
+   "name": "Slide Deck",
+   "command": "236K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 12,
+   "recovery": 14,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 6,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "toy_toss",
+   "name": "Toy Toss",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 10,
+   "active": 4,
+   "recovery": 20,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 10,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "rising_wave",
+   "name": "Rising Wave",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 8,
+   "recovery": 22,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "bubble_warp",
+   "name": "Bubble Warp",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 12,
+   "active": 7,
+   "recovery": 25,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 10,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "harpoon_hook",
+   "name": "Harpoon Hook",
+   "command": "236H",
+   "tier": "regular",
+   "startup": 11,
+   "active": 5,
+   "recovery": 20,
+   "kind": "grab",
+   "air_only": false,
+   "tele_at": 11,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "the_yacht_party",
+   "name": "The Yacht Party",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 20,
+   "active": 6,
+   "recovery": 21,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 20,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "neon_aquarium",
+   "name": "Neon Aquarium",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 18,
+   "active": 6,
+   "recovery": 23,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 18,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "deep_dive",
+   "name": "Deep Dive",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 38,
+   "active": 12,
+   "recovery": 18,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 38,
+   "timing_from_pack": true
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 5,
+   "active": 2,
+   "recovery": 8,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 5,
+   "active": 2,
+   "recovery": 8,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 6,
+   "active": 3,
+   "recovery": 11,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "K"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 9,
+   "active": 5,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    4
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 9,
+   "active": 6,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    4
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 5,
+   "active": 2,
+   "recovery": 8,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 6,
+   "active": 3,
+   "recovery": 14,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 9,
+   "active": 6,
+   "recovery": 13,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    5
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 5,
+   "active": 9,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 9,
+   "active": 9,
+   "recovery": 12,
+   "level": "high",
+   "air": true,
+   "cels": [
+    3,
+    5
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 9,
+   "active": 9,
+   "recovery": 13,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 9,
+   "recovery": 11,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "K"
+  }
+ },
+ "style": {
+  "name": "Anchors Aweigh",
+  "steps": [
+   "slide_deck",
+   "anchor_kick",
+   "rising_wave"
+  ],
+  "cost": 500
+ },
+ "fx": {
+  "bubble_warp_shell": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/fx/bubble_warp_shell/00.png",
+    "res://assets/fighters/tidal_captain/fx/bubble_warp_shell/01.png",
+    "res://assets/fighters/tidal_captain/fx/bubble_warp_shell/02.png",
+    "res://assets/fighters/tidal_captain/fx/bubble_warp_shell/03.png",
+    "res://assets/fighters/tidal_captain/fx/bubble_warp_shell/04.png",
+    "res://assets/fighters/tidal_captain/fx/bubble_warp_shell/05.png",
+    "res://assets/fighters/tidal_captain/fx/bubble_warp_shell/06.png",
+    "res://assets/fighters/tidal_captain/fx/bubble_warp_shell/07.png"
+   ],
+   "ticks": 3
+  },
+  "deep_dive_lamp": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/00.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/01.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/02.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/03.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/04.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/05.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/06.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/07.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/08.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/09.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/10.png",
+    "res://assets/fighters/tidal_captain/fx/deep_dive_lamp/11.png"
+   ],
+   "ticks": 3
+  },
+  "harpoon_line": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/fx/harpoon_line/00.png",
+    "res://assets/fighters/tidal_captain/fx/harpoon_line/01.png",
+    "res://assets/fighters/tidal_captain/fx/harpoon_line/02.png",
+    "res://assets/fighters/tidal_captain/fx/harpoon_line/03.png",
+    "res://assets/fighters/tidal_captain/fx/harpoon_line/04.png",
+    "res://assets/fighters/tidal_captain/fx/harpoon_line/05.png"
+   ],
+   "ticks": 3
+  },
+  "neon_oil_slick": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/fx/neon_oil_slick/00.png",
+    "res://assets/fighters/tidal_captain/fx/neon_oil_slick/01.png",
+    "res://assets/fighters/tidal_captain/fx/neon_oil_slick/02.png",
+    "res://assets/fighters/tidal_captain/fx/neon_oil_slick/03.png",
+    "res://assets/fighters/tidal_captain/fx/neon_oil_slick/04.png",
+    "res://assets/fighters/tidal_captain/fx/neon_oil_slick/05.png",
+    "res://assets/fighters/tidal_captain/fx/neon_oil_slick/06.png",
+    "res://assets/fighters/tidal_captain/fx/neon_oil_slick/07.png"
+   ],
+   "ticks": 3
+  },
+  "pink_submarine": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/fx/pink_submarine/00.png",
+    "res://assets/fighters/tidal_captain/fx/pink_submarine/01.png",
+    "res://assets/fighters/tidal_captain/fx/pink_submarine/02.png",
+    "res://assets/fighters/tidal_captain/fx/pink_submarine/03.png",
+    "res://assets/fighters/tidal_captain/fx/pink_submarine/04.png",
+    "res://assets/fighters/tidal_captain/fx/pink_submarine/05.png",
+    "res://assets/fighters/tidal_captain/fx/pink_submarine/06.png",
+    "res://assets/fighters/tidal_captain/fx/pink_submarine/07.png"
+   ],
+   "ticks": 3
+  },
+  "rubber_boat": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/fx/rubber_boat/00.png",
+    "res://assets/fighters/tidal_captain/fx/rubber_boat/01.png",
+    "res://assets/fighters/tidal_captain/fx/rubber_boat/02.png",
+    "res://assets/fighters/tidal_captain/fx/rubber_boat/03.png",
+    "res://assets/fighters/tidal_captain/fx/rubber_boat/04.png",
+    "res://assets/fighters/tidal_captain/fx/rubber_boat/05.png"
+   ],
+   "ticks": 3
+  },
+  "sonic_shatter": {
+   "frames": [
+    "res://assets/fighters/tidal_captain/fx/sonic_shatter/00.png",
+    "res://assets/fighters/tidal_captain/fx/sonic_shatter/01.png",
+    "res://assets/fighters/tidal_captain/fx/sonic_shatter/02.png",
+    "res://assets/fighters/tidal_captain/fx/sonic_shatter/03.png",
+    "res://assets/fighters/tidal_captain/fx/sonic_shatter/04.png",
+    "res://assets/fighters/tidal_captain/fx/sonic_shatter/05.png",
+    "res://assets/fighters/tidal_captain/fx/sonic_shatter/06.png",
+    "res://assets/fighters/tidal_captain/fx/sonic_shatter/07.png"
+   ],
+   "ticks": 3
+  }
+ }
+}

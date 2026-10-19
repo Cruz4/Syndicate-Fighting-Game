@@ -1,0 +1,25 @@
+{
+  "name": "PixelDrone",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_001.png",
+    "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_002.png",
+    "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_003.png",
+    "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_004.png",
+    "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_005.png",
+    "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_006.png",
+    "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_007.png",
+    "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_008.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn above fighter on TheTrendsetter cel 6; hover and drop flashbang toward opponent as a setup."
+}

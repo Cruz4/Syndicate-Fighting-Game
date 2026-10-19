@@ -1,0 +1,52 @@
+{
+  "action": "NeonAquarium",
+  "folder": "21-neon-aquarium",
+  "cel_count": 12,
+  "description": "SUPER slick spill character-only: wheel held one hand, draws small neon canister from coat, uncaps, crouches and tilts spout toward floor right, pours gesture, lifts empty canister, stows, stands guard. NO puddle/oil stream in cels, effect separate",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    5,
+    4,
+    5,
+    6,
+    7,
+    6,
+    5,
+    4,
+    5,
+    5,
+    8
+  ],
+  "frames": [
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_001.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_002.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_003.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_004.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_005.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_006.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_007.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_008.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_009.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_010.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_011.png",
+    "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_012.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "214214H",
+  "gameplay_timing_proposal": {
+    "startup": 18,
+    "active": 0,
+    "recovery": 23,
+    "verified_in_engine": false
+  }
+}

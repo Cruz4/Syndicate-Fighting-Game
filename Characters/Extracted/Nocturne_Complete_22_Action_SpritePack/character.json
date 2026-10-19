@@ -1,0 +1,922 @@
+{
+  "name": "Nocturne",
+  "identity": "Black male vampire",
+  "appearance": "Deep-brown skin, long black locs, crimson eyes, masculine face, tattered crimson velvet cape, sleeveless black gothic vest, shredded black denim, spiked high boots.",
+  "archetype": "High-mobility rushdown",
+  "stats": {
+    "STR": 3,
+    "SPD": 5,
+    "DEF": 2,
+    "TECH": 3
+  },
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "action_groups": 22,
+  "clips": [
+    {
+      "action": "Idle",
+      "folder": "01-idle",
+      "cel_count": 8,
+      "description": "predatory low angled guard, chest subtle breathing, claw fingers flex, weight rocks gently without foot sliding, long locs and cape slowly undulate, seamless loop",
+      "loop": true,
+      "suggested_fps": 10,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        7,
+        8,
+        7,
+        6,
+        7,
+        8,
+        7,
+        6
+      ],
+      "frames": [
+        "01-idle/frames/Nocturne_Idle_001.png",
+        "01-idle/frames/Nocturne_Idle_002.png",
+        "01-idle/frames/Nocturne_Idle_003.png",
+        "01-idle/frames/Nocturne_Idle_004.png",
+        "01-idle/frames/Nocturne_Idle_005.png",
+        "01-idle/frames/Nocturne_Idle_006.png",
+        "01-idle/frames/Nocturne_Idle_007.png",
+        "01-idle/frames/Nocturne_Idle_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "WalkForward",
+      "folder": "02-walk/forward",
+      "cel_count": 8,
+      "description": "stealthy catlike forward prowl in place, toe contact, low knee bend, passing foot, opposite contact, shoulders roll, cape trails, complete seamless walk cycle",
+      "loop": true,
+      "suggested_fps": 10,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "frames": [
+        "02-walk/forward/frames/Nocturne_WalkForward_001.png",
+        "02-walk/forward/frames/Nocturne_WalkForward_002.png",
+        "02-walk/forward/frames/Nocturne_WalkForward_003.png",
+        "02-walk/forward/frames/Nocturne_WalkForward_004.png",
+        "02-walk/forward/frames/Nocturne_WalkForward_005.png",
+        "02-walk/forward/frames/Nocturne_WalkForward_006.png",
+        "02-walk/forward/frames/Nocturne_WalkForward_007.png",
+        "02-walk/forward/frames/Nocturne_WalkForward_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "WalkBackward",
+      "folder": "02-walk/backward",
+      "cel_count": 8,
+      "description": "guarded backward gliding retreat walk in place while facing RIGHT, rear foot reaches left then weight transfer, front foot follows, cape sways forward, complete seamless cycle",
+      "loop": true,
+      "suggested_fps": 10,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        3,
+        4,
+        3,
+        5,
+        3,
+        4,
+        3
+      ],
+      "frames": [
+        "02-walk/backward/frames/Nocturne_WalkBackward_001.png",
+        "02-walk/backward/frames/Nocturne_WalkBackward_002.png",
+        "02-walk/backward/frames/Nocturne_WalkBackward_003.png",
+        "02-walk/backward/frames/Nocturne_WalkBackward_004.png",
+        "02-walk/backward/frames/Nocturne_WalkBackward_005.png",
+        "02-walk/backward/frames/Nocturne_WalkBackward_006.png",
+        "02-walk/backward/frames/Nocturne_WalkBackward_007.png",
+        "02-walk/backward/frames/Nocturne_WalkBackward_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Crouch",
+      "folder": "03-crouch",
+      "cel_count": 4,
+      "description": "standing prowl guard lowers into deep narrow vampire crouch, one claw guards face, other near floor, cape folds compactly, hold",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        3,
+        4,
+        12
+      ],
+      "frames": [
+        "03-crouch/frames/Nocturne_Crouch_001.png",
+        "03-crouch/frames/Nocturne_Crouch_002.png",
+        "03-crouch/frames/Nocturne_Crouch_003.png",
+        "03-crouch/frames/Nocturne_Crouch_004.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Jump",
+      "folder": "04-jump",
+      "cel_count": 8,
+      "description": "coiled crouch, spring from toes, rise knees tucked, apex cape spread compactly like wings, descend, soft toe landing, knee absorption, guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        3,
+        4,
+        6,
+        4,
+        3,
+        3,
+        5
+      ],
+      "frames": [
+        "04-jump/frames/Nocturne_Jump_001.png",
+        "04-jump/frames/Nocturne_Jump_002.png",
+        "04-jump/frames/Nocturne_Jump_003.png",
+        "04-jump/frames/Nocturne_Jump_004.png",
+        "04-jump/frames/Nocturne_Jump_005.png",
+        "04-jump/frames/Nocturne_Jump_006.png",
+        "04-jump/frames/Nocturne_Jump_007.png",
+        "04-jump/frames/Nocturne_Jump_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Dash",
+      "folder": "05-dash",
+      "cel_count": 6,
+      "description": "very fast low forward burst, compressed anticipation, explosive toe push, low long stride with cape trailing LEFT, brake, settle guard; animate in place root fixed",
+      "loop": false,
+      "suggested_fps": 16,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        2,
+        2,
+        2,
+        3,
+        4
+      ],
+      "frames": [
+        "05-dash/frames/Nocturne_Dash_001.png",
+        "05-dash/frames/Nocturne_Dash_002.png",
+        "05-dash/frames/Nocturne_Dash_003.png",
+        "05-dash/frames/Nocturne_Dash_004.png",
+        "05-dash/frames/Nocturne_Dash_005.png",
+        "05-dash/frames/Nocturne_Dash_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "LightQuick",
+      "folder": "06-light-quick",
+      "cel_count": 4,
+      "description": "quick precise claw jab to right, ready, narrow thrust, contact, retract; no long red trail, distinct from Fang Slash",
+      "loop": false,
+      "suggested_fps": 16,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        2,
+        2,
+        6
+      ],
+      "frames": [
+        "06-light-quick/frames/Nocturne_LightQuick_001.png",
+        "06-light-quick/frames/Nocturne_LightQuick_002.png",
+        "06-light-quick/frames/Nocturne_LightQuick_003.png",
+        "06-light-quick/frames/Nocturne_LightQuick_004.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "HeavyNormal",
+      "folder": "07-heavy-normal",
+      "cel_count": 6,
+      "description": "torso windup, twisting horizontal backhand claw, extended contact, follow through, recoil and return, cape swings opposite body",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        4,
+        4,
+        3,
+        5,
+        7
+      ],
+      "frames": [
+        "07-heavy-normal/frames/Nocturne_HeavyNormal_001.png",
+        "07-heavy-normal/frames/Nocturne_HeavyNormal_002.png",
+        "07-heavy-normal/frames/Nocturne_HeavyNormal_003.png",
+        "07-heavy-normal/frames/Nocturne_HeavyNormal_004.png",
+        "07-heavy-normal/frames/Nocturne_HeavyNormal_005.png",
+        "07-heavy-normal/frames/Nocturne_HeavyNormal_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "AerialAttack",
+      "folder": "08-aerial-attack",
+      "cel_count": 6,
+      "description": "airborne twisting horizontal boot strike to right, coil, knee leads, side kick impact, leg retract, turn into falling guard; separate from downward Vamp Kick",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        4,
+        3,
+        3,
+        5
+      ],
+      "frames": [
+        "08-aerial-attack/frames/Nocturne_AerialAttack_001.png",
+        "08-aerial-attack/frames/Nocturne_AerialAttack_002.png",
+        "08-aerial-attack/frames/Nocturne_AerialAttack_003.png",
+        "08-aerial-attack/frames/Nocturne_AerialAttack_004.png",
+        "08-aerial-attack/frames/Nocturne_AerialAttack_005.png",
+        "08-aerial-attack/frames/Nocturne_AerialAttack_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Teleport",
+      "folder": "09-teleport",
+      "cel_count": 6,
+      "description": "generic grounded shadow dissolve: guard, wrap cape, shadow silhouette, sparse empty shadow mist, body reforms, guard, no bats",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        5
+      ],
+      "frames": [
+        "09-teleport/frames/Nocturne_Teleport_001.png",
+        "09-teleport/frames/Nocturne_Teleport_002.png",
+        "09-teleport/frames/Nocturne_Teleport_003.png",
+        "09-teleport/frames/Nocturne_Teleport_004.png",
+        "09-teleport/frames/Nocturne_Teleport_005.png",
+        "09-teleport/frames/Nocturne_Teleport_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "CounterParry",
+      "folder": "10-counter-parry",
+      "cel_count": 6,
+      "description": "vampire elegant open claw deflection right, blade-like forearm turn, wrist redirects unseen strike, head slips aside, short elbow punish, guard; no drawn opponent",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        2,
+        3,
+        3,
+        4,
+        6
+      ],
+      "frames": [
+        "10-counter-parry/frames/Nocturne_CounterParry_001.png",
+        "10-counter-parry/frames/Nocturne_CounterParry_002.png",
+        "10-counter-parry/frames/Nocturne_CounterParry_003.png",
+        "10-counter-parry/frames/Nocturne_CounterParry_004.png",
+        "10-counter-parry/frames/Nocturne_CounterParry_005.png",
+        "10-counter-parry/frames/Nocturne_CounterParry_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "LightHitReaction",
+      "folder": "11-light-hit-reaction",
+      "cel_count": 4,
+      "description": "small shoulder recoil from chest hit, face flinch, balance correction and low guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        4,
+        3,
+        5
+      ],
+      "frames": [
+        "11-light-hit-reaction/frames/Nocturne_LightHitReaction_001.png",
+        "11-light-hit-reaction/frames/Nocturne_LightHitReaction_002.png",
+        "11-light-hit-reaction/frames/Nocturne_LightHitReaction_003.png",
+        "11-light-hit-reaction/frames/Nocturne_LightHitReaction_004.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "HeavyHitReaction",
+      "folder": "12-heavy-hit-reaction",
+      "cel_count": 6,
+      "description": "violent upper-body recoil, locs whip backward, cape twists, knees buckle, catch balance, staggered guard; feet stay on baseline",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        5,
+        4,
+        4,
+        5,
+        7
+      ],
+      "frames": [
+        "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_001.png",
+        "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_002.png",
+        "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_003.png",
+        "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_004.png",
+        "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_005.png",
+        "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Knockout",
+      "folder": "13-knockout",
+      "cel_count": 8,
+      "description": "chest recoils, knees buckle, body tips left, one hand reaches floor, falls sideways, lands fully prone, cape settles, motionless defeated; whole horizontal body fully fits",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        4,
+        4,
+        4,
+        5,
+        6,
+        8,
+        30
+      ],
+      "frames": [
+        "13-knockout/frames/Nocturne_Knockout_001.png",
+        "13-knockout/frames/Nocturne_Knockout_002.png",
+        "13-knockout/frames/Nocturne_Knockout_003.png",
+        "13-knockout/frames/Nocturne_Knockout_004.png",
+        "13-knockout/frames/Nocturne_Knockout_005.png",
+        "13-knockout/frames/Nocturne_Knockout_006.png",
+        "13-knockout/frames/Nocturne_Knockout_007.png",
+        "13-knockout/frames/Nocturne_Knockout_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "FangSlash",
+      "folder": "14-fang-slash",
+      "cel_count": 6,
+      "description": "special: broad aggressive forward claw swipe, shoulder coil, elbow lead, full hand extension with three short crimson claw trails, followthrough, retract, guard; trails stay near hand",
+      "loop": false,
+      "suggested_fps": 16,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        5
+      ],
+      "frames": [
+        "14-fang-slash/frames/Nocturne_FangSlash_001.png",
+        "14-fang-slash/frames/Nocturne_FangSlash_002.png",
+        "14-fang-slash/frames/Nocturne_FangSlash_003.png",
+        "14-fang-slash/frames/Nocturne_FangSlash_004.png",
+        "14-fang-slash/frames/Nocturne_FangSlash_005.png",
+        "14-fang-slash/frames/Nocturne_FangSlash_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236L",
+      "gameplay_timing_proposal": {
+        "startup": 6,
+        "active": 3,
+        "recovery": 12,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "ShadowStep",
+      "folder": "15-shadow-step",
+      "cel_count": 6,
+      "description": "special cross-through dash in place: crouch, body flattens into dark smoke streak, partial translucent silhouette, lean rush through, braking pivot, guard; visually distinct from physical dash",
+      "loop": false,
+      "suggested_fps": 16,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        2,
+        3,
+        2,
+        3,
+        3,
+        4
+      ],
+      "frames": [
+        "15-shadow-step/frames/Nocturne_ShadowStep_001.png",
+        "15-shadow-step/frames/Nocturne_ShadowStep_002.png",
+        "15-shadow-step/frames/Nocturne_ShadowStep_003.png",
+        "15-shadow-step/frames/Nocturne_ShadowStep_004.png",
+        "15-shadow-step/frames/Nocturne_ShadowStep_005.png",
+        "15-shadow-step/frames/Nocturne_ShadowStep_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236M",
+      "gameplay_timing_proposal": {
+        "startup": 5,
+        "active": 0,
+        "recovery": 12,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "VampKick",
+      "folder": "16-vamp-kick",
+      "cel_count": 8,
+      "description": "air-only special downward divekick: airborne high knee coil, leg chambers, steep DOWN-RIGHT extended boot, descending impact, low landing, cape whiplash, spring recovery, guard. Keep root x fixed and clear ground baseline",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        5
+      ],
+      "frames": [
+        "16-vamp-kick/frames/Nocturne_VampKick_001.png",
+        "16-vamp-kick/frames/Nocturne_VampKick_002.png",
+        "16-vamp-kick/frames/Nocturne_VampKick_003.png",
+        "16-vamp-kick/frames/Nocturne_VampKick_004.png",
+        "16-vamp-kick/frames/Nocturne_VampKick_005.png",
+        "16-vamp-kick/frames/Nocturne_VampKick_006.png",
+        "16-vamp-kick/frames/Nocturne_VampKick_007.png",
+        "16-vamp-kick/frames/Nocturne_VampKick_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "air 214K",
+      "gameplay_timing_proposal": {
+        "startup": 8,
+        "active": 6,
+        "recovery": 16,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "GothUppercut",
+      "folder": "17-goth-uppercut",
+      "cel_count": 8,
+      "description": "deep crouch windup, claw fist rises, launching rising uppercut surrounded by tight violet-black energy, airborne full extension, apex twist, descend, landing, guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        4,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "frames": [
+        "17-goth-uppercut/frames/Nocturne_GothUppercut_001.png",
+        "17-goth-uppercut/frames/Nocturne_GothUppercut_002.png",
+        "17-goth-uppercut/frames/Nocturne_GothUppercut_003.png",
+        "17-goth-uppercut/frames/Nocturne_GothUppercut_004.png",
+        "17-goth-uppercut/frames/Nocturne_GothUppercut_005.png",
+        "17-goth-uppercut/frames/Nocturne_GothUppercut_006.png",
+        "17-goth-uppercut/frames/Nocturne_GothUppercut_007.png",
+        "17-goth-uppercut/frames/Nocturne_GothUppercut_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "623H",
+      "gameplay_timing_proposal": {
+        "startup": 7,
+        "active": 5,
+        "recovery": 23,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "MistDisplace",
+      "folder": "18-mist-displace",
+      "cel_count": 8,
+      "description": "aerial bat teleport: airborne tuck, cape wraps, body dissolves into six compact bats, bats wheel into tight spiral, empty bat swarm, torso reforms, legs reform, airborne guard. Same identity and scale",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "frames": [
+        "18-mist-displace/frames/Nocturne_MistDisplace_001.png",
+        "18-mist-displace/frames/Nocturne_MistDisplace_002.png",
+        "18-mist-displace/frames/Nocturne_MistDisplace_003.png",
+        "18-mist-displace/frames/Nocturne_MistDisplace_004.png",
+        "18-mist-displace/frames/Nocturne_MistDisplace_005.png",
+        "18-mist-displace/frames/Nocturne_MistDisplace_006.png",
+        "18-mist-displace/frames/Nocturne_MistDisplace_007.png",
+        "18-mist-displace/frames/Nocturne_MistDisplace_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "air 22M",
+      "gameplay_timing_proposal": {
+        "startup": 4,
+        "active": 0,
+        "recovery": 14,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "LowSpikes",
+      "folder": "19-low-spikes",
+      "cel_count": 6,
+      "description": "ground crystal summoning character-only gesture: guard, crouch with open hand, claw strikes floor, palm rises directing crystals right, hand withdraws, guard; do NOT draw crystals into character cels, separate effect follows",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        5,
+        4,
+        12,
+        8,
+        10
+      ],
+      "frames": [
+        "19-low-spikes/frames/Nocturne_LowSpikes_001.png",
+        "19-low-spikes/frames/Nocturne_LowSpikes_002.png",
+        "19-low-spikes/frames/Nocturne_LowSpikes_003.png",
+        "19-low-spikes/frames/Nocturne_LowSpikes_004.png",
+        "19-low-spikes/frames/Nocturne_LowSpikes_005.png",
+        "19-low-spikes/frames/Nocturne_LowSpikes_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "214L",
+      "gameplay_timing_proposal": {
+        "startup": 14,
+        "active": 12,
+        "recovery": 18,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "RageSubgenre",
+      "folder": "20-rage-subgenre",
+      "cel_count": 12,
+      "description": "speed and lifesteal SUPER activation: coiled guard, fists clench, head lifts fangs bared, arms open, red eyes flare, tight crimson aura gathers, cape flares, locs rise, claws glow, crouches into accelerated stance, aura stabilizes, buff-ready pose. Not a projectile or combo attack",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "frames": [
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_001.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_002.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_003.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_004.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_005.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_006.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_007.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_008.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_009.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_010.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_011.png",
+        "20-rage-subgenre/frames/Nocturne_RageSubgenre_012.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236236L",
+      "gameplay_timing_proposal": {
+        "startup": 16,
+        "active": 0,
+        "recovery": 20,
+        "verified_in_engine": false
+      },
+      "buff": {
+        "duration_seconds": 6,
+        "duration_ticks": 360,
+        "attack_speed_multiplier": 1.25,
+        "health_leech_fraction": 0.15,
+        "values_except_duration": "proposed for playtesting"
+      }
+    },
+    {
+      "action": "CrimsonStage",
+      "folder": "21-crimson-stage",
+      "cel_count": 12,
+      "description": "wave SUPER character casting sequence only: guard, feet brace, both hands gather at left hip, palms cup compact red core, core brightens, shoulders twist right, double palm thrust, wave release with empty hands, extended followthrough, hands lower, recoil, guard. Do NOT include launched projectile; separate effect follows",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        6,
+        6,
+        5,
+        6,
+        7,
+        10
+      ],
+      "frames": [
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_001.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_002.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_003.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_004.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_005.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_006.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_007.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_008.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_009.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_010.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_011.png",
+        "21-crimson-stage/frames/Nocturne_CrimsonStage_012.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236236H",
+      "gameplay_timing_proposal": {
+        "startup": 18,
+        "active": 12,
+        "recovery": 28,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "TheNarcissist",
+      "folder": "22-the-narcissist",
+      "cel_count": 18,
+      "description": "FINISHER character-only performance in temporal order: prowls, forward grab of unseen victim, pulls empty hand back, sweeping cape gesture, opens arms summoning cathedral, raises claw, points conducting vinyl storm, conducts left then right, turns wrist, snaps fingers, arms raised, cape spins, crouch finish, straightens, victorious head tilt, cape settles, lowers claws, guard. No opponent, cathedral or flying records in character cels: separate effects follow; no gore",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        6,
+        6,
+        6,
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        8,
+        12
+      ],
+      "frames": [
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_001.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_002.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_003.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_004.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_005.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_006.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_007.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_008.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_009.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_010.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_011.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_012.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_013.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_014.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_015.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_016.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_017.png",
+        "22-the-narcissist/frames/Nocturne_TheNarcissist_018.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "2141236H",
+      "gameplay_timing_proposal": {
+        "startup": 24,
+        "active": 4,
+        "recovery": 40,
+        "verified_in_engine": false
+      }
+    }
+  ],
+  "character_frame_count": 172,
+  "engine_implemented": false
+}

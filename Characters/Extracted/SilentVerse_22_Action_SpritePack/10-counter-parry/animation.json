@@ -1,0 +1,33 @@
+{
+  "action": "CounterParry",
+  "folder": "10-counter-parry",
+  "cel_count": 6,
+  "description": "ordinary economical parry and palm punish: lead hand checks right, wrist rotates inward, torso slips a few inches, rear palm presses forward, retracts, guard; no golden focus halo",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    2,
+    3,
+    3,
+    4,
+    6
+  ],
+  "frames": [
+    "10-counter-parry/frames/SilentVerse_CounterParry_001.png",
+    "10-counter-parry/frames/SilentVerse_CounterParry_002.png",
+    "10-counter-parry/frames/SilentVerse_CounterParry_003.png",
+    "10-counter-parry/frames/SilentVerse_CounterParry_004.png",
+    "10-counter-parry/frames/SilentVerse_CounterParry_005.png",
+    "10-counter-parry/frames/SilentVerse_CounterParry_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

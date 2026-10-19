@@ -1,0 +1,59 @@
+{
+  "action": "RageSubgenre",
+  "folder": "20-rage-subgenre",
+  "cel_count": 12,
+  "description": "speed and lifesteal SUPER activation: coiled guard, fists clench, head lifts fangs bared, arms open, red eyes flare, tight crimson aura gathers, cape flares, locs rise, claws glow, crouches into accelerated stance, aura stabilizes, buff-ready pose. Not a projectile or combo attack",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+  ],
+  "frames": [
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_001.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_002.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_003.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_004.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_005.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_006.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_007.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_008.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_009.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_010.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_011.png",
+    "20-rage-subgenre/frames/Nocturne_RageSubgenre_012.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236236L",
+  "gameplay_timing_proposal": {
+    "startup": 16,
+    "active": 0,
+    "recovery": 20,
+    "verified_in_engine": false
+  },
+  "buff": {
+    "duration_seconds": 6,
+    "duration_ticks": 360,
+    "attack_speed_multiplier": 1.25,
+    "health_leech_fraction": 0.15,
+    "values_except_duration": "proposed for playtesting"
+  }
+}

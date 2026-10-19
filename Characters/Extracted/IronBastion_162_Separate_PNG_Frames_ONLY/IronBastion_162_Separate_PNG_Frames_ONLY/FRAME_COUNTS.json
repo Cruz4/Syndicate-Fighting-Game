@@ -1,0 +1,34 @@
+{
+  "character": "Iron Bastion",
+  "canvas": [
+    512,
+    512
+  ],
+  "transparent": true,
+  "total_png_frames": 162,
+  "folders": {
+    "01_idle": 6,
+    "02_Walk/Backward": 6,
+    "02_Walk/Forward": 6,
+    "03_crouch": 6,
+    "04_jump": 6,
+    "05_dash": 6,
+    "06_light_quick": 6,
+    "07_heavy_normal": 6,
+    "08_low_sweep": 6,
+    "09_teleport": 6,
+    "10_counter_parry": 6,
+    "11_light_hit_reaction": 6,
+    "12_heavy_hit_reaction": 6,
+    "13_knockout": 6,
+    "14_shield_charge": 6,
+    "15_basement_slam": 6,
+    "16_club_sweep": 6,
+    "17_riot_uppercut": 6,
+    "18_iron_stand": 6,
+    "19_tactical_stomp": 6,
+    "20_bulletproof": 12,
+    "21_vanguard_strike": 12,
+    "22_the_gold_mine": 18
+  }
+}

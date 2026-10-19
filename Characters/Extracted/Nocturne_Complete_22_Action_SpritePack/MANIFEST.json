@@ -1,0 +1,1833 @@
+{
+  "character_frame_count": 172,
+  "frames": [
+    {
+      "file": "01-idle/frames/Nocturne_Idle_001.png",
+      "sha256": "c80f5539269da4bb1863e21641003ae4fd4eb197fed4936e110613a3f8cb2cf0",
+      "alpha_bbox": [
+        111,
+        150,
+        439,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/Nocturne_Idle_002.png",
+      "sha256": "7eedef7828f47596927357db98e64f96a222caaad91169de51d57667b69303b2",
+      "alpha_bbox": [
+        114,
+        149,
+        416,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/Nocturne_Idle_003.png",
+      "sha256": "439cef32cd1d707106abae3f01624a08c0f6b706119d9721581f303646505684",
+      "alpha_bbox": [
+        117,
+        167,
+        416,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/Nocturne_Idle_004.png",
+      "sha256": "1205997e045b2665a6904098ed3959fcdd9b3e6113b267e937ca49b62e7489af",
+      "alpha_bbox": [
+        100,
+        184,
+        414,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/Nocturne_Idle_005.png",
+      "sha256": "5857cff6daaddec2b867835ab0cfd0f33fe5bd29571507058e2426af8618e6a4",
+      "alpha_bbox": [
+        111,
+        147,
+        430,
+        429
+      ]
+    },
+    {
+      "file": "01-idle/frames/Nocturne_Idle_006.png",
+      "sha256": "f380a8b1d612e5834fe57e756f42516e6cb62ca058f4d6076beaa96c67916aad",
+      "alpha_bbox": [
+        117,
+        165,
+        427,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/Nocturne_Idle_007.png",
+      "sha256": "6d0dd0825563710420e030a6c56f97614deeed7d698d052278d08272c8c5b19a",
+      "alpha_bbox": [
+        102,
+        165,
+        416,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/Nocturne_Idle_008.png",
+      "sha256": "15b7efe67e5e13793bc095c66707ce120e791c1ec5850495d18e3015fb72f22f",
+      "alpha_bbox": [
+        96,
+        162,
+        413,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/Nocturne_WalkForward_001.png",
+      "sha256": "0eca9605bc5db1c4f453e2b4e9064fc4dbd85a740f6f57a8b39a3840cc0a232d",
+      "alpha_bbox": [
+        113,
+        157,
+        412,
+        427
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/Nocturne_WalkForward_002.png",
+      "sha256": "f6ed1bac5e34a52ae99c7ba41c9c0f1109337249c169de07c68ed56537cebd11",
+      "alpha_bbox": [
+        116,
+        162,
+        394,
+        428
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/Nocturne_WalkForward_003.png",
+      "sha256": "a217fbe82e151df82539c6e1d029d523fb6960c146bda22141f4df34b4df2277",
+      "alpha_bbox": [
+        106,
+        152,
+        402,
+        431
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/Nocturne_WalkForward_004.png",
+      "sha256": "6edeacc51720591f140bd0c21c942f979abbf8aef7baefc66b07802a1417b933",
+      "alpha_bbox": [
+        108,
+        169,
+        393,
+        429
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/Nocturne_WalkForward_005.png",
+      "sha256": "ef6185de22a3235ce24184c7eb5cbf194b1b6bba60784236f2701258fae7a0b4",
+      "alpha_bbox": [
+        119,
+        164,
+        418,
+        424
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/Nocturne_WalkForward_006.png",
+      "sha256": "c45e5cc94fff5f20b12a8a4173185ab194115ca90e536c315269197b80367d0f",
+      "alpha_bbox": [
+        117,
+        169,
+        404,
+        427
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/Nocturne_WalkForward_007.png",
+      "sha256": "7c0c2f70fb25fd4376297f559a81de6fc3b57f3a5bfeaaf6d238bad3de4c54e8",
+      "alpha_bbox": [
+        111,
+        165,
+        396,
+        426
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/Nocturne_WalkForward_008.png",
+      "sha256": "ce3fbb04417fb48078d5fcd824684901534432b63e961dca4c3248c2293f2207",
+      "alpha_bbox": [
+        102,
+        169,
+        401,
+        431
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/Nocturne_WalkBackward_001.png",
+      "sha256": "317e3e2f3a97570ce2cbcd5b763d71b7082f5e82fd735def944a9ccf93950dc6",
+      "alpha_bbox": [
+        118,
+        164,
+        407,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/Nocturne_WalkBackward_002.png",
+      "sha256": "55d8fbf983ae9a12fd89e819e883ac52f5fcd161d9718828292959b026f6f548",
+      "alpha_bbox": [
+        117,
+        163,
+        404,
+        431
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/Nocturne_WalkBackward_003.png",
+      "sha256": "ddcf15fbfe2e3aa1bbe8f61838de3363c37c5117e31c7d71c84cb2b81c9e172b",
+      "alpha_bbox": [
+        114,
+        160,
+        395,
+        427
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/Nocturne_WalkBackward_004.png",
+      "sha256": "80eb2d2c2479ff5ad2efedb2536a5c0b047df4e1883a29797189df4a0779fba8",
+      "alpha_bbox": [
+        115,
+        161,
+        382,
+        427
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/Nocturne_WalkBackward_005.png",
+      "sha256": "d3ecd2a7a3564fd06d0dd1af65a3e292c31c3796bff5fece5babc77c2e4b8129",
+      "alpha_bbox": [
+        113,
+        171,
+        386,
+        428
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/Nocturne_WalkBackward_006.png",
+      "sha256": "cc6ce1f1046b4e8443e0ecaa62e51bc72661cba360109d8e4e8a1c85a53c46f3",
+      "alpha_bbox": [
+        117,
+        171,
+        403,
+        429
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/Nocturne_WalkBackward_007.png",
+      "sha256": "a86181a8235a96ddf24f34f7abc47cc53ab38605db29dd6aa1d23aa60212885a",
+      "alpha_bbox": [
+        115,
+        171,
+        402,
+        429
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/Nocturne_WalkBackward_008.png",
+      "sha256": "5dd8ed82f367a4b5c8ccee45db87222863f7f10db0acb28f742bd11a37e64198",
+      "alpha_bbox": [
+        117,
+        166,
+        404,
+        431
+      ]
+    },
+    {
+      "file": "03-crouch/frames/Nocturne_Crouch_001.png",
+      "sha256": "5c9dd3e61fef23d8447723366f17220ed639e968247343ae565ee769e6ec273a",
+      "alpha_bbox": [
+        113,
+        164,
+        400,
+        431
+      ]
+    },
+    {
+      "file": "03-crouch/frames/Nocturne_Crouch_002.png",
+      "sha256": "d3f7238324789d841609871e9bbf8558902855c8f64497fdf05fb77772f9f148",
+      "alpha_bbox": [
+        111,
+        206,
+        379,
+        430
+      ]
+    },
+    {
+      "file": "03-crouch/frames/Nocturne_Crouch_003.png",
+      "sha256": "4c4057a5058fc326c8dbe31af14ed55ad80238d7d9d278e089f9f7d729ccf3e6",
+      "alpha_bbox": [
+        119,
+        227,
+        396,
+        431
+      ]
+    },
+    {
+      "file": "03-crouch/frames/Nocturne_Crouch_004.png",
+      "sha256": "2746a4bd17b1709c081848fa36883457aa8de0be836898fbcb502fec0d9ba16b",
+      "alpha_bbox": [
+        125,
+        248,
+        393,
+        430
+      ]
+    },
+    {
+      "file": "04-jump/frames/Nocturne_Jump_001.png",
+      "sha256": "f0cdd816138860cdeab40cc63cddb90dbd14a1f2ccf21067eac0bcd02a084aa2",
+      "alpha_bbox": [
+        106,
+        253,
+        350,
+        431
+      ]
+    },
+    {
+      "file": "04-jump/frames/Nocturne_Jump_002.png",
+      "sha256": "f4e8d2c0feab7c5f71f1687e51090572887620e0c516f0e781f818846cfc135f",
+      "alpha_bbox": [
+        108,
+        197,
+        391,
+        428
+      ]
+    },
+    {
+      "file": "04-jump/frames/Nocturne_Jump_003.png",
+      "sha256": "fa88898b8bf0099eaa4e057587aa79f940aa5ad299e538d935f3de91bdbbfda2",
+      "alpha_bbox": [
+        109,
+        154,
+        376,
+        389
+      ]
+    },
+    {
+      "file": "04-jump/frames/Nocturne_Jump_004.png",
+      "sha256": "f077b70efe0282ba09fe480a0935086674f0b14f1cd9bc71dd3eb6f451dc417d",
+      "alpha_bbox": [
+        105,
+        150,
+        406,
+        408
+      ]
+    },
+    {
+      "file": "04-jump/frames/Nocturne_Jump_005.png",
+      "sha256": "cf5441bd8d442b08c80e30ffccc5b79904dcfc4401c6ba0b268e0808349115d3",
+      "alpha_bbox": [
+        107,
+        132,
+        408,
+        402
+      ]
+    },
+    {
+      "file": "04-jump/frames/Nocturne_Jump_006.png",
+      "sha256": "344e83ec3610295e07666ff96e07baff849cec84b8921a5a2325928ff8374d3a",
+      "alpha_bbox": [
+        117,
+        171,
+        396,
+        408
+      ]
+    },
+    {
+      "file": "04-jump/frames/Nocturne_Jump_007.png",
+      "sha256": "4e7d24b4e3d35d564e42ade1b93d79a113862774d4bc9ad997d615bba754e583",
+      "alpha_bbox": [
+        106,
+        204,
+        381,
+        408
+      ]
+    },
+    {
+      "file": "04-jump/frames/Nocturne_Jump_008.png",
+      "sha256": "c3921299abeb7f528056e0d8f10d19fd314b88284ad3a56a70d4521e37c8ca2d",
+      "alpha_bbox": [
+        133,
+        140,
+        383,
+        411
+      ]
+    },
+    {
+      "file": "05-dash/frames/Nocturne_Dash_001.png",
+      "sha256": "c6b56f4d524e14d7c29ff742b6514308e26e6f6ed51dbc289ec6a334f42db8ab",
+      "alpha_bbox": [
+        107,
+        220,
+        414,
+        431
+      ]
+    },
+    {
+      "file": "05-dash/frames/Nocturne_Dash_002.png",
+      "sha256": "c677fd1f42953dad1dab27d3890f4c980ad2def83989701f424538c0be507afe",
+      "alpha_bbox": [
+        109,
+        210,
+        366,
+        419
+      ]
+    },
+    {
+      "file": "05-dash/frames/Nocturne_Dash_003.png",
+      "sha256": "8edcc291250d27029802471339f4e80e4c11f2a87e987f3251affc6c3faa36f5",
+      "alpha_bbox": [
+        64,
+        201,
+        413,
+        426
+      ]
+    },
+    {
+      "file": "05-dash/frames/Nocturne_Dash_004.png",
+      "sha256": "3ef2b2e7fd125df86c845027eb9806e311cd2d09d03c37b01b4f7e07ce746a22",
+      "alpha_bbox": [
+        113,
+        196,
+        428,
+        425
+      ]
+    },
+    {
+      "file": "05-dash/frames/Nocturne_Dash_005.png",
+      "sha256": "eff2492cbe3af8936518c93223abbf4f490ef1004337ef4ce14f2488c073bb0b",
+      "alpha_bbox": [
+        137,
+        193,
+        377,
+        428
+      ]
+    },
+    {
+      "file": "05-dash/frames/Nocturne_Dash_006.png",
+      "sha256": "4327e3ba7a6e19fb65d2216fa094dc00df2fc67b26bb655a215f112602ece5b3",
+      "alpha_bbox": [
+        123,
+        185,
+        393,
+        430
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/Nocturne_LightQuick_001.png",
+      "sha256": "b0e46cb9bbaa18a9ffda84897b23954df5376e1260b11de8e3cc26c3f4a93ec6",
+      "alpha_bbox": [
+        71,
+        185,
+        429,
+        431
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/Nocturne_LightQuick_002.png",
+      "sha256": "2b7679ffbfe79480b55ca3d0e763aaa41d20c102876641a0bd191b69566dedcb",
+      "alpha_bbox": [
+        53,
+        192,
+        447,
+        430
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/Nocturne_LightQuick_003.png",
+      "sha256": "34bfdeb8cff313876b67740d1f6ae63bfad334fe986360ec0bc61639356beedb",
+      "alpha_bbox": [
+        71,
+        190,
+        497,
+        428
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/Nocturne_LightQuick_004.png",
+      "sha256": "493780062de4632d0929f67c3ff46bca14e7ceed8b5022bfd18f095853fbdadd",
+      "alpha_bbox": [
+        56,
+        190,
+        409,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/Nocturne_HeavyNormal_001.png",
+      "sha256": "ce31c09ed83b333e42f3c94972c1124e0dcc3b176b46f9cbf1bc3522223b2620",
+      "alpha_bbox": [
+        103,
+        148,
+        399,
+        429
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/Nocturne_HeavyNormal_002.png",
+      "sha256": "e98b02458d28f05cb46a80d0c8de8b872b2d17c0e0fa07021f46978b56c64d1f",
+      "alpha_bbox": [
+        111,
+        148,
+        388,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/Nocturne_HeavyNormal_003.png",
+      "sha256": "3de15d4ec23d7d09c953a4bae954fd3965e720019fb335c5b056d018d2d26128",
+      "alpha_bbox": [
+        51,
+        158,
+        415,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/Nocturne_HeavyNormal_004.png",
+      "sha256": "14ceec8b4f627bd05ceada11bf1198c28bf8490379ed571c2ec4fb42fd792bb5",
+      "alpha_bbox": [
+        108,
+        142,
+        406,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/Nocturne_HeavyNormal_005.png",
+      "sha256": "13d933437129fa83b6b93a7dff241a14430721deaecd25262634fc09ccea8c11",
+      "alpha_bbox": [
+        104,
+        145,
+        407,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/Nocturne_HeavyNormal_006.png",
+      "sha256": "2da12ab9ebf39e1834dc12319eee3018a41944007539c29efa6c37c615c40891",
+      "alpha_bbox": [
+        103,
+        145,
+        402,
+        431
+      ]
+    },
+    {
+      "file": "08-aerial-attack/frames/Nocturne_AerialAttack_001.png",
+      "sha256": "dfbc92c3e09deb02bd9b71e995b457b7f3b6e4909012b79bccb3d9407893f6cd",
+      "alpha_bbox": [
+        106,
+        137,
+        420,
+        430
+      ]
+    },
+    {
+      "file": "08-aerial-attack/frames/Nocturne_AerialAttack_002.png",
+      "sha256": "04b91e5013e38c883d9128bac9f8001df334b708914b0a9b891dcde41aa1b62a",
+      "alpha_bbox": [
+        106,
+        157,
+        354,
+        390
+      ]
+    },
+    {
+      "file": "08-aerial-attack/frames/Nocturne_AerialAttack_003.png",
+      "sha256": "da88556348dce883df9af7bf43a35119852df3f86520f419f4232c9677d1db9d",
+      "alpha_bbox": [
+        49,
+        168,
+        406,
+        385
+      ]
+    },
+    {
+      "file": "08-aerial-attack/frames/Nocturne_AerialAttack_004.png",
+      "sha256": "9e77e259b0e8ef3e3c207d6c5b5acc42dc92ffa2db1c71a0a70e7e5618ad24e8",
+      "alpha_bbox": [
+        133,
+        120,
+        394,
+        334
+      ]
+    },
+    {
+      "file": "08-aerial-attack/frames/Nocturne_AerialAttack_005.png",
+      "sha256": "b6eaee803880a24dc8300b04d29783a145d2a57ce64d1cf131e40b575a304af2",
+      "alpha_bbox": [
+        128,
+        111,
+        400,
+        394
+      ]
+    },
+    {
+      "file": "08-aerial-attack/frames/Nocturne_AerialAttack_006.png",
+      "sha256": "8e685fb1fec213dcbf10ad5fe6e0ba58ace43051762d77bfcf9270d76388a854",
+      "alpha_bbox": [
+        111,
+        155,
+        358,
+        404
+      ]
+    },
+    {
+      "file": "09-teleport/frames/Nocturne_Teleport_001.png",
+      "sha256": "217c0dd0aff7fb84330ca7f59779c4cd5df2a1c7e3f556e500abfb507142847c",
+      "alpha_bbox": [
+        118,
+        163,
+        408,
+        431
+      ]
+    },
+    {
+      "file": "09-teleport/frames/Nocturne_Teleport_002.png",
+      "sha256": "7106110871ae5817602a4df0c4778d19a34e3209d4d7e737a5483656d663b46c",
+      "alpha_bbox": [
+        137,
+        162,
+        374,
+        428
+      ]
+    },
+    {
+      "file": "09-teleport/frames/Nocturne_Teleport_003.png",
+      "sha256": "5034790ee959f85729fadf33df618b24f8fc558616b51af275a98095b39d49fc",
+      "alpha_bbox": [
+        106,
+        161,
+        380,
+        428
+      ]
+    },
+    {
+      "file": "09-teleport/frames/Nocturne_Teleport_004.png",
+      "sha256": "50df59766f3ef4a1d24059a4eb32d471b94bae3a066ffb167697300bfffc9977",
+      "alpha_bbox": [
+        134,
+        167,
+        417,
+        422
+      ]
+    },
+    {
+      "file": "09-teleport/frames/Nocturne_Teleport_005.png",
+      "sha256": "ce7534e196c5d59aa9102a446dda94fdef0d620b2d1789a96b111cd7784b16f6",
+      "alpha_bbox": [
+        129,
+        169,
+        403,
+        430
+      ]
+    },
+    {
+      "file": "09-teleport/frames/Nocturne_Teleport_006.png",
+      "sha256": "c5d2aa903c95e63f6fa0a522543a74e280dedbbf16783740a88a99a79b51c248",
+      "alpha_bbox": [
+        102,
+        171,
+        377,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/Nocturne_CounterParry_001.png",
+      "sha256": "7d7c361d3b9ac7961a0d8d339da7a50c5d870b2adfb7253b3a7bf9816b8ddc32",
+      "alpha_bbox": [
+        112,
+        162,
+        422,
+        430
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/Nocturne_CounterParry_002.png",
+      "sha256": "4a7e020b18ea3de5e395cb8f62053e3b68edf7905fd3d9916fbf3a5e072d1b83",
+      "alpha_bbox": [
+        117,
+        161,
+        406,
+        430
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/Nocturne_CounterParry_003.png",
+      "sha256": "9ac43f916656daefadc4dfffa8a01bac1e0fd7a7daf6ef6f113fc3ac80acb985",
+      "alpha_bbox": [
+        108,
+        178,
+        395,
+        429
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/Nocturne_CounterParry_004.png",
+      "sha256": "e95657d378a42d25dc97504e7ee329652aca56deed9c24293e1ad8e4e21798cc",
+      "alpha_bbox": [
+        111,
+        210,
+        444,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/Nocturne_CounterParry_005.png",
+      "sha256": "d25c199f5f73a1b17d38c7cfe14168c26a4a066c0e0ccc57493efb0b9d732368",
+      "alpha_bbox": [
+        130,
+        169,
+        402,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/Nocturne_CounterParry_006.png",
+      "sha256": "24764e5ff2d76911c3af6a7dbeb7ea8c218e714a410ef0b1ad945fa9d287ee2d",
+      "alpha_bbox": [
+        123,
+        177,
+        400,
+        430
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/Nocturne_LightHitReaction_001.png",
+      "sha256": "2fd78a0581ede0e43865c8b2a0d2f02a6a1e06c468372883054fa79d833d8986",
+      "alpha_bbox": [
+        85,
+        167,
+        413,
+        430
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/Nocturne_LightHitReaction_002.png",
+      "sha256": "8fe95927913d88311b293a4033f4131e497284c9094101cc2583e517861d3fb2",
+      "alpha_bbox": [
+        64,
+        179,
+        374,
+        430
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/Nocturne_LightHitReaction_003.png",
+      "sha256": "e791f766106c5b79f62c97dd8b302b6bbfe2c88b075cda2f65bef50ec6c54059",
+      "alpha_bbox": [
+        88,
+        185,
+        435,
+        430
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/Nocturne_LightHitReaction_004.png",
+      "sha256": "c555f1ed61f53514681631adcb12805f3a28066ac7346adc9244ecdb44f4b27e",
+      "alpha_bbox": [
+        99,
+        194,
+        421,
+        430
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_001.png",
+      "sha256": "8e1f32b667edf054ee7c4b4cd39b8f380bf6d500806dd33405c29cbec9d2565f",
+      "alpha_bbox": [
+        113,
+        156,
+        398,
+        430
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_002.png",
+      "sha256": "d14d6397660dbbfb6de955f6ffbd5496f3f0f4ae4ed9a034cde426050892cd41",
+      "alpha_bbox": [
+        106,
+        127,
+        424,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_003.png",
+      "sha256": "78ab5df8ff1c67e2dcf61aa01e370e9fd964b4c888bb04408755a90b72e8cf90",
+      "alpha_bbox": [
+        123,
+        138,
+        405,
+        430
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_004.png",
+      "sha256": "fa5e724fa589a6150874ef66365658bfc573fe55a64eda60a88a3e26543107e8",
+      "alpha_bbox": [
+        108,
+        173,
+        423,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_005.png",
+      "sha256": "d4e6768822a48bc211248c6ebb24c75d4608f26631e9fc6e5aeed409cddce047",
+      "alpha_bbox": [
+        109,
+        154,
+        391,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/Nocturne_HeavyHitReaction_006.png",
+      "sha256": "52118b8104587620dd57d61123f2bd4cafae112473cf8289ddbf5b23b2f2c0d9",
+      "alpha_bbox": [
+        118,
+        166,
+        390,
+        430
+      ]
+    },
+    {
+      "file": "13-knockout/frames/Nocturne_Knockout_001.png",
+      "sha256": "6882aa86c2c845f3eea489ebf64cf51611c2f9ec6e8bbadae1e1e4052d7a6bb7",
+      "alpha_bbox": [
+        122,
+        135,
+        392,
+        426
+      ]
+    },
+    {
+      "file": "13-knockout/frames/Nocturne_Knockout_002.png",
+      "sha256": "bd6c046842e014e723e0c1047e22a239aa175cd7199b7acfce7f62d5f9cc5ace",
+      "alpha_bbox": [
+        119,
+        164,
+        399,
+        430
+      ]
+    },
+    {
+      "file": "13-knockout/frames/Nocturne_Knockout_003.png",
+      "sha256": "39d279932e99f7346e90c8d87ed85a9967a769e6349a1152d12fb142248c8c6f",
+      "alpha_bbox": [
+        108,
+        211,
+        396,
+        431
+      ]
+    },
+    {
+      "file": "13-knockout/frames/Nocturne_Knockout_004.png",
+      "sha256": "a4183c01ded82a2d2c83175438823ab56a3fae3ff1be9e1ebde0f342630f2ff1",
+      "alpha_bbox": [
+        113,
+        252,
+        395,
+        422
+      ]
+    },
+    {
+      "file": "13-knockout/frames/Nocturne_Knockout_005.png",
+      "sha256": "433fefdc6cb78d878d6e8c460abb5c6b222974e9b8d1b931a330f0ff4b9e53f2",
+      "alpha_bbox": [
+        109,
+        287,
+        403,
+        426
+      ]
+    },
+    {
+      "file": "13-knockout/frames/Nocturne_Knockout_006.png",
+      "sha256": "d3e24b94ff885d0a0f60649ee6bc6cc9e9bcf3cbad71ebdb7c616b50dfaf8818",
+      "alpha_bbox": [
+        109,
+        313,
+        415,
+        426
+      ]
+    },
+    {
+      "file": "13-knockout/frames/Nocturne_Knockout_007.png",
+      "sha256": "b6ec4358a574461e4f7d6de0a8cd9f161785a4e818bd229fcc641a7d015c851a",
+      "alpha_bbox": [
+        108,
+        334,
+        412,
+        427
+      ]
+    },
+    {
+      "file": "13-knockout/frames/Nocturne_Knockout_008.png",
+      "sha256": "203815cf8a3135aceb2e6bb4f956f594ffca6f3277983739adcfe97b5b2618e6",
+      "alpha_bbox": [
+        104,
+        352,
+        410,
+        431
+      ]
+    },
+    {
+      "file": "14-fang-slash/frames/Nocturne_FangSlash_001.png",
+      "sha256": "aebac300c0d598b9b56db2bb6ceda4c0d056ce6805ad16b85353e5561abe399c",
+      "alpha_bbox": [
+        88,
+        166,
+        393,
+        429
+      ]
+    },
+    {
+      "file": "14-fang-slash/frames/Nocturne_FangSlash_002.png",
+      "sha256": "fca1e9058aa0bf637f3e98ffbb8e2cda809c08397fc41c5b6f7046b652f9f475",
+      "alpha_bbox": [
+        99,
+        161,
+        373,
+        430
+      ]
+    },
+    {
+      "file": "14-fang-slash/frames/Nocturne_FangSlash_003.png",
+      "sha256": "3464add3dfad80605312db18764895d71a187dd0f4f1ed3086c3fdf497f73f79",
+      "alpha_bbox": [
+        67,
+        174,
+        453,
+        431
+      ]
+    },
+    {
+      "file": "14-fang-slash/frames/Nocturne_FangSlash_004.png",
+      "sha256": "cc6c5c60bc9e3216c768c18880f4cc37356004279abe1760284d41a9156bce92",
+      "alpha_bbox": [
+        88,
+        166,
+        434,
+        429
+      ]
+    },
+    {
+      "file": "14-fang-slash/frames/Nocturne_FangSlash_005.png",
+      "sha256": "d88edd469be749b077a7eb2a39c9323a462520d3582ff9ad83fbc6282493a4a8",
+      "alpha_bbox": [
+        100,
+        167,
+        426,
+        431
+      ]
+    },
+    {
+      "file": "14-fang-slash/frames/Nocturne_FangSlash_006.png",
+      "sha256": "fae45ba43136e000e3d26d5cb6b07c044f0762ceb484c3e3a57a017038cf77ad",
+      "alpha_bbox": [
+        76,
+        169,
+        392,
+        431
+      ]
+    },
+    {
+      "file": "15-shadow-step/frames/Nocturne_ShadowStep_001.png",
+      "sha256": "139cd8400f0d3fa0de338e00e4768c9f6eff8a9610cacbe5c87c1bd0578bae01",
+      "alpha_bbox": [
+        106,
+        236,
+        425,
+        430
+      ]
+    },
+    {
+      "file": "15-shadow-step/frames/Nocturne_ShadowStep_002.png",
+      "sha256": "0b22228c1aa7051f69bcb1849c16c3d15d236da894a739df977808c0ecde1b4e",
+      "alpha_bbox": [
+        98,
+        248,
+        414,
+        428
+      ]
+    },
+    {
+      "file": "15-shadow-step/frames/Nocturne_ShadowStep_003.png",
+      "sha256": "9387d06de8326b5e9cdf6d5eec35d1c3d0693d851a3f658040c7a8faf76ae05e",
+      "alpha_bbox": [
+        102,
+        218,
+        413,
+        429
+      ]
+    },
+    {
+      "file": "15-shadow-step/frames/Nocturne_ShadowStep_004.png",
+      "sha256": "c94dd7ad982e86a3d30267033a6db47b97004816d1b4689c8ef7e38f8125c7ce",
+      "alpha_bbox": [
+        108,
+        205,
+        433,
+        427
+      ]
+    },
+    {
+      "file": "15-shadow-step/frames/Nocturne_ShadowStep_005.png",
+      "sha256": "2f7b353056767a2332dc14f5de64c8dd9ad5c2a5a78e4a68480a84be59267234",
+      "alpha_bbox": [
+        101,
+        195,
+        423,
+        430
+      ]
+    },
+    {
+      "file": "15-shadow-step/frames/Nocturne_ShadowStep_006.png",
+      "sha256": "46b9db6c6529134ce4cd36c09bc8e09c4d560217578b9616f1d4c9abc856a1f1",
+      "alpha_bbox": [
+        111,
+        192,
+        401,
+        430
+      ]
+    },
+    {
+      "file": "16-vamp-kick/frames/Nocturne_VampKick_001.png",
+      "sha256": "dd79b9bc8d51e51a600cfbbb60d4c6e791c0fad9185c3226dec132d0197b910e",
+      "alpha_bbox": [
+        157,
+        112,
+        366,
+        371
+      ]
+    },
+    {
+      "file": "16-vamp-kick/frames/Nocturne_VampKick_002.png",
+      "sha256": "2da1fc1e7a1c6e1140e30293fe9ac16e1d556f3be92762d21050e9828ba4467f",
+      "alpha_bbox": [
+        149,
+        124,
+        356,
+        322
+      ]
+    },
+    {
+      "file": "16-vamp-kick/frames/Nocturne_VampKick_003.png",
+      "sha256": "40c16d0c1a0944f95fb53e54fba5ccd9eca64b196f2a454f3f92c265a9b2d5f3",
+      "alpha_bbox": [
+        143,
+        80,
+        428,
+        378
+      ]
+    },
+    {
+      "file": "16-vamp-kick/frames/Nocturne_VampKick_004.png",
+      "sha256": "b9dee781ca32bc716a25cd58986342c8986d58c74333205f534d8f624a260559",
+      "alpha_bbox": [
+        141,
+        117,
+        366,
+        430
+      ]
+    },
+    {
+      "file": "16-vamp-kick/frames/Nocturne_VampKick_005.png",
+      "sha256": "d352c053375315a67339797b18f5706d38b2a93f803dabca536b4f8c307013b6",
+      "alpha_bbox": [
+        148,
+        92,
+        379,
+        349
+      ]
+    },
+    {
+      "file": "16-vamp-kick/frames/Nocturne_VampKick_006.png",
+      "sha256": "1355912201d093bc0e0308c3571f28ba1b06d88109c9976da8b94511854f2d59",
+      "alpha_bbox": [
+        151,
+        150,
+        386,
+        349
+      ]
+    },
+    {
+      "file": "16-vamp-kick/frames/Nocturne_VampKick_007.png",
+      "sha256": "caca8095c687d4fd4ac4e04a23d595bd0321d4094d2069f1f63a19d41e779f0d",
+      "alpha_bbox": [
+        142,
+        113,
+        368,
+        351
+      ]
+    },
+    {
+      "file": "16-vamp-kick/frames/Nocturne_VampKick_008.png",
+      "sha256": "998ceb7c019623ae17c98ee716a1ccfbed817b1d2b27025d9bdcbf1636cc2f05",
+      "alpha_bbox": [
+        134,
+        103,
+        357,
+        350
+      ]
+    },
+    {
+      "file": "17-goth-uppercut/frames/Nocturne_GothUppercut_001.png",
+      "sha256": "416657faf92b8ac49ef87524c0d1144d66e77872c6661dc463fa67e5936ec616",
+      "alpha_bbox": [
+        144,
+        257,
+        384,
+        427
+      ]
+    },
+    {
+      "file": "17-goth-uppercut/frames/Nocturne_GothUppercut_002.png",
+      "sha256": "e2080c2230283ca0df79d1bc5c521415d9fd35eb0079bf6aa50bf6bfbf19580f",
+      "alpha_bbox": [
+        150,
+        217,
+        360,
+        419
+      ]
+    },
+    {
+      "file": "17-goth-uppercut/frames/Nocturne_GothUppercut_003.png",
+      "sha256": "67512f863c597119db277a2b1289daca45b7e9e7d7e5fec6775c84f33ba4c43a",
+      "alpha_bbox": [
+        131,
+        107,
+        355,
+        431
+      ]
+    },
+    {
+      "file": "17-goth-uppercut/frames/Nocturne_GothUppercut_004.png",
+      "sha256": "143a8263e6ac730c778c94ca0875042b20834446afd2ef0b11cc21e3fec8917c",
+      "alpha_bbox": [
+        132,
+        106,
+        321,
+        429
+      ]
+    },
+    {
+      "file": "17-goth-uppercut/frames/Nocturne_GothUppercut_005.png",
+      "sha256": "80c481994dcbe6cca54df75eca2aa2b3017a8b5a179befc09802005f364c23b8",
+      "alpha_bbox": [
+        154,
+        119,
+        387,
+        405
+      ]
+    },
+    {
+      "file": "17-goth-uppercut/frames/Nocturne_GothUppercut_006.png",
+      "sha256": "e4001dea89fb3272f7f87c2bb525e497f125faae29889fd239a48237496c84b1",
+      "alpha_bbox": [
+        144,
+        154,
+        365,
+        372
+      ]
+    },
+    {
+      "file": "17-goth-uppercut/frames/Nocturne_GothUppercut_007.png",
+      "sha256": "3c974f7c5ed3307387abab0d858bf8b80b354509daf9be8ff4979aac27d0c259",
+      "alpha_bbox": [
+        133,
+        215,
+        356,
+        407
+      ]
+    },
+    {
+      "file": "17-goth-uppercut/frames/Nocturne_GothUppercut_008.png",
+      "sha256": "a217d29397ff9ad2929aa27c006ce70abdfd25583abf94f9503b5a1913119398",
+      "alpha_bbox": [
+        143,
+        154,
+        356,
+        406
+      ]
+    },
+    {
+      "file": "18-mist-displace/frames/Nocturne_MistDisplace_001.png",
+      "sha256": "d978757c2ea904a575fa1f004e487e1d98906e0e5ca37e007434e465b15458d8",
+      "alpha_bbox": [
+        151,
+        196,
+        361,
+        412
+      ]
+    },
+    {
+      "file": "18-mist-displace/frames/Nocturne_MistDisplace_002.png",
+      "sha256": "4155d2cac1bc8e070ae988afd247879149ed327016da99f582baf8488e8c4394",
+      "alpha_bbox": [
+        144,
+        199,
+        384,
+        423
+      ]
+    },
+    {
+      "file": "18-mist-displace/frames/Nocturne_MistDisplace_003.png",
+      "sha256": "bc6b3824285ed5fd4c6d4eb4add4bbf3049bcf6b5e430704771ecb894e34952c",
+      "alpha_bbox": [
+        151,
+        212,
+        355,
+        420
+      ]
+    },
+    {
+      "file": "18-mist-displace/frames/Nocturne_MistDisplace_004.png",
+      "sha256": "ca817fd9430a132dd08bdefb0ab537d569eb579c821170528bb2dd610212136f",
+      "alpha_bbox": [
+        134,
+        189,
+        362,
+        430
+      ]
+    },
+    {
+      "file": "18-mist-displace/frames/Nocturne_MistDisplace_005.png",
+      "sha256": "0e89501a05579acc0334cbfe40521cb4aa3f1ce5ddec0346a97e3d8d7b0dbc8f",
+      "alpha_bbox": [
+        151,
+        166,
+        369,
+        408
+      ]
+    },
+    {
+      "file": "18-mist-displace/frames/Nocturne_MistDisplace_006.png",
+      "sha256": "73b4f525061eddcc9054c2e0bce3acca78005af90704f4fb5b56a98e2fcd7816",
+      "alpha_bbox": [
+        140,
+        163,
+        341,
+        410
+      ]
+    },
+    {
+      "file": "18-mist-displace/frames/Nocturne_MistDisplace_007.png",
+      "sha256": "7313dd90443765b8b498c9829b085bccb06ac5f512fe6fe8b7e68450be4ef042",
+      "alpha_bbox": [
+        111,
+        174,
+        365,
+        417
+      ]
+    },
+    {
+      "file": "18-mist-displace/frames/Nocturne_MistDisplace_008.png",
+      "sha256": "3c2f68511c62201922861d4d9b561cede92fb7a5184d70691e28a80967eca8c8",
+      "alpha_bbox": [
+        140,
+        170,
+        353,
+        417
+      ]
+    },
+    {
+      "file": "19-low-spikes/frames/Nocturne_LowSpikes_001.png",
+      "sha256": "44179af8950dae520a1e2aea6ffefcfe325aab2e1b8c1c06b59812d06b6c2e8e",
+      "alpha_bbox": [
+        103,
+        128,
+        392,
+        427
+      ]
+    },
+    {
+      "file": "19-low-spikes/frames/Nocturne_LowSpikes_002.png",
+      "sha256": "9e2b1669d1765372af4da2735493713658f9e41764d79db0b80c29e9dd96e5ef",
+      "alpha_bbox": [
+        87,
+        177,
+        436,
+        426
+      ]
+    },
+    {
+      "file": "19-low-spikes/frames/Nocturne_LowSpikes_003.png",
+      "sha256": "5694bee34d3f0a82bf7385363059ad847ad30042b5d7b69b3cc998fcb72c36ee",
+      "alpha_bbox": [
+        88,
+        165,
+        406,
+        431
+      ]
+    },
+    {
+      "file": "19-low-spikes/frames/Nocturne_LowSpikes_004.png",
+      "sha256": "a65224c5de6c2b064fed556a4a6dca921fc8501855aac799e7a6d5b20001dc16",
+      "alpha_bbox": [
+        103,
+        129,
+        493,
+        430
+      ]
+    },
+    {
+      "file": "19-low-spikes/frames/Nocturne_LowSpikes_005.png",
+      "sha256": "920ebb2a795f715b349947a8b787b333d33c5deff9d9448bf07698dbdb3e91e7",
+      "alpha_bbox": [
+        123,
+        131,
+        416,
+        430
+      ]
+    },
+    {
+      "file": "19-low-spikes/frames/Nocturne_LowSpikes_006.png",
+      "sha256": "5c7d81f568e9e4809da5a85c762686141e5d6589fd94e08acc4ecb88355d7dc5",
+      "alpha_bbox": [
+        108,
+        132,
+        378,
+        430
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_001.png",
+      "sha256": "f326e1054ee959aea10143954c36611b806db189aa73a7f3b64121f723852750",
+      "alpha_bbox": [
+        117,
+        181,
+        383,
+        430
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_002.png",
+      "sha256": "d8b949c504815a2dbea8eaa93f28fdd37660267ce82747fa7ecf58191a3a7ed7",
+      "alpha_bbox": [
+        133,
+        179,
+        377,
+        430
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_003.png",
+      "sha256": "49b75554fb0ea92df248917bb01a852d327318785e50668c4d67a7b867218e7d",
+      "alpha_bbox": [
+        104,
+        146,
+        376,
+        431
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_004.png",
+      "sha256": "06ebb8ebf65aea1dc75b099c35766a93d979ce4c64ee271c19cd3897873219d2",
+      "alpha_bbox": [
+        85,
+        149,
+        411,
+        430
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_005.png",
+      "sha256": "ffd7146129982f39a7bebd5b73851433c3bff0844108bbe42852c01790d8922a",
+      "alpha_bbox": [
+        112,
+        161,
+        401,
+        430
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_006.png",
+      "sha256": "6efd42cf2d040fad11178f41d1c1ae88a36f219f61d0ff871fda523ce35f244a",
+      "alpha_bbox": [
+        101,
+        156,
+        407,
+        430
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_007.png",
+      "sha256": "776418e9a496dbf2b5758e5d22446c056764e0eebe12374b17774877518d0e5c",
+      "alpha_bbox": [
+        102,
+        156,
+        418,
+        431
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_008.png",
+      "sha256": "a4fa0c31ff65e38806b2d68468f261e83844981fead6b56d5f126839825b4f30",
+      "alpha_bbox": [
+        112,
+        196,
+        400,
+        428
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_009.png",
+      "sha256": "5f41a11dff32e0c41c612467bbe65cc7853a484a5e219e6dff5925ae2e8355f0",
+      "alpha_bbox": [
+        113,
+        186,
+        410,
+        431
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_010.png",
+      "sha256": "e2e71fc54a56d72690b0b80927f2a645610611ef47188dce5cb2fed91359b084",
+      "alpha_bbox": [
+        113,
+        161,
+        404,
+        423
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_011.png",
+      "sha256": "c3407a853c446e54f58b3e8a809a98c949df62128af082ac426341386a026da7",
+      "alpha_bbox": [
+        101,
+        164,
+        407,
+        422
+      ]
+    },
+    {
+      "file": "20-rage-subgenre/frames/Nocturne_RageSubgenre_012.png",
+      "sha256": "1153ff288cedd53855c7d436ddbe606ef1a25af9385e07a7f0ada279a65ff519",
+      "alpha_bbox": [
+        99,
+        145,
+        389,
+        429
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_001.png",
+      "sha256": "bdab691afce0f9c5b03c38c85a50d368dac3872327c85af628404c9b7d617251",
+      "alpha_bbox": [
+        106,
+        144,
+        382,
+        431
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_002.png",
+      "sha256": "1a3adde53e3759cc8d1e72e90e0148cbf403a466e13c4d28bd0204f3fb1bac40",
+      "alpha_bbox": [
+        94,
+        162,
+        419,
+        429
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_003.png",
+      "sha256": "b10b5e6d0325f1dcc93f0c02d7aecbcfc4f8fbeb891f36db5abfdad068bdf2b5",
+      "alpha_bbox": [
+        102,
+        151,
+        421,
+        429
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_004.png",
+      "sha256": "8876e23554234c0e5d831f0429b7e976a26674eb454d2ef77357f253e6815ae4",
+      "alpha_bbox": [
+        101,
+        159,
+        405,
+        431
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_005.png",
+      "sha256": "1513780e3c4117540d5faf3b9758f9a4afbda256dde56e066765e3d149df68d3",
+      "alpha_bbox": [
+        94,
+        161,
+        413,
+        430
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_006.png",
+      "sha256": "65d1b97ffd0f53d11667fc298599dae73497e344f7511865ff709846c48a428b",
+      "alpha_bbox": [
+        94,
+        149,
+        410,
+        431
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_007.png",
+      "sha256": "9751ae50894bad19b8fb00545a3fd54e8f03c607ff3e7c1e25438fd95d68ef99",
+      "alpha_bbox": [
+        67,
+        161,
+        442,
+        430
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_008.png",
+      "sha256": "c322faa8b316f185b2e92f72c33d3ac51753ac95dd627dfbbb08762d80559917",
+      "alpha_bbox": [
+        73,
+        161,
+        424,
+        429
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_009.png",
+      "sha256": "3885a98cf8749a4bb4581439afe31b039b3a08f533f06e577769b4966af26812",
+      "alpha_bbox": [
+        90,
+        176,
+        491,
+        429
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_010.png",
+      "sha256": "941e67f047f28868f756367c26cb15e2032c47da66594a0af15bd2beff492e57",
+      "alpha_bbox": [
+        129,
+        160,
+        444,
+        429
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_011.png",
+      "sha256": "a783f7703a046a3b63fa352fd2892b04b0468227cf225c380f4511a0c40b60b1",
+      "alpha_bbox": [
+        122,
+        166,
+        390,
+        429
+      ]
+    },
+    {
+      "file": "21-crimson-stage/frames/Nocturne_CrimsonStage_012.png",
+      "sha256": "f54455dc8b8ce0cf838129f9ef9360984e00a5022785fd7f582f07bee41a088a",
+      "alpha_bbox": [
+        96,
+        150,
+        393,
+        431
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_001.png",
+      "sha256": "07c8f6b9bdadd5922dccddd9cdea1258c527a2eb971a921ada02d8aeb8feba49",
+      "alpha_bbox": [
+        150,
+        196,
+        380,
+        423
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_002.png",
+      "sha256": "3bdfa1a6e9745659e852d5c252d01b38f978cfc468221b1b09acaa8b672d9617",
+      "alpha_bbox": [
+        152,
+        185,
+        428,
+        423
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_003.png",
+      "sha256": "73b2ad0725659ca390fe64a584a9c5c6b805c37d4b0ca8a6e00be91e317b0012",
+      "alpha_bbox": [
+        150,
+        186,
+        345,
+        424
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_004.png",
+      "sha256": "97b646a232b9d32e811d012e30b5979366014a929ee4b1b6f2be851ec267c90d",
+      "alpha_bbox": [
+        119,
+        176,
+        369,
+        424
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_005.png",
+      "sha256": "750544abe5c21485884656e7dc7a795a04f2e8eda264fc60b6dd7d415cfc8ac0",
+      "alpha_bbox": [
+        134,
+        165,
+        390,
+        431
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_006.png",
+      "sha256": "363a5777d47808f17cc60c808e6f9ef7c6dd1acd77ddb7d8177b192cd0678fa3",
+      "alpha_bbox": [
+        133,
+        113,
+        344,
+        429
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_007.png",
+      "sha256": "e8eadb746d8b179b017bfb6b72397d2a88d5e1aba34f895e6822fbcea9fe25e1",
+      "alpha_bbox": [
+        146,
+        180,
+        452,
+        421
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_008.png",
+      "sha256": "1b0730239c5a5ce37bda6f0dbb1c607f01e449e9d56a4f1460a96a19c31c788e",
+      "alpha_bbox": [
+        182,
+        179,
+        472,
+        417
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_009.png",
+      "sha256": "9ce2feab83069936e55ead85d493861d211bd3c6f7539f3066dba3d14111d793",
+      "alpha_bbox": [
+        168,
+        175,
+        472,
+        425
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_010.png",
+      "sha256": "bf9accaf2b150d3ad442397a1f7e262236bebd5c3c9244e785b051acba9a67f9",
+      "alpha_bbox": [
+        187,
+        180,
+        398,
+        429
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_011.png",
+      "sha256": "2034510258e762ea3d5f01366f398b86e403a5b16852898aec4cb1c16399e597",
+      "alpha_bbox": [
+        150,
+        179,
+        368,
+        427
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_012.png",
+      "sha256": "43ce15bd80b53137ddbe50806139f80ef3f2331af060e020b268219dd6575914",
+      "alpha_bbox": [
+        144,
+        136,
+        367,
+        431
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_013.png",
+      "sha256": "ac590ee37f226e263a3b37a5f6db2b10d50245f9f5c02bedfbd11f60c08dc547",
+      "alpha_bbox": [
+        148,
+        170,
+        436,
+        420
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_014.png",
+      "sha256": "bf452029a64362b176f5cd42bd402bcee56a806208b3f67ad51122f41e44a6a1",
+      "alpha_bbox": [
+        168,
+        230,
+        444,
+        424
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_015.png",
+      "sha256": "61f50df04b057d290e77ce67df0c4b604cf4f8107f29f9475d1224dc0e851651",
+      "alpha_bbox": [
+        212,
+        156,
+        405,
+        429
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_016.png",
+      "sha256": "93db4174e9fbf3a5e5a6545d342695a85c49ff00993f7501b6b8b6634b778a65",
+      "alpha_bbox": [
+        176,
+        157,
+        385,
+        430
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_017.png",
+      "sha256": "c63e560c3d8e3936a8cf9bddb3ed2de99768054c679f833461032d09b6f5e864",
+      "alpha_bbox": [
+        162,
+        163,
+        365,
+        431
+      ]
+    },
+    {
+      "file": "22-the-narcissist/frames/Nocturne_TheNarcissist_018.png",
+      "sha256": "9d75673c3239b678937a0069491c810b81fe754b6ddaa0767494c2f4ef28bbda",
+      "alpha_bbox": [
+        140,
+        183,
+        363,
+        429
+      ]
+    }
+  ],
+  "source_edge_flags": [],
+  "effects": [
+    {
+      "file": "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_001.png",
+      "sha256": "88c7716be14e7093185f9b6c3b199877eab4282953d096ad966dacb200fc9c46"
+    },
+    {
+      "file": "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_002.png",
+      "sha256": "1abc0bc7363f88589b2893f610200801fe6af93098d5bf5d049134340145da0f"
+    },
+    {
+      "file": "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_003.png",
+      "sha256": "4a69fda419350a37ece36f4e30b57821cbc9cc5da0ca3e7599f7b529118252fc"
+    },
+    {
+      "file": "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_004.png",
+      "sha256": "d55241b539f99fac77121d5f1292b67b11567b975a790dc119e51f1ca02c7d4f"
+    },
+    {
+      "file": "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_005.png",
+      "sha256": "9fa7336b5978cb311a53e3c06d606829678c417f769f2a7bea8111b01432dda8"
+    },
+    {
+      "file": "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_006.png",
+      "sha256": "a9d9ae5c7fb41933f69aeafa07620613d32a06cf33e01f1696754cce0b5f05e5"
+    },
+    {
+      "file": "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_001.png",
+      "sha256": "ad4efe0875e87caf528a217598ea94e679ba721ad323c53c99d7d6651221b083"
+    },
+    {
+      "file": "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_002.png",
+      "sha256": "765941ce047e9459c08055041e319e792be502a4f8c418ca51b260de09928a25"
+    },
+    {
+      "file": "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_003.png",
+      "sha256": "e3ff855be687ec5f8f92a3d371e8e5ebc531f86f013e03981691626f59b03a44"
+    },
+    {
+      "file": "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_004.png",
+      "sha256": "190806e93049a83cab82168a3833b5dbbbab588dbf304c03870c4268057f0cb4"
+    },
+    {
+      "file": "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_005.png",
+      "sha256": "67e48d16e647756e66f3e17a2c11277fbc9bb7dcc1c67b9eea7b4c17ba0c74ca"
+    },
+    {
+      "file": "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_006.png",
+      "sha256": "8698cd15855b0da520ce3b779312a9ba7249967b35ee86c916fadcf15b4b4b09"
+    },
+    {
+      "file": "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_001.png",
+      "sha256": "85d057b5b4cb0f9becc5afe941f1ab3ca38af61a64e36a4922d0bd5114b5cf9d"
+    },
+    {
+      "file": "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_002.png",
+      "sha256": "21558eb0f00156560c075ae6f5e28d4b280177eb3a498ee55069ce0ad0323660"
+    },
+    {
+      "file": "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_003.png",
+      "sha256": "d137c0f310996bb60dee32dd057230ba3296d4bbd73b8f9c48350d2b0d32890c"
+    },
+    {
+      "file": "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_004.png",
+      "sha256": "878cc47d4dbae317bd61a49350cc38db1a13f9ef4489a1d9b9feb88048dfeed9"
+    },
+    {
+      "file": "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_005.png",
+      "sha256": "8f847b48c13ae13b09d2235b443a1c8924bf0ff99164e9b3f86aa998a463a717"
+    },
+    {
+      "file": "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_006.png",
+      "sha256": "c4ee5722073b4c51888666f86aeb707b9904f88d67b285ae433c0677df61a491"
+    },
+    {
+      "file": "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_001.png",
+      "sha256": "e9db8281ca01432bafcd9ca2153bd9e16af500a0e6f10c388634a8d9a10a03c1"
+    },
+    {
+      "file": "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_002.png",
+      "sha256": "ac6708fd37f6f39ae06542f343adebecee4fb154cdb724d9bf3ef1e516cf6713"
+    },
+    {
+      "file": "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_003.png",
+      "sha256": "25c6054986842b5fd00d7c678e1ef5f2c46590fcc5a25689f7c48006a926b557"
+    },
+    {
+      "file": "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_004.png",
+      "sha256": "17adf355dd21cbb32f42f342829b0f15493a492426b1bc82abf4dd059e84b73c"
+    },
+    {
+      "file": "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_005.png",
+      "sha256": "c1760014b039097a8eb6af74a78746f00389578e757b3e9f8fd58280b3b7fbcb"
+    },
+    {
+      "file": "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_006.png",
+      "sha256": "cdddca883b7c19951513d12d1e45003fadad1312f024b8b043631e17be9aa579"
+    },
+    {
+      "file": "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_007.png",
+      "sha256": "1a19e53b464641bb0774fbe7848c195195202e0286d1330792a6624c5cb00170"
+    },
+    {
+      "file": "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_008.png",
+      "sha256": "d37608688fc9f8d7d246898adff58be08e32b145982d034c002f7d6b3061dbbd"
+    }
+  ],
+  "effect_frame_count": 26
+}

@@ -1,0 +1,23 @@
+{
+  "name": "CathedralPortal",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_001.png",
+    "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_002.png",
+    "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_003.png",
+    "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_004.png",
+    "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_005.png",
+    "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_006.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn behind victim after finisher grab confirms; place below vinyl storm; fade out before return to guard."
+}

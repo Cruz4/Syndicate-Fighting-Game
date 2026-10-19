@@ -1,0 +1,29 @@
+{
+  "action": "Crouch",
+  "folder": "03-crouch",
+  "cel_count": 4,
+  "description": "ordinary guarded crouch transition: knees flex, hips lower vertically, elbows protect ribs, settles compact squat with both fists ready; not the extended Low Stance special",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    4,
+    5,
+    14
+  ],
+  "frames": [
+    "03-crouch/frames/SilentVerse_Crouch_001.png",
+    "03-crouch/frames/SilentVerse_Crouch_002.png",
+    "03-crouch/frames/SilentVerse_Crouch_003.png",
+    "03-crouch/frames/SilentVerse_Crouch_004.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "NarrativeSlowAura",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_001.png",
+    "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_002.png",
+    "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_003.png",
+    "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_004.png",
+    "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_005.png",
+    "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_006.png",
+    "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_007.png",
+    "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_008.png"
+  ],
+  "suggested_fps": 12,
+  "loop": true,
+  "sustain_loop_frame_range": [
+    3,
+    6
+  ],
+  "layer": "separate from character",
+  "spawn_instructions": "Attach to fighter center on ControlTheNarrative activation; loop field pattern while active, lifetime exactly 240 simulation ticks (4 seconds)."
+}

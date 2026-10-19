@@ -1,0 +1,74 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+uppercut cmd=623H mot=[6, 2, 3] btn=6 kind=rising
+0 in=2 st=2 mv=- mt=0 hits=0 b.st=0
+1 in=66 st=8 mv=2H mt=0 hits=0 b.st=0
+2 in=2 st=8 mv=2H mt=1 hits=0 b.st=0
+3 in=0 st=8 mv=2H mt=2 hits=0 b.st=0
+4 in=0 st=8 mv=2H mt=3 hits=0 b.st=0
+5 in=0 st=8 mv=2H mt=4 hits=0 b.st=0
+6 in=0 st=8 mv=2H mt=5 hits=0 b.st=0
+7 in=0 st=8 mv=2H mt=6 hits=0 b.st=0
+8 in=0 st=8 mv=2H mt=7 hits=0 b.st=0
+9 in=0 st=8 mv=2H mt=8 hits=0 b.st=0
+confirm at tick 10 move=2H move_tick=9 queue=[8, 8, 2, 2, 10, 74, 64, 0]
+10 in=0 st=8 mv=2H mt=9 hits=1 b.st=11
+11 in=8 st=8 mv=2H mt=9 hits=1 b.st=11
+12 in=8 st=8 mv=2H mt=9 hits=1 b.st=11
+13 in=2 st=8 mv=2H mt=9 hits=1 b.st=11
+14 in=2 st=8 mv=2H mt=9 hits=1 b.st=11
+15 in=10 st=8 mv=2H mt=9 hits=1 b.st=11
+16 in=74 st=8 mv=2H mt=9 hits=1 b.st=11
+17 in=64 st=8 mv=2H mt=9 hits=1 b.st=11
+18 in=0 st=8 mv=2H mt=9 hits=1 b.st=11
+19 in=0 st=8 mv=2H mt=9 hits=1 b.st=11
+20 in=0 st=8 mv=2H mt=9 hits=1 b.st=11
+21 in=0 st=8 mv=2H mt=9 hits=1 b.st=11
+22 in=0 st=8 mv=Retro Uppercut mt=0 hits=1 b.st=11
+23 in=0 st=8 mv=Retro Uppercut mt=1 hits=1 b.st=11
+24 in=0 st=8 mv=Retro Uppercut mt=2 hits=1 b.st=11
+25 in=0 st=8 mv=Retro Uppercut mt=3 hits=1 b.st=11
+26 in=0 st=8 mv=Retro Uppercut mt=4 hits=1 b.st=11
+27 in=0 st=8 mv=Retro Uppercut mt=5 hits=1 b.st=11
+28 in=0 st=8 mv=Retro Uppercut mt=6 hits=1 b.st=11
+29 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+30 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+31 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+32 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+33 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+34 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+35 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+36 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+37 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+38 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+39 in=0 st=8 mv=Retro Uppercut mt=7 hits=2 b.st=11
+40 in=0 st=8 mv=Retro Uppercut mt=8 hits=2 b.st=11
+41 in=0 st=8 mv=Retro Uppercut mt=9 hits=2 b.st=11
+42 in=0 st=8 mv=Retro Uppercut mt=10 hits=2 b.st=11
+43 in=0 st=8 mv=Retro Uppercut mt=11 hits=2 b.st=11
+44 in=0 st=8 mv=Retro Uppercut mt=12 hits=2 b.st=11
+45 in=0 st=8 mv=Retro Uppercut mt=13 hits=2 b.st=11
+46 in=0 st=8 mv=Retro Uppercut mt=14 hits=2 b.st=11
+47 in=0 st=8 mv=Retro Uppercut mt=15 hits=2 b.st=11
+48 in=0 st=8 mv=Retro Uppercut mt=16 hits=2 b.st=11
+49 in=0 st=8 mv=Retro Uppercut mt=17 hits=2 b.st=11
+50 in=0 st=8 mv=Retro Uppercut mt=18 hits=2 b.st=11
+51 in=0 st=8 mv=Retro Uppercut mt=19 hits=2 b.st=11
+52 in=0 st=8 mv=Retro Uppercut mt=20 hits=2 b.st=11
+53 in=0 st=8 mv=Retro Uppercut mt=21 hits=2 b.st=11
+54 in=0 st=8 mv=Retro Uppercut mt=22 hits=2 b.st=11
+55 in=0 st=8 mv=Retro Uppercut mt=23 hits=2 b.st=11
+56 in=0 st=8 mv=Retro Uppercut mt=24 hits=2 b.st=11
+57 in=0 st=8 mv=Retro Uppercut mt=25 hits=2 b.st=11
+58 in=0 st=8 mv=Retro Uppercut mt=26 hits=2 b.st=11
+59 in=0 st=8 mv=Retro Uppercut mt=27 hits=2 b.st=11
+60 in=0 st=8 mv=Retro Uppercut mt=28 hits=2 b.st=11
+61 in=0 st=8 mv=Retro Uppercut mt=29 hits=2 b.st=11
+62 in=0 st=8 mv=Retro Uppercut mt=30 hits=2 b.st=11
+63 in=0 st=8 mv=Retro Uppercut mt=31 hits=2 b.st=11
+64 in=0 st=8 mv=Retro Uppercut mt=32 hits=2 b.st=11
+65 in=0 st=8 mv=Retro Uppercut mt=33 hits=2 b.st=12
+66 in=0 st=8 mv=Retro Uppercut mt=34 hits=2 b.st=12
+67 in=0 st=8 mv=Retro Uppercut mt=35 hits=2 b.st=12
+68 in=0 st=4 mv=- mt=36 hits=2 b.st=12
+69 in=0 st=4 mv=- mt=36 hits=2 b.st=12

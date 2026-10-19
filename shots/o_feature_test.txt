@@ -1,0 +1,126 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+-- blocking rules (P2 stands on the right, back = RIGHT)
+  ok   byte_brawler: hold back blocks a standing heavy
+  ok   byte_brawler: standing guard does NOT stop a low (2K)
+  ok   byte_brawler: down+back blocks a low
+  ok   byte_brawler: aerial attack breaks a standing guard
+  ok   byte_brawler: down+back blocks an aerial attack
+  ok   byte_brawler: back blocks a light
+  ok   nocturne: hold back blocks a standing heavy
+  ok   nocturne: standing guard does NOT stop a low (2K)
+  ok   nocturne: down+back blocks a low
+  ok   nocturne: aerial attack breaks a standing guard
+  ok   nocturne: down+back blocks an aerial attack
+  ok   nocturne: back blocks a light
+  ok   sauce_boss: hold back blocks a standing heavy
+  ok   sauce_boss: standing guard does NOT stop a low (2K)
+  ok   sauce_boss: down+back blocks a low
+  ok   sauce_boss: aerial attack breaks a standing guard
+  ok   sauce_boss: down+back blocks an aerial attack
+  ok   sauce_boss: back blocks a light
+-- sprint (double-tap forward and keep holding)
+  ok   byte_brawler enters RUN while forward is held
+  ok   byte_brawler covers ground (318 px)
+  ok   byte_brawler stops running when forward is released
+  ok   iron_bastion enters RUN while forward is held
+  ok   iron_bastion covers ground (317 px)
+  ok   iron_bastion stops running when forward is released
+-- charge / power-up
+  ok   byte_brawler charges a bar in ~2s (meter=1161)
+  ok   byte_brawler has a charge clip
+  ok   iron_bastion charges a bar in ~2s (meter=1161)
+  ok   iron_bastion has a charge clip
+  ok   sauce_boss charges a bar in ~2s (meter=1161)
+  ok   sauce_boss has a charge clip
+  ok   nocturne charges a bar in ~2s (meter=1161)
+  ok   nocturne has a charge clip
+  ok   silent_verse charges a bar in ~2s (meter=1161)
+  ok   silent_verse has a charge clip
+  ok   tidal_captain charges a bar in ~2s (meter=1161)
+  ok   tidal_captain has a charge clip
+  ok   commodious_spells charges a bar in ~2s (meter=1161)
+  ok   commodious_spells has a charge clip
+-- chains: 5L > 5L2 > 5L3 > 5H with variations
+  ok   byte_brawler: light chain connects (hits=7, links=["5L2", "5L3", "5L2", "5L3", "5H"])
+  ok   byte_brawler: second light is a different move (5L2)
+  ok   iron_bastion: light chain connects (hits=7, links=["5L2", "5L3", "5L2", "5L3", "5H"])
+  ok   iron_bastion: second light is a different move (5L2)
+  ok   sauce_boss: light chain connects (hits=7, links=["5L2", "5L3", "5L2", "5L3", "5H"])
+  ok   sauce_boss: second light is a different move (5L2)
+  ok   nocturne: light chain connects (hits=7, links=["5L2", "5L3", "5L2", "5L3", "5H"])
+  ok   nocturne: second light is a different move (5L2)
+  ok   silent_verse: light chain connects (hits=7, links=["5L2", "5L3", "5L2", "5L3", "5H"])
+  ok   silent_verse: second light is a different move (5L2)
+  ok   tidal_captain: light chain connects (hits=7, links=["5L2", "5L3", "5L2", "5L3", "5H"])
+  ok   tidal_captain: second light is a different move (5L2)
+  ok   commodious_spells: light chain connects (hits=7, links=["5L2", "5L3", "5L2", "5L3", "5H"])
+  ok   commodious_spells: second light is a different move (5L2)
+-- air normals for every button have their own sprites and connect
+  ok   byte_brawler jL -> air_l
+  ok   byte_brawler jM -> air_m
+  ok   byte_brawler jH -> air_h
+  ok   byte_brawler jK -> air_k
+  ok   byte_brawler: M in the air does jM
+  ok   iron_bastion jL -> air_l
+  ok   iron_bastion jM -> air_m
+  ok   iron_bastion jH -> air_h
+  ok   iron_bastion jK -> air_k
+  ok   iron_bastion: M in the air does jM
+  ok   sauce_boss jL -> air_l
+  ok   sauce_boss jM -> air_m
+  ok   sauce_boss jH -> air_h
+  ok   sauce_boss jK -> air_k
+  ok   sauce_boss: M in the air does jM
+  ok   nocturne jL -> air_l
+  ok   nocturne jM -> air_m
+  ok   nocturne jH -> air_h
+  ok   nocturne jK -> air_k
+  ok   nocturne: M in the air does jM
+  ok   silent_verse jL -> air_l
+  ok   silent_verse jM -> air_m
+  ok   silent_verse jH -> air_h
+  ok   silent_verse jK -> air_k
+  ok   silent_verse: M in the air does jM
+  ok   tidal_captain jL -> air_l
+  ok   tidal_captain jM -> air_m
+  ok   tidal_captain jH -> air_h
+  ok   tidal_captain jK -> air_k
+  ok   tidal_captain: M in the air does jM
+  ok   commodious_spells jL -> air_l
+  ok   commodious_spells jM -> air_m
+  ok   commodious_spells jH -> air_h
+  ok   commodious_spells jK -> air_k
+  ok   commodious_spells: M in the air does jM
+-- Y signature move
+  ok   byte_brawler has a Y move
+  ok   byte_brawler: Y without meter does nothing
+  ok   byte_brawler: Y move lands 3 hits (Pixel Storm)
+  ok   byte_brawler: no false 'nometer'
+  ok   iron_bastion has a Y move
+  ok   iron_bastion: Y without meter does nothing
+  ok   iron_bastion: Y move lands 3 hits (Wrecking Rush)
+  ok   iron_bastion: no false 'nometer'
+  ok   sauce_boss has a Y move
+  ok   sauce_boss: Y without meter does nothing
+  ok   sauce_boss: Y move lands 3 hits (Chef's Special)
+  ok   sauce_boss: no false 'nometer'
+  ok   nocturne has a Y move
+  ok   nocturne: Y without meter does nothing
+  ok   nocturne: Y move lands 3 hits (Crimson Waltz)
+  ok   nocturne: no false 'nometer'
+  ok   silent_verse has a Y move
+  ok   silent_verse: Y without meter does nothing
+  ok   silent_verse: Y move lands 3 hits (Verse Barrage)
+  ok   silent_verse: no false 'nometer'
+  ok   tidal_captain has a Y move
+  ok   tidal_captain: Y without meter does nothing
+  ok   tidal_captain: Y move lands 3 hits (Anchors Aweigh)
+  ok   tidal_captain: no false 'nometer'
+  ok   commodious_spells has a Y move
+  ok   commodious_spells: Y without meter does nothing
+  ok   commodious_spells: Y move lands 3 hits (Many Faces)
+  ok   commodious_spells: no false 'nometer'
+-- no-meter feedback
+  ok   super motion without meter emits 'nometer'
+RESULT: PASS (0 failures)

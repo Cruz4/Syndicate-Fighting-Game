@@ -1,0 +1,25 @@
+{
+  "name": "BubbleWarpShell",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_001.png",
+    "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_002.png",
+    "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_003.png",
+    "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_004.png",
+    "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_005.png",
+    "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_006.png",
+    "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_007.png",
+    "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_008.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Center on fighter during BubbleWarp dissolve and reform; pop at exit, relocate fighter through engine."
+}

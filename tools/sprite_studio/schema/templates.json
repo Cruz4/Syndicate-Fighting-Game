@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "canvas": [512, 512],
+  "origin": [256, 430],
+  "locked_height": 320,
+  "tick_rate": 60,
+  "budgets": {
+    "quick": 8,
+    "medium": 14,
+    "long": 20,
+    "super": 24,
+    "system": 16,
+    "loco_idle": 8,
+    "loco_walk": 6,
+    "loco_pose": 6
+  },
+  "kinds": ["strike", "dash", "rising", "teleport", "parry", "projectile", "grab", "buff", "divekick", "none"],
+  "levels": ["mid", "low", "high"],
+  "tiers": ["normal", "regular", "super", "finisher", "style"],
+  "slot_clip": {
+    "5L": "light_quick",
+    "5L2": "light_b",
+    "5L3": "light_c",
+    "5M": "elbow",
+    "5K": "heavy_b",
+    "5H": "heavy_normal",
+    "2L": "crouch_light",
+    "2K": "low_sweep",
+    "2H": "crouch_heavy",
+    "jL": "air_l",
+    "jM": "air_m",
+    "jH": "air_h",
+    "jK": "air_k"
+  },
+  "family_clips": [
+    "light_quick", "light_b", "light_c", "elbow", "heavy_b", "heavy_normal",
+    "crouch_light", "low_sweep", "crouch_heavy", "air_l", "air_m", "air_h", "air_k"
+  ],
+  "open_fields": [
+    {"key": "command", "type": "string", "label": "Command", "placeholder": "236K"},
+    {"key": "kind", "type": "enum", "label": "Kind", "options": ["strike", "dash", "rising", "teleport", "parry", "projectile", "grab", "buff", "divekick", "none"]},
+    {"key": "level", "type": "enum", "label": "Level", "options": ["mid", "low", "high"]},
+    {"key": "tier", "type": "enum", "label": "Tier", "options": ["normal", "regular", "super", "finisher", "style"]},
+    {"key": "startup", "type": "int", "label": "Startup"},
+    {"key": "active", "type": "int", "label": "Active"},
+    {"key": "recovery", "type": "int", "label": "Recovery"},
+    {"key": "budget", "type": "int", "label": "Cel budget"},
+    {"key": "loop", "type": "bool", "label": "Loop"},
+    {"key": "air_only", "type": "bool", "label": "Air only"},
+    {"key": "speed", "type": "float", "label": "Clip speed"}
+  ],
+  "groups": [
+    {
+      "id": "locomotion",
+      "label": "Stance / locomotion",
+      "slots": [
+        {"id": "idle", "label": "Idle", "class": "loco_idle", "loop": true, "desc": "Guarded stance loop. Feet planted, seamless."},
+        {"id": "intro", "label": "Intro / taunt", "class": "loco_pose", "loop": false, "desc": "Round-start pose and line. Hear the kit taunt, drop your own, then mix it."},
+        {"id": "walk_forward", "label": "Walk forward", "class": "loco_walk", "loop": true, "desc": "In-place forward walk, facing right."},
+        {"id": "walk_backward", "label": "Walk back", "class": "loco_walk", "loop": true, "desc": "Guarded retreat, still facing right."},
+        {"id": "run", "label": "Run / sprint", "class": "loco_walk", "loop": true, "desc": "Faster run cycle, same facing."},
+        {"id": "crouch", "label": "Crouch", "class": "quick", "loop": false, "desc": "Compact crouch, holds low."},
+        {"id": "jump", "label": "Jump", "class": "loco_pose", "loop": false, "desc": "Crouch, takeoff, apex, descent, land, recover."},
+        {"id": "dash", "label": "Dash", "class": "loco_pose", "loop": false, "desc": "Forward burst, brake, recover."},
+        {"id": "charge", "label": "Charge", "class": "loco_pose", "loop": true, "desc": "Forward pressure lean / meter charge."},
+        {"id": "teleport", "label": "Blink", "class": "loco_pose", "loop": false, "input": "4+M", "desc": "Generic system vanish. Not the named teleport special."},
+        {"id": "counter_parry", "label": "Parry", "class": "loco_pose", "loop": false, "input": "Parry", "desc": "Generic system parry. Named parry specials stay separate."}
+      ]
+    },
+    {
+      "id": "normals",
+      "label": "Normals",
+      "slots": [
+        {"id": "light_quick", "label": "Light jab", "input": "5L", "class": "quick", "level": "mid", "desc": "Short straight. Unique first-three-cel signature."},
+        {"id": "light_b", "label": "Light cross", "input": "5L2", "class": "quick", "level": "mid", "desc": "Opposite shoulder. Not the jab."},
+        {"id": "light_c", "label": "Light hook", "input": "5L3", "class": "quick", "level": "mid", "desc": "Wide arc ender."},
+        {"id": "elbow", "label": "Medium elbow", "input": "5M", "class": "medium", "level": "mid", "desc": "Rising close elbow."},
+        {"id": "heavy_b", "label": "Standing kick", "input": "5K", "class": "medium", "level": "mid", "desc": "Hip-driven kick. Never a punch."},
+        {"id": "heavy_normal", "label": "Heavy blow", "input": "5H", "class": "long", "level": "mid", "desc": "Committed heavy with wind-up."},
+        {"id": "crouch_light", "label": "Crouch jab", "input": "2L", "class": "quick", "level": "low", "desc": "Low straight from crouch."},
+        {"id": "low_sweep", "label": "Sweep", "input": "2K", "class": "medium", "level": "low", "desc": "Grounded trip along the floor line."},
+        {"id": "crouch_heavy", "label": "Crouch heavy", "input": "2H", "class": "long", "level": "mid", "desc": "Low rising heavy. Not a sweep."},
+        {"id": "air_l", "label": "Air light", "input": "j.L", "class": "quick", "level": "high", "desc": "Air jab. Distinct from the other air attacks."},
+        {"id": "air_m", "label": "Air medium", "input": "j.M", "class": "medium", "level": "high", "desc": "Air cross / medium."},
+        {"id": "air_h", "label": "Air heavy", "input": "j.H", "class": "long", "level": "high", "desc": "Biggest air swing."},
+        {"id": "air_k", "label": "Air kick", "input": "j.K", "class": "medium", "level": "high", "desc": "Air kick. Hip/leg driven."}
+      ]
+    },
+    {
+      "id": "guards",
+      "label": "Blocks / reactions",
+      "slots": [
+        {"id": "stand_block", "label": "Stand block", "input": "4", "class": "quick", "loop": true, "desc": "High guard, slight lean back. Not a freeze of idle."},
+        {"id": "crouch_block", "label": "Crouch block", "input": "1", "class": "quick", "loop": true, "desc": "Compact low guard. Do not reuse stand-block frames."},
+        {"id": "light_hit_reaction", "label": "Light hit", "class": "quick", "desc": "Small flinch, catch balance, guard."},
+        {"id": "heavy_hit_reaction", "label": "Heavy hit", "class": "medium", "desc": "Strong stagger, catch balance, guard."},
+        {"id": "knockout", "label": "Knockout", "class": "system", "desc": "Fall and settle. No get-up."}
+      ]
+    },
+    {
+      "id": "system",
+      "label": "System",
+      "slots": [
+        {"id": "chase", "label": "Chase", "input": "Dash in hitstun / M+H", "class": "system", "desc": "Homing approach dash after a launcher."},
+        {"id": "crash", "label": "Crash Grab", "input": "L+K", "class": "system", "desc": "Universal command grab lunge."},
+        {"id": "exchange", "label": "Exchange", "input": "L+M", "class": "system", "desc": "Guard-cancel vanish / side swap."},
+        {"id": "reflect", "label": "Reflect", "input": "4+K", "class": "system", "desc": "Projectile turn gesture."},
+        {"id": "surge", "label": "Surge", "input": "Parry in hitstun", "class": "system", "desc": "Comeback flash / power-up pose."}
+      ]
+    },
+    {
+      "id": "specials",
+      "label": "Specials",
+      "slots": []
+    },
+    {
+      "id": "supers",
+      "label": "Supers / finisher",
+      "slots": []
+    },
+    {
+      "id": "fx",
+      "label": "FX",
+      "slots": []
+    },
+    {
+      "id": "extra",
+      "label": "Extra / custom",
+      "slots": []
+    }
+  ]
+}

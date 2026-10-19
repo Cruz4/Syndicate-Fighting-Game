@@ -1,0 +1,14 @@
+{
+  "action": "Crouch",
+  "folder": "03-crouch",
+  "frame_count": 4,
+  "description": "lower into broad guarded squat then low hold, tall hat stays on, open hands",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "03-crouch/frames/SauceBoss_Crouch_001.png",
+    "03-crouch/frames/SauceBoss_Crouch_002.png",
+    "03-crouch/frames/SauceBoss_Crouch_003.png",
+    "03-crouch/frames/SauceBoss_Crouch_004.png"
+  ]
+}

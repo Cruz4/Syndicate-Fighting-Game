@@ -1,0 +1,2631 @@
+{
+  "frame_count": 175,
+  "pack_fit_factor": 0.940344874161451,
+  "frames": [
+    {
+      "file": "01-idle/frames/SauceBoss_Idle_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        125,
+        94,
+        412,
+        432
+      ],
+      "sha256": "041d179657ba138f0f296c5285cd09e919cc27e6e273f1a001b0e9271b7c1d74"
+    },
+    {
+      "file": "01-idle/frames/SauceBoss_Idle_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        124,
+        94,
+        423,
+        434
+      ],
+      "sha256": "0f6378fd155e191b5e40692cf9a142f960a211d904f467ccf1b31417e9abc1cc"
+    },
+    {
+      "file": "01-idle/frames/SauceBoss_Idle_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        115,
+        112,
+        384,
+        433
+      ],
+      "sha256": "21badecea3dbe640100a5a43ef02d0215b183170ef6321d01f2d7c9ccf37850b"
+    },
+    {
+      "file": "01-idle/frames/SauceBoss_Idle_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        127,
+        133,
+        424,
+        433
+      ],
+      "sha256": "508b17936c30683a6e9742e1700fc41b1862ea69accee65e55cd88f754cf1b90"
+    },
+    {
+      "file": "01-idle/frames/SauceBoss_Idle_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        100,
+        124,
+        447,
+        432
+      ],
+      "sha256": "65839bdd846317a002a0a5f035a584d90c1fbda9df9380be1d841e10a836667c"
+    },
+    {
+      "file": "01-idle/frames/SauceBoss_Idle_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        131,
+        117,
+        403,
+        433
+      ],
+      "sha256": "c45a964bbde8e38c19a2c8b795b247dd2f30597189e1b92da2469358fbd17ebb"
+    },
+    {
+      "file": "02-walk/forward/frames/SauceBoss_WalkForward_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        120,
+        80,
+        394,
+        433
+      ],
+      "sha256": "5b149e52e599352e5be93385187cee9280154e78fd5606185243953967b75299"
+    },
+    {
+      "file": "02-walk/forward/frames/SauceBoss_WalkForward_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        127,
+        79,
+        380,
+        430
+      ],
+      "sha256": "6b07d7cb7153c6c88482bb8be04031e2fedb73b541bc35dfbedab85e71d324e2"
+    },
+    {
+      "file": "02-walk/forward/frames/SauceBoss_WalkForward_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        102,
+        80,
+        385,
+        432
+      ],
+      "sha256": "1359dcba4cfa83f12ff6d46e5403fdee6e971b5179a9a5877b4ed7b31745b91a"
+    },
+    {
+      "file": "02-walk/forward/frames/SauceBoss_WalkForward_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        121,
+        79,
+        387,
+        431
+      ],
+      "sha256": "0b662a4ba1582acf7efcd033d3a99b0585b3fd978e0e43b34f0b6a807eeef013"
+    },
+    {
+      "file": "02-walk/forward/frames/SauceBoss_WalkForward_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        124,
+        77,
+        393,
+        434
+      ],
+      "sha256": "1ecfdebddc493505080c0d362679a5481db127115f609d932e67c961b3a6974d"
+    },
+    {
+      "file": "02-walk/forward/frames/SauceBoss_WalkForward_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        132,
+        76,
+        380,
+        430
+      ],
+      "sha256": "a49a04960ea224c9e4802395c96837adb1ed7987a1aa57866590264cfe2bdafd"
+    },
+    {
+      "file": "02-walk/forward/frames/SauceBoss_WalkForward_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        122,
+        77,
+        384,
+        432
+      ],
+      "sha256": "1f1da4224f5ee0046775b46bda96fa933f005abab216be93970fd4cb0ae83d02"
+    },
+    {
+      "file": "02-walk/forward/frames/SauceBoss_WalkForward_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        104,
+        77,
+        392,
+        433
+      ],
+      "sha256": "2d4fcea602304a8e8843b965fd2c61dc71d59fedb25b6b6c3d54e2f14d9e054e"
+    },
+    {
+      "file": "02-walk/backward/frames/SauceBoss_WalkBackward_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        145,
+        107,
+        373,
+        434
+      ],
+      "sha256": "618c763ee73ef276ee133bc3d2992286f9ba9a286c5885497760a2d1e66944ba"
+    },
+    {
+      "file": "02-walk/backward/frames/SauceBoss_WalkBackward_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        157,
+        107,
+        372,
+        434
+      ],
+      "sha256": "d6abb0a4e998b1260d2b483ed4345f04cd44fc78dc44b1105afc0126fb238646"
+    },
+    {
+      "file": "02-walk/backward/frames/SauceBoss_WalkBackward_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        176,
+        109,
+        380,
+        430
+      ],
+      "sha256": "53ec3c2f8230cbd7a56e2b6fd19f911a06495c5ce657442fa16a7d98e9ea1cb4"
+    },
+    {
+      "file": "02-walk/backward/frames/SauceBoss_WalkBackward_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        149,
+        111,
+        375,
+        432
+      ],
+      "sha256": "38137c9ab5d3ca3ac17e56908b26e57b4810c724489e434266417843c0c03b92"
+    },
+    {
+      "file": "02-walk/backward/frames/SauceBoss_WalkBackward_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        148,
+        128,
+        381,
+        430
+      ],
+      "sha256": "9544ea93aeb85c7cf4b482a96cdc1caf57a2a74e6ccac24ce365045b4accb727"
+    },
+    {
+      "file": "02-walk/backward/frames/SauceBoss_WalkBackward_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        171,
+        128,
+        384,
+        433
+      ],
+      "sha256": "9e4fe4822ae3e3243e67c8033387a43796789d344c872fbbd77b6ee636343bac"
+    },
+    {
+      "file": "02-walk/backward/frames/SauceBoss_WalkBackward_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        164,
+        128,
+        385,
+        433
+      ],
+      "sha256": "2beddaa4da465582c903e78c28668dd1106feb4b38e6060eb4c9755d2f5b523f"
+    },
+    {
+      "file": "02-walk/backward/frames/SauceBoss_WalkBackward_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        183,
+        128,
+        376,
+        433
+      ],
+      "sha256": "cf166c23884ac652d213173c9b9fa9a488cf791df44a8dcfff70805411a33949"
+    },
+    {
+      "file": "03-crouch/frames/SauceBoss_Crouch_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        133,
+        143,
+        396,
+        430
+      ],
+      "sha256": "19c1eef4012033b6a78594ad5735353abce2207f09c6808133b8bdb6c09cffe8"
+    },
+    {
+      "file": "03-crouch/frames/SauceBoss_Crouch_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        136,
+        175,
+        406,
+        432
+      ],
+      "sha256": "294a0eaacfa82fe04a44ba3d5536a382460833a6664dd4d1177ac692084825a5"
+    },
+    {
+      "file": "03-crouch/frames/SauceBoss_Crouch_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        128,
+        223,
+        396,
+        433
+      ],
+      "sha256": "dde1118dd60933e7577fbbe0e37f0bbb27d9817e70886831f46ca14726b63ca1"
+    },
+    {
+      "file": "03-crouch/frames/SauceBoss_Crouch_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        135,
+        175,
+        401,
+        434
+      ],
+      "sha256": "ad78f9b1e7ae037711ffec3c6be87232ce3360c4b949ab8f7e0422615d6a83b4"
+    },
+    {
+      "file": "04-jump/frames/SauceBoss_Jump_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        145,
+        194,
+        371,
+        433
+      ],
+      "sha256": "74de6907f6a742b2e6cd7e159c0672f1ea6153a32e088422ed01825a3e261292"
+    },
+    {
+      "file": "04-jump/frames/SauceBoss_Jump_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        110,
+        144,
+        382,
+        433
+      ],
+      "sha256": "d098eb0ef7f5f6f2e17580b551bd6d8227fa2efd6ff38367903e563324ff7f86"
+    },
+    {
+      "file": "04-jump/frames/SauceBoss_Jump_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        133,
+        90,
+        377,
+        437
+      ],
+      "sha256": "09a5dadef82fc680b37ac37d687b05151211bac0ce6cdc522d973e61be6af922"
+    },
+    {
+      "file": "04-jump/frames/SauceBoss_Jump_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        137,
+        107,
+        376,
+        361
+      ],
+      "sha256": "cf1c1f7618bfe1f8f76ece841da65e9957bdfd77966cb1ab4dab7b3257564449"
+    },
+    {
+      "file": "04-jump/frames/SauceBoss_Jump_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        133,
+        104,
+        384,
+        363
+      ],
+      "sha256": "66663ea9a4c43827ea9898e89af1846508bbff2e6c4ddc3d19fd46f48562452d"
+    },
+    {
+      "file": "04-jump/frames/SauceBoss_Jump_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        136,
+        117,
+        412,
+        398
+      ],
+      "sha256": "a38b243a6011ad7a1305de1000c10e39aefe7f46b0749a5841abfa7920771353"
+    },
+    {
+      "file": "04-jump/frames/SauceBoss_Jump_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        135,
+        188,
+        397,
+        421
+      ],
+      "sha256": "3e4244df383d668e918d85c5b9c6ad870a424f3d6c19271e4fa2545ea5f8a945"
+    },
+    {
+      "file": "04-jump/frames/SauceBoss_Jump_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        134,
+        105,
+        380,
+        421
+      ],
+      "sha256": "19950ef263f752de5ba7e91d304f2360110346b887b5ecddb587fcc06659ef49"
+    },
+    {
+      "file": "05-dash/frames/SauceBoss_Dash_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        131,
+        224,
+        397,
+        434
+      ],
+      "sha256": "8386478c5fa55b394a44b260c1aad6b63a9cd847e51ed838028084946b6093c6"
+    },
+    {
+      "file": "05-dash/frames/SauceBoss_Dash_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        128,
+        198,
+        380,
+        432
+      ],
+      "sha256": "576294fb6c6800585910466b36889d7cd86d25c2e3febe1ea44d093177df18ee"
+    },
+    {
+      "file": "05-dash/frames/SauceBoss_Dash_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        103,
+        186,
+        390,
+        438
+      ],
+      "sha256": "707032ccf90dcac57238ec6a7c5a2b501d83d49f8936dd4fd808b299e23d86e4"
+    },
+    {
+      "file": "05-dash/frames/SauceBoss_Dash_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        128,
+        195,
+        448,
+        433
+      ],
+      "sha256": "b3e29a851405d0928e7f190eeea35b9f9e3cee17dd33a6f371f1d805398153bf"
+    },
+    {
+      "file": "05-dash/frames/SauceBoss_Dash_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        157,
+        190,
+        427,
+        431
+      ],
+      "sha256": "966ebc636bacda3b17af08c405c09b4379b0689784972b6b9f4371f83259265d"
+    },
+    {
+      "file": "05-dash/frames/SauceBoss_Dash_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        150,
+        179,
+        391,
+        433
+      ],
+      "sha256": "786a7901605e8ee9ccbfe5c1d3db62c9568b7a8234e0ef7b75c6199ccbaf92c3"
+    },
+    {
+      "file": "06-light-quick/frames/SauceBoss_LightQuick_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        108,
+        137,
+        381,
+        432
+      ],
+      "sha256": "150869b7bbb4c7220da8d05d7a67728002c50f582d3ebc30970be778bf7dcf0d"
+    },
+    {
+      "file": "06-light-quick/frames/SauceBoss_LightQuick_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        90,
+        140,
+        436,
+        433
+      ],
+      "sha256": "1e5b55d8df77c233ae5f6b08beb5158f529b36c83b18a1610a54b0097404fcac"
+    },
+    {
+      "file": "06-light-quick/frames/SauceBoss_LightQuick_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        86,
+        146,
+        456,
+        432
+      ],
+      "sha256": "64afd74db7628e9fe9d28da2b7fbaaec5948398bc39611bc8fc19c69081d4a8a"
+    },
+    {
+      "file": "06-light-quick/frames/SauceBoss_LightQuick_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        105,
+        147,
+        393,
+        433
+      ],
+      "sha256": "527faeb52c39392f468d78faacd3ee5ab8fb33d55db2f7d125b1ca9dc62eb835"
+    },
+    {
+      "file": "07-heavy-normal/frames/SauceBoss_HeavyNormal_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        98,
+        143,
+        370,
+        433
+      ],
+      "sha256": "d777716710786eccc51046acb0a4e2342c06deeee08dd779dc22cf8413022335"
+    },
+    {
+      "file": "07-heavy-normal/frames/SauceBoss_HeavyNormal_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        106,
+        409,
+        434
+      ],
+      "sha256": "276d39d782697717d067aa7ac140472ab41279e4a36866656ef69ae7fcefda3f"
+    },
+    {
+      "file": "07-heavy-normal/frames/SauceBoss_HeavyNormal_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        95,
+        107,
+        396,
+        434
+      ],
+      "sha256": "4bf087e0382c93dc121bf699e16c1ef7d5b92392e7ff88f8e3725c04f0441c6f"
+    },
+    {
+      "file": "07-heavy-normal/frames/SauceBoss_HeavyNormal_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        43,
+        152,
+        412,
+        434
+      ],
+      "sha256": "6af431d2af8bf0cafc9ad6d7f4d3501e2d30fcb38d70f56e3a72a16e6fbc162d"
+    },
+    {
+      "file": "07-heavy-normal/frames/SauceBoss_HeavyNormal_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        110,
+        157,
+        470,
+        433
+      ],
+      "sha256": "78f95e045f92a313bf61a8c6e3b01b0a495246f1d3b3a58804849ed845dde20a"
+    },
+    {
+      "file": "07-heavy-normal/frames/SauceBoss_HeavyNormal_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        133,
+        152,
+        447,
+        433
+      ],
+      "sha256": "c8885ae53a210f33159dc99178b3e697a676f59c7d603f45dfcbba39220bedb1"
+    },
+    {
+      "file": "07-heavy-normal/frames/SauceBoss_HeavyNormal_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        119,
+        154,
+        395,
+        433
+      ],
+      "sha256": "412bdd188e8b7e9297246d928572cc1aea50bbeb83eb9a066809f32f0e79dd47"
+    },
+    {
+      "file": "07-heavy-normal/frames/SauceBoss_HeavyNormal_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        125,
+        151,
+        391,
+        433
+      ],
+      "sha256": "ed6eee9b5ab938c61981494e2b1ee40ce7a039d9c68c2f5e4a9f83b6078c20cf"
+    },
+    {
+      "file": "08-low-sweep/frames/SauceBoss_LowSweep_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        121,
+        136,
+        394,
+        432
+      ],
+      "sha256": "e18cff8ce4193bb2f153656d52b9ce332bb540440d6f6f64c50f7266a02f1b26"
+    },
+    {
+      "file": "08-low-sweep/frames/SauceBoss_LowSweep_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        137,
+        181,
+        405,
+        432
+      ],
+      "sha256": "475eaa1539ea01a9442c69d9201392a76db83e80ee09ac98b8e3e8dd9be24cbb"
+    },
+    {
+      "file": "08-low-sweep/frames/SauceBoss_LowSweep_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        154,
+        228,
+        390,
+        434
+      ],
+      "sha256": "4bc5301328c6881e301d5dc2d3eea7c2b0bcccd3bc4935fcc21ef5d20df248e0"
+    },
+    {
+      "file": "08-low-sweep/frames/SauceBoss_LowSweep_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        122,
+        198,
+        440,
+        423
+      ],
+      "sha256": "a819883ff7197edbb63c450be609f8e4713673179027d395f7743bd68824a110"
+    },
+    {
+      "file": "08-low-sweep/frames/SauceBoss_LowSweep_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        175,
+        193,
+        432,
+        418
+      ],
+      "sha256": "62ee70f2a933622895d9996c9a82312eb9e256fda745f12330acd3e064d9435e"
+    },
+    {
+      "file": "08-low-sweep/frames/SauceBoss_LowSweep_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        156,
+        178,
+        390,
+        433
+      ],
+      "sha256": "11915f945a020ca8452b625c52b071f8fb324bb3a0d95b7c1d484bc281268690"
+    },
+    {
+      "file": "09-teleport/frames/SauceBoss_Teleport_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        119,
+        402,
+        429
+      ],
+      "sha256": "a5479ee0133aa5f5b033ba402b1eb9936b71a27b6fa2422f685b592991d1b09a"
+    },
+    {
+      "file": "09-teleport/frames/SauceBoss_Teleport_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        131,
+        420,
+        434
+      ],
+      "sha256": "7fd128f44d25860e4fd634f4e2b3638ac4fb01b9fd1327dd9fa0bd22fe716971"
+    },
+    {
+      "file": "09-teleport/frames/SauceBoss_Teleport_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        117,
+        127,
+        399,
+        433
+      ],
+      "sha256": "c0893c9ffc0a3440d6de38ee1e2aa7c28c384b9a9be9ce3f807aaa90d1dd4881"
+    },
+    {
+      "file": "09-teleport/frames/SauceBoss_Teleport_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        104,
+        115,
+        438,
+        434
+      ],
+      "sha256": "716237eeef8b84dbffba20137b3dbb89cdceb5983a8ae0c685589d00bd142b2b"
+    },
+    {
+      "file": "09-teleport/frames/SauceBoss_Teleport_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        155,
+        426,
+        425
+      ],
+      "sha256": "f22994dbf6178e9024e0f1db629ace07ab513267246e162436511b8bfa9f00ba"
+    },
+    {
+      "file": "09-teleport/frames/SauceBoss_Teleport_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        113,
+        120,
+        411,
+        432
+      ],
+      "sha256": "5c256ebde0d7cc0bb352dee83c1dab6470c1fe92ba4314fc42fd99154781639b"
+    },
+    {
+      "file": "10-counter-parry/frames/SauceBoss_CounterParry_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        103,
+        108,
+        395,
+        433
+      ],
+      "sha256": "615bd88e0452fe8e1b0f06575da03ce106679d0d990097544b0ef788bf824f05"
+    },
+    {
+      "file": "10-counter-parry/frames/SauceBoss_CounterParry_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        93,
+        108,
+        461,
+        433
+      ],
+      "sha256": "f906454b31b028e773ac5f31c9707324926f433b0910819685afbd7a0b7aa575"
+    },
+    {
+      "file": "10-counter-parry/frames/SauceBoss_CounterParry_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        104,
+        108,
+        409,
+        433
+      ],
+      "sha256": "230478c7c9a8fe6c49322c23e74318302d2de63610d9dc0c27ec16e820c488dc"
+    },
+    {
+      "file": "10-counter-parry/frames/SauceBoss_CounterParry_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        98,
+        115,
+        445,
+        434
+      ],
+      "sha256": "9b65b07951abf2792a41739f6e6a3df62d5b1376bc170143aeb35af33c580d85"
+    },
+    {
+      "file": "10-counter-parry/frames/SauceBoss_CounterParry_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        93,
+        114,
+        426,
+        434
+      ],
+      "sha256": "ebe1f7c8c4b29dd04198ae2a55c735187b4edd77e942049cd8c60883f0157c44"
+    },
+    {
+      "file": "10-counter-parry/frames/SauceBoss_CounterParry_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        104,
+        113,
+        401,
+        434
+      ],
+      "sha256": "05c48f4718eb85651da21416ee55c440fc6e0771b2159d0ac67620bc23ad9100"
+    },
+    {
+      "file": "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        112,
+        112,
+        429,
+        434
+      ],
+      "sha256": "79cd7792c73ba8602e5433605c475f0197be6b6224d242878265a543eb2baded"
+    },
+    {
+      "file": "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        145,
+        120,
+        393,
+        431
+      ],
+      "sha256": "e351d255676c7ea981187b0ef4c2e90e16c6ac8d1520cb37d70882dc4adaa4e2"
+    },
+    {
+      "file": "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        112,
+        136,
+        412,
+        434
+      ],
+      "sha256": "96c14a1fd93163caa07bc4764945716d57e4a05f17d053235e158ea1444f7eb7"
+    },
+    {
+      "file": "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        108,
+        130,
+        402,
+        434
+      ],
+      "sha256": "556b0a94e5f78a8919b1415b0122e7a70fb81fdcdb7f7eefc88b4a83486a9f52"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        104,
+        108,
+        437,
+        433
+      ],
+      "sha256": "e23a57a0474e0b8c6feffc4f6ef453a5e0665cb1e8c61b49ffd273822ca29010"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        142,
+        108,
+        463,
+        433
+      ],
+      "sha256": "746dbafb91a75361e017a84e0c0223ff61c015f34fb16b4d1394d134903bf5e3"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        129,
+        113,
+        437,
+        430
+      ],
+      "sha256": "74bca6b90ee553e5f70aa4d5ed1635ddc031bd14e0e28b55da330fc29505c3da"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        133,
+        143,
+        410,
+        429
+      ],
+      "sha256": "6f85980db89914584689b47def53ca5ee6d7fb13cda00925347f87ca2288c159"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        147,
+        165,
+        388,
+        433
+      ],
+      "sha256": "f9ec4898b9a26ae2b72b7741d7707f154eb90de6297eae3cd361608a58cf5692"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        128,
+        158,
+        392,
+        430
+      ],
+      "sha256": "ce4dc1f04afcf72a6198a0896832331d2aa4704348b92a8f6590423cbaf33f8b"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        116,
+        110,
+        418,
+        430
+      ],
+      "sha256": "43b01c305420528ad225453bfa7282a0d6d0a7ba5227aaec5a042b5753d123bb"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        108,
+        108,
+        404,
+        433
+      ],
+      "sha256": "5044eac4a7b6278364588c68c1d3719172497d8b7534ae249bad4490c078b2e4"
+    },
+    {
+      "file": "13-knockout/frames/SauceBoss_Knockout_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        118,
+        34,
+        420,
+        435
+      ],
+      "sha256": "daf883e7fa6968be3d1b2202531d0f733d0bc197c15331149f735fe4291404a1"
+    },
+    {
+      "file": "13-knockout/frames/SauceBoss_Knockout_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        91,
+        82,
+        418,
+        433
+      ],
+      "sha256": "f145adc596da6305b48876914cf48197dd9ef1f35f8368003f1c6fbcf8e59760"
+    },
+    {
+      "file": "13-knockout/frames/SauceBoss_Knockout_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        69,
+        138,
+        455,
+        434
+      ],
+      "sha256": "8611268df3f00d005685c68318906f60faae9782a4108e0c87d5bcfd47c9e536"
+    },
+    {
+      "file": "13-knockout/frames/SauceBoss_Knockout_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        51,
+        228,
+        445,
+        424
+      ],
+      "sha256": "39bb62db9f6db3ca9dbfc6eddedf0e4ea8f1889b49edb823d5542837b8327cb6"
+    },
+    {
+      "file": "13-knockout/frames/SauceBoss_Knockout_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        66,
+        274,
+        478,
+        435
+      ],
+      "sha256": "baea28195d7d1be16d36951b3f7e7dc51167a18b5020a1924f7794f2ab64dcc8"
+    },
+    {
+      "file": "13-knockout/frames/SauceBoss_Knockout_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        76,
+        296,
+        459,
+        421
+      ],
+      "sha256": "da64721c2aa968ab436796677762da1c5ea2b7fd09e9d7b76fe1002c9525b347"
+    },
+    {
+      "file": "13-knockout/frames/SauceBoss_Knockout_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        62,
+        300,
+        459,
+        420
+      ],
+      "sha256": "efc6d4917afce7c625c879ef8f68e15ff61f8398aad20edfd47726ed89c53bcd"
+    },
+    {
+      "file": "13-knockout/frames/SauceBoss_Knockout_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        69,
+        307,
+        448,
+        419
+      ],
+      "sha256": "edd46f6db6d893ba9eac2a7aa88e90134549f5f837a9c6925aec31ef916103c3"
+    },
+    {
+      "file": "14-tenderizer/frames/SauceBoss_Tenderizer_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        104,
+        125,
+        380,
+        434
+      ],
+      "sha256": "bc8915ce29d24ff4e65a494acedb183a5ee91837233f7a82f6ea607894238e03"
+    },
+    {
+      "file": "14-tenderizer/frames/SauceBoss_Tenderizer_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        100,
+        130,
+        411,
+        433
+      ],
+      "sha256": "7f74bc43dc12cdf8118bf8b9db6cfb34a6cde215f2a849677b06defb5bfa6850"
+    },
+    {
+      "file": "14-tenderizer/frames/SauceBoss_Tenderizer_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        129,
+        412,
+        433
+      ],
+      "sha256": "d1d7c7e367d648d9d9d99d04a4f897558c8ee258ead47ec2f18dbe898a9c9f33"
+    },
+    {
+      "file": "14-tenderizer/frames/SauceBoss_Tenderizer_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        102,
+        132,
+        401,
+        433
+      ],
+      "sha256": "22389933dd06ec64e2167502cc0088d62bb58f71424294455f0c30bc5921d82e"
+    },
+    {
+      "file": "14-tenderizer/frames/SauceBoss_Tenderizer_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        105,
+        136,
+        412,
+        433
+      ],
+      "sha256": "8d4ff6d118c36c0d83fca7993f93ae17e7e6c5ba7de74c6406f6d187975f6211"
+    },
+    {
+      "file": "14-tenderizer/frames/SauceBoss_Tenderizer_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        103,
+        133,
+        411,
+        433
+      ],
+      "sha256": "9247952800040152d95164748d1768d2ecf7469a41e76559d281ac67142e8ab2"
+    },
+    {
+      "file": "14-tenderizer/frames/SauceBoss_Tenderizer_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        103,
+        131,
+        405,
+        433
+      ],
+      "sha256": "a16cac2b9245363898955c973062b9628482c42cc98ac7c20836839728e6c7a7"
+    },
+    {
+      "file": "14-tenderizer/frames/SauceBoss_Tenderizer_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        107,
+        127,
+        383,
+        433
+      ],
+      "sha256": "306fb63dee27046da7fb9ef791b2d2b3e7adda07215d5ba7c1f026e5c3605759"
+    },
+    {
+      "file": "15-platter-slide/frames/SauceBoss_PlatterSlide_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        117,
+        130,
+        391,
+        433
+      ],
+      "sha256": "51bb5894c22dd4e45730404e69893e6a9137504ec46c40ee5dec4571efd72104"
+    },
+    {
+      "file": "15-platter-slide/frames/SauceBoss_PlatterSlide_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        105,
+        111,
+        402,
+        433
+      ],
+      "sha256": "d8449bf86f9e59788bbb2aad2ba710661961db8f7925e6702e9825733a0fddb9"
+    },
+    {
+      "file": "15-platter-slide/frames/SauceBoss_PlatterSlide_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        126,
+        233,
+        397,
+        424
+      ],
+      "sha256": "c65a0e5215bf436198ef6c7a1dd21fa33725725db875d4f008cda82ede7d5985"
+    },
+    {
+      "file": "15-platter-slide/frames/SauceBoss_PlatterSlide_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        137,
+        249,
+        464,
+        411
+      ],
+      "sha256": "7e791fd483428975cf5ae08c54c5466e765aa2a6f615856a1af2e1ee56ed4005"
+    },
+    {
+      "file": "15-platter-slide/frames/SauceBoss_PlatterSlide_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        153,
+        244,
+        444,
+        410
+      ],
+      "sha256": "80944b9244de3949912277f81c5feab1c75fa9e5c9dcca3ece7133cca31a0b11"
+    },
+    {
+      "file": "15-platter-slide/frames/SauceBoss_PlatterSlide_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        147,
+        156,
+        395,
+        433
+      ],
+      "sha256": "081e94e83fb4a944fde495f3a6bbdd7708e41668fcd9d17c004397da06c45df2"
+    },
+    {
+      "file": "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        103,
+        92,
+        380,
+        433
+      ],
+      "sha256": "304f78f886b7a6601f7abbd9d3ef2b4feaf8d25e229152d5aea4726adeeb051b"
+    },
+    {
+      "file": "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        116,
+        167,
+        402,
+        428
+      ],
+      "sha256": "e08096964a8ddb51645fd1009e91b05e0530559f2f7415a499d20ed352bd895b"
+    },
+    {
+      "file": "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        90,
+        208,
+        429,
+        430
+      ],
+      "sha256": "1ab87c60db7a2f7c2084b8aef07c3882b71d8d4865cc2ddf40a9a52631d9905d"
+    },
+    {
+      "file": "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        89,
+        222,
+        427,
+        434
+      ],
+      "sha256": "f7227195820a6356177459613c010918cf737aa32fc62b98b1dbedfa86b1a4c0"
+    },
+    {
+      "file": "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        96,
+        193,
+        432,
+        423
+      ],
+      "sha256": "b59db45e699dcaba99e8f405f853e5e93460ff9684f738e02868e22b87763276"
+    },
+    {
+      "file": "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        140,
+        140,
+        407,
+        427
+      ],
+      "sha256": "e8700080d68ff6517e37854011bbf6d00bac8423abf18ccee063dc59cb4a7f97"
+    },
+    {
+      "file": "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        104,
+        97,
+        378,
+        433
+      ],
+      "sha256": "91b55d3b08f1c954c3cfebd48de7acef5fac49f37c11fb9c5569e50c1085d313"
+    },
+    {
+      "file": "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        95,
+        378,
+        433
+      ],
+      "sha256": "c9ca03ce464bcd5f42203157b90406a2692373fcb8bd10c6ecc47aee8032801b"
+    },
+    {
+      "file": "17-kitchen-rise/frames/SauceBoss_KitchenRise_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        93,
+        170,
+        471,
+        431
+      ],
+      "sha256": "4dfac961ce72d821036d93d51d6ffbd85ca62097c91f13306cb83f7061c33638"
+    },
+    {
+      "file": "17-kitchen-rise/frames/SauceBoss_KitchenRise_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        130,
+        177,
+        409,
+        434
+      ],
+      "sha256": "323fa5164a6896bc63a14dffc95da1268d3e70ce5b27aed23d6825dfeba5f710"
+    },
+    {
+      "file": "17-kitchen-rise/frames/SauceBoss_KitchenRise_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        129,
+        118,
+        396,
+        433
+      ],
+      "sha256": "4ca4e31a2bc92e925f54ba4121d02f02adb04e0fdbf22932324697f45e59d606"
+    },
+    {
+      "file": "17-kitchen-rise/frames/SauceBoss_KitchenRise_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        134,
+        59,
+        415,
+        433
+      ],
+      "sha256": "b885a1a118f977e49dcea99f9b0dabf2d469070e3097b4531d2b181ea46496b6"
+    },
+    {
+      "file": "17-kitchen-rise/frames/SauceBoss_KitchenRise_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        103,
+        157,
+        422,
+        431
+      ],
+      "sha256": "874ffc317c52f3b288817cfcdb7def448801a622c4a2e4f8d804488bbcc63131"
+    },
+    {
+      "file": "17-kitchen-rise/frames/SauceBoss_KitchenRise_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        124,
+        207,
+        435,
+        431
+      ],
+      "sha256": "0eed07f2ea19f3239b2deb85761e3f9509ee408375c90d9ddae1546ed8ca6375"
+    },
+    {
+      "file": "17-kitchen-rise/frames/SauceBoss_KitchenRise_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        114,
+        143,
+        447,
+        432
+      ],
+      "sha256": "7d37bf514ebeadf51db0bf0e2784a234abfa1e0acae2f04caa1991653ad8b690"
+    },
+    {
+      "file": "17-kitchen-rise/frames/SauceBoss_KitchenRise_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        116,
+        114,
+        406,
+        434
+      ],
+      "sha256": "f41a595bcf94fc91f5c822f4682f29af38658c5b43bcdd475a8b12218dbc9ce3"
+    },
+    {
+      "file": "18-smoke-screen/frames/SauceBoss_SmokeScreen_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        132,
+        97,
+        421,
+        435
+      ],
+      "sha256": "78cd6f262d0b485457d0e706471081597dbb13544f8e394f3b3a550507294ade"
+    },
+    {
+      "file": "18-smoke-screen/frames/SauceBoss_SmokeScreen_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        122,
+        78,
+        400,
+        434
+      ],
+      "sha256": "36ba08d6f342b6e3a1e7d2d2682d6efd7a64f058d98d87420e28de527d52da5a"
+    },
+    {
+      "file": "18-smoke-screen/frames/SauceBoss_SmokeScreen_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        102,
+        84,
+        410,
+        432
+      ],
+      "sha256": "364002e591943278c80469696ab58b7af4a123efa1e761d05a3e6c33f3beeb16"
+    },
+    {
+      "file": "18-smoke-screen/frames/SauceBoss_SmokeScreen_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        116,
+        114,
+        380,
+        411
+      ],
+      "sha256": "48dec622efd504d008656f0d9cd242fbc8e2dba0d3b2bdaba02efb091b445f8d"
+    },
+    {
+      "file": "18-smoke-screen/frames/SauceBoss_SmokeScreen_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        124,
+        89,
+        415,
+        433
+      ],
+      "sha256": "64bc7620954003efe5b68ca7a8cb47e42a6d83679d138b4ac1afde7cdd750215"
+    },
+    {
+      "file": "18-smoke-screen/frames/SauceBoss_SmokeScreen_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        113,
+        107,
+        439,
+        434
+      ],
+      "sha256": "d5c8ae5fb5a1b1c2f617784cacae4e009f0d9d4d563d353c30415c92556a18b9"
+    },
+    {
+      "file": "18-smoke-screen/frames/SauceBoss_SmokeScreen_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        129,
+        123,
+        414,
+        434
+      ],
+      "sha256": "d6ec889ef607fd077423b06614ecef9321940b53fc20339142418f1d56c31179"
+    },
+    {
+      "file": "18-smoke-screen/frames/SauceBoss_SmokeScreen_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        117,
+        122,
+        388,
+        433
+      ],
+      "sha256": "b108108fac5691d91f4b5ae77aafaf2cb6b18fa6bc628e54fba24b16e42a6b4d"
+    },
+    {
+      "file": "19-order-up/frames/SauceBoss_OrderUp_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        115,
+        109,
+        418,
+        433
+      ],
+      "sha256": "589e3a5e85be0d0b9bdc1dc0d0d794366bd3f5a570161a3197a12c4e5af0f339"
+    },
+    {
+      "file": "19-order-up/frames/SauceBoss_OrderUp_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        103,
+        116,
+        466,
+        434
+      ],
+      "sha256": "c549296e060f59ae2c47c30e8429f5705642e2ad17a67ca7d8ac2fafddfacd24"
+    },
+    {
+      "file": "19-order-up/frames/SauceBoss_OrderUp_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        118,
+        113,
+        399,
+        432
+      ],
+      "sha256": "e81ff60959f6e6de46c0c7dfbaebbcfa1892fbaf9b9b750bd489a30b02c7b245"
+    },
+    {
+      "file": "19-order-up/frames/SauceBoss_OrderUp_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        100,
+        136,
+        452,
+        426
+      ],
+      "sha256": "c01374063fce979d075c9db7686bc248573b79d52693f7e41a27dc89aa315ae0"
+    },
+    {
+      "file": "19-order-up/frames/SauceBoss_OrderUp_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        80,
+        123,
+        472,
+        432
+      ],
+      "sha256": "240597334477ee2016a139c1fe022ccaefbc452c4c15df7d5826c2f0606bbd19"
+    },
+    {
+      "file": "19-order-up/frames/SauceBoss_OrderUp_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        124,
+        121,
+        413,
+        434
+      ],
+      "sha256": "44cba8792aa307a4eba9ad7766b97557e5c3010d21b05cca53a7da8657f6f0e1"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        99,
+        112,
+        411,
+        431
+      ],
+      "sha256": "3f43f4f6835e02e0a4d515fcafbc513e5d44a54151ea751a891481ac6fbb7975"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        67,
+        126,
+        429,
+        430
+      ],
+      "sha256": "7fc70e45a27469588a6ace4cf62d0a571c6d6c66d583438707644b1385743e2b"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        86,
+        124,
+        465,
+        430
+      ],
+      "sha256": "cdd1a28a3e4e2a35ed66dda9f0337abf439ab7783f3b8b52040c32020da75e85"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        133,
+        108,
+        408,
+        433
+      ],
+      "sha256": "d456dc13fe2f0e94461f6726eeaf8ae24df07af6c71674ca0a0d94a89e0225d2"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        105,
+        122,
+        354,
+        432
+      ],
+      "sha256": "cbf209e91855bc80fb60b2d0c3fbfd74efe26d4b2c6ed0eda15b939c5c7abfad"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        38,
+        138,
+        408,
+        433
+      ],
+      "sha256": "cab99e12cd74555dd8a0ab38e576c62503dd012fb393b40c2519353405709ec1"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        91,
+        124,
+        423,
+        433
+      ],
+      "sha256": "1e0c15100d10687a90e8fdb480a4704c754f105655f46e5752fda1769ad93311"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        91,
+        150,
+        411,
+        433
+      ],
+      "sha256": "0a669a19814df25ca1ad84b420faea5a857e404fef3d76c3e8919d59b139fee0"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_009.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        100,
+        147,
+        437,
+        434
+      ],
+      "sha256": "56babbf5dac313669a8315fb4bdfb5a3b3d8804c3b57ba3c0d0390caf2348f6d"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_010.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        125,
+        123,
+        401,
+        432
+      ],
+      "sha256": "6e6d20488957dc4933bcf76efd548fc64588e9d008dcf044eb281a57740e6f6b"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_011.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        96,
+        136,
+        399,
+        433
+      ],
+      "sha256": "ab5358926aa54e0dc1dfccbac55bdeb1ab6beda383760729c8b6666752e2b447"
+    },
+    {
+      "file": "20-the-feast/frames/SauceBoss_TheFeast_012.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        111,
+        122,
+        410,
+        433
+      ],
+      "sha256": "d3a8bb73c4c9e11bb96451635f71736d7944a5ed7051e85d7a5e4fd5cd1facdc"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        121,
+        102,
+        402,
+        430
+      ],
+      "sha256": "b7a1a01f81b4fc0db2c9e9b74e5905f6c4498dd418e59ff0ed320f5a8aa6dfdd"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        96,
+        102,
+        471,
+        430
+      ],
+      "sha256": "eb3bd754bd7c8106a8007e598ecc388c481f2e69774e29875a3c33bb8d82d843"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        96,
+        185,
+        394,
+        433
+      ],
+      "sha256": "2b3f75dae62390ef8279d86c8abc8dea658c3cbe42c117bf40f7a9737d35f2b7"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        104,
+        97,
+        375,
+        430
+      ],
+      "sha256": "cf986ef33b6ed39c58ae6b8dd1f5d592b3e4c5780febed3729c873b7fce4d5d9"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        139,
+        125,
+        441,
+        430
+      ],
+      "sha256": "2fe7543ffbe6d258363ac018db2147b3fc648c85e180b7ae205bd2ecaadaff76"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        86,
+        189,
+        436,
+        432
+      ],
+      "sha256": "d12b5ecf25fd85e9b81806294b26f493418afc33c3a119bd09237e9926f273f3"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        74,
+        201,
+        426,
+        430
+      ],
+      "sha256": "d0330d9e725e2a829684839125e31793599dcce62f094f3f4606c2faec6da4d2"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        132,
+        141,
+        434,
+        426
+      ],
+      "sha256": "8434736b3d6f11d36e6fc154a8d7072c6a10b1718ab6823d4fce9435d0e9413f"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_009.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        121,
+        136,
+        367,
+        430
+      ],
+      "sha256": "61daa3ee297278df0f10244ea2fa6ae2f27cb34de59bedaaa1c4eea587c50eaf"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_010.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        112,
+        132,
+        368,
+        432
+      ],
+      "sha256": "3055a0033300a7baed52ea925b82b755208864fb9a9d1d86272931d9538f301f"
+    },
+    {
+      "file": "21-heavy-market/frames/SauceBoss_HeavyMarket_011.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        116,
+        138,
+        372,
+        434
+      ],
+      "sha256": "e316dd2383993aa5b2026914aa1a1a2764aa5d722bd91da44fa159fd146a6cb0"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        92,
+        129,
+        416,
+        434
+      ],
+      "sha256": "c1e542a8162c6b138f23442aea0f6eb3962a716e6a7bf477c384b4053a2653d1"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        99,
+        90,
+        355,
+        436
+      ],
+      "sha256": "655556d9c976b4bf04b01e3bab29367b9aadbf7f6af0ddf6cbd84f1fd4cbf9b7"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        32,
+        62,
+        398,
+        434
+      ],
+      "sha256": "168cab8c93913965b65c84f300438ecf1bf63adb666a07978602dfe062c21773"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        19,
+        76,
+        426,
+        430
+      ],
+      "sha256": "21df72899bf10d20645c21183650226114e318c8cd37a46fcbf215b7e086c701"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        49,
+        106,
+        427,
+        435
+      ],
+      "sha256": "fc4bf9b49288852ac95f43a2c725f176ce02cecf4272b39243c0bec4fd9895cb"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        75,
+        106,
+        427,
+        434
+      ],
+      "sha256": "7bad0eade4881fc838f06052ef10e0e968d5d26d4c049055d89b60eb21b81fde"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        83,
+        111,
+        434,
+        433
+      ],
+      "sha256": "a4a5c12c5b89d94f0528c4101a6ad31720baa118ef0138cc8c148008e89a66ec"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        81,
+        111,
+        424,
+        433
+      ],
+      "sha256": "e0722630bbd4e1278a2ab7d3bd426201f75e4245d4f8d1aceb6b179585a04f3d"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_009.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        81,
+        111,
+        412,
+        423
+      ],
+      "sha256": "9e633df99030d650d80b22369282fe7b993d4c0e0a0f309208ea012068761867"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_010.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        63,
+        113,
+        418,
+        433
+      ],
+      "sha256": "fda45bbb90f1662d7a224d9da0af6a4356228a5292e586c0acbddf0ace5d2e12"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_011.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        74,
+        114,
+        422,
+        436
+      ],
+      "sha256": "9045c50709479ce08b5bb8fe710dde4800cf7061d5e4901840cbcc1db7eff840"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_012.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        64,
+        90,
+        426,
+        434
+      ],
+      "sha256": "202c211f6108bb89893642ea3424c0703c278810752828101753a0cdf0774684"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_013.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        91,
+        100,
+        429,
+        436
+      ],
+      "sha256": "dda53d4090e38780577beaef3d77aefe4919f43ef38eae94461a47234b9d3229"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_014.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        83,
+        100,
+        425,
+        436
+      ],
+      "sha256": "119317754b0621c7e7c5ad4e585a166436fdb4ce09b55e64b947e778d8c47384"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_015.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        77,
+        92,
+        437,
+        436
+      ],
+      "sha256": "0bc4d29b1cdaf15c2233a8dd5b7bd77b07d8c877e1d279e68fa318d9df81a790"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_016.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        60,
+        101,
+        407,
+        436
+      ],
+      "sha256": "565d293be38d89a854b83eda82dc9feb01c90996c7e580235c249669c1f82785"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_017.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        57,
+        99,
+        411,
+        437
+      ],
+      "sha256": "f67c17601442d6d052d44940981d6dda603a417252423c360282d6d529d64d2e"
+    },
+    {
+      "file": "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_018.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        60,
+        100,
+        426,
+        431
+      ],
+      "sha256": "4a669679847869600739fb19a0270cdb1ce8c025bd995a394c17811bbd725887"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "action": "TheYachtParty",
+  "folder": "20-the-yacht-party",
+  "cel_count": 12,
+  "description": "SUPER submarine summon character-only: sea legs guard, cranks toy wheel, points right grandly, plants boots, sweeps free arm forward like launching ship, salutes, gives exuberant thumbs-up, returns wheel guard. NO submarine or detached object in cels",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    5,
+    4,
+    4,
+    5,
+    6,
+    5,
+    4,
+    5,
+    6,
+    5,
+    8
+  ],
+  "frames": [
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_001.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_002.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_003.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_004.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_005.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_006.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_007.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_008.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_009.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_010.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_011.png",
+    "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_012.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236236L",
+  "gameplay_timing_proposal": {
+    "startup": 20,
+    "active": 0,
+    "recovery": 21,
+    "verified_in_engine": false
+  }
+}

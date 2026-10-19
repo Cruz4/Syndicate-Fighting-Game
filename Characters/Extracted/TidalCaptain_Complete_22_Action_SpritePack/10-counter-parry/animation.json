@@ -1,0 +1,33 @@
+{
+  "action": "CounterParry",
+  "folder": "10-counter-parry",
+  "cel_count": 6,
+  "description": "wheel raised to deflect right, quick wrist rotation catches imagined strike, free hand backfist punish, guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    2,
+    2,
+    4,
+    4,
+    8
+  ],
+  "frames": [
+    "10-counter-parry/frames/TidalCaptain_CounterParry_001.png",
+    "10-counter-parry/frames/TidalCaptain_CounterParry_002.png",
+    "10-counter-parry/frames/TidalCaptain_CounterParry_003.png",
+    "10-counter-parry/frames/TidalCaptain_CounterParry_004.png",
+    "10-counter-parry/frames/TidalCaptain_CounterParry_005.png",
+    "10-counter-parry/frames/TidalCaptain_CounterParry_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

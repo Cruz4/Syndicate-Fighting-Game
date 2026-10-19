@@ -1,0 +1,44 @@
+{
+  "action": "RetroUppercut",
+  "folder": "17-retro-uppercut",
+  "cel_count": 8,
+  "description": "signature rising rear fist uppercut, deep crouch load, hip corkscrew, fist rises right above head, small upward hop, falling recoil, land and recover",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_001.png",
+    "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_002.png",
+    "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_003.png",
+    "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_004.png",
+    "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_005.png",
+    "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_006.png",
+    "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_007.png",
+    "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "623H",
+  "gameplay_timing_proposal": {
+    "startup": 7,
+    "active": 7,
+    "recovery": 22,
+    "verified_in_engine": false
+  }
+}

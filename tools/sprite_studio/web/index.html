@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#07080c" />
+  <title>Syndicate Sprite Studio</title>
+  <link rel="stylesheet" href="/styles.css?v=phone4" />
+</head>
+<body data-tab="stage">
+  <div id="gate" hidden>
+    <div class="gate-card">
+      <h2>Syndicate Sprite Studio</h2>
+      <p>Admin only. Enter the studio password from the game: Title → Sprite Studio. Same wifi as the game PC.</p>
+      <input id="gate-token" type="password" autocomplete="current-password" spellcheck="false" placeholder="Studio password" />
+      <button type="button" id="gate-go" class="gold solid">Unlock</button>
+      <p id="gate-err"></p>
+    </div>
+  </div>
+  <div id="app">
+    <header class="top">
+      <div class="brand">
+        <span class="mark">S</span>
+        <div>
+          <h1>Sprite Studio</h1>
+          <p class="sub" id="studio-sub">Edits write into this Syndicate game</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <label class="search">
+          <input id="search" type="search" placeholder="Find a fighter or clip" enterkeyhint="search" />
+        </label>
+        <button type="button" id="btn-more" class="ghost phone-only" aria-expanded="false">More</button>
+        <div class="more-sheet" id="more-sheet">
+          <span class="session-size">Canvas <b>512×512</b></span>
+          <span class="backend-chip" id="backend-chip" title="">Backend</span>
+          <button id="btn-undo" class="ghost" title="Undo (Ctrl+Z)" disabled>Undo</button>
+          <button id="btn-redo" class="ghost" title="Redo (Ctrl+Y)" disabled>Redo</button>
+          <button id="btn-session-save" class="ghost">Save session</button>
+          <button id="btn-session-export" class="ghost">Export</button>
+          <button id="btn-session-import" class="ghost">Import</button>
+          <button id="btn-new-fighter" class="ghost">New fighter</button>
+          <button id="btn-new-clip" class="ghost">New clip</button>
+          <button id="btn-revert" class="ghost danger">Revert clip</button>
+          <button id="btn-push-clip" class="gold">Push clip</button>
+          <button id="btn-push-fighter" class="gold solid">Push fighter</button>
+        </div>
+      </div>
+    </header>
+
+    <aside class="roster" id="roster"></aside>
+
+    <section class="moves" id="moves"></section>
+
+    <main class="stage-wrap">
+      <div class="stage-bar">
+        <div>
+          <div class="kicker" id="stage-kicker">Select a clip</div>
+          <h2 id="stage-title">No clip</h2>
+        </div>
+        <div class="stage-tools">
+          <button type="button" id="btn-view" class="ghost phone-only" aria-expanded="false">View</button>
+          <button id="btn-cam" class="ghost">Portrait cam</button>
+          <button type="button" id="btn-add-sprites" class="gold solid phone-only">Add sprites</button>
+          <div id="view-panel" class="view-panel">
+            <label class="chk"><input type="checkbox" id="show-ground" checked /> Ground</label>
+            <label class="chk"><input type="checkbox" id="show-origin" checked /> Origin</label>
+            <label class="chk"><input type="checkbox" id="show-onion" /> Onion</label>
+            <label class="ghost-cmp">Ghost
+              <select id="ghost-fighter" title="Overlay another fighter on this canvas"></select>
+              <select id="ghost-clip" title="Ghost clip" disabled></select>
+            </label>
+            <label class="chk"><input type="checkbox" id="ghost-sil" checked /> Silhouette</label>
+            <label class="chk"><input type="checkbox" id="flip" /> Flip</label>
+            <div class="alts" id="alts"></div>
+          </div>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <canvas id="view" width="512" height="512"></canvas>
+        <div class="drop-veil" id="drop-veil">
+          <strong>Drop sprites</strong>
+          <span>One frame or a whole clip. Names like <em>5L_00</em> or <em>light_quick_03</em> route themselves.</span>
+        </div>
+        <div class="empty-stage" id="empty-stage">Tap Add sprites, or open Cels and tap a tile.</div>
+        <div class="xform-hud" id="xform-hud" hidden>
+          <button type="button" id="btn-xform-reset" class="ghost">Reset</button>
+        </div>
+        <div class="cam-hud" id="cam-hud" hidden>
+          <div class="tile-wrap">
+            <canvas id="tile-preview" width="118" height="118"></canvas>
+            <span>Select tile</span>
+          </div>
+          <label>Zoom
+            <input id="cam-zoom" type="range" min="48" max="400" value="170" />
+          </label>
+          <button id="btn-snap" class="gold solid">Snap picture</button>
+        </div>
+      </div>
+      <div class="transport">
+        <button id="btn-prev" class="icon" title="Previous cel">‹</button>
+        <button id="btn-play" class="icon play" title="Play / pause">▶</button>
+        <button id="btn-next" class="icon" title="Next cel">›</button>
+        <label class="chk loop-chk"><input type="checkbox" id="play-loop" checked /> Loop</label>
+        <div class="meter">
+          <div class="phase-bar" id="phase-bar"></div>
+          <input id="scrub" type="range" min="0" max="0" value="0" />
+        </div>
+        <div class="readout" id="readout">0 / 0</div>
+        <label class="speed">
+          Speed
+          <input id="speed" type="range" min="10" max="400" value="100" />
+          <b id="speed-val">1.00×</b>
+        </label>
+      </div>
+      <div class="warn" id="warn"></div>
+    </main>
+
+    <aside class="inspect" id="inspect"></aside>
+
+    <section class="timeline" id="timeline"></section>
+    <nav class="phone-tabs" id="phone-tabs" aria-label="Studio sections">
+      <button type="button" data-tab="roster">Fighters</button>
+      <button type="button" data-tab="moves">Moves</button>
+      <button type="button" data-tab="stage">Stage</button>
+      <button type="button" data-tab="inspect">Edit</button>
+      <button type="button" data-tab="timeline">Cels</button>
+    </nav>
+  </div>
+  <div id="more-backdrop" hidden></div>
+
+  <dialog id="modal"></dialog>
+  <input id="file-pick" type="file" accept="image/png,image/webp,image/jpeg" multiple hidden />
+  <input id="sound-pick" type="file" accept="audio/*,.wav,.mp3,.ogg,.m4a,.flac" hidden />
+  <input id="session-pick" type="file" accept=".zip,.sfsess,application/zip" hidden />
+  <script src="/app.js?v=phone4"></script>
+</body>
+</html>

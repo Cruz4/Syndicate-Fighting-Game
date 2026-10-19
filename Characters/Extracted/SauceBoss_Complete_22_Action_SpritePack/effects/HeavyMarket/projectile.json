@@ -1,0 +1,13 @@
+{
+  "name": "Heavy Market Cheese Wheel",
+  "file": "SauceBoss_HeavyMarket_CheeseWheel.png",
+  "canvas": [
+    512,
+    512
+  ],
+  "pivot": [
+    256,
+    256
+  ],
+  "usage": "Spawn as separate projectile on Heavy Market release; translate and rotate in engine."
+}

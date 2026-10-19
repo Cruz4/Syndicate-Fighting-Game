@@ -1,0 +1,28 @@
+{
+  "action": "RunePalm",
+  "folder": "16-rune-palm",
+  "frame_count": 8,
+  "description": "delayed sigil palm: gather violet light, step palm forward, strike to right, imprint small floating violet sigil ahead of hand, pulse, retract, guard; sigil contained and abstract no text",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    75,
+    80,
+    50,
+    65,
+    100,
+    70,
+    85,
+    100
+  ],
+  "frames": [
+    "16-rune-palm/frames/CommodiousSpells_RunePalm_001.png",
+    "16-rune-palm/frames/CommodiousSpells_RunePalm_002.png",
+    "16-rune-palm/frames/CommodiousSpells_RunePalm_003.png",
+    "16-rune-palm/frames/CommodiousSpells_RunePalm_004.png",
+    "16-rune-palm/frames/CommodiousSpells_RunePalm_005.png",
+    "16-rune-palm/frames/CommodiousSpells_RunePalm_006.png",
+    "16-rune-palm/frames/CommodiousSpells_RunePalm_007.png",
+    "16-rune-palm/frames/CommodiousSpells_RunePalm_008.png"
+  ]
+}

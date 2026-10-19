@@ -1,0 +1,434 @@
+{
+  "character": "Sauce Boss",
+  "identity": "White Italian-American man",
+  "appearance": "Fair ruddy skin, dark wavy hair, heavy dark beard, crimson chef hat, sauce-stained white apron, black shirt, dark pants, heavy brown work boots.",
+  "archetype": "Heavy grappler",
+  "canvas": [
+    512,
+    512
+  ],
+  "action_groups": 22,
+  "clips": [
+    {
+      "action": "Idle",
+      "folder": "01-idle",
+      "frame_count": 6,
+      "description": "heavy relaxed breathing, rolling shoulders, hands loosely open ready to grapple; subtle belly/apron secondary motion, planted feet, seamless loop",
+      "loop": true,
+      "suggested_fps": 8,
+      "frames": [
+        "01-idle/frames/SauceBoss_Idle_001.png",
+        "01-idle/frames/SauceBoss_Idle_002.png",
+        "01-idle/frames/SauceBoss_Idle_003.png",
+        "01-idle/frames/SauceBoss_Idle_004.png",
+        "01-idle/frames/SauceBoss_Idle_005.png",
+        "01-idle/frames/SauceBoss_Idle_006.png"
+      ]
+    },
+    {
+      "action": "WalkForward",
+      "folder": "02-walk/forward",
+      "frame_count": 8,
+      "description": "slow heavy forward walk cycle to the right, distinct heel contact, weight transfer, passing, opposite contact; open grappler hands",
+      "loop": true,
+      "suggested_fps": 8,
+      "frames": [
+        "02-walk/forward/frames/SauceBoss_WalkForward_001.png",
+        "02-walk/forward/frames/SauceBoss_WalkForward_002.png",
+        "02-walk/forward/frames/SauceBoss_WalkForward_003.png",
+        "02-walk/forward/frames/SauceBoss_WalkForward_004.png",
+        "02-walk/forward/frames/SauceBoss_WalkForward_005.png",
+        "02-walk/forward/frames/SauceBoss_WalkForward_006.png",
+        "02-walk/forward/frames/SauceBoss_WalkForward_007.png",
+        "02-walk/forward/frames/SauceBoss_WalkForward_008.png"
+      ]
+    },
+    {
+      "action": "WalkBackward",
+      "folder": "02-walk/backward",
+      "frame_count": 8,
+      "description": "guarded backward walking cycle while facing right, retreating left, cautious toe placement and heavy weight transfer",
+      "loop": true,
+      "suggested_fps": 8,
+      "frames": [
+        "02-walk/backward/frames/SauceBoss_WalkBackward_001.png",
+        "02-walk/backward/frames/SauceBoss_WalkBackward_002.png",
+        "02-walk/backward/frames/SauceBoss_WalkBackward_003.png",
+        "02-walk/backward/frames/SauceBoss_WalkBackward_004.png",
+        "02-walk/backward/frames/SauceBoss_WalkBackward_005.png",
+        "02-walk/backward/frames/SauceBoss_WalkBackward_006.png",
+        "02-walk/backward/frames/SauceBoss_WalkBackward_007.png",
+        "02-walk/backward/frames/SauceBoss_WalkBackward_008.png"
+      ]
+    },
+    {
+      "action": "Crouch",
+      "folder": "03-crouch",
+      "frame_count": 4,
+      "description": "lower into broad guarded squat then low hold, tall hat stays on, open hands",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "03-crouch/frames/SauceBoss_Crouch_001.png",
+        "03-crouch/frames/SauceBoss_Crouch_002.png",
+        "03-crouch/frames/SauceBoss_Crouch_003.png",
+        "03-crouch/frames/SauceBoss_Crouch_004.png"
+      ]
+    },
+    {
+      "action": "Jump",
+      "folder": "04-jump",
+      "frame_count": 8,
+      "description": "deep anticipation squat, push off, rise, airborne tucked knees, apex, descent, heavy landing, recover",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "04-jump/frames/SauceBoss_Jump_001.png",
+        "04-jump/frames/SauceBoss_Jump_002.png",
+        "04-jump/frames/SauceBoss_Jump_003.png",
+        "04-jump/frames/SauceBoss_Jump_004.png",
+        "04-jump/frames/SauceBoss_Jump_005.png",
+        "04-jump/frames/SauceBoss_Jump_006.png",
+        "04-jump/frames/SauceBoss_Jump_007.png",
+        "04-jump/frames/SauceBoss_Jump_008.png"
+      ]
+    },
+    {
+      "action": "Dash",
+      "folder": "05-dash",
+      "frame_count": 6,
+      "description": "heavy short forward rush right, low leaning anticipation, explosive first step, planted long stride, braking weight and recover",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "05-dash/frames/SauceBoss_Dash_001.png",
+        "05-dash/frames/SauceBoss_Dash_002.png",
+        "05-dash/frames/SauceBoss_Dash_003.png",
+        "05-dash/frames/SauceBoss_Dash_004.png",
+        "05-dash/frames/SauceBoss_Dash_005.png",
+        "05-dash/frames/SauceBoss_Dash_006.png"
+      ]
+    },
+    {
+      "action": "LightQuick",
+      "folder": "06-light-quick",
+      "frame_count": 4,
+      "description": "one fast open palm jab to right; ready, extend, contact, retract",
+      "loop": false,
+      "suggested_fps": 14,
+      "frames": [
+        "06-light-quick/frames/SauceBoss_LightQuick_001.png",
+        "06-light-quick/frames/SauceBoss_LightQuick_002.png",
+        "06-light-quick/frames/SauceBoss_LightQuick_003.png",
+        "06-light-quick/frames/SauceBoss_LightQuick_004.png"
+      ]
+    },
+    {
+      "action": "HeavyNormal",
+      "folder": "07-heavy-normal",
+      "frame_count": 8,
+      "description": "large winding right open-hand club strike, windup, overhead arc, hard impact, follow through, recovery",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "07-heavy-normal/frames/SauceBoss_HeavyNormal_001.png",
+        "07-heavy-normal/frames/SauceBoss_HeavyNormal_002.png",
+        "07-heavy-normal/frames/SauceBoss_HeavyNormal_003.png",
+        "07-heavy-normal/frames/SauceBoss_HeavyNormal_004.png",
+        "07-heavy-normal/frames/SauceBoss_HeavyNormal_005.png",
+        "07-heavy-normal/frames/SauceBoss_HeavyNormal_006.png",
+        "07-heavy-normal/frames/SauceBoss_HeavyNormal_007.png",
+        "07-heavy-normal/frames/SauceBoss_HeavyNormal_008.png"
+      ]
+    },
+    {
+      "action": "LowSweep",
+      "folder": "08-low-sweep",
+      "frame_count": 6,
+      "description": "heavy low sweeping boot kick, shift weight, crouch, extended low leg, sweep follow through, recovery",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "08-low-sweep/frames/SauceBoss_LowSweep_001.png",
+        "08-low-sweep/frames/SauceBoss_LowSweep_002.png",
+        "08-low-sweep/frames/SauceBoss_LowSweep_003.png",
+        "08-low-sweep/frames/SauceBoss_LowSweep_004.png",
+        "08-low-sweep/frames/SauceBoss_LowSweep_005.png",
+        "08-low-sweep/frames/SauceBoss_LowSweep_006.png"
+      ]
+    },
+    {
+      "action": "Teleport",
+      "folder": "09-teleport",
+      "frame_count": 6,
+      "description": "disappear in white cooking steam then reappear, ready, crouch, steam forming, empty steam silhouette, reform, recover; steam contained per cell",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "09-teleport/frames/SauceBoss_Teleport_001.png",
+        "09-teleport/frames/SauceBoss_Teleport_002.png",
+        "09-teleport/frames/SauceBoss_Teleport_003.png",
+        "09-teleport/frames/SauceBoss_Teleport_004.png",
+        "09-teleport/frames/SauceBoss_Teleport_005.png",
+        "09-teleport/frames/SauceBoss_Teleport_006.png"
+      ]
+    },
+    {
+      "action": "CounterParry",
+      "folder": "10-counter-parry",
+      "frame_count": 6,
+      "description": "open hand grappler parry, catch incoming wrist in empty air, turn shoulder, defensive palm shove, recover; no opponent",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "10-counter-parry/frames/SauceBoss_CounterParry_001.png",
+        "10-counter-parry/frames/SauceBoss_CounterParry_002.png",
+        "10-counter-parry/frames/SauceBoss_CounterParry_003.png",
+        "10-counter-parry/frames/SauceBoss_CounterParry_004.png",
+        "10-counter-parry/frames/SauceBoss_CounterParry_005.png",
+        "10-counter-parry/frames/SauceBoss_CounterParry_006.png"
+      ]
+    },
+    {
+      "action": "LightHitReaction",
+      "folder": "11-light-hit-reaction",
+      "frame_count": 4,
+      "description": "minor chest hit recoil, shoulder twist, flinch, regain guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_001.png",
+        "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_002.png",
+        "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_003.png",
+        "11-light-hit-reaction/frames/SauceBoss_LightHitReaction_004.png"
+      ]
+    },
+    {
+      "action": "HeavyHitReaction",
+      "folder": "12-heavy-hit-reaction",
+      "frame_count": 8,
+      "description": "heavy chest blow stagger, head back, arms open, stumbling back, doubled over, recover footing",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_001.png",
+        "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_002.png",
+        "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_003.png",
+        "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_004.png",
+        "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_005.png",
+        "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_006.png",
+        "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_007.png",
+        "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_008.png"
+      ]
+    },
+    {
+      "action": "Knockout",
+      "folder": "13-knockout",
+      "frame_count": 8,
+      "description": "stagger, buckle, fall sideways, hit floor, settle fully prone defeated; no recovery",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "13-knockout/frames/SauceBoss_Knockout_001.png",
+        "13-knockout/frames/SauceBoss_Knockout_002.png",
+        "13-knockout/frames/SauceBoss_Knockout_003.png",
+        "13-knockout/frames/SauceBoss_Knockout_004.png",
+        "13-knockout/frames/SauceBoss_Knockout_005.png",
+        "13-knockout/frames/SauceBoss_Knockout_006.png",
+        "13-knockout/frames/SauceBoss_Knockout_007.png",
+        "13-knockout/frames/SauceBoss_Knockout_008.png"
+      ]
+    },
+    {
+      "action": "Tenderizer",
+      "folder": "14-tenderizer",
+      "frame_count": 8,
+      "description": "rapid series of heavy alternating open palm slaps to right at chest height, visible left/right hand changes and body weight; recover",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "14-tenderizer/frames/SauceBoss_Tenderizer_001.png",
+        "14-tenderizer/frames/SauceBoss_Tenderizer_002.png",
+        "14-tenderizer/frames/SauceBoss_Tenderizer_003.png",
+        "14-tenderizer/frames/SauceBoss_Tenderizer_004.png",
+        "14-tenderizer/frames/SauceBoss_Tenderizer_005.png",
+        "14-tenderizer/frames/SauceBoss_Tenderizer_006.png",
+        "14-tenderizer/frames/SauceBoss_Tenderizer_007.png",
+        "14-tenderizer/frames/SauceBoss_Tenderizer_008.png"
+      ]
+    },
+    {
+      "action": "PlatterSlide",
+      "folder": "15-platter-slide",
+      "frame_count": 6,
+      "description": "bring out giant silver serving tray, ride low on tray sliding to right, low shoulder profile, brake and stand",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "15-platter-slide/frames/SauceBoss_PlatterSlide_001.png",
+        "15-platter-slide/frames/SauceBoss_PlatterSlide_002.png",
+        "15-platter-slide/frames/SauceBoss_PlatterSlide_003.png",
+        "15-platter-slide/frames/SauceBoss_PlatterSlide_004.png",
+        "15-platter-slide/frames/SauceBoss_PlatterSlide_005.png",
+        "15-platter-slide/frames/SauceBoss_PlatterSlide_006.png"
+      ]
+    },
+    {
+      "action": "CleaverSweep",
+      "folder": "16-cleaver-sweep",
+      "frame_count": 8,
+      "description": "punishing heavy shin-targeting boot sweep; crouch windup, leg extends across floor, impact, follow through and stand; distinct from generic low sweep",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_001.png",
+        "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_002.png",
+        "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_003.png",
+        "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_004.png",
+        "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_005.png",
+        "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_006.png",
+        "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_007.png",
+        "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_008.png"
+      ]
+    },
+    {
+      "action": "KitchenRise",
+      "folder": "17-kitchen-rise",
+      "frame_count": 8,
+      "description": "command grapple without opponent: reach right low, grasp in empty air, lift captured opponent overhead, then slam downward with both hands and recover; no drawn opponent",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "17-kitchen-rise/frames/SauceBoss_KitchenRise_001.png",
+        "17-kitchen-rise/frames/SauceBoss_KitchenRise_002.png",
+        "17-kitchen-rise/frames/SauceBoss_KitchenRise_003.png",
+        "17-kitchen-rise/frames/SauceBoss_KitchenRise_004.png",
+        "17-kitchen-rise/frames/SauceBoss_KitchenRise_005.png",
+        "17-kitchen-rise/frames/SauceBoss_KitchenRise_006.png",
+        "17-kitchen-rise/frames/SauceBoss_KitchenRise_007.png",
+        "17-kitchen-rise/frames/SauceBoss_KitchenRise_008.png"
+      ]
+    },
+    {
+      "action": "SmokeScreen",
+      "folder": "18-smoke-screen",
+      "frame_count": 8,
+      "description": "chef short teleport: flourish, burst of thick white steam, vanish, empty steam, emerge behind at same local root, flourish, ready; steam fully contained",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "18-smoke-screen/frames/SauceBoss_SmokeScreen_001.png",
+        "18-smoke-screen/frames/SauceBoss_SmokeScreen_002.png",
+        "18-smoke-screen/frames/SauceBoss_SmokeScreen_003.png",
+        "18-smoke-screen/frames/SauceBoss_SmokeScreen_004.png",
+        "18-smoke-screen/frames/SauceBoss_SmokeScreen_005.png",
+        "18-smoke-screen/frames/SauceBoss_SmokeScreen_006.png",
+        "18-smoke-screen/frames/SauceBoss_SmokeScreen_007.png",
+        "18-smoke-screen/frames/SauceBoss_SmokeScreen_008.png"
+      ]
+    },
+    {
+      "action": "OrderUp",
+      "folder": "19-order-up",
+      "frame_count": 6,
+      "description": "counter stance then catch incoming arm in empty air, twist and shoulder throw motion, palm strike punish, recover; no opponent",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "19-order-up/frames/SauceBoss_OrderUp_001.png",
+        "19-order-up/frames/SauceBoss_OrderUp_002.png",
+        "19-order-up/frames/SauceBoss_OrderUp_003.png",
+        "19-order-up/frames/SauceBoss_OrderUp_004.png",
+        "19-order-up/frames/SauceBoss_OrderUp_005.png",
+        "19-order-up/frames/SauceBoss_OrderUp_006.png"
+      ]
+    },
+    {
+      "action": "TheFeast",
+      "folder": "20-the-feast",
+      "frame_count": 12,
+      "description": "SUPER command grab sequence: reach and catch empty air, lift opponent silhouette NOT drawn, generate dining table beside self, slam down through table, wood fragments, recover; show only chef and table, all pieces contained",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "20-the-feast/frames/SauceBoss_TheFeast_001.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_002.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_003.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_004.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_005.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_006.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_007.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_008.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_009.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_010.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_011.png",
+        "20-the-feast/frames/SauceBoss_TheFeast_012.png"
+      ]
+    },
+    {
+      "action": "HeavyMarket",
+      "folder": "21-heavy-market",
+      "frame_count": 11,
+      "description": "SUPER summon huge cheese wheel, brace, heft round yellow cheese with rind, push/roll it to right, launch release, followthrough, recover. Cheese becomes separate projectile later; show wheel near hands only and leave no neighboring-frame overlap",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_001.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_002.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_003.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_004.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_005.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_006.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_007.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_008.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_009.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_010.png",
+        "21-heavy-market/frames/SauceBoss_HeavyMarket_011.png"
+      ]
+    },
+    {
+      "action": "TheMasterpiece",
+      "folder": "22-the-masterpiece",
+      "frame_count": 18,
+      "description": "FINISHER chef summons giant brick pizza oven to right, opens door, pushes invisible opponent inside, closes oven, braces, oven glows and erupts stylized orange heat/flames, chef victorious flourish and ready. Chef and oven remain fully within each cell, no opponent, no gore",
+      "loop": false,
+      "suggested_fps": 12,
+      "frames": [
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_001.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_002.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_003.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_004.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_005.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_006.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_007.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_008.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_009.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_010.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_011.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_012.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_013.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_014.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_015.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_016.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_017.png",
+        "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_018.png"
+      ]
+    }
+  ],
+  "total_png_frames": 175,
+  "anchor": [
+    256,
+    430
+  ],
+  "production_note": "AI-drawn cels packaged as individual transparent frames; playtest timing, hitboxes and motion continuity in engine.",
+  "projectiles": [
+    {
+      "name": "Heavy Market Cheese Wheel",
+      "file": "effects/HeavyMarket/SauceBoss_HeavyMarket_CheeseWheel.png",
+      "canvas": [
+        512,
+        512
+      ]
+    }
+  ]
+}

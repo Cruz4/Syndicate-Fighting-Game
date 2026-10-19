@@ -1,0 +1,20 @@
+{
+  "action": "LightHitReaction",
+  "folder": "11-light-hit-reaction",
+  "frame_count": 4,
+  "description": "small chest-hit flinch, twist shoulders, one half step, regain guard; glasses remain on",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    55,
+    90,
+    75,
+    85
+  ],
+  "frames": [
+    "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_001.png",
+    "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_002.png",
+    "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_003.png",
+    "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_004.png"
+  ]
+}

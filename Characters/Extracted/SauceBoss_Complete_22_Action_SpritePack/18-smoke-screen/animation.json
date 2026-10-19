@@ -1,0 +1,18 @@
+{
+  "action": "SmokeScreen",
+  "folder": "18-smoke-screen",
+  "frame_count": 8,
+  "description": "chef short teleport: flourish, burst of thick white steam, vanish, empty steam, emerge behind at same local root, flourish, ready; steam fully contained",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "18-smoke-screen/frames/SauceBoss_SmokeScreen_001.png",
+    "18-smoke-screen/frames/SauceBoss_SmokeScreen_002.png",
+    "18-smoke-screen/frames/SauceBoss_SmokeScreen_003.png",
+    "18-smoke-screen/frames/SauceBoss_SmokeScreen_004.png",
+    "18-smoke-screen/frames/SauceBoss_SmokeScreen_005.png",
+    "18-smoke-screen/frames/SauceBoss_SmokeScreen_006.png",
+    "18-smoke-screen/frames/SauceBoss_SmokeScreen_007.png",
+    "18-smoke-screen/frames/SauceBoss_SmokeScreen_008.png"
+  ]
+}

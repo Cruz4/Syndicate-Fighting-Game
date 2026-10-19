@@ -1,0 +1,24 @@
+{
+  "name": "VerseShiftLetters",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_001.png",
+    "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_002.png",
+    "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_003.png",
+    "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_004.png",
+    "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_005.png",
+    "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_006.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "sustain_loop_frame_range": null,
+  "layer": "separate from character",
+  "spawn_instructions": "Attach to fighter origin during VerseShift cels 3\u20136; remove when body reforms."
+}

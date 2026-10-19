@@ -1,0 +1,18 @@
+{
+  "action": "WalkForward",
+  "folder": "02-walk/forward",
+  "frame_count": 8,
+  "description": "slow heavy forward walk cycle to the right, distinct heel contact, weight transfer, passing, opposite contact; open grappler hands",
+  "loop": true,
+  "suggested_fps": 8,
+  "frames": [
+    "02-walk/forward/frames/SauceBoss_WalkForward_001.png",
+    "02-walk/forward/frames/SauceBoss_WalkForward_002.png",
+    "02-walk/forward/frames/SauceBoss_WalkForward_003.png",
+    "02-walk/forward/frames/SauceBoss_WalkForward_004.png",
+    "02-walk/forward/frames/SauceBoss_WalkForward_005.png",
+    "02-walk/forward/frames/SauceBoss_WalkForward_006.png",
+    "02-walk/forward/frames/SauceBoss_WalkForward_007.png",
+    "02-walk/forward/frames/SauceBoss_WalkForward_008.png"
+  ]
+}

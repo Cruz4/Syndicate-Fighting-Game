@@ -1,0 +1,25 @@
+{
+  "name": "GlobalSyncDetonation",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_001.png",
+    "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_002.png",
+    "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_003.png",
+    "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_004.png",
+    "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_005.png",
+    "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_006.png",
+    "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_007.png",
+    "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_008.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn at collapsed CRT on GlobalSync cel 10; hide monitor, release cinematic after blast."
+}

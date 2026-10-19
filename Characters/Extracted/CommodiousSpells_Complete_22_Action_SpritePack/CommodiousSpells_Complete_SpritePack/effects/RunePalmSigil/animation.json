@@ -1,0 +1,32 @@
+{
+  "name": "Rune Palm Delayed Sigil",
+  "frame_count": 6,
+  "canvas": [
+    512,
+    512
+  ],
+  "pivot": [
+    256,
+    256
+  ],
+  "loop": false,
+  "frames": [
+    "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_001.png",
+    "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_002.png",
+    "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_003.png",
+    "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_004.png",
+    "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_005.png",
+    "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_006.png"
+  ],
+  "frame_durations_ms": [
+    70,
+    70,
+    100,
+    60,
+    80,
+    120
+  ],
+  "damage_event_delay_ms": 300,
+  "damage_event_delay_ticks_at_60hz": 18,
+  "usage": "Spawn at Rune Palm imprint contact. This effect stays at the world imprint location while Commodious can move. Trigger its delayed hit 18 active simulation ticks after spawning; the fifth cel shows the burst."
+}

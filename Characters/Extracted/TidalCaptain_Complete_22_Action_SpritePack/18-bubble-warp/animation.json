@@ -1,0 +1,44 @@
+{
+  "action": "BubbleWarp",
+  "folder": "18-bubble-warp",
+  "cel_count": 8,
+  "description": "signature bubble teleport body-only: wheel rotates, knees tuck, body becomes translucent watery silhouette, sparse tiny droplets where body disappears, reforms crouched then pops upright guard. Giant soap bubble supplied separately",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    5,
+    8
+  ],
+  "frames": [
+    "18-bubble-warp/frames/TidalCaptain_BubbleWarp_001.png",
+    "18-bubble-warp/frames/TidalCaptain_BubbleWarp_002.png",
+    "18-bubble-warp/frames/TidalCaptain_BubbleWarp_003.png",
+    "18-bubble-warp/frames/TidalCaptain_BubbleWarp_004.png",
+    "18-bubble-warp/frames/TidalCaptain_BubbleWarp_005.png",
+    "18-bubble-warp/frames/TidalCaptain_BubbleWarp_006.png",
+    "18-bubble-warp/frames/TidalCaptain_BubbleWarp_007.png",
+    "18-bubble-warp/frames/TidalCaptain_BubbleWarp_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "22M",
+  "gameplay_timing_proposal": {
+    "startup": 10,
+    "active": 0,
+    "recovery": 25,
+    "verified_in_engine": false
+  }
+}

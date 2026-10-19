@@ -1,0 +1,40 @@
+{
+  "action": "ZenPalm",
+  "folder": "17-zen-palm",
+  "cel_count": 6,
+  "description": "short-range palm blast casting motion only: rooted stance, palm gathers beside ribs, elbow drives, open palm extends right, short golden ring near palm at release, controlled withdrawal, guard. No launched projectile baked into character; effect separate",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    9
+  ],
+  "frames": [
+    "17-zen-palm/frames/SilentVerse_ZenPalm_001.png",
+    "17-zen-palm/frames/SilentVerse_ZenPalm_002.png",
+    "17-zen-palm/frames/SilentVerse_ZenPalm_003.png",
+    "17-zen-palm/frames/SilentVerse_ZenPalm_004.png",
+    "17-zen-palm/frames/SilentVerse_ZenPalm_005.png",
+    "17-zen-palm/frames/SilentVerse_ZenPalm_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236H",
+  "gameplay_timing_proposal": {
+    "startup": 8,
+    "active": 7,
+    "recovery": 14,
+    "verified_in_engine": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "action": "FangSlash",
+  "folder": "14-fang-slash",
+  "cel_count": 6,
+  "description": "special: broad aggressive forward claw swipe, shoulder coil, elbow lead, full hand extension with three short crimson claw trails, followthrough, retract, guard; trails stay near hand",
+  "loop": false,
+  "suggested_fps": 16,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    5
+  ],
+  "frames": [
+    "14-fang-slash/frames/Nocturne_FangSlash_001.png",
+    "14-fang-slash/frames/Nocturne_FangSlash_002.png",
+    "14-fang-slash/frames/Nocturne_FangSlash_003.png",
+    "14-fang-slash/frames/Nocturne_FangSlash_004.png",
+    "14-fang-slash/frames/Nocturne_FangSlash_005.png",
+    "14-fang-slash/frames/Nocturne_FangSlash_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236L",
+  "gameplay_timing_proposal": {
+    "startup": 6,
+    "active": 3,
+    "recovery": 12,
+    "verified_in_engine": false
+  }
+}

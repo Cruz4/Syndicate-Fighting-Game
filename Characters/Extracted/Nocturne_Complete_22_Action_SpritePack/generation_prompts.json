@@ -1,0 +1,259 @@
+{
+  "mode": "built-in image generation",
+  "prompts": [
+    {
+      "index": 0,
+      "a": [
+        "01-idle",
+        "Idle",
+        8,
+        "predatory low angled guard, chest subtle breathing, claw fingers flex, weight rocks gently without foot sliding, long locs and cape slowly undulate, seamless loop"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting-game SPRITE ANIMATION source atlas for NOCTURNE. Input image is identity and costume reference. Exactly 8 distinct cels in EXACT 4 columns by 2 rows, equal SQUARE cells, row-major temporal order. Action Idle: predatory low angled guard, chest subtle breathing, claw fingers flex, weight rocks gently without foot sliding, long locs and cape slowly undulate, seamless loop. Same slender athletic BLACK MALE vampire with deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, fitted black sleeveless gothic leather vest, shredded black denim, spiked black high boots, tattered crimson velvet cape. Consistent detailed crisp ink cel-shaded game art. All cels face RIGHT in same orthographic side / slight three-quarter fighting game camera. VERY IMPORTANT SMALL FIGURES INSIDE SPACIOUS CELLS: neutral body standing height 52% cell height, head top 26% and standing sole baseline 78% cell height; root pelvis x=50% cell width. ONE FIXED SCALE across ALL cels. No movement across image: simulate locomotion in place. Entire cape, long locs, hands, extended boots AND any effect stay within 12% safe margins of each square cell. Cape trails compactly LEFT never massive to edges. No character enlargement in crouch/knockout. Airborne feet lift naturally, same scale. Wide fully transparent gutters separate all cells. NO touching or overlapping between poses, NO clipping at any cell boundary, NO neighboring feet or duplicate body parts. No background, no floor, no contact shadows, no text labels or gridlines, genuine transparent alpha. Distinct sequential drawings, not repeated identical poses. No opponent or scenery. Large gameplay effects handled separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-d52bed95-3013-4843-8abb-101627a5a97c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 1,
+      "a": [
+        "02-walk/forward",
+        "WalkForward",
+        8,
+        "stealthy catlike forward prowl in place, toe contact, low knee bend, passing foot, opposite contact, shoulders roll, cape trails, complete seamless walk cycle"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting-game SPRITE ANIMATION source atlas for NOCTURNE. Input image is identity and costume reference. Exactly 8 distinct cels in EXACT 4 columns by 2 rows, equal SQUARE cells, row-major temporal order. Action WalkForward: stealthy catlike forward prowl in place, toe contact, low knee bend, passing foot, opposite contact, shoulders roll, cape trails, complete seamless walk cycle. Same slender athletic BLACK MALE vampire with deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, fitted black sleeveless gothic leather vest, shredded black denim, spiked black high boots, tattered crimson velvet cape. Consistent detailed crisp ink cel-shaded game art. All cels face RIGHT in same orthographic side / slight three-quarter fighting game camera. VERY IMPORTANT SMALL FIGURES INSIDE SPACIOUS CELLS: neutral body standing height 52% cell height, head top 26% and standing sole baseline 78% cell height; root pelvis x=50% cell width. ONE FIXED SCALE across ALL cels. No movement across image: simulate locomotion in place. Entire cape, long locs, hands, extended boots AND any effect stay within 12% safe margins of each square cell. Cape trails compactly LEFT never massive to edges. No character enlargement in crouch/knockout. Airborne feet lift naturally, same scale. Wide fully transparent gutters separate all cells. NO touching or overlapping between poses, NO clipping at any cell boundary, NO neighboring feet or duplicate body parts. No background, no floor, no contact shadows, no text labels or gridlines, genuine transparent alpha. Distinct sequential drawings, not repeated identical poses. No opponent or scenery. Large gameplay effects handled separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-4e08f4e0-34a4-4379-a979-812eeaaf478c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 2,
+      "a": [
+        "02-walk/backward",
+        "WalkBackward",
+        8,
+        "guarded backward gliding retreat walk in place while facing RIGHT, rear foot reaches left then weight transfer, front foot follows, cape sways forward, complete seamless cycle"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting-game SPRITE ANIMATION source atlas for NOCTURNE. Input image is identity and costume reference. Exactly 8 distinct cels in EXACT 4 columns by 2 rows, equal SQUARE cells, row-major temporal order. Action WalkBackward: guarded backward gliding retreat walk in place while facing RIGHT, rear foot reaches left then weight transfer, front foot follows, cape sways forward, complete seamless cycle. Same slender athletic BLACK MALE vampire with deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, fitted black sleeveless gothic leather vest, shredded black denim, spiked black high boots, tattered crimson velvet cape. Consistent detailed crisp ink cel-shaded game art. All cels face RIGHT in same orthographic side / slight three-quarter fighting game camera. VERY IMPORTANT SMALL FIGURES INSIDE SPACIOUS CELLS: neutral body standing height 52% cell height, head top 26% and standing sole baseline 78% cell height; root pelvis x=50% cell width. ONE FIXED SCALE across ALL cels. No movement across image: simulate locomotion in place. Entire cape, long locs, hands, extended boots AND any effect stay within 12% safe margins of each square cell. Cape trails compactly LEFT never massive to edges. No character enlargement in crouch/knockout. Airborne feet lift naturally, same scale. Wide fully transparent gutters separate all cells. NO touching or overlapping between poses, NO clipping at any cell boundary, NO neighboring feet or duplicate body parts. No background, no floor, no contact shadows, no text labels or gridlines, genuine transparent alpha. Distinct sequential drawings, not repeated identical poses. No opponent or scenery. Large gameplay effects handled separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-858ae974-d88d-4728-a714-76c47412bb17.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 3,
+      "a": [
+        "03-crouch",
+        "Crouch",
+        4,
+        "standing prowl guard lowers into deep narrow vampire crouch, one claw guards face, other near floor, cape folds compactly, hold"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting-game SPRITE ANIMATION source atlas for NOCTURNE. Input image is identity and costume reference. Exactly 4 distinct cels in EXACT 2 columns by 2 rows, equal SQUARE cells, row-major temporal order. Action Crouch: standing prowl guard lowers into deep narrow vampire crouch, one claw guards face, other near floor, cape folds compactly, hold. Same slender athletic BLACK MALE vampire with deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, fitted black sleeveless gothic leather vest, shredded black denim, spiked black high boots, tattered crimson velvet cape. Consistent detailed crisp ink cel-shaded game art. All cels face RIGHT in same orthographic side / slight three-quarter fighting game camera. VERY IMPORTANT SMALL FIGURES INSIDE SPACIOUS CELLS: neutral body standing height 52% cell height, head top 26% and standing sole baseline 78% cell height; root pelvis x=50% cell width. ONE FIXED SCALE across ALL cels. No movement across image: simulate locomotion in place. Entire cape, long locs, hands, extended boots AND any effect stay within 12% safe margins of each square cell. Cape trails compactly LEFT never massive to edges. No character enlargement in crouch/knockout. Airborne feet lift naturally, same scale. Wide fully transparent gutters separate all cells. NO touching or overlapping between poses, NO clipping at any cell boundary, NO neighboring feet or duplicate body parts. No background, no floor, no contact shadows, no text labels or gridlines, genuine transparent alpha. Distinct sequential drawings, not repeated identical poses. No opponent or scenery. Large gameplay effects handled separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-ce494f2f-35d9-4143-ad44-299489870161.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 4,
+      "a": [
+        "04-jump",
+        "Jump",
+        8,
+        "coiled crouch, spring from toes, rise knees tucked, apex cape spread compactly like wings, descend, soft toe landing, knee absorption, guard"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting-game SPRITE ANIMATION source atlas for NOCTURNE. Input image is identity and costume reference. Exactly 8 distinct cels in EXACT 4 columns by 2 rows, equal SQUARE cells, row-major temporal order. Action Jump: coiled crouch, spring from toes, rise knees tucked, apex cape spread compactly like wings, descend, soft toe landing, knee absorption, guard. Same slender athletic BLACK MALE vampire with deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, fitted black sleeveless gothic leather vest, shredded black denim, spiked black high boots, tattered crimson velvet cape. Consistent detailed crisp ink cel-shaded game art. All cels face RIGHT in same orthographic side / slight three-quarter fighting game camera. VERY IMPORTANT SMALL FIGURES INSIDE SPACIOUS CELLS: neutral body standing height 52% cell height, head top 26% and standing sole baseline 78% cell height; root pelvis x=50% cell width. ONE FIXED SCALE across ALL cels. No movement across image: simulate locomotion in place. Entire cape, long locs, hands, extended boots AND any effect stay within 12% safe margins of each square cell. Cape trails compactly LEFT never massive to edges. No character enlargement in crouch/knockout. Airborne feet lift naturally, same scale. Wide fully transparent gutters separate all cells. NO touching or overlapping between poses, NO clipping at any cell boundary, NO neighboring feet or duplicate body parts. No background, no floor, no contact shadows, no text labels or gridlines, genuine transparent alpha. Distinct sequential drawings, not repeated identical poses. No opponent or scenery. Large gameplay effects handled separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-7048ffc6-cebb-4918-9433-989ee94ba181.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 5,
+      "a": [
+        "05-dash",
+        "Dash",
+        6,
+        "very fast low forward burst, compressed anticipation, explosive toe push, low long stride with cape trailing LEFT, brake, settle guard; animate in place root fixed"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting-game SPRITE ANIMATION source atlas for NOCTURNE. Input image is identity and costume reference. Exactly 6 distinct cels in EXACT 3 columns by 2 rows, equal SQUARE cells, row-major temporal order. Action Dash: very fast low forward burst, compressed anticipation, explosive toe push, low long stride with cape trailing LEFT, brake, settle guard; animate in place root fixed. Same slender athletic BLACK MALE vampire with deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, fitted black sleeveless gothic leather vest, shredded black denim, spiked black high boots, tattered crimson velvet cape. Consistent detailed crisp ink cel-shaded game art. All cels face RIGHT in same orthographic side / slight three-quarter fighting game camera. VERY IMPORTANT SMALL FIGURES INSIDE SPACIOUS CELLS: neutral body standing height 52% cell height, head top 26% and standing sole baseline 78% cell height; root pelvis x=50% cell width. ONE FIXED SCALE across ALL cels. No movement across image: simulate locomotion in place. Entire cape, long locs, hands, extended boots AND any effect stay within 12% safe margins of each square cell. Cape trails compactly LEFT never massive to edges. No character enlargement in crouch/knockout. Airborne feet lift naturally, same scale. Wide fully transparent gutters separate all cells. NO touching or overlapping between poses, NO clipping at any cell boundary, NO neighboring feet or duplicate body parts. No background, no floor, no contact shadows, no text labels or gridlines, genuine transparent alpha. Distinct sequential drawings, not repeated identical poses. No opponent or scenery. Large gameplay effects handled separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-4a7d8583-453a-4251-b4e0-a1fa5264e2b3.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 6,
+      "a": [
+        "06-light-quick",
+        "LightQuick",
+        4,
+        "quick precise claw jab to right, ready, narrow thrust, contact, retract; no long red trail, distinct from Fang Slash"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 4 full-body cels, 2 columns and 2 rows in equal cells, temporal order left to right. LightQuick: quick precise claw jab to right, ready, narrow thrust, contact, retract; no long red trail, distinct from Fang Slash. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-2adb884d-2498-4e94-bc38-4ca651d0ef08.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 7,
+      "a": [
+        "07-heavy-normal",
+        "HeavyNormal",
+        6,
+        "torso windup, twisting horizontal backhand claw, extended contact, follow through, recoil and return, cape swings opposite body"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 6 full-body cels, 3 columns and 2 rows in equal cells, temporal order left to right. HeavyNormal: torso windup, twisting horizontal backhand claw, extended contact, follow through, recoil and return, cape swings opposite body. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-f958d84a-b3c1-45e4-8417-a3c065fa3cfb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 8,
+      "a": [
+        "08-aerial-attack",
+        "AerialAttack",
+        6,
+        "airborne twisting horizontal boot strike to right, coil, knee leads, side kick impact, leg retract, turn into falling guard; separate from downward Vamp Kick"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 6 full-body cels, 3 columns and 2 rows in equal cells, temporal order left to right. AerialAttack: airborne twisting horizontal boot strike to right, coil, knee leads, side kick impact, leg retract, turn into falling guard; separate from downward Vamp Kick. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-14724a3f-8686-4e31-97bf-55e00ccd20cb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 9,
+      "a": [
+        "09-teleport",
+        "Teleport",
+        6,
+        "generic grounded shadow dissolve: guard, wrap cape, shadow silhouette, sparse empty shadow mist, body reforms, guard, no bats"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 6 full-body cels, 3 columns and 2 rows in equal cells, temporal order left to right. Teleport: generic grounded shadow dissolve: guard, wrap cape, shadow silhouette, sparse empty shadow mist, body reforms, guard, no bats. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-981e6412-27a0-45a2-9cdd-6f0bc2fbf4e4.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 10,
+      "a": [
+        "10-counter-parry",
+        "CounterParry",
+        6,
+        "vampire elegant open claw deflection right, blade-like forearm turn, wrist redirects unseen strike, head slips aside, short elbow punish, guard; no drawn opponent"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 6 full-body cels, 3 columns and 2 rows in equal cells, temporal order left to right. CounterParry: vampire elegant open claw deflection right, blade-like forearm turn, wrist redirects unseen strike, head slips aside, short elbow punish, guard; no drawn opponent. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-8ca1e76d-5c83-4131-865e-a529dd8e8116.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 11,
+      "a": [
+        "11-light-hit-reaction",
+        "LightHitReaction",
+        4,
+        "small shoulder recoil from chest hit, face flinch, balance correction and low guard"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 4 full-body cels, 2 columns and 2 rows in equal cells, temporal order left to right. LightHitReaction: small shoulder recoil from chest hit, face flinch, balance correction and low guard. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-0738949f-ded6-4ffa-9184-a77e5b1ec63c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 12,
+      "a": [
+        "12-heavy-hit-reaction",
+        "HeavyHitReaction",
+        6,
+        "violent upper-body recoil, locs whip backward, cape twists, knees buckle, catch balance, staggered guard; feet stay on baseline"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 6 full-body cels, 3 columns and 2 rows in equal cells, temporal order left to right. HeavyHitReaction: violent upper-body recoil, locs whip backward, cape twists, knees buckle, catch balance, staggered guard; feet stay on baseline. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-5b52dde0-e828-4f4a-892f-0d0510d49596.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 13,
+      "a": [
+        "13-knockout",
+        "Knockout",
+        8,
+        "chest recoils, knees buckle, body tips left, one hand reaches floor, falls sideways, lands fully prone, cape settles, motionless defeated; whole horizontal body fully fits"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 8 full-body cels, 4 columns and 2 rows in equal cells, temporal order left to right. Knockout: chest recoils, knees buckle, body tips left, one hand reaches floor, falls sideways, lands fully prone, cape settles, motionless defeated; whole horizontal body fully fits. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-e90c02a7-6ccc-4651-be2e-bca34779f6cd.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 14,
+      "a": [
+        "14-fang-slash",
+        "FangSlash",
+        6,
+        "special: broad aggressive forward claw swipe, shoulder coil, elbow lead, full hand extension with three short crimson claw trails, followthrough, retract, guard; trails stay near hand"
+      ],
+      "prompt": "Edit this source sprite atlas. Preserve EXACTLY six Nocturne poses in SAME 3 columns and 2 rows, same chronological Fang Slash claw action, same Black male vampire identity/costume/cel-shaded art. CORRECT THE CROPPED RED CLAW TRAIL IN TOP RIGHT CEL. Re-render every figure and its trail at only 60% of current size WITHIN EACH CELL, with wide blank transparent margins on all four sides. Entire claw and three SHORT red curved trail marks must fully fit INSIDE each cel, NEVER extend into neighboring cell or touch outer sheet edge. Keep every claw trail compact right next to the hand. Make the figures visibly SMALLER within their large empty cells. Maintain fixed character size across six cels; no per-pose resizing. No floor no shadow no glow background no text. Actual transparent alpha. Draw complete original capes and boots with no amputations. No other changes.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-4aac25d7-8081-4ab8-b4b8-d15c85f94b98.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "scale_multiplier": 1.5811320754716982
+    },
+    {
+      "index": 15,
+      "a": [
+        "15-shadow-step",
+        "ShadowStep",
+        6,
+        "special cross-through dash in place: crouch, body flattens into dark smoke streak, partial translucent silhouette, lean rush through, braking pivot, guard; visually distinct from physical dash"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 6 full-body cels, 3 columns and 2 rows in equal cells, temporal order left to right. ShadowStep: special cross-through dash in place: crouch, body flattens into dark smoke streak, partial translucent silhouette, lean rush through, braking pivot, guard; visually distinct from physical dash. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-19da519f-8b0c-4585-be28-fc3feae857a2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 16,
+      "a": [
+        "16-vamp-kick",
+        "VampKick",
+        8,
+        "air-only special downward divekick: airborne high knee coil, leg chambers, steep DOWN-RIGHT extended boot, descending impact, low landing, cape whiplash, spring recovery, guard. Keep root x fixed and clear ground baseline"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 8 full-body cels, 4 columns and 2 rows in equal cells, temporal order left to right. VampKick: air-only special downward divekick: airborne high knee coil, leg chambers, steep DOWN-RIGHT extended boot, descending impact, low landing, cape whiplash, spring recovery, guard. Keep root x fixed and clear ground baseline. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-270564b6-973d-402e-bb9b-1eaf6b203b95.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 17,
+      "a": [
+        "17-goth-uppercut",
+        "GothUppercut",
+        8,
+        "deep crouch windup, claw fist rises, launching rising uppercut surrounded by tight violet-black energy, airborne full extension, apex twist, descend, landing, guard"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 8 full-body cels, 4 columns and 2 rows in equal cells, temporal order left to right. GothUppercut: deep crouch windup, claw fist rises, launching rising uppercut surrounded by tight violet-black energy, airborne full extension, apex twist, descend, landing, guard. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-ec834751-b4b8-41b8-804a-6aa3312450c1.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 18,
+      "a": [
+        "18-mist-displace",
+        "MistDisplace",
+        8,
+        "aerial bat teleport: airborne tuck, cape wraps, body dissolves into six compact bats, bats wheel into tight spiral, empty bat swarm, torso reforms, legs reform, airborne guard. Same identity and scale"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 8 full-body cels, 4 columns and 2 rows in equal cells, temporal order left to right. MistDisplace: aerial bat teleport: airborne tuck, cape wraps, body dissolves into six compact bats, bats wheel into tight spiral, empty bat swarm, torso reforms, legs reform, airborne guard. Same identity and scale. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-80d07bc0-6b12-444c-a025-dda3340f9c02.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 19,
+      "a": [
+        "19-low-spikes",
+        "LowSpikes",
+        6,
+        "ground crystal summoning character-only gesture: guard, crouch with open hand, claw strikes floor, palm rises directing crystals right, hand withdraws, guard; do NOT draw crystals into character cels, separate effect follows"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 6 full-body cels, 3 columns and 2 rows in equal cells, temporal order left to right. LowSpikes: ground crystal summoning character-only gesture: guard, crouch with open hand, claw strikes floor, palm rises directing crystals right, hand withdraws, guard; do NOT draw crystals into character cels, separate effect follows. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-8cdd771f-e024-4cb0-a457-5270086448cd.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 20,
+      "a": [
+        "20-rage-subgenre",
+        "RageSubgenre",
+        12,
+        "speed and lifesteal SUPER activation: coiled guard, fists clench, head lifts fangs bared, arms open, red eyes flare, tight crimson aura gathers, cape flares, locs rise, claws glow, crouches into accelerated stance, aura stabilizes, buff-ready pose. Not a projectile or combo attack"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 12 full-body cels, 4 columns and 3 rows in equal cells, temporal order left to right. RageSubgenre: speed and lifesteal SUPER activation: coiled guard, fists clench, head lifts fangs bared, arms open, red eyes flare, tight crimson aura gathers, cape flares, locs rise, claws glow, crouches into accelerated stance, aura stabilizes, buff-ready pose. Not a projectile or combo attack. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-7190cb57-6158-40c8-aa3a-2cc9fc0062d3.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 21,
+      "a": [
+        "21-crimson-stage",
+        "CrimsonStage",
+        12,
+        "wave SUPER character casting sequence only: guard, feet brace, both hands gather at left hip, palms cup compact red core, core brightens, shoulders twist right, double palm thrust, wave release with empty hands, extended followthrough, hands lower, recoil, guard. Do NOT include launched projectile; separate effect follows"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 12 full-body cels, 4 columns and 3 rows in equal cells, temporal order left to right. CrimsonStage: wave SUPER character casting sequence only: guard, feet brace, both hands gather at left hip, palms cup compact red core, core brightens, shoulders twist right, double palm thrust, wave release with empty hands, extended followthrough, hands lower, recoil, guard. Do NOT include launched projectile; separate effect follows. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-fc38e99e-f177-4739-867b-db4065f3543a.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 22,
+      "a": [
+        "22-the-narcissist",
+        "TheNarcissist",
+        18,
+        "FINISHER character-only performance in temporal order: prowls, forward grab of unseen victim, pulls empty hand back, sweeping cape gesture, opens arms summoning cathedral, raises claw, points conducting vinyl storm, conducts left then right, turns wrist, snaps fingers, arms raised, cape spins, crouch finish, straightens, victorious head tilt, cape settles, lowers claws, guard. No opponent, cathedral or flying records in character cels: separate effects follow; no gore"
+      ],
+      "prompt": "Use case: stylized-concept. Production 2D fighting game NOCTURNE action atlas; input is identity reference. EXACTLY 18 full-body cels, 6 columns and 3 rows in equal cells, temporal order left to right. TheNarcissist: FINISHER character-only performance in temporal order: prowls, forward grab of unseen victim, pulls empty hand back, sweeping cape gesture, opens arms summoning cathedral, raises claw, points conducting vinyl storm, conducts left then right, turns wrist, snaps fingers, arms raised, cape spins, crouch finish, straightens, victorious head tilt, cape settles, lowers claws, guard. No opponent, cathedral or flying records in character cels: separate effects follow; no gore. Slender athletic BLACK MAN vampire, deep-brown skin, sharp masculine face, long black locs, glowing crimson eyes, sleeveless black leather vest, shredded black denim, spiked goth boots, tattered crimson velvet cape. Detailed crisp ink cel-shaded anime game art. Same side-view camera, facing RIGHT, fixed scale throughout. SMALL FIGURES in SPACIOUS cells; body height 55% cell height, root x50%, ground baseline80%. ENTIRE figure including cape, locs, claws and extended boots must be FULLY INSIDE its cell with AT LEAST 15% blank transparent margins each side. Nothing crosses cell borders, no cropped feet or hair, no touching or overlapping neighboring cels, no repeated duplicate pose. Simulate locomotion in place. No scenery, no labels/grid/text/floor/shadows; genuine TRANSPARENT alpha, no glows behind ordinary poses. Large effects and opponent drawn separately.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-f42a667e-ea00-4107-981a-2fd75e9ca897.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ]
+}

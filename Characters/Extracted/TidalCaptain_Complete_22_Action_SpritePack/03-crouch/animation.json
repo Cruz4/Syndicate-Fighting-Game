@@ -1,0 +1,29 @@
+{
+  "action": "Crouch",
+  "folder": "03-crouch",
+  "cel_count": 4,
+  "description": "knees bend into compact guarded squat, wheel held close chest, coat bunches, settles low",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "03-crouch/frames/TidalCaptain_Crouch_001.png",
+    "03-crouch/frames/TidalCaptain_Crouch_002.png",
+    "03-crouch/frames/TidalCaptain_Crouch_003.png",
+    "03-crouch/frames/TidalCaptain_Crouch_004.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

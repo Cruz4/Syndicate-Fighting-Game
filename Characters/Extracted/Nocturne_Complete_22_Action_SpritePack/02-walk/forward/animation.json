@@ -1,0 +1,37 @@
+{
+  "action": "WalkForward",
+  "folder": "02-walk/forward",
+  "cel_count": 8,
+  "description": "stealthy catlike forward prowl in place, toe contact, low knee bend, passing foot, opposite contact, shoulders roll, cape trails, complete seamless walk cycle",
+  "loop": true,
+  "suggested_fps": 10,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "frames": [
+    "02-walk/forward/frames/Nocturne_WalkForward_001.png",
+    "02-walk/forward/frames/Nocturne_WalkForward_002.png",
+    "02-walk/forward/frames/Nocturne_WalkForward_003.png",
+    "02-walk/forward/frames/Nocturne_WalkForward_004.png",
+    "02-walk/forward/frames/Nocturne_WalkForward_005.png",
+    "02-walk/forward/frames/Nocturne_WalkForward_006.png",
+    "02-walk/forward/frames/Nocturne_WalkForward_007.png",
+    "02-walk/forward/frames/Nocturne_WalkForward_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

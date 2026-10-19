@@ -1,0 +1,28 @@
+{
+  "action": "WalkBackward",
+  "folder": "02-walk/backward",
+  "frame_count": 8,
+  "description": "guarded retreating walk to the left while still facing right, alternating cautious backward steps, long locs and coat tails following weight shifts",
+  "loop": true,
+  "suggested_fps": 10,
+  "frame_durations_ms": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "frames": [
+    "02-walk/backward/frames/CommodiousSpells_WalkBackward_001.png",
+    "02-walk/backward/frames/CommodiousSpells_WalkBackward_002.png",
+    "02-walk/backward/frames/CommodiousSpells_WalkBackward_003.png",
+    "02-walk/backward/frames/CommodiousSpells_WalkBackward_004.png",
+    "02-walk/backward/frames/CommodiousSpells_WalkBackward_005.png",
+    "02-walk/backward/frames/CommodiousSpells_WalkBackward_006.png",
+    "02-walk/backward/frames/CommodiousSpells_WalkBackward_007.png",
+    "02-walk/backward/frames/CommodiousSpells_WalkBackward_008.png"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "action": "WalkBackward",
+  "folder": "02-walk/backward",
+  "frame_count": 8,
+  "description": "guarded backward walking cycle while facing right, retreating left, cautious toe placement and heavy weight transfer",
+  "loop": true,
+  "suggested_fps": 8,
+  "frames": [
+    "02-walk/backward/frames/SauceBoss_WalkBackward_001.png",
+    "02-walk/backward/frames/SauceBoss_WalkBackward_002.png",
+    "02-walk/backward/frames/SauceBoss_WalkBackward_003.png",
+    "02-walk/backward/frames/SauceBoss_WalkBackward_004.png",
+    "02-walk/backward/frames/SauceBoss_WalkBackward_005.png",
+    "02-walk/backward/frames/SauceBoss_WalkBackward_006.png",
+    "02-walk/backward/frames/SauceBoss_WalkBackward_007.png",
+    "02-walk/backward/frames/SauceBoss_WalkBackward_008.png"
+  ]
+}

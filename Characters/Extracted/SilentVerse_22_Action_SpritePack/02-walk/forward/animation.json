@@ -1,0 +1,33 @@
+{
+  "action": "WalkForward",
+  "folder": "02-walk/forward",
+  "cel_count": 6,
+  "description": "measured short sliding forward footwork IN PLACE: lead bare foot reaches right, weight transfers, rear foot slides in without crossing, repeat opposite half-step; guard remains disciplined, complete loop",
+  "loop": true,
+  "suggested_fps": 10,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "frames": [
+    "02-walk/forward/frames/SilentVerse_WalkForward_001.png",
+    "02-walk/forward/frames/SilentVerse_WalkForward_002.png",
+    "02-walk/forward/frames/SilentVerse_WalkForward_003.png",
+    "02-walk/forward/frames/SilentVerse_WalkForward_004.png",
+    "02-walk/forward/frames/SilentVerse_WalkForward_005.png",
+    "02-walk/forward/frames/SilentVerse_WalkForward_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

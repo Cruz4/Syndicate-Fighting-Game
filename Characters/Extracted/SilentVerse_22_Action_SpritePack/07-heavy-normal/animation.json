@@ -1,0 +1,37 @@
+{
+  "action": "HeavyNormal",
+  "folder": "07-heavy-normal",
+  "cel_count": 8,
+  "description": "grounded rear-hand body punch: hip winds back, rear heel pivots, elbow drives, full compact punch contact right, shoulder follows, fist retracts, heel settles, guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    6
+  ],
+  "frames": [
+    "07-heavy-normal/frames/SilentVerse_HeavyNormal_001.png",
+    "07-heavy-normal/frames/SilentVerse_HeavyNormal_002.png",
+    "07-heavy-normal/frames/SilentVerse_HeavyNormal_003.png",
+    "07-heavy-normal/frames/SilentVerse_HeavyNormal_004.png",
+    "07-heavy-normal/frames/SilentVerse_HeavyNormal_005.png",
+    "07-heavy-normal/frames/SilentVerse_HeavyNormal_006.png",
+    "07-heavy-normal/frames/SilentVerse_HeavyNormal_007.png",
+    "07-heavy-normal/frames/SilentVerse_HeavyNormal_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

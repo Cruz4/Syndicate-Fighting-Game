@@ -1,0 +1,714 @@
+{
+  "character": "Commodious Spells",
+  "likeness": "Jordie Cruz, based on the supplied photos",
+  "identity": "Black adult man",
+  "appearance": "Warm medium-brown skin, long face, oval gold-wire glasses, dark patterned head wrap, long brown-black locs, full dark beard with silver-gray chin patch. Black/violet split coat with fine gold trim, black pants and rune-lined high-top sneakers.",
+  "archetype": "Identity mage / adaptive copy fighter",
+  "canvas": [
+    512,
+    512
+  ],
+  "anchor": [
+    256,
+    430
+  ],
+  "action_groups": 22,
+  "clip_count": 24,
+  "total_character_frames": 184,
+  "clips": [
+    {
+      "action": "Idle",
+      "folder": "01-idle",
+      "frame_count": 8,
+      "description": "subtle confident arcane guard loop: finger tracing tiny circles, shoulders breathing, loc tips gently floating and coat tails swaying; planted feet and seamless return",
+      "loop": true,
+      "suggested_fps": 9,
+      "frame_durations_ms": [
+        111,
+        111,
+        111,
+        111,
+        111,
+        111,
+        111,
+        111
+      ],
+      "frames": [
+        "01-idle/frames/CommodiousSpells_Idle_001.png",
+        "01-idle/frames/CommodiousSpells_Idle_002.png",
+        "01-idle/frames/CommodiousSpells_Idle_003.png",
+        "01-idle/frames/CommodiousSpells_Idle_004.png",
+        "01-idle/frames/CommodiousSpells_Idle_005.png",
+        "01-idle/frames/CommodiousSpells_Idle_006.png",
+        "01-idle/frames/CommodiousSpells_Idle_007.png",
+        "01-idle/frames/CommodiousSpells_Idle_008.png"
+      ]
+    },
+    {
+      "action": "WalkForward",
+      "folder": "02-walk/forward",
+      "frame_count": 8,
+      "description": "controlled forward walking cycle toward right, heel/contact/passing/opposite steps, open spellcasting hands, long locs lag then swing with each step",
+      "loop": true,
+      "suggested_fps": 10,
+      "frame_durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "frames": [
+        "02-walk/forward/frames/CommodiousSpells_WalkForward_001.png",
+        "02-walk/forward/frames/CommodiousSpells_WalkForward_002.png",
+        "02-walk/forward/frames/CommodiousSpells_WalkForward_003.png",
+        "02-walk/forward/frames/CommodiousSpells_WalkForward_004.png",
+        "02-walk/forward/frames/CommodiousSpells_WalkForward_005.png",
+        "02-walk/forward/frames/CommodiousSpells_WalkForward_006.png",
+        "02-walk/forward/frames/CommodiousSpells_WalkForward_007.png",
+        "02-walk/forward/frames/CommodiousSpells_WalkForward_008.png"
+      ]
+    },
+    {
+      "action": "WalkBackward",
+      "folder": "02-walk/backward",
+      "frame_count": 8,
+      "description": "guarded retreating walk to the left while still facing right, alternating cautious backward steps, long locs and coat tails following weight shifts",
+      "loop": true,
+      "suggested_fps": 10,
+      "frame_durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "frames": [
+        "02-walk/backward/frames/CommodiousSpells_WalkBackward_001.png",
+        "02-walk/backward/frames/CommodiousSpells_WalkBackward_002.png",
+        "02-walk/backward/frames/CommodiousSpells_WalkBackward_003.png",
+        "02-walk/backward/frames/CommodiousSpells_WalkBackward_004.png",
+        "02-walk/backward/frames/CommodiousSpells_WalkBackward_005.png",
+        "02-walk/backward/frames/CommodiousSpells_WalkBackward_006.png",
+        "02-walk/backward/frames/CommodiousSpells_WalkBackward_007.png",
+        "02-walk/backward/frames/CommodiousSpells_WalkBackward_008.png"
+      ]
+    },
+    {
+      "action": "Crouch",
+      "folder": "03-crouch",
+      "frame_count": 4,
+      "description": "lower into compact guarded crouch, hands framing face, locs coil above floor, hold then prepare to rise",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        83,
+        83,
+        83,
+        83
+      ],
+      "frames": [
+        "03-crouch/frames/CommodiousSpells_Crouch_001.png",
+        "03-crouch/frames/CommodiousSpells_Crouch_002.png",
+        "03-crouch/frames/CommodiousSpells_Crouch_003.png",
+        "03-crouch/frames/CommodiousSpells_Crouch_004.png"
+      ]
+    },
+    {
+      "action": "Jump",
+      "folder": "04-jump",
+      "frame_count": 8,
+      "description": "anticipation crouch, push off, rising with one knee, airborne apex, turn hips, descent, soft landing and guard; locs arc naturally with momentum",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        80,
+        65,
+        70,
+        100,
+        80,
+        65,
+        90,
+        110
+      ],
+      "frames": [
+        "04-jump/frames/CommodiousSpells_Jump_001.png",
+        "04-jump/frames/CommodiousSpells_Jump_002.png",
+        "04-jump/frames/CommodiousSpells_Jump_003.png",
+        "04-jump/frames/CommodiousSpells_Jump_004.png",
+        "04-jump/frames/CommodiousSpells_Jump_005.png",
+        "04-jump/frames/CommodiousSpells_Jump_006.png",
+        "04-jump/frames/CommodiousSpells_Jump_007.png",
+        "04-jump/frames/CommodiousSpells_Jump_008.png"
+      ]
+    },
+    {
+      "action": "Dash",
+      "folder": "05-dash",
+      "frame_count": 6,
+      "description": "sharp low forward dash, starting lean, explosive step, forward glide, braking step, recover, long locs streaming then settling",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        55,
+        45,
+        45,
+        55,
+        70,
+        65
+      ],
+      "frames": [
+        "05-dash/frames/CommodiousSpells_Dash_001.png",
+        "05-dash/frames/CommodiousSpells_Dash_002.png",
+        "05-dash/frames/CommodiousSpells_Dash_003.png",
+        "05-dash/frames/CommodiousSpells_Dash_004.png",
+        "05-dash/frames/CommodiousSpells_Dash_005.png",
+        "05-dash/frames/CommodiousSpells_Dash_006.png"
+      ]
+    },
+    {
+      "action": "LightQuick",
+      "folder": "06-light-quick",
+      "frame_count": 4,
+      "description": "fast precise open-hand jab: guard, extend, contact, retract; locs react subtly",
+      "loop": false,
+      "suggested_fps": 16,
+      "frame_durations_ms": [
+        50,
+        35,
+        65,
+        70
+      ],
+      "frames": [
+        "06-light-quick/frames/CommodiousSpells_LightQuick_001.png",
+        "06-light-quick/frames/CommodiousSpells_LightQuick_002.png",
+        "06-light-quick/frames/CommodiousSpells_LightQuick_003.png",
+        "06-light-quick/frames/CommodiousSpells_LightQuick_004.png"
+      ]
+    },
+    {
+      "action": "HeavyNormal",
+      "folder": "07-heavy-normal",
+      "frame_count": 8,
+      "description": "committed spinning forearm-and-palm heavy strike to right: windup, turn shoulder, drive palm, hit follow through, recover; long locs whip in arc",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        90,
+        90,
+        55,
+        40,
+        70,
+        50,
+        75,
+        100
+      ],
+      "frames": [
+        "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_001.png",
+        "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_002.png",
+        "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_003.png",
+        "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_004.png",
+        "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_005.png",
+        "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_006.png",
+        "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_007.png",
+        "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_008.png"
+      ]
+    },
+    {
+      "action": "AerialAttack",
+      "folder": "08-aerial-attack",
+      "frame_count": 8,
+      "description": "unique airborne diagonal heel strike: rise, coil knees, kick right and slightly down, fully extended contact, retract, descend, land, guard; locs trace sweeping curved motion",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        60,
+        50,
+        50,
+        80,
+        60,
+        60,
+        80,
+        100
+      ],
+      "frames": [
+        "08-aerial-attack/frames/CommodiousSpells_AerialAttack_001.png",
+        "08-aerial-attack/frames/CommodiousSpells_AerialAttack_002.png",
+        "08-aerial-attack/frames/CommodiousSpells_AerialAttack_003.png",
+        "08-aerial-attack/frames/CommodiousSpells_AerialAttack_004.png",
+        "08-aerial-attack/frames/CommodiousSpells_AerialAttack_005.png",
+        "08-aerial-attack/frames/CommodiousSpells_AerialAttack_006.png",
+        "08-aerial-attack/frames/CommodiousSpells_AerialAttack_007.png",
+        "08-aerial-attack/frames/CommodiousSpells_AerialAttack_008.png"
+      ]
+    },
+    {
+      "action": "Teleport",
+      "folder": "09-teleport",
+      "frame_count": 8,
+      "description": "generic short violet reflective teleport: guard, trace small violet portal, step into transparent reflected silhouette, dissolve, empty portal, reform, step out, guard; contained small effects",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        90,
+        70,
+        55,
+        65,
+        70,
+        65,
+        85,
+        110
+      ],
+      "frames": [
+        "09-teleport/frames/CommodiousSpells_Teleport_001.png",
+        "09-teleport/frames/CommodiousSpells_Teleport_002.png",
+        "09-teleport/frames/CommodiousSpells_Teleport_003.png",
+        "09-teleport/frames/CommodiousSpells_Teleport_004.png",
+        "09-teleport/frames/CommodiousSpells_Teleport_005.png",
+        "09-teleport/frames/CommodiousSpells_Teleport_006.png",
+        "09-teleport/frames/CommodiousSpells_Teleport_007.png",
+        "09-teleport/frames/CommodiousSpells_Teleport_008.png"
+      ]
+    },
+    {
+      "action": "CounterParry",
+      "folder": "10-counter-parry",
+      "frame_count": 6,
+      "description": "precise mirrored open-palm parry, read incoming strike, deflect, rotate hand, quick recoil counter gesture, guard; no opponent",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        80,
+        65,
+        60,
+        70,
+        70,
+        90
+      ],
+      "frames": [
+        "10-counter-parry/frames/CommodiousSpells_CounterParry_001.png",
+        "10-counter-parry/frames/CommodiousSpells_CounterParry_002.png",
+        "10-counter-parry/frames/CommodiousSpells_CounterParry_003.png",
+        "10-counter-parry/frames/CommodiousSpells_CounterParry_004.png",
+        "10-counter-parry/frames/CommodiousSpells_CounterParry_005.png",
+        "10-counter-parry/frames/CommodiousSpells_CounterParry_006.png"
+      ]
+    },
+    {
+      "action": "LightHitReaction",
+      "folder": "11-light-hit-reaction",
+      "frame_count": 4,
+      "description": "small chest-hit flinch, twist shoulders, one half step, regain guard; glasses remain on",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        55,
+        90,
+        75,
+        85
+      ],
+      "frames": [
+        "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_001.png",
+        "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_002.png",
+        "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_003.png",
+        "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_004.png"
+      ]
+    },
+    {
+      "action": "HeavyHitReaction",
+      "folder": "12-heavy-hit-reaction",
+      "frame_count": 6,
+      "description": "strong chest hit stagger, head back and locs fly, body folds, catch balance, straighten and regain guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        70,
+        85,
+        90,
+        100,
+        100,
+        120
+      ],
+      "frames": [
+        "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_001.png",
+        "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_002.png",
+        "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_003.png",
+        "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_004.png",
+        "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_005.png",
+        "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_006.png"
+      ]
+    },
+    {
+      "action": "Knockout",
+      "folder": "13-knockout",
+      "frame_count": 8,
+      "description": "stagger, knees buckle, fall onto side, impact floor, settle fully prone motionless; long locs settle around head, glasses stay on; no recovery",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        100,
+        80,
+        70,
+        60,
+        90,
+        120,
+        160,
+        500
+      ],
+      "frames": [
+        "13-knockout/frames/CommodiousSpells_Knockout_001.png",
+        "13-knockout/frames/CommodiousSpells_Knockout_002.png",
+        "13-knockout/frames/CommodiousSpells_Knockout_003.png",
+        "13-knockout/frames/CommodiousSpells_Knockout_004.png",
+        "13-knockout/frames/CommodiousSpells_Knockout_005.png",
+        "13-knockout/frames/CommodiousSpells_Knockout_006.png",
+        "13-knockout/frames/CommodiousSpells_Knockout_007.png",
+        "13-knockout/frames/CommodiousSpells_Knockout_008.png"
+      ]
+    },
+    {
+      "action": "DreadLash",
+      "folder": "14-dread-lash",
+      "frame_count": 8,
+      "description": "snap long animated locs forward to right as a coherent mid-range hair whip: head windup, locs sweep back, forward lash, full extended loc tips, impact violet glint, retract, settle, guard; never detach hair",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        90,
+        75,
+        50,
+        45,
+        85,
+        60,
+        80,
+        110
+      ],
+      "frames": [
+        "14-dread-lash/frames/CommodiousSpells_DreadLash_001.png",
+        "14-dread-lash/frames/CommodiousSpells_DreadLash_002.png",
+        "14-dread-lash/frames/CommodiousSpells_DreadLash_003.png",
+        "14-dread-lash/frames/CommodiousSpells_DreadLash_004.png",
+        "14-dread-lash/frames/CommodiousSpells_DreadLash_005.png",
+        "14-dread-lash/frames/CommodiousSpells_DreadLash_006.png",
+        "14-dread-lash/frames/CommodiousSpells_DreadLash_007.png",
+        "14-dread-lash/frames/CommodiousSpells_DreadLash_008.png"
+      ]
+    },
+    {
+      "action": "MirrorStep",
+      "folder": "15-mirror-step",
+      "frame_count": 6,
+      "description": "side-changing reflective slide: set foot, low lateral step through silver-violet afterimage, cross body, emerge and turn guard right, recover; same local root, no opponent",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        65,
+        45,
+        50,
+        50,
+        70,
+        90
+      ],
+      "frames": [
+        "15-mirror-step/frames/CommodiousSpells_MirrorStep_001.png",
+        "15-mirror-step/frames/CommodiousSpells_MirrorStep_002.png",
+        "15-mirror-step/frames/CommodiousSpells_MirrorStep_003.png",
+        "15-mirror-step/frames/CommodiousSpells_MirrorStep_004.png",
+        "15-mirror-step/frames/CommodiousSpells_MirrorStep_005.png",
+        "15-mirror-step/frames/CommodiousSpells_MirrorStep_006.png"
+      ]
+    },
+    {
+      "action": "RunePalm",
+      "folder": "16-rune-palm",
+      "frame_count": 8,
+      "description": "delayed sigil palm: gather violet light, step palm forward, strike to right, imprint small floating violet sigil ahead of hand, pulse, retract, guard; sigil contained and abstract no text",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        75,
+        80,
+        50,
+        65,
+        100,
+        70,
+        85,
+        100
+      ],
+      "frames": [
+        "16-rune-palm/frames/CommodiousSpells_RunePalm_001.png",
+        "16-rune-palm/frames/CommodiousSpells_RunePalm_002.png",
+        "16-rune-palm/frames/CommodiousSpells_RunePalm_003.png",
+        "16-rune-palm/frames/CommodiousSpells_RunePalm_004.png",
+        "16-rune-palm/frames/CommodiousSpells_RunePalm_005.png",
+        "16-rune-palm/frames/CommodiousSpells_RunePalm_006.png",
+        "16-rune-palm/frames/CommodiousSpells_RunePalm_007.png",
+        "16-rune-palm/frames/CommodiousSpells_RunePalm_008.png"
+      ]
+    },
+    {
+      "action": "CrossfadeLift",
+      "folder": "17-crossfade-lift",
+      "frame_count": 8,
+      "description": "rising spiral anti-air: crouch coil, launch upward palm, long locs spiral upward into helix, rising strike contact, airborne twist, descend, land, guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        75,
+        50,
+        45,
+        70,
+        80,
+        65,
+        90,
+        110
+      ],
+      "frames": [
+        "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_001.png",
+        "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_002.png",
+        "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_003.png",
+        "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_004.png",
+        "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_005.png",
+        "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_006.png",
+        "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_007.png",
+        "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_008.png"
+      ]
+    },
+    {
+      "action": "DoubleTake",
+      "folder": "18-double-take",
+      "frame_count": 8,
+      "description": "cast mirrored silhouette a short distance to right, reach toward it, dissolve into violet shards, empty mirrored silhouette, reform from it, step out and reset; same local root, only ONE actual body each cel, reflection is transparent abstract silhouette",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        80,
+        90,
+        65,
+        55,
+        65,
+        75,
+        90,
+        110
+      ],
+      "frames": [
+        "18-double-take/frames/CommodiousSpells_DoubleTake_001.png",
+        "18-double-take/frames/CommodiousSpells_DoubleTake_002.png",
+        "18-double-take/frames/CommodiousSpells_DoubleTake_003.png",
+        "18-double-take/frames/CommodiousSpells_DoubleTake_004.png",
+        "18-double-take/frames/CommodiousSpells_DoubleTake_005.png",
+        "18-double-take/frames/CommodiousSpells_DoubleTake_006.png",
+        "18-double-take/frames/CommodiousSpells_DoubleTake_007.png",
+        "18-double-take/frames/CommodiousSpells_DoubleTake_008.png"
+      ]
+    },
+    {
+      "action": "IdentityGuard",
+      "folder": "19-identity-guard",
+      "frame_count": 6,
+      "description": "timed identity-reading parry: frame face with open hands, glasses catch violet gleam, small mirrored rune disc catches strike, turn and deflect, counter palm gesture, guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        85,
+        60,
+        55,
+        75,
+        80,
+        100
+      ],
+      "frames": [
+        "19-identity-guard/frames/CommodiousSpells_IdentityGuard_001.png",
+        "19-identity-guard/frames/CommodiousSpells_IdentityGuard_002.png",
+        "19-identity-guard/frames/CommodiousSpells_IdentityGuard_003.png",
+        "19-identity-guard/frames/CommodiousSpells_IdentityGuard_004.png",
+        "19-identity-guard/frames/CommodiousSpells_IdentityGuard_005.png",
+        "19-identity-guard/frames/CommodiousSpells_IdentityGuard_006.png"
+      ]
+    },
+    {
+      "action": "BorrowedFaceActivation",
+      "folder": "20-borrowed-face/activation",
+      "frame_count": 6,
+      "description": "opponent-copy super activation: guard, raise mirrored pendant, violet reflective aura wraps body, locs lift, silhouette becomes opaque violet mirror outline, a blank full-body mirrored silhouette replaces fighter. Only abstract blank silhouette, do NOT invent or depict an opponent. Ends in universal transition shimmer to swap in opponent sprites in engine",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        100,
+        100,
+        120,
+        120,
+        120,
+        80
+      ],
+      "frames": [
+        "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_001.png",
+        "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_002.png",
+        "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_003.png",
+        "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_004.png",
+        "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_005.png",
+        "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_006.png"
+      ]
+    },
+    {
+      "action": "BorrowedFaceReversion",
+      "folder": "20-borrowed-face/reversion",
+      "frame_count": 6,
+      "description": "return from opponent-copy super: start with blank violet mirrored humanoid silhouette, shards peel away, Commodious facial identity and locs reappear, coat returns, locs settle, confident guard; do not depict any specific opponent",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        80,
+        80,
+        80,
+        90,
+        100,
+        120
+      ],
+      "frames": [
+        "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_001.png",
+        "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_002.png",
+        "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_003.png",
+        "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_004.png",
+        "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_005.png",
+        "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_006.png"
+      ]
+    },
+    {
+      "action": "DreadConstellation",
+      "folder": "21-dread-constellation",
+      "frame_count": 16,
+      "description": "SUPER timed multi-angle loc-spell barrage: ready, charge hands, locs levitate, rise into curved radial strands, violet star-like runes orbit loc tips, expand rotating constellation, snap locs to right at several angles, staggered flashes, arcane pulse, retract strands, float down, coat and hair settle, guard. ONE actual body per cel. All strands remain attached to scalp. All effects contained per cel. No opponent",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        120,
+        100,
+        100,
+        120,
+        70,
+        60,
+        70,
+        60,
+        70,
+        70,
+        80,
+        90,
+        100,
+        120,
+        140,
+        180
+      ],
+      "frames": [
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_001.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_002.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_003.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_004.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_005.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_006.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_007.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_008.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_009.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_010.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_011.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_012.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_013.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_014.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_015.png",
+        "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_016.png"
+      ]
+    },
+    {
+      "action": "HouseOfManyFaces",
+      "folder": "22-house-of-many-faces",
+      "frame_count": 18,
+      "description": "FINISHER living mirror sequence: ready, pendant flare, summon tall narrow mirrored doorway nearby, open reflective corridor suggested by contained shard shapes, casting gesture, reflected translucent faceless silhouettes swing from mirrors (ONLY faint abstract silhouettes, not extra solid characters), several flashes of attacks, real fighter drives final palm, central mirror shatters into violet shards, shards spiral away, confident finishing pose, guard. One real Commodious body per cel. Keep mirrors/effects completely contained in cell. No opponent/gore/text",
+      "loop": false,
+      "suggested_fps": 12,
+      "frame_durations_ms": [
+        150,
+        150,
+        180,
+        180,
+        160,
+        130,
+        100,
+        90,
+        100,
+        90,
+        120,
+        120,
+        180,
+        200,
+        180,
+        220,
+        250,
+        300
+      ],
+      "frames": [
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_001.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_002.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_003.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_004.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_005.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_006.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_007.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_008.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_009.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_010.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_011.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_012.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_013.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_014.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_015.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_016.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_017.png",
+        "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_018.png"
+      ]
+    }
+  ],
+  "copy_super_contract": "BorrowedFace_Gameplay_Contract.json",
+  "production_note": "AI-drawn sprite assets with engine integration data. Gameplay timing, collision and transformation logic require engine implementation and verification.",
+  "effect_clips": [
+    {
+      "name": "Rune Palm Delayed Sigil",
+      "frame_count": 6,
+      "canvas": [
+        512,
+        512
+      ],
+      "pivot": [
+        256,
+        256
+      ],
+      "loop": false,
+      "frames": [
+        "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_001.png",
+        "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_002.png",
+        "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_003.png",
+        "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_004.png",
+        "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_005.png",
+        "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_006.png"
+      ],
+      "frame_durations_ms": [
+        70,
+        70,
+        100,
+        60,
+        80,
+        120
+      ],
+      "damage_event_delay_ms": 300,
+      "damage_event_delay_ticks_at_60hz": 18,
+      "usage": "Spawn at Rune Palm imprint contact. This effect stays at the world imprint location while Commodious can move. Trigger its delayed hit 18 active simulation ticks after spawning; the fifth cel shows the burst."
+    }
+  ],
+  "total_effect_frames": 6,
+  "total_png_files": 190
+}

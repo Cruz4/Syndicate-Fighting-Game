@@ -1,0 +1,88 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+== byte_brawler
+   1 Pixel Pop              VERIFIED  hits=4  2L > 5L > 5H > [Byte Kick]
+   2 Popup Skip             PARTIAL   hits=2  66 > 6L > 5H > [Web Dash] > 2L > [Grid Sweep]   [4/5 attacks connected]
+   3 Mirror Buffer          SETUP     hits=0  starts from a parry/counter catch (needs the defender to attack)
+   4 Arcade Launcher        PARTIAL   hits=2  2H > [Retro Uppercut] > j.H > j.L   [3/4 attacks connected]
+   5 Backdoor Cross         VERIFIED  hits=3  j.H > 5L > 6H > [Data Stream] > 2L
+   6 Glitch Sweep           PARTIAL   hits=1  44 > 2L > 5L > [Grid Sweep] > 66 > 5H   [1/4 attacks connected]
+   7 Lag Spike              VERIFIED  hits=4  [Web Dash] > 5L > 5H > [Byte Kick]
+   8 Viral Payload          VERIFIED  hits=4  2L > 5H > SP-[Viral Upload]
+   9 Drone Screen           VERIFIED  hits=4  j.L > 5L > 5H > SP-[The Trendsetter]
+  10 Global Sync Lock       PARTIAL   hits=3  2L > 5L > 5H > ULT-[Global Sync]   [3/4 attacks connected]
+
+== iron_bastion
+   1 Bunker Breaker         VERIFIED  hits=3  2L > 5H > [Club Sweep]
+   2 Shieldwall Drive       PARTIAL   hits=1  66 > [Shield Charge] > 5H > [Basement Slam]   [1/3 attacks connected]
+   3 Concrete Lift          PARTIAL   hits=1  j.H > 5L > 5H > [Riot Uppercut]   [2/4 attacks connected]
+   4 Stomp Quake            VERIFIED  hits=6  2L > 2H > [Tactical Stomp] > 5H
+   5 Bunker Ambush          PARTIAL   hits=1  [Iron Stand] > 6L > 5H > [Riot Uppercut]   [2/4 attacks connected]
+   6 Armor Ram              PARTIAL   hits=1  [Shield Charge] > 6H > [Basement Slam]   [1/3 attacks connected]
+   7 Iron Ceiling           PARTIAL   hits=1  j.H > 2L > 5H > [Club Sweep]   [2/4 attacks connected]
+   8 Vanguard Wallbreak     VERIFIED  hits=3  5L > 5H > SP-[Vanguard Strike]
+   9 Bulletproof Advance    VERIFIED  hits=2  2L > 5H > SP-[Bulletproof]
+  10 Gold Mine Finish       PARTIAL   hits=2  2L > 5H > ULT-[The Gold Mine]   [2/3 attacks connected]
+
+== sauce_boss
+   1 Tenderizer Tasting     VERIFIED  hits=4  2L > 5L > 5H > [Tenderizer]
+   2 Silver Platter Slide   PARTIAL   hits=1  66 > [Platter Slide] > 5L > 5H > [Cleaver Sweep]   [2/4 attacks connected]
+   3 Kitchen Lift           PARTIAL   hits=3  j.H > 5L > 5H > [Kitchen Rise]   [3/4 attacks connected]
+   4 Steam-Cross Special    VERIFIED  hits=3  2L > 5H > [Smoke Screen] > 6L > [Cleaver Sweep]
+   5 Order Up Punish        SETUP     hits=0  starts from a parry/counter catch (needs the defender to attack)
+   6 Cleaver-to-Counter     PARTIAL   hits=2  2L > 2L > [Cleaver Sweep] > 66 > 5H   [3/4 attacks connected]
+   7 Tray-to-Tenderizer     PARTIAL   hits=2  j.L > 5L > [Platter Slide] > 5H > [Tenderizer]   [3/5 attacks connected]
+   8 The Feast Course       PARTIAL   hits=2  5L > 5H > SP-[The Feast]   [2/3 attacks connected]
+   9 Heavy Market Serve     PARTIAL   hits=2  [Smoke Screen] > 5L > 5H > SP-[Heavy Market]   [3/4 attacks connected]
+  10 Masterpiece Service    PARTIAL   hits=2  2L > 5H > ULT-[The Masterpiece]   [2/3 attacks connected]
+
+== nocturne
+   1 Crimson Opening        PARTIAL   hits=1  j.H > 5L > 5H > [Fang Slash]   [2/4 attacks connected]
+   2 Bat-Through Crossup    VERIFIED  hits=2  66 > 6L > [Shadow Step] > 5L > 5H
+   3 Gothic Launch          PARTIAL   hits=2  2H > [Goth Uppercut] > j.H > [Vamp Kick]   [2/4 attacks connected]
+   4 Nightfall Trap         PARTIAL   hits=4  combo dropped before '66' (token 4/5)   [2L > 5H > [Low Spikes]]
+   5 Mist Reversal          PARTIAL   hits=1  [Mist Displace] > j.L > j.H > 5L   [2/4 attacks connected]
+   6 Raven Rush             PARTIAL   hits=1  j.H > 2L > 5H > [Shadow Step] > 6H   [3/5 attacks connected]
+   7 Fang-and-Flight        PARTIAL   hits=3  5L > 5L > 5H > [Goth Uppercut] > j.H   [4/5 attacks connected]
+   8 Rage Crescendo         PARTIAL   hits=1  j.H > 5L > 5H > SP-[Rage Subgenre]   [1/3 attacks connected]
+   9 Crimson Stage Dive     PARTIAL   hits=1  [Goth Uppercut] > j.H > SP-[Crimson Stage]   [1/3 attacks connected]
+  10 Narcissist's Finale    PARTIAL   hits=2  2L > 5H > ULT-[The Narcissist]   [2/3 attacks connected]
+
+== silent_verse
+   1 Quiet Meter            VERIFIED  hits=4  2L > 5L > 5H > [Poetic Jab]
+   2 Low Verse Sweep        SETUP     hits=0  starts from a parry/counter catch (needs the defender to attack)
+   3 Flip-Phrase Dive       PARTIAL   hits=4  [Acrobatic Flip] > j.H > 5L > [Zen Palm]   [3/4 attacks connected]
+   4 Mirage Refrain         VERIFIED  hits=2  5L > 5H > [Verse Shift] > 2L > 5H
+   5 Perfect Meter          SETUP     hits=0  starts from a parry/counter catch (needs the defender to attack)
+   6 Palm-to-Page           VERIFIED  hits=4  j.L > 2L > 5H > [Zen Palm]
+   7 Stillness Punish       SETUP     hits=0  starts from a parry/counter catch (needs the defender to attack)
+   8 Pulitzer Line Edit     VERIFIED  hits=3  5L > 5H > SP-[The Pulitzer]
+   9 Narrative Control      VERIFIED  hits=2  2L > 5H > SP-[Control the Narrative]
+  10 Masterpiece in One     PARTIAL   hits=2  j.H > 5L > 5H > ULT-[The Masterpiece]   [2/4 attacks connected]
+
+== tidal_captain
+   1 Deckhand Low Tide      VERIFIED  hits=4  2L > 5L > 5H > [Slide Deck]
+   2 Rubber Boat Bounce     FAILED    hits=2  combo dropped before '66' (token 2/4)   [[Toy Toss]]
+   3 Wavebreaker            PARTIAL   hits=1  j.H > 5L > 5H > [Rising Wave]   [2/4 attacks connected]
+   4 Bubble Pop Cross       VERIFIED  hits=4  [Bubble Warp] > 6L > 5H > [Anchor Kick]
+   5 Harpoon Reel-In        PARTIAL   hits=1  [Harpoon Hook] > 5L > 5H > [Slide Deck]   [2/4 attacks connected]
+   6 Slippery Harbor        PARTIAL   hits=4  66 > 2L > 2H > [Slide Deck] > 5L   [3/4 attacks connected]
+   7 Anchor from Above      PARTIAL   hits=1  j.L > j.H > 5L > [Harpoon Hook]   [3/4 attacks connected]
+   8 Yacht Party Wake       VERIFIED  hits=4  5L > 5H > SP-[The Yacht Party]
+   9 Neon Slick Spill       VERIFIED  hits=4  2L > 5H > SP-[Neon Aquarium]
+  10 Deep Dive Descent      FAILED    hits=2  combo dropped before '5H' (token 2/3)   [[Toy Toss]]
+
+== commodious_spells
+   1 Loc-Line Opening       VERIFIED  hits=4  2L > 5L > 5H > [Dread Lash]
+   2 Mirror-Side Script     PARTIAL   hits=2  66 > 6L > [Mirror Step] > 5L > 5H   [3/4 attacks connected]
+   3 Sigil Delay            FAILED    hits=0  no normal delayed rune hit
+   4 Crossfade Crown        PARTIAL   hits=2  2H > [Crossfade Lift] > j.H > j.L   [3/4 attacks connected]
+   5 Double-Take Ambush     PARTIAL   hits=2  j.H > 5L > [Double Take] > 6H > [Rune Palm]   [3/5 attacks connected]
+   6 Read-and-Return        SETUP     hits=0  starts from a parry/counter catch (needs the defender to attack)
+   7 Active-Loc Relay       PARTIAL   hits=2  [Dread Lash] > 66 > 2L > 5H > [Crossfade Lift]   [3/4 attacks connected]
+   8 Borrowed Face Window   VERIFIED  hits=2  5L > 5H > SP-[Borrowed Face]
+   9 Dread Constellation Lock FAILED    hits=2  combo dropped before '5H' (token 2/3)   [[Rune Palm]]
+  10 Many Faces Finale      PARTIAL   hits=1  j.H > 5L > 5H > ULT-[House of Many Faces]   [2/4 attacks connected]
+
+ROUTES=70  VERIFIED=23  PARTIAL=37  FAILED=4  NEEDS_SETUP=6

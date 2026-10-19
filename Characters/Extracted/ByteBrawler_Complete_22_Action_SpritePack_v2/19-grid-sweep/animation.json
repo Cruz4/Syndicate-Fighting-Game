@@ -1,0 +1,44 @@
+{
+  "action": "GridSweep",
+  "folder": "19-grid-sweep",
+  "cel_count": 8,
+  "description": "signature spinning crouch sweep, sinks low and plants one hand, rotates hips and extends lead leg along ground right, sweeping arc, tucked recovery and guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "19-grid-sweep/frames/ByteBrawler_GridSweep_001.png",
+    "19-grid-sweep/frames/ByteBrawler_GridSweep_002.png",
+    "19-grid-sweep/frames/ByteBrawler_GridSweep_003.png",
+    "19-grid-sweep/frames/ByteBrawler_GridSweep_004.png",
+    "19-grid-sweep/frames/ByteBrawler_GridSweep_005.png",
+    "19-grid-sweep/frames/ByteBrawler_GridSweep_006.png",
+    "19-grid-sweep/frames/ByteBrawler_GridSweep_007.png",
+    "19-grid-sweep/frames/ByteBrawler_GridSweep_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "214K",
+  "gameplay_timing_proposal": {
+    "startup": 8,
+    "active": 6,
+    "recovery": 24,
+    "verified_in_engine": false
+  }
+}

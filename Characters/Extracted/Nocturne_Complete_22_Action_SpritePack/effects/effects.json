@@ -1,0 +1,96 @@
+[
+  {
+    "name": "LowSpikes",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_001.png",
+      "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_002.png",
+      "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_003.png",
+      "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_004.png",
+      "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_005.png",
+      "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_006.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn on ground in front of Nocturne; align crystal bases with stage ground."
+  },
+  {
+    "name": "CrimsonStageWave",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_001.png",
+      "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_002.png",
+      "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_003.png",
+      "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_004.png",
+      "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_005.png",
+      "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_006.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn at outstretched palms on CrimsonStage cel 8; travel toward facing direction."
+  },
+  {
+    "name": "VinylStorm",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_001.png",
+      "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_002.png",
+      "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_003.png",
+      "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_004.png",
+      "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_005.png",
+      "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_006.png",
+      "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_007.png",
+      "effects/VinylStorm/frames/Nocturne_FX_VinylStorm_008.png"
+    ],
+    "suggested_fps": 12,
+    "loop": true,
+    "layer": "separate from character",
+    "spawn_instructions": "Attach storm center to victim during TheNarcissist cels 7\u201313; victim is separate actor."
+  },
+  {
+    "name": "CathedralPortal",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_001.png",
+      "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_002.png",
+      "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_003.png",
+      "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_004.png",
+      "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_005.png",
+      "effects/CathedralPortal/frames/Nocturne_FX_CathedralPortal_006.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn behind victim after finisher grab confirms; place below vinyl storm; fade out before return to guard."
+  }
+]

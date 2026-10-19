@@ -1,0 +1,33 @@
+{
+  "action": "CounterParry",
+  "folder": "10-counter-parry",
+  "cel_count": 6,
+  "description": "ordinary forearm deflect followed by quick elbow punish right, recover; no console prop",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "10-counter-parry/frames/ByteBrawler_CounterParry_001.png",
+    "10-counter-parry/frames/ByteBrawler_CounterParry_002.png",
+    "10-counter-parry/frames/ByteBrawler_CounterParry_003.png",
+    "10-counter-parry/frames/ByteBrawler_CounterParry_004.png",
+    "10-counter-parry/frames/ByteBrawler_CounterParry_005.png",
+    "10-counter-parry/frames/ByteBrawler_CounterParry_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

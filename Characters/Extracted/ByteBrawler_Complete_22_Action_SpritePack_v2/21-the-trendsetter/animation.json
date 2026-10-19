@@ -1,0 +1,52 @@
+{
+  "action": "TheTrendsetter",
+  "folder": "21-the-trendsetter",
+  "cel_count": 12,
+  "description": "SUPER deploy flying pixel drone, taps visor, raises compact remote controller, thumbs operate controls, gestures upward launch command, points right to target flashbang drop, watches target then stows remote and recovers. Drone and flashbang separate",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_001.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_002.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_003.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_004.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_005.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_006.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_007.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_008.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_009.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_010.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_011.png",
+    "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_012.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "214214H",
+  "gameplay_timing_proposal": {
+    "startup": 20,
+    "active": 0,
+    "recovery": 21,
+    "verified_in_engine": false
+  }
+}

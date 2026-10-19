@@ -1,0 +1,16 @@
+{
+  "action": "PlatterSlide",
+  "folder": "15-platter-slide",
+  "frame_count": 6,
+  "description": "bring out giant silver serving tray, ride low on tray sliding to right, low shoulder profile, brake and stand",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "15-platter-slide/frames/SauceBoss_PlatterSlide_001.png",
+    "15-platter-slide/frames/SauceBoss_PlatterSlide_002.png",
+    "15-platter-slide/frames/SauceBoss_PlatterSlide_003.png",
+    "15-platter-slide/frames/SauceBoss_PlatterSlide_004.png",
+    "15-platter-slide/frames/SauceBoss_PlatterSlide_005.png",
+    "15-platter-slide/frames/SauceBoss_PlatterSlide_006.png"
+  ]
+}

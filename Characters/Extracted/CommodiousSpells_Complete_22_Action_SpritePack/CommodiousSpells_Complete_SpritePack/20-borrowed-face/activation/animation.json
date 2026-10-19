@@ -1,0 +1,24 @@
+{
+  "action": "BorrowedFaceActivation",
+  "folder": "20-borrowed-face/activation",
+  "frame_count": 6,
+  "description": "opponent-copy super activation: guard, raise mirrored pendant, violet reflective aura wraps body, locs lift, silhouette becomes opaque violet mirror outline, a blank full-body mirrored silhouette replaces fighter. Only abstract blank silhouette, do NOT invent or depict an opponent. Ends in universal transition shimmer to swap in opponent sprites in engine",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    100,
+    100,
+    120,
+    120,
+    120,
+    80
+  ],
+  "frames": [
+    "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_001.png",
+    "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_002.png",
+    "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_003.png",
+    "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_004.png",
+    "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_005.png",
+    "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_006.png"
+  ]
+}

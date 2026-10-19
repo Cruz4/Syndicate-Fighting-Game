@@ -1,0 +1,33 @@
+{
+  "action": "HeavyNormal",
+  "folder": "07-heavy-normal",
+  "cel_count": 6,
+  "description": "torso windup, twisting horizontal backhand claw, extended contact, follow through, recoil and return, cape swings opposite body",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    7
+  ],
+  "frames": [
+    "07-heavy-normal/frames/Nocturne_HeavyNormal_001.png",
+    "07-heavy-normal/frames/Nocturne_HeavyNormal_002.png",
+    "07-heavy-normal/frames/Nocturne_HeavyNormal_003.png",
+    "07-heavy-normal/frames/Nocturne_HeavyNormal_004.png",
+    "07-heavy-normal/frames/Nocturne_HeavyNormal_005.png",
+    "07-heavy-normal/frames/Nocturne_HeavyNormal_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

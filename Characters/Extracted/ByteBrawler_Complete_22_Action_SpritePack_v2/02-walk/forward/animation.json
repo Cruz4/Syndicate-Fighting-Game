@@ -1,0 +1,33 @@
+{
+  "action": "WalkForward",
+  "folder": "02-walk/forward",
+  "cel_count": 6,
+  "description": "in-place forward swagger shuffle facing right, lead foot steps then rear follows, loose guarded hands, full gait cycle",
+  "loop": true,
+  "suggested_fps": 10,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "frames": [
+    "02-walk/forward/frames/ByteBrawler_WalkForward_001.png",
+    "02-walk/forward/frames/ByteBrawler_WalkForward_002.png",
+    "02-walk/forward/frames/ByteBrawler_WalkForward_003.png",
+    "02-walk/forward/frames/ByteBrawler_WalkForward_004.png",
+    "02-walk/forward/frames/ByteBrawler_WalkForward_005.png",
+    "02-walk/forward/frames/ByteBrawler_WalkForward_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

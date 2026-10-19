@@ -1,0 +1,6 @@
+SCRIPT ERROR: Parse Error: Could not find type "InputHub" in the current scope.
+   at: GDScript::reload (res://scripts/main.gd:13)
+SCRIPT ERROR: Parse Error: Identifier "InputHub" not declared in the current scope.
+   at: GDScript::reload (res://scripts/main.gd:18)
+ERROR: Failed to load script "res://scripts/main.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)

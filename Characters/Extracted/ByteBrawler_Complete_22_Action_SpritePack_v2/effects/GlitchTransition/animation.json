@@ -1,0 +1,23 @@
+{
+  "name": "GlitchTransition",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_001.png",
+    "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_002.png",
+    "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_003.png",
+    "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_004.png",
+    "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_005.png",
+    "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_006.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Attach to fighter during Teleport and DataStream dissolve/reform phases."
+}

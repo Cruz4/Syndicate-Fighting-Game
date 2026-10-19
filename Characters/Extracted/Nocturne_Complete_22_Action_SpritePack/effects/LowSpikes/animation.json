@@ -1,0 +1,23 @@
+{
+  "name": "LowSpikes",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_001.png",
+    "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_002.png",
+    "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_003.png",
+    "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_004.png",
+    "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_005.png",
+    "effects/LowSpikes/frames/Nocturne_FX_LowSpikes_006.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn on ground in front of Nocturne; align crystal bases with stage ground."
+}

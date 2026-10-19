@@ -1,0 +1,65 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+roster: ["byte_brawler", "iron_bastion", "sauce_boss", "nocturne", "silent_verse", "tidal_captain", "commodious_spells"]
+  ok   7 fighters in roster
+  ok   byte_brawler base clips (missing [])
+  ok   byte_brawler normals
+  ok   byte_brawler specials=9
+    5L su/ac/rec=3/2/9  5H=9/6/14  hp=1080  hitbox5L=[66.0, 3.0, 143.0, 249.0]
+  ok   iron_bastion base clips (missing [])
+  ok   iron_bastion normals
+  ok   iron_bastion specials=9
+    5L su/ac/rec=6/3/11  5H=9/6/13  hp=1200  hitbox5L=[66.0, 0.0, 235.0, 337.0]
+  ok   sauce_boss base clips (missing [])
+  ok   sauce_boss normals
+  ok   sauce_boss specials=9
+    5L su/ac/rec=4/4/8  5H=13/6/13  hp=1160  hitbox5L=[66.0, 0.0, 224.0, 300.0]
+  ok   nocturne base clips (missing [])
+  ok   nocturne normals
+  ok   nocturne specials=9
+    5L su/ac/rec=5/2/8  5H=9/6/13  hp=1080  hitbox5L=[66.0, 6.0, 235.0, 296.0]
+  ok   silent_verse base clips (missing [])
+  ok   silent_verse normals
+  ok   silent_verse specials=9
+    5L su/ac/rec=5/2/8  5H=9/6/19  hp=1120  hitbox5L=[44.0, 3.0, 230.0, 333.0]
+  ok   tidal_captain base clips (missing [])
+  ok   tidal_captain normals
+  ok   tidal_captain specials=9
+    5L su/ac/rec=5/2/8  5H=9/6/14  hp=1080  hitbox5L=[66.0, 0.0, 175.0, 274.0]
+  ok   commodious_spells base clips (missing [])
+  ok   commodious_spells normals
+  ok   commodious_spells specials=9
+    5L su/ac/rec=5/4/8  5H=13/4/13  hp=1120  hitbox5L=[66.0, 0.0, 212.0, 226.0]
+-- input motion parser
+  ok   236 recognised (2,3,6)
+  ok   214 not recognised from 236
+  ok   236 recognised with skipped diagonal (2,6)
+  ok   236 rejected from 3,6 only
+  ok   66 double tap
+  ok   held forward is not a double tap
+-- scripted: 5L connects
+  ok   5L hits once (hits=1)
+  ok   defender lost hp
+-- scripted: 236K special (Byte Kick) with command parse
+  ok   236K starts a move
+-- scripted: link 2L > 5L
+  ok   2L then 5L links (hits=6)
+-- CPU vs CPU soak (all pairs, 2400 ticks each)
+  byte_brawler     vs iron_bastion     hits=27 blocks=17 dmg=1570 ko=0 super=2 proj=0 states=14 rounds=[0, 0]
+  iron_bastion     vs sauce_boss       hits=22 blocks=21 dmg=1420 ko=1 super=2 proj=0 states=12 rounds=[1, 0]
+  sauce_boss       vs nocturne         hits=24 blocks=17 dmg=1430 ko=1 super=1 proj=0 states=15 rounds=[0, 1]
+  nocturne         vs silent_verse     hits=33 blocks=15 dmg=1637 ko=0 super=4 proj=4 states=14 rounds=[0, 0]
+  silent_verse     vs tidal_captain    hits=24 blocks=11 dmg=1525 ko=1 super=1 proj=0 states=16 rounds=[1, 0]
+  tidal_captain    vs commodious_spells hits=29 blocks=15 dmg=1301 ko=1 super=0 proj=0 states=16 rounds=[0, 1]
+  commodious_spells vs byte_brawler     hits=24 blocks=22 dmg=1493 ko=0 super=4 proj=1 states=15 rounds=[0, 0]
+  ok   CPU fights produce hits (183)
+  ok   blocks happen (118)
+  ok   projectiles fired (5)
+-- full match flow (CPU vs CPU until match over)
+  byte_brawler vs iron_bastion: over=true ticks=6172 wins=[0, 2] rounds_ko=2 supers=9 finishers=0 maxcombo=6
+  ok   byte_brawler vs iron_bastion reaches match over
+  nocturne vs tidal_captain: over=true ticks=4359 wins=[2, 0] rounds_ko=2 supers=3 finishers=0 maxcombo=4
+  ok   nocturne vs tidal_captain reaches match over
+  sauce_boss vs silent_verse: over=true ticks=4657 wins=[0, 2] rounds_ko=2 supers=6 finishers=0 maxcombo=5
+  ok   sauce_boss vs silent_verse reaches match over
+RESULT: PASS (0 failures)

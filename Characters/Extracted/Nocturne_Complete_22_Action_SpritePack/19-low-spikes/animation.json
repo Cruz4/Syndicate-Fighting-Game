@@ -1,0 +1,40 @@
+{
+  "action": "LowSpikes",
+  "folder": "19-low-spikes",
+  "cel_count": 6,
+  "description": "ground crystal summoning character-only gesture: guard, crouch with open hand, claw strikes floor, palm rises directing crystals right, hand withdraws, guard; do NOT draw crystals into character cels, separate effect follows",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    5,
+    4,
+    12,
+    8,
+    10
+  ],
+  "frames": [
+    "19-low-spikes/frames/Nocturne_LowSpikes_001.png",
+    "19-low-spikes/frames/Nocturne_LowSpikes_002.png",
+    "19-low-spikes/frames/Nocturne_LowSpikes_003.png",
+    "19-low-spikes/frames/Nocturne_LowSpikes_004.png",
+    "19-low-spikes/frames/Nocturne_LowSpikes_005.png",
+    "19-low-spikes/frames/Nocturne_LowSpikes_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "214L",
+  "gameplay_timing_proposal": {
+    "startup": 14,
+    "active": 12,
+    "recovery": 18,
+    "verified_in_engine": false
+  }
+}

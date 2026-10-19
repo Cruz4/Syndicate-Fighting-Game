@@ -1,0 +1,64 @@
+{
+  "action": "DeepDive",
+  "folder": "22-deep-dive",
+  "cel_count": 18,
+  "description": "FINISHER lava lamp trap command character-only: sea legs guard, raises wheel like sonic control, rotates wheel deliberately, points to victim right, arms frame tall imaginary lamp, palms press inward increasing pressure, turns wheel abruptly, snaps fingers commanding sonic bass, braces for shatter, shields face, coat settles, tips captain hat, smiles and returns guard. No lamp/opponent/shards/giant effect in character cels",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    6,
+    5,
+    5,
+    4,
+    4,
+    6,
+    5,
+    5,
+    4,
+    10,
+    6,
+    6,
+    5,
+    4,
+    5,
+    5,
+    6,
+    9
+  ],
+  "frames": [
+    "22-deep-dive/frames/TidalCaptain_DeepDive_001.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_002.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_003.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_004.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_005.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_006.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_007.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_008.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_009.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_010.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_011.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_012.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_013.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_014.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_015.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_016.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_017.png",
+    "22-deep-dive/frames/TidalCaptain_DeepDive_018.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236236H",
+  "gameplay_timing_proposal": {
+    "startup": 38,
+    "active": 12,
+    "recovery": 18,
+    "verified_in_engine": false
+  }
+}

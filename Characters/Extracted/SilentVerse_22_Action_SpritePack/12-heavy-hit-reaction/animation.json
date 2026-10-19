@@ -1,0 +1,33 @@
+{
+  "action": "HeavyHitReaction",
+  "folder": "12-heavy-hit-reaction",
+  "cel_count": 6,
+  "description": "heavy body impact reaction: torso jolts, breath knocked out, bends at waist, rear foot catches weight, slowly straightens, guarded stagger; hoodie hood stays up",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    5,
+    5,
+    4,
+    5,
+    7
+  ],
+  "frames": [
+    "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_001.png",
+    "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_002.png",
+    "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_003.png",
+    "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_004.png",
+    "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_005.png",
+    "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

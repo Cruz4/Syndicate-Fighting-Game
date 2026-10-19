@@ -1,0 +1,915 @@
+{
+  "name": "Tidal Captain",
+  "identity": "Black male eccentric sea captain",
+  "appearance": "Dark-brown skin, long gold-tied locs, salt-and-pepper beard, blue round glasses, white anchor captain hat, bright red rubber raincoat, striped sailor shirt, black rolled trousers, mismatched orange rain boots, glowing translucent aqua toy steering wheel.",
+  "archetype": "Playful Zoner / Trapper",
+  "stats": {
+    "STR": 2,
+    "SPD": 4,
+    "DEF": 2,
+    "TECH": 5
+  },
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "action_groups": 22,
+  "clips": [
+    {
+      "action": "Idle",
+      "folder": "01-idle",
+      "cel_count": 8,
+      "description": "unique sea-legs idle: relaxed wide knees and gentle rhythmic torso sway, toy wheel turns slightly left right as if steering a rocking ship, coat hems and locs lag, both boots planted, seamless loop",
+      "loop": true,
+      "suggested_fps": 10,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        10,
+        11,
+        10,
+        9,
+        10,
+        11,
+        10,
+        9
+      ],
+      "frames": [
+        "01-idle/frames/TidalCaptain_Idle_001.png",
+        "01-idle/frames/TidalCaptain_Idle_002.png",
+        "01-idle/frames/TidalCaptain_Idle_003.png",
+        "01-idle/frames/TidalCaptain_Idle_004.png",
+        "01-idle/frames/TidalCaptain_Idle_005.png",
+        "01-idle/frames/TidalCaptain_Idle_006.png",
+        "01-idle/frames/TidalCaptain_Idle_007.png",
+        "01-idle/frames/TidalCaptain_Idle_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "WalkForward",
+      "folder": "02-walk/forward",
+      "cel_count": 6,
+      "description": "in-place forward sailor shuffle, rolling heel-to-toe boots, wide sea legs, toy wheel held chest height, relaxed shoulders, full gait cycle",
+      "loop": true,
+      "suggested_fps": 10,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        4,
+        4,
+        5,
+        4,
+        4
+      ],
+      "frames": [
+        "02-walk/forward/frames/TidalCaptain_WalkForward_001.png",
+        "02-walk/forward/frames/TidalCaptain_WalkForward_002.png",
+        "02-walk/forward/frames/TidalCaptain_WalkForward_003.png",
+        "02-walk/forward/frames/TidalCaptain_WalkForward_004.png",
+        "02-walk/forward/frames/TidalCaptain_WalkForward_005.png",
+        "02-walk/forward/frames/TidalCaptain_WalkForward_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "WalkBackward",
+      "folder": "02-walk/backward",
+      "cel_count": 6,
+      "description": "in-place backward cautious sailor shuffle facing right, rear boot retreats first, rocking balance, toy wheel guarded, full cycle",
+      "loop": true,
+      "suggested_fps": 10,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        4,
+        4,
+        5,
+        4,
+        4
+      ],
+      "frames": [
+        "02-walk/backward/frames/TidalCaptain_WalkBackward_001.png",
+        "02-walk/backward/frames/TidalCaptain_WalkBackward_002.png",
+        "02-walk/backward/frames/TidalCaptain_WalkBackward_003.png",
+        "02-walk/backward/frames/TidalCaptain_WalkBackward_004.png",
+        "02-walk/backward/frames/TidalCaptain_WalkBackward_005.png",
+        "02-walk/backward/frames/TidalCaptain_WalkBackward_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Crouch",
+      "folder": "03-crouch",
+      "cel_count": 4,
+      "description": "knees bend into compact guarded squat, wheel held close chest, coat bunches, settles low",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "03-crouch/frames/TidalCaptain_Crouch_001.png",
+        "03-crouch/frames/TidalCaptain_Crouch_002.png",
+        "03-crouch/frames/TidalCaptain_Crouch_003.png",
+        "03-crouch/frames/TidalCaptain_Crouch_004.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Jump",
+      "folder": "04-jump",
+      "cel_count": 6,
+      "description": "knee load, spring upward, knees tucked at apex with wheel secure, descent, boot landing compression, return sea legs",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        4,
+        7,
+        4,
+        5,
+        6
+      ],
+      "frames": [
+        "04-jump/frames/TidalCaptain_Jump_001.png",
+        "04-jump/frames/TidalCaptain_Jump_002.png",
+        "04-jump/frames/TidalCaptain_Jump_003.png",
+        "04-jump/frames/TidalCaptain_Jump_004.png",
+        "04-jump/frames/TidalCaptain_Jump_005.png",
+        "04-jump/frames/TidalCaptain_Jump_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Dash",
+      "folder": "05-dash",
+      "cel_count": 6,
+      "description": "quick upright sailor sprint burst in place, short pumping steps and forward lean while clutching wheel, brake recover; no slide",
+      "loop": false,
+      "suggested_fps": 16,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "05-dash/frames/TidalCaptain_Dash_001.png",
+        "05-dash/frames/TidalCaptain_Dash_002.png",
+        "05-dash/frames/TidalCaptain_Dash_003.png",
+        "05-dash/frames/TidalCaptain_Dash_004.png",
+        "05-dash/frames/TidalCaptain_Dash_005.png",
+        "05-dash/frames/TidalCaptain_Dash_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "LightQuick",
+      "folder": "06-light-quick",
+      "cel_count": 4,
+      "description": "fast open-palm slap right with free hand while other grips toy wheel at waist, immediate recoil",
+      "loop": false,
+      "suggested_fps": 16,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        2,
+        2,
+        7
+      ],
+      "frames": [
+        "06-light-quick/frames/TidalCaptain_LightQuick_001.png",
+        "06-light-quick/frames/TidalCaptain_LightQuick_002.png",
+        "06-light-quick/frames/TidalCaptain_LightQuick_003.png",
+        "06-light-quick/frames/TidalCaptain_LightQuick_004.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "HeavyNormal",
+      "folder": "07-heavy-normal",
+      "cel_count": 8,
+      "description": "big shoulder-and-hip windup, drives toy steering wheel forward with both hands for heavy body bash, recoil and guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "07-heavy-normal/frames/TidalCaptain_HeavyNormal_001.png",
+        "07-heavy-normal/frames/TidalCaptain_HeavyNormal_002.png",
+        "07-heavy-normal/frames/TidalCaptain_HeavyNormal_003.png",
+        "07-heavy-normal/frames/TidalCaptain_HeavyNormal_004.png",
+        "07-heavy-normal/frames/TidalCaptain_HeavyNormal_005.png",
+        "07-heavy-normal/frames/TidalCaptain_HeavyNormal_006.png",
+        "07-heavy-normal/frames/TidalCaptain_HeavyNormal_007.png",
+        "07-heavy-normal/frames/TidalCaptain_HeavyNormal_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "LowSweep",
+      "folder": "08-low-sweep",
+      "cel_count": 6,
+      "description": "ordinary short low boot kick to right shin, weight dip, extend boot, retract, guard; no full spin",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "08-low-sweep/frames/TidalCaptain_LowSweep_001.png",
+        "08-low-sweep/frames/TidalCaptain_LowSweep_002.png",
+        "08-low-sweep/frames/TidalCaptain_LowSweep_003.png",
+        "08-low-sweep/frames/TidalCaptain_LowSweep_004.png",
+        "08-low-sweep/frames/TidalCaptain_LowSweep_005.png",
+        "08-low-sweep/frames/TidalCaptain_LowSweep_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Teleport",
+      "folder": "09-teleport",
+      "cel_count": 6,
+      "description": "generic salt-spray blink character-only, wheel rotates at chest, body becomes watery pale silhouette then sparse droplets, reforms and guard; no giant bubble",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "09-teleport/frames/TidalCaptain_Teleport_001.png",
+        "09-teleport/frames/TidalCaptain_Teleport_002.png",
+        "09-teleport/frames/TidalCaptain_Teleport_003.png",
+        "09-teleport/frames/TidalCaptain_Teleport_004.png",
+        "09-teleport/frames/TidalCaptain_Teleport_005.png",
+        "09-teleport/frames/TidalCaptain_Teleport_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "CounterParry",
+      "folder": "10-counter-parry",
+      "cel_count": 6,
+      "description": "wheel raised to deflect right, quick wrist rotation catches imagined strike, free hand backfist punish, guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        2,
+        2,
+        4,
+        4,
+        8
+      ],
+      "frames": [
+        "10-counter-parry/frames/TidalCaptain_CounterParry_001.png",
+        "10-counter-parry/frames/TidalCaptain_CounterParry_002.png",
+        "10-counter-parry/frames/TidalCaptain_CounterParry_003.png",
+        "10-counter-parry/frames/TidalCaptain_CounterParry_004.png",
+        "10-counter-parry/frames/TidalCaptain_CounterParry_005.png",
+        "10-counter-parry/frames/TidalCaptain_CounterParry_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "LightHitReaction",
+      "folder": "11-light-hit-reaction",
+      "cel_count": 4,
+      "description": "small shoulder recoil and head flinch, hands tighten on wheel, knees catch balance, guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_001.png",
+        "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_002.png",
+        "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_003.png",
+        "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_004.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "HeavyHitReaction",
+      "folder": "12-heavy-hit-reaction",
+      "cel_count": 6,
+      "description": "heavy chest impact bends torso backward then forward, boot stumbles to catch balance, wheel clutched, recover",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_001.png",
+        "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_002.png",
+        "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_003.png",
+        "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_004.png",
+        "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_005.png",
+        "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Knockout",
+      "folder": "13-knockout",
+      "cel_count": 8,
+      "description": "knees buckle, tips sideways clutching wheel, falls on side, full head hat and both boots visible, coat settles prone defeated hold",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        4,
+        5,
+        5,
+        6,
+        8,
+        12,
+        30
+      ],
+      "frames": [
+        "13-knockout/frames/TidalCaptain_Knockout_001.png",
+        "13-knockout/frames/TidalCaptain_Knockout_002.png",
+        "13-knockout/frames/TidalCaptain_Knockout_003.png",
+        "13-knockout/frames/TidalCaptain_Knockout_004.png",
+        "13-knockout/frames/TidalCaptain_Knockout_005.png",
+        "13-knockout/frames/TidalCaptain_Knockout_006.png",
+        "13-knockout/frames/TidalCaptain_Knockout_007.png",
+        "13-knockout/frames/TidalCaptain_Knockout_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "AnchorKick",
+      "folder": "14-anchor-kick",
+      "cel_count": 8,
+      "description": "signature heavy spinning kick: wheel tucked one hand, pivots supporting boot, torso spins, sweeping rear heel extends right with strong hip rotation, full spin completes, retract and guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        5,
+        9
+      ],
+      "frames": [
+        "14-anchor-kick/frames/TidalCaptain_AnchorKick_001.png",
+        "14-anchor-kick/frames/TidalCaptain_AnchorKick_002.png",
+        "14-anchor-kick/frames/TidalCaptain_AnchorKick_003.png",
+        "14-anchor-kick/frames/TidalCaptain_AnchorKick_004.png",
+        "14-anchor-kick/frames/TidalCaptain_AnchorKick_005.png",
+        "14-anchor-kick/frames/TidalCaptain_AnchorKick_006.png",
+        "14-anchor-kick/frames/TidalCaptain_AnchorKick_007.png",
+        "14-anchor-kick/frames/TidalCaptain_AnchorKick_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "214K",
+      "gameplay_timing_proposal": {
+        "startup": 10,
+        "active": 7,
+        "recovery": 18,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "SlideDeck",
+      "folder": "15-slide-deck",
+      "cel_count": 6,
+      "description": "signature slippery low slide: drops hip, extends one boot far right along floor other knee tucked, wheel braced at torso, low travel pose, friction brake, rises; root in place engine handles travel",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        3,
+        5,
+        7,
+        4,
+        8
+      ],
+      "frames": [
+        "15-slide-deck/frames/TidalCaptain_SlideDeck_001.png",
+        "15-slide-deck/frames/TidalCaptain_SlideDeck_002.png",
+        "15-slide-deck/frames/TidalCaptain_SlideDeck_003.png",
+        "15-slide-deck/frames/TidalCaptain_SlideDeck_004.png",
+        "15-slide-deck/frames/TidalCaptain_SlideDeck_005.png",
+        "15-slide-deck/frames/TidalCaptain_SlideDeck_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236K",
+      "gameplay_timing_proposal": {
+        "startup": 6,
+        "active": 12,
+        "recovery": 14,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "ToyToss",
+      "folder": "16-toy-toss",
+      "cel_count": 8,
+      "description": "signature throws small rubber toy boat: one hand secures wheel, free hand draws compact yellow pink boat, winds back, releases right underhand, followthrough, retract and guard. No detached flying boat in cels",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        4,
+        5,
+        3,
+        2,
+        4,
+        5,
+        8
+      ],
+      "frames": [
+        "16-toy-toss/frames/TidalCaptain_ToyToss_001.png",
+        "16-toy-toss/frames/TidalCaptain_ToyToss_002.png",
+        "16-toy-toss/frames/TidalCaptain_ToyToss_003.png",
+        "16-toy-toss/frames/TidalCaptain_ToyToss_004.png",
+        "16-toy-toss/frames/TidalCaptain_ToyToss_005.png",
+        "16-toy-toss/frames/TidalCaptain_ToyToss_006.png",
+        "16-toy-toss/frames/TidalCaptain_ToyToss_007.png",
+        "16-toy-toss/frames/TidalCaptain_ToyToss_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236L",
+      "gameplay_timing_proposal": {
+        "startup": 10,
+        "active": 4,
+        "recovery": 20,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "RisingWave",
+      "folder": "17-rising-wave",
+      "cel_count": 8,
+      "description": "signature anti-air vertical jump kick: crouch load, rising knee chamber, boot extends sharply upward right, airborne kick peak, retract knee, descend land and guard; wheel secured",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        3,
+        3,
+        5,
+        4,
+        4,
+        5,
+        9
+      ],
+      "frames": [
+        "17-rising-wave/frames/TidalCaptain_RisingWave_001.png",
+        "17-rising-wave/frames/TidalCaptain_RisingWave_002.png",
+        "17-rising-wave/frames/TidalCaptain_RisingWave_003.png",
+        "17-rising-wave/frames/TidalCaptain_RisingWave_004.png",
+        "17-rising-wave/frames/TidalCaptain_RisingWave_005.png",
+        "17-rising-wave/frames/TidalCaptain_RisingWave_006.png",
+        "17-rising-wave/frames/TidalCaptain_RisingWave_007.png",
+        "17-rising-wave/frames/TidalCaptain_RisingWave_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "623K",
+      "gameplay_timing_proposal": {
+        "startup": 7,
+        "active": 8,
+        "recovery": 22,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "BubbleWarp",
+      "folder": "18-bubble-warp",
+      "cel_count": 8,
+      "description": "signature bubble teleport body-only: wheel rotates, knees tuck, body becomes translucent watery silhouette, sparse tiny droplets where body disappears, reforms crouched then pops upright guard. Giant soap bubble supplied separately",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        8
+      ],
+      "frames": [
+        "18-bubble-warp/frames/TidalCaptain_BubbleWarp_001.png",
+        "18-bubble-warp/frames/TidalCaptain_BubbleWarp_002.png",
+        "18-bubble-warp/frames/TidalCaptain_BubbleWarp_003.png",
+        "18-bubble-warp/frames/TidalCaptain_BubbleWarp_004.png",
+        "18-bubble-warp/frames/TidalCaptain_BubbleWarp_005.png",
+        "18-bubble-warp/frames/TidalCaptain_BubbleWarp_006.png",
+        "18-bubble-warp/frames/TidalCaptain_BubbleWarp_007.png",
+        "18-bubble-warp/frames/TidalCaptain_BubbleWarp_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "22M",
+      "gameplay_timing_proposal": {
+        "startup": 10,
+        "active": 0,
+        "recovery": 25,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "HarpoonHook",
+      "folder": "19-harpoon-hook",
+      "cel_count": 8,
+      "description": "signature command grab cast-and-reel: wheel secured left hand, right hand reaches forward with small blunt toy hook handle, casts gesture right, arm extends, braces boots and pulls fist back strongly, recovers. No detached hook or long rope in body cels",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        5,
+        3,
+        4,
+        4,
+        6,
+        5,
+        8
+      ],
+      "frames": [
+        "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_001.png",
+        "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_002.png",
+        "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_003.png",
+        "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_004.png",
+        "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_005.png",
+        "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_006.png",
+        "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_007.png",
+        "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "63214H",
+      "gameplay_timing_proposal": {
+        "startup": 11,
+        "active": 5,
+        "recovery": 20,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "TheYachtParty",
+      "folder": "20-the-yacht-party",
+      "cel_count": 12,
+      "description": "SUPER submarine summon character-only: sea legs guard, cranks toy wheel, points right grandly, plants boots, sweeps free arm forward like launching ship, salutes, gives exuberant thumbs-up, returns wheel guard. NO submarine or detached object in cels",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        5,
+        4,
+        4,
+        5,
+        6,
+        5,
+        4,
+        5,
+        6,
+        5,
+        8
+      ],
+      "frames": [
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_001.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_002.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_003.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_004.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_005.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_006.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_007.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_008.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_009.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_010.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_011.png",
+        "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_012.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236236L",
+      "gameplay_timing_proposal": {
+        "startup": 20,
+        "active": 0,
+        "recovery": 21,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "NeonAquarium",
+      "folder": "21-neon-aquarium",
+      "cel_count": 12,
+      "description": "SUPER slick spill character-only: wheel held one hand, draws small neon canister from coat, uncaps, crouches and tilts spout toward floor right, pours gesture, lifts empty canister, stows, stands guard. NO puddle/oil stream in cels, effect separate",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        5,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        5,
+        5,
+        8
+      ],
+      "frames": [
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_001.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_002.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_003.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_004.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_005.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_006.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_007.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_008.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_009.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_010.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_011.png",
+        "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_012.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "214214H",
+      "gameplay_timing_proposal": {
+        "startup": 18,
+        "active": 0,
+        "recovery": 23,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "DeepDive",
+      "folder": "22-deep-dive",
+      "cel_count": 18,
+      "description": "FINISHER lava lamp trap command character-only: sea legs guard, raises wheel like sonic control, rotates wheel deliberately, points to victim right, arms frame tall imaginary lamp, palms press inward increasing pressure, turns wheel abruptly, snaps fingers commanding sonic bass, braces for shatter, shields face, coat settles, tips captain hat, smiles and returns guard. No lamp/opponent/shards/giant effect in character cels",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        6,
+        5,
+        5,
+        4,
+        4,
+        6,
+        5,
+        5,
+        4,
+        10,
+        6,
+        6,
+        5,
+        4,
+        5,
+        5,
+        6,
+        9
+      ],
+      "frames": [
+        "22-deep-dive/frames/TidalCaptain_DeepDive_001.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_002.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_003.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_004.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_005.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_006.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_007.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_008.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_009.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_010.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_011.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_012.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_013.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_014.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_015.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_016.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_017.png",
+        "22-deep-dive/frames/TidalCaptain_DeepDive_018.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236236H",
+      "gameplay_timing_proposal": {
+        "startup": 38,
+        "active": 12,
+        "recovery": 18,
+        "verified_in_engine": false
+      }
+    }
+  ],
+  "character_frame_count": 172,
+  "engine_implemented": false
+}

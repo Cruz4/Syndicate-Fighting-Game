@@ -1,0 +1,28 @@
+{
+  "action": "HeavyNormal",
+  "folder": "07-heavy-normal",
+  "frame_count": 8,
+  "description": "committed spinning forearm-and-palm heavy strike to right: windup, turn shoulder, drive palm, hit follow through, recover; long locs whip in arc",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    90,
+    90,
+    55,
+    40,
+    70,
+    50,
+    75,
+    100
+  ],
+  "frames": [
+    "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_001.png",
+    "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_002.png",
+    "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_003.png",
+    "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_004.png",
+    "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_005.png",
+    "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_006.png",
+    "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_007.png",
+    "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_008.png"
+  ]
+}

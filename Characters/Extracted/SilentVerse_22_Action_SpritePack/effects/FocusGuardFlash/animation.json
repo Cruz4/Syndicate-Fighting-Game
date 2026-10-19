@@ -1,0 +1,22 @@
+{
+  "name": "FocusGuardFlash",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_001.png",
+    "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_002.png",
+    "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_003.png",
+    "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_004.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "sustain_loop_frame_range": null,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn at forward wrapped hand on successful FocusGuard perfect parry; trigger meter gain separately in engine."
+}

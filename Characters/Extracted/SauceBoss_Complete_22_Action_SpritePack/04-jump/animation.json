@@ -1,0 +1,18 @@
+{
+  "action": "Jump",
+  "folder": "04-jump",
+  "frame_count": 8,
+  "description": "deep anticipation squat, push off, rise, airborne tucked knees, apex, descent, heavy landing, recover",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "04-jump/frames/SauceBoss_Jump_001.png",
+    "04-jump/frames/SauceBoss_Jump_002.png",
+    "04-jump/frames/SauceBoss_Jump_003.png",
+    "04-jump/frames/SauceBoss_Jump_004.png",
+    "04-jump/frames/SauceBoss_Jump_005.png",
+    "04-jump/frames/SauceBoss_Jump_006.png",
+    "04-jump/frames/SauceBoss_Jump_007.png",
+    "04-jump/frames/SauceBoss_Jump_008.png"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "action": "TheMasterpiece",
+  "folder": "22-the-masterpiece",
+  "frame_count": 18,
+  "description": "FINISHER chef summons giant brick pizza oven to right, opens door, pushes invisible opponent inside, closes oven, braces, oven glows and erupts stylized orange heat/flames, chef victorious flourish and ready. Chef and oven remain fully within each cell, no opponent, no gore",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_001.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_002.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_003.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_004.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_005.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_006.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_007.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_008.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_009.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_010.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_011.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_012.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_013.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_014.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_015.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_016.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_017.png",
+    "22-the-masterpiece/frames/SauceBoss_TheMasterpiece_018.png"
+  ]
+}

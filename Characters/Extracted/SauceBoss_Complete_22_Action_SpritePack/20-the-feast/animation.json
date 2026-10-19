@@ -1,0 +1,22 @@
+{
+  "action": "TheFeast",
+  "folder": "20-the-feast",
+  "frame_count": 12,
+  "description": "SUPER command grab sequence: reach and catch empty air, lift opponent silhouette NOT drawn, generate dining table beside self, slam down through table, wood fragments, recover; show only chef and table, all pieces contained",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "20-the-feast/frames/SauceBoss_TheFeast_001.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_002.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_003.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_004.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_005.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_006.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_007.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_008.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_009.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_010.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_011.png",
+    "20-the-feast/frames/SauceBoss_TheFeast_012.png"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "mode": "built-in image generation",
+  "prompts": [
+    {
+      "index": 0,
+      "a": [
+        "01-idle",
+        "Idle",
+        8,
+        "playful gamer guard, subtle alternating heel rock and relaxed finger taps on glove, breathing and jacket settling, feet planted, seamless loop"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, Idle. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 8 DISTINCT sequential full-body cels in 4 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: playful gamer guard, subtle alternating heel rock and relaxed finger taps on glove, breathing and jacket settling, feet planted, seamless loop. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-23ed2cbb-2c3f-40bb-aac6-8c336ee9ba3b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 1,
+      "a": [
+        "02-walk/forward",
+        "WalkForward",
+        6,
+        "in-place forward swagger shuffle facing right, lead foot steps then rear follows, loose guarded hands, full gait cycle"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, WalkForward. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: in-place forward swagger shuffle facing right, lead foot steps then rear follows, loose guarded hands, full gait cycle. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-98d5e72a-4523-4ced-a893-f42ba88849dd.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 2,
+      "a": [
+        "02-walk/backward",
+        "WalkBackward",
+        6,
+        "in-place backward guarded shuffle facing right, rear foot retreats first and front follows, cautious head tilt, full loop"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, WalkBackward. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: in-place backward guarded shuffle facing right, rear foot retreats first and front follows, cautious head tilt, full loop. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-7604e77b-fd21-4fa0-b787-ad8b625bbaa4.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 3,
+      "a": [
+        "03-crouch",
+        "Crouch",
+        4,
+        "guard to compact knees-bent crouch, elbows protect visor, holds low"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, Crouch. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 4 DISTINCT sequential full-body cels in 2 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: guard to compact knees-bent crouch, elbows protect visor, holds low. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-f6085ab2-611a-4e0d-8732-ac26087f7022.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 4,
+      "a": [
+        "04-jump",
+        "Jump",
+        6,
+        "crouch load, takeoff, knees tucked apex, descent, landing compression, recover; airborne vertical motion visible"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, Jump. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: crouch load, takeoff, knees tucked apex, descent, landing compression, recover; airborne vertical motion visible. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-9ca7b8a8-7a9d-4419-bd8b-c2c0b8a22c53.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 5,
+      "a": [
+        "05-dash",
+        "Dash",
+        6,
+        "quick upright running burst in place with forward lean and pumping arms, brake and recover; distinct from low Web Dash"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, Dash. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: quick upright running burst in place with forward lean and pumping arms, brake and recover; distinct from low Web Dash. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-d71ee70f-2cf1-45c7-a0b5-abc9386baf7c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 6,
+      "a": [
+        "06-light-quick",
+        "LightQuick",
+        4,
+        "snappy lead fist jab to right, minimal windup, full contact and recoil"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, LightQuick. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 4 DISTINCT sequential full-body cels in 2 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: snappy lead fist jab to right, minimal windup, full contact and recoil. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-b05a4aa0-7936-4dde-b1db-6f3bd42d5d72.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 7,
+      "a": [
+        "07-heavy-normal",
+        "HeavyNormal",
+        8,
+        "rear fist overhand punch with hip windup, shoulder rotation, forceful contact and deliberate guard recovery"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, HeavyNormal. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 8 DISTINCT sequential full-body cels in 4 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: rear fist overhand punch with hip windup, shoulder rotation, forceful contact and deliberate guard recovery. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-2f67bca8-0c95-4745-bcd2-fe1909810446.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 8,
+      "a": [
+        "08-low-sweep",
+        "LowSweep",
+        6,
+        "ordinary short low shin kick, dip knee extend foot right retract and return guard; distinct from spinning Grid Sweep"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, LowSweep. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: ordinary short low shin kick, dip knee extend foot right retract and return guard; distinct from spinning Grid Sweep. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-03b590ae-d5b4-4abc-9219-f50bbdc4dbe9.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 9,
+      "a": [
+        "09-teleport",
+        "Teleport",
+        6,
+        "generic blink animation, glove taps visor, compact cyan silhouette, sparse digital traces, reforms and guard"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, Teleport. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: generic blink animation, glove taps visor, compact cyan silhouette, sparse digital traces, reforms and guard. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-425ad3ba-8183-4545-9814-e90d87e57769.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 10,
+      "a": [
+        "10-counter-parry",
+        "CounterParry",
+        6,
+        "ordinary forearm deflect followed by quick elbow punish right, recover; no console prop"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, CounterParry. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: ordinary forearm deflect followed by quick elbow punish right, recover; no console prop. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-eef7bb6d-6ab3-43b0-9e77-0850a6cde731.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 11,
+      "a": [
+        "11-light-hit-reaction",
+        "LightHitReaction",
+        4,
+        "small chest hit recoil, visor tilts slightly, feet catch balance, regain guard"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, LightHitReaction. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 4 DISTINCT sequential full-body cels in 2 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: small chest hit recoil, visor tilts slightly, feet catch balance, regain guard. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-67006ca2-7fbb-4c5f-9770-3ae250ba9a22.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 12,
+      "a": [
+        "12-heavy-hit-reaction",
+        "HeavyHitReaction",
+        6,
+        "heavy impact bends torso backward then forward, stumbling foot catches weight, guarded recovery"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, HeavyHitReaction. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: heavy impact bends torso backward then forward, stumbling foot catches weight, guarded recovery. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-66cdc925-9c1a-43ae-8801-d950a96378b2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 13,
+      "a": [
+        "13-knockout",
+        "Knockout",
+        8,
+        "knees buckle, torso tips, falls onto side, lands and settles fully prone defeated, full head and both shoes visible"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, Knockout. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 8 DISTINCT sequential full-body cels in 4 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: knees buckle, torso tips, falls onto side, lands and settles fully prone defeated, full head and both shoes visible. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-f409555d-6bef-4911-be05-bf8ced6a80b5.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 14,
+      "a": [
+        "14-byte-kick",
+        "ByteKick",
+        8,
+        "signature quick hopping kick, load knees, spring upward, front knee chambers, foot snaps right at chest level, retract, descend land and recover; tiny cyan pixels only near heel"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, ByteKick. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 8 DISTINCT sequential full-body cels in 4 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: signature quick hopping kick, load knees, spring upward, front knee chambers, foot snaps right at chest level, retract, descend land and recover; tiny cyan pixels only near heel. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-79382627-3cbe-40c1-8b1c-d57973f02340.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 15,
+      "a": [
+        "15-web-dash",
+        "WebDash",
+        6,
+        "signature high-projectile evasive floor slide, drops very low, one leg extends forward right while other tucked, palm near floor, friction brake, rises guard; root stationary"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, WebDash. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: signature high-projectile evasive floor slide, drops very low, one leg extends forward right while other tucked, palm near floor, friction brake, rises guard; root stationary. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-24fc331d-2f60-439f-9841-815c2fc192ff.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 16,
+      "a": [
+        "16-console-parry",
+        "ConsoleParry",
+        6,
+        "signature defensive mirror stance, both gloved hands hold small retro handheld console chest-high facing right as shield, precise timed outward tilt, mirrored glint, retract and guard"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, ConsoleParry. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 6 DISTINCT sequential full-body cels in 3 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: signature defensive mirror stance, both gloved hands hold small retro handheld console chest-high facing right as shield, precise timed outward tilt, mirrored glint, retract and guard. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-bfa931d1-2207-4895-830a-dcb1efc5b10f.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 17,
+      "a": [
+        "17-retro-uppercut",
+        "RetroUppercut",
+        8,
+        "signature rising rear fist uppercut, deep crouch load, hip corkscrew, fist rises right above head, small upward hop, falling recoil, land and recover"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, RetroUppercut. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 8 DISTINCT sequential full-body cels in 4 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: signature rising rear fist uppercut, deep crouch load, hip corkscrew, fist rises right above head, small upward hop, falling recoil, land and recover. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-9975c085-4c48-4ef4-a83e-91cd149230e0.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 18,
+      "a": [
+        "18-data-stream",
+        "DataStream",
+        8,
+        "signature short forward teleport casting, hands type in air, body breaks into sparse cyan pixel bands, silhouette disappears to small traces, reassembles, guard; stay centered"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, DataStream. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 8 DISTINCT sequential full-body cels in 4 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: signature short forward teleport casting, hands type in air, body breaks into sparse cyan pixel bands, silhouette disappears to small traces, reassembles, guard; stay centered. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-7e724a39-7baf-46e9-bffb-d7e0be9c6b99.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 19,
+      "a": [
+        "19-grid-sweep",
+        "GridSweep",
+        8,
+        "signature spinning crouch sweep, sinks low and plants one hand, rotates hips and extends lead leg along ground right, sweeping arc, tucked recovery and guard"
+      ],
+      "prompt": "Use case: stylized-concept. Production animation atlas for BYTE BRAWLER, GridSweep. Reference is exact character identity and cel-shaded ink style. Light-skinned Black man, cyan-tipped short dark curls, yellow visor, blue/yellow high collar jacket, black loose tech pants, fingerless gloves, glowing high tops. Make exactly 8 DISTINCT sequential full-body cels in 4 columns by 2 rows, strict equal invisible square cells, read left to right then down. Action: signature spinning crouch sweep, sinks low and plants one hand, rotates hips and extends lead leg along ground right, sweeping arc, tucked recovery and guard. Full-body side/three-quarter view facing RIGHT in every cel. Fixed camera, fixed anatomical scale, fixed pelvis/root horizontally at exact cell center, baseline at 85% cell height except intentional airborne poses. Standing figure only 64% cell height; reserve generous empty margin for kicks, arms, hair and prone poses. All artwork entirely within own cell with at least 10% empty gutter. No neighboring fragments, no duplicate poses, no multiple exposure arms. Completely transparent background, no ground, shadow, gradients, glow backdrop, panels, grid lines, borders, text or labels. Only character cels, no opponent or oversized effects. Keep face, costume, details identical to reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-2aa87570-ccef-4d05-b988-50fb7769e7f8.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 20,
+      "a": [
+        "20-viral-upload",
+        "ViralUpload",
+        12,
+        "SUPER throw retro handheld console, reaches jacket pocket, draws compact console, primes glowing screen, winds arm back, steps and throws right, released empty hand, followthrough, pulls hand back, resets guard. Flying console and explosion separate"
+      ],
+      "prompt": "Transparent production character-only animation atlas: BYTE BRAWLER exactly as reference light-brown Black man yellow visor cyan dark curls blue yellow jacket black pants pixel high tops. Exactly 12 distinct cels, 4 columns by 3 rows of equal invisible square cells. SUPER throw retro handheld console, reaches jacket pocket, draws compact console, primes glowing screen, winds arm back, steps and throws right, released empty hand, followthrough, pulls hand back, resets guard. Flying console and explosion separate. ONLY FIGHTER AND WHAT HE HOLDS IN HANDS. NO flying drone, flashbang, projectile, halo, trails or detached prop anywhere. Every pose small, standing height 60% of its cell, all raised hands at least 12% away from every cell edge. Same scale throughout, root centered, ground baseline 85% cell height. Facing right. No borders, lines, labels, ground, actual transparent alpha. Reference identity and ink cel shading preserved. Full body including raised throwing hand complete with empty space above.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-70b0957a-ae0a-4da1-a30c-dc5086666d30.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 21,
+      "a": [
+        "21-the-trendsetter",
+        "TheTrendsetter",
+        12,
+        "SUPER deploy flying pixel drone, taps visor, raises compact remote controller, thumbs operate controls, gestures upward launch command, points right to target flashbang drop, watches target then stows remote and recovers. Drone and flashbang separate"
+      ],
+      "prompt": "Transparent production character-only animation atlas: BYTE BRAWLER exactly as reference light-brown Black man yellow visor cyan dark curls blue yellow jacket black pants pixel high tops. Exactly 12 distinct cels, 4 columns by 3 rows of equal invisible square cells. SUPER deploy flying pixel drone, taps visor, raises compact remote controller, thumbs operate controls, gestures upward launch command, points right to target flashbang drop, watches target then stows remote and recovers. Drone and flashbang separate. ONLY FIGHTER AND WHAT HE HOLDS IN HANDS. NO flying drone, flashbang, projectile, halo, trails or detached prop anywhere. Every pose small, standing height 60% of its cell, all raised hands at least 12% away from every cell edge. Same scale throughout, root centered, ground baseline 85% cell height. Facing right. No borders, lines, labels, ground, actual transparent alpha. Reference identity and ink cel shading preserved. Full body including raised throwing hand complete with empty space above.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-a605e886-3865-47ae-8506-1a3d0f72b06a.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 22,
+      "a": [
+        "22-global-sync",
+        "GlobalSync",
+        18,
+        "FINISHER hacker spell choreography, guarded start, taps visor, types virtual keys, arms open to frame imaginary screen, palms pull inward to command opponent capture, fingers clench collapsing monitor, fists compress, one finger confirms detonation, shields visor from flash, relaxed celebratory two-finger gesture and returns guard. NO monitor or opponent or giant explosion in character cels; those are separate effects"
+      ],
+      "prompt": "BYTE BRAWLER character-only FINISHER animation. Reference identity exact light-brown Black man cyan dark curls yellow visor blue yellow jacket loose black tech pants pixel high tops, cel-shaded ink. Exactly 18 DISTINCT cels in 6 columns x3 rows, invisible EQUAL SQUARE cells. FINISHER hacker spell choreography, guarded start, taps visor, types virtual keys, arms open to frame imaginary screen, palms pull inward to command opponent capture, fingers clench collapsing monitor, fists compress, one finger confirms detonation, shields visor from flash, relaxed celebratory two-finger gesture and returns guard. NO monitor or opponent or giant explosion in character cels; those are separate effects. CRITICAL SMALL FIGURES: body height only 55% of each cell. Entire head hands both shoes completely drawn with at least 15% EMPTY space on ALL sides of every cell INCLUDING BOTTOM ROW. No feet touch image bottom. Fixed anatomical scale, pelvis centered x, baseline 80% cell height. Right-facing, fixed camera. Only single character in each cell. No props/opponent/monitor/text/gridlines/panels/ground/shadows. Fully transparent background. Do not fill cells with enlarged figures.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-c9f59c25-54f1-4bf7-8b9e-e2b6f7cf65be.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "action": "HeavyNormal",
+  "folder": "07-heavy-normal",
+  "frame_count": 8,
+  "description": "large winding right open-hand club strike, windup, overhead arc, hard impact, follow through, recovery",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "07-heavy-normal/frames/SauceBoss_HeavyNormal_001.png",
+    "07-heavy-normal/frames/SauceBoss_HeavyNormal_002.png",
+    "07-heavy-normal/frames/SauceBoss_HeavyNormal_003.png",
+    "07-heavy-normal/frames/SauceBoss_HeavyNormal_004.png",
+    "07-heavy-normal/frames/SauceBoss_HeavyNormal_005.png",
+    "07-heavy-normal/frames/SauceBoss_HeavyNormal_006.png",
+    "07-heavy-normal/frames/SauceBoss_HeavyNormal_007.png",
+    "07-heavy-normal/frames/SauceBoss_HeavyNormal_008.png"
+  ]
+}

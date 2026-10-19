@@ -1,0 +1,11691 @@
+{
+ "id": "bass_riot",
+ "name": "Bass Riot",
+ "archetype": "Sonic Disrupter / Pressure",
+ "stats": {
+  "STR": 3,
+  "SPD": 4,
+  "DEF": 2,
+  "TECH": 4
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.0159,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/idle/01.png",
+    "res://assets/fighters/bass_riot/idle/02.png",
+    "res://assets/fighters/bass_riot/idle/03.png",
+    "res://assets/fighters/bass_riot/idle/04.png",
+    "res://assets/fighters/bass_riot/idle/05.png"
+   ],
+   "ticks": [
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "loop": true,
+   "total": 132,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/walk/00.png",
+    "res://assets/fighters/bass_riot/walk/01.png",
+    "res://assets/fighters/bass_riot/idle/02.png",
+    "res://assets/fighters/bass_riot/walk/00.png",
+    "res://assets/fighters/bass_riot/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/walk/00.png",
+    "res://assets/fighters/bass_riot/idle/02.png",
+    "res://assets/fighters/bass_riot/walk/01.png",
+    "res://assets/fighters/bass_riot/walk/00.png",
+    "res://assets/fighters/bass_riot/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/bass_riot/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -100,
+      1,
+      101,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      10,
+      101,
+      313
+     ],
+     "top": [
+      -39,
+      324,
+      -35,
+      326
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/02.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -77,
+      1,
+      76,
+      331
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      263,
+      76,
+      291
+     ],
+     "top": [
+      -47,
+      324,
+      -13,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      1,
+      76,
+      331
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      263,
+      76,
+      291
+     ],
+     "top": [
+      -47,
+      324,
+      -13,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      1,
+      76,
+      331
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      263,
+      76,
+      291
+     ],
+     "top": [
+      -47,
+      324,
+      -13,
+      331
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/walk/00.png",
+    "res://assets/fighters/bass_riot/walk/01.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 12,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/punch/00.png",
+    "res://assets/fighters/bass_riot/punch/01.png",
+    "res://assets/fighters/bass_riot/punch/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_quick",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/punch/00.png",
+    "res://assets/fighters/bass_riot/punch/01.png",
+    "res://assets/fighters/bass_riot/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_normal",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/kick/01.png",
+    "res://assets/fighters/bass_riot/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "low_sweep",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "aerial_attack": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/kick/01.png",
+    "res://assets/fighters/bass_riot/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/punch/00.png",
+    "res://assets/fighters/bass_riot/punch/01.png",
+    "res://assets/fighters/bass_riot/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/punch/00.png"
+   ],
+   "ticks": [
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/crouch/00.png",
+    "res://assets/fighters/bass_riot/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/crouch/00.png",
+    "res://assets/fighters/bass_riot/idle/00.png"
+   ],
+   "ticks": [
+    8,
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/bass_riot/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -100,
+      1,
+      101,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      10,
+      101,
+      313
+     ],
+     "top": [
+      -39,
+      324,
+      -35,
+      326
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/bass_riot/punch/00.png",
+    "res://assets/fighters/bass_riot/punch/01.png",
+    "res://assets/fighters/bass_riot/punch/00.png",
+    "res://assets/fighters/bass_riot/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_b",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/bass_riot/punch/00.png",
+    "res://assets/fighters/bass_riot/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 8,
+   "desc": "light_c",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/kick/01.png",
+    "res://assets/fighters/bass_riot/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_b",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/kick/01.png",
+    "res://assets/fighters/bass_riot/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "crouch_light",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/kick/01.png",
+    "res://assets/fighters/bass_riot/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "crouch_heavy",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/kick/01.png",
+    "res://assets/fighters/bass_riot/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_l",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/kick/01.png",
+    "res://assets/fighters/bass_riot/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_m",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/kick/01.png",
+    "res://assets/fighters/bass_riot/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_h",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/kick/00.png",
+    "res://assets/fighters/bass_riot/kick/01.png",
+    "res://assets/fighters/bass_riot/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_k",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ]
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/walk/00.png",
+    "res://assets/fighters/bass_riot/walk/01.png",
+    "res://assets/fighters/bass_riot/idle/02.png",
+    "res://assets/fighters/bass_riot/walk/00.png",
+    "res://assets/fighters/bass_riot/idle/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": true,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/bass_riot/idle/00.png",
+    "res://assets/fighters/bass_riot/idle/01.png",
+    "res://assets/fighters/bass_riot/idle/02.png",
+    "res://assets/fighters/bass_riot/idle/03.png",
+    "res://assets/fighters/bass_riot/idle/04.png",
+    "res://assets/fighters/bass_riot/idle/05.png"
+   ],
+   "ticks": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "loop": true,
+   "total": 60,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "boombox_bash": {
+   "frames": [
+    "res://assets/fighters/bass_riot/boombox_bash/00.png",
+    "res://assets/fighters/bass_riot/boombox_bash/01.png",
+    "res://assets/fighters/bass_riot/boombox_bash/02.png",
+    "res://assets/fighters/bass_riot/boombox_bash/03.png",
+    "res://assets/fighters/bass_riot/boombox_bash/04.png",
+    "res://assets/fighters/bass_riot/boombox_bash/05.png",
+    "res://assets/fighters/bass_riot/boombox_bash/06.png",
+    "res://assets/fighters/bass_riot/boombox_bash/07.png",
+    "res://assets/fighters/bass_riot/boombox_bash/08.png",
+    "res://assets/fighters/bass_riot/boombox_bash/09.png",
+    "res://assets/fighters/bass_riot/boombox_bash/10.png",
+    "res://assets/fighters/bass_riot/boombox_bash/11.png",
+    "res://assets/fighters/bass_riot/boombox_bash/12.png",
+    "res://assets/fighters/bass_riot/boombox_bash/13.png",
+    "res://assets/fighters/bass_riot/boombox_bash/14.png",
+    "res://assets/fighters/bass_riot/boombox_bash/15.png",
+    "res://assets/fighters/bass_riot/boombox_bash/16.png",
+    "res://assets/fighters/bass_riot/boombox_bash/17.png",
+    "res://assets/fighters/bass_riot/boombox_bash/18.png",
+    "res://assets/fighters/bass_riot/boombox_bash/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "boombox_bash",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      -2,
+      72,
+      324
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      279,
+      72,
+      283
+     ],
+     "top": [
+      -37,
+      324,
+      -35,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -87,
+      -5,
+      68,
+      323
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      -6,
+      66,
+      324
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -48,
+      324,
+      -48,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -95,
+      -9,
+      65,
+      324
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -54,
+      324,
+      -54,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      -15,
+      102,
+      324
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      12,
+      102,
+      304
+     ],
+     "top": [
+      -78,
+      324,
+      -61,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      -7,
+      115,
+      325
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      12,
+      115,
+      306
+     ],
+     "top": [
+      -67,
+      324,
+      -47,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      5,
+      140,
+      327
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      13,
+      140,
+      302
+     ],
+     "top": [
+      -44,
+      324,
+      -24,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      15,
+      163,
+      328
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      15,
+      163,
+      299
+     ],
+     "top": [
+      -37,
+      324,
+      -3,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      17,
+      185,
+      330
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      17,
+      185,
+      294
+     ],
+     "top": [
+      -20,
+      324,
+      18,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      16,
+      184,
+      329
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      16,
+      184,
+      293
+     ],
+     "top": [
+      -22,
+      324,
+      16,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      15,
+      177,
+      328
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      15,
+      177,
+      295
+     ],
+     "top": [
+      -27,
+      324,
+      11,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      16,
+      172,
+      329
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      16,
+      172,
+      297
+     ],
+     "top": [
+      -32,
+      324,
+      6,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      16,
+      166,
+      328
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      16,
+      166,
+      298
+     ],
+     "top": [
+      -37,
+      324,
+      -1,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      15,
+      160,
+      329
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      15,
+      160,
+      299
+     ],
+     "top": [
+      -42,
+      324,
+      -5,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      15,
+      152,
+      334
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      15,
+      152,
+      305
+     ],
+     "top": [
+      -46,
+      324,
+      -1,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      12,
+      147,
+      333
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      14,
+      147,
+      306
+     ],
+     "top": [
+      -51,
+      324,
+      -6,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      9,
+      141,
+      334
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      15,
+      141,
+      307
+     ],
+     "top": [
+      -55,
+      324,
+      -10,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      6,
+      135,
+      333
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      14,
+      135,
+      307
+     ],
+     "top": [
+      -61,
+      324,
+      -16,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      2,
+      129,
+      332
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      14,
+      129,
+      307
+     ],
+     "top": [
+      -67,
+      324,
+      -22,
+      332
+     ]
+    }
+   ]
+  },
+  "bass_slide": {
+   "frames": [
+    "res://assets/fighters/bass_riot/bass_slide/00.png",
+    "res://assets/fighters/bass_riot/bass_slide/01.png",
+    "res://assets/fighters/bass_riot/bass_slide/02.png",
+    "res://assets/fighters/bass_riot/bass_slide/03.png",
+    "res://assets/fighters/bass_riot/bass_slide/04.png",
+    "res://assets/fighters/bass_riot/bass_slide/05.png",
+    "res://assets/fighters/bass_riot/bass_slide/06.png",
+    "res://assets/fighters/bass_riot/bass_slide/07.png",
+    "res://assets/fighters/bass_riot/bass_slide/08.png",
+    "res://assets/fighters/bass_riot/bass_slide/09.png",
+    "res://assets/fighters/bass_riot/bass_slide/10.png",
+    "res://assets/fighters/bass_riot/bass_slide/11.png",
+    "res://assets/fighters/bass_riot/bass_slide/12.png",
+    "res://assets/fighters/bass_riot/bass_slide/13.png",
+    "res://assets/fighters/bass_riot/bass_slide/14.png",
+    "res://assets/fighters/bass_riot/bass_slide/15.png",
+    "res://assets/fighters/bass_riot/bass_slide/16.png",
+    "res://assets/fighters/bass_riot/bass_slide/17.png",
+    "res://assets/fighters/bass_riot/bass_slide/18.png",
+    "res://assets/fighters/bass_riot/bass_slide/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "bass_slide",
+   "boxes": [
+    {
+     "bbox": [
+      -74,
+      4,
+      85,
+      326
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      85,
+      311
+     ],
+     "top": [
+      -25,
+      325,
+      -23,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      -2,
+      72,
+      328
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      281,
+      72,
+      286
+     ],
+     "top": [
+      -35,
+      324,
+      -30,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      -4,
+      68,
+      327
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -41,
+      324,
+      -36,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -89,
+      -6,
+      66,
+      327
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -46,
+      324,
+      -41,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -94,
+      -8,
+      65,
+      327
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -52,
+      324,
+      -47,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      -2,
+      68,
+      331
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      331
+     ],
+     "front": null,
+     "top": [
+      -54,
+      324,
+      -21,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      7,
+      91,
+      331
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      14,
+      91,
+      314
+     ],
+     "top": [
+      -34,
+      324,
+      -11,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      15,
+      113,
+      331
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      15,
+      113,
+      308
+     ],
+     "top": [
+      -12,
+      324,
+      11,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      18,
+      135,
+      331
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      18,
+      135,
+      304
+     ],
+     "top": [
+      -9,
+      324,
+      31,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      17,
+      133,
+      329
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      17,
+      133,
+      301
+     ],
+     "top": [
+      5,
+      324,
+      28,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      16,
+      128,
+      329
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      16,
+      128,
+      302
+     ],
+     "top": [
+      1,
+      324,
+      23,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      17,
+      121,
+      330
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      17,
+      121,
+      304
+     ],
+     "top": [
+      -5,
+      324,
+      18,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      16,
+      116,
+      330
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      16,
+      116,
+      306
+     ],
+     "top": [
+      -10,
+      324,
+      13,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      15,
+      112,
+      327
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      15,
+      112,
+      305
+     ],
+     "top": [
+      -15,
+      324,
+      7,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      12,
+      106,
+      327
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      14,
+      106,
+      307
+     ],
+     "top": [
+      -16,
+      324,
+      1,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      11,
+      101,
+      327
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      13,
+      101,
+      308
+     ],
+     "top": [
+      -27,
+      324,
+      -4,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      9,
+      95,
+      328
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      15,
+      95,
+      310
+     ],
+     "top": [
+      -31,
+      324,
+      -10,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      6,
+      90,
+      326
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      14,
+      90,
+      309
+     ],
+     "top": [
+      -20,
+      324,
+      -15,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      4,
+      85,
+      326
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      85,
+      311
+     ],
+     "top": [
+      -25,
+      325,
+      -23,
+      326
+     ]
+    }
+   ]
+  },
+  "party_hop": {
+   "frames": [
+    "res://assets/fighters/bass_riot/party_hop/00.png",
+    "res://assets/fighters/bass_riot/party_hop/01.png",
+    "res://assets/fighters/bass_riot/party_hop/02.png",
+    "res://assets/fighters/bass_riot/party_hop/03.png",
+    "res://assets/fighters/bass_riot/party_hop/04.png",
+    "res://assets/fighters/bass_riot/party_hop/05.png",
+    "res://assets/fighters/bass_riot/party_hop/06.png",
+    "res://assets/fighters/bass_riot/party_hop/07.png",
+    "res://assets/fighters/bass_riot/party_hop/08.png",
+    "res://assets/fighters/bass_riot/party_hop/09.png",
+    "res://assets/fighters/bass_riot/party_hop/10.png",
+    "res://assets/fighters/bass_riot/party_hop/11.png",
+    "res://assets/fighters/bass_riot/party_hop/12.png",
+    "res://assets/fighters/bass_riot/party_hop/13.png",
+    "res://assets/fighters/bass_riot/party_hop/14.png",
+    "res://assets/fighters/bass_riot/party_hop/15.png",
+    "res://assets/fighters/bass_riot/party_hop/16.png",
+    "res://assets/fighters/bass_riot/party_hop/17.png",
+    "res://assets/fighters/bass_riot/party_hop/18.png",
+    "res://assets/fighters/bass_riot/party_hop/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "party_hop",
+   "boxes": [
+    {
+     "bbox": [
+      -68,
+      6,
+      91,
+      325
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      91,
+      309
+     ],
+     "top": [
+      -18,
+      324,
+      -16,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      4,
+      86,
+      326
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      86,
+      310
+     ],
+     "top": [
+      -23,
+      324,
+      -19,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      1,
+      79,
+      328
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      246,
+      79,
+      289
+     ],
+     "top": [
+      -40,
+      324,
+      -24,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      -2,
+      74,
+      328
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      271,
+      74,
+      287
+     ],
+     "top": [
+      -46,
+      324,
+      -30,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      -2,
+      68,
+      328
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      -51,
+      324,
+      -36,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -89,
+      -5,
+      66,
+      328
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      -46,
+      324,
+      -41,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      1,
+      74,
+      331
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      273,
+      74,
+      289
+     ],
+     "top": [
+      -49,
+      324,
+      -15,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      9,
+      97,
+      332
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      14,
+      97,
+      313
+     ],
+     "top": [
+      -27,
+      324,
+      7,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      16,
+      119,
+      331
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      16,
+      119,
+      306
+     ],
+     "top": [
+      -9,
+      324,
+      16,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      19,
+      140,
+      331
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      19,
+      140,
+      304
+     ],
+     "top": [
+      -4,
+      324,
+      37,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      18,
+      139,
+      328
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      18,
+      139,
+      302
+     ],
+     "top": [
+      11,
+      324,
+      34,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      17,
+      133,
+      329
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      17,
+      133,
+      302
+     ],
+     "top": [
+      6,
+      324,
+      29,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      17,
+      130,
+      330
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      17,
+      130,
+      302
+     ],
+     "top": [
+      1,
+      324,
+      25,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      17,
+      123,
+      330
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      17,
+      123,
+      303
+     ],
+     "top": [
+      -3,
+      324,
+      19,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      16,
+      118,
+      328
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      16,
+      118,
+      303
+     ],
+     "top": [
+      -10,
+      324,
+      12,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      15,
+      112,
+      327
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      15,
+      112,
+      304
+     ],
+     "top": [
+      -15,
+      324,
+      7,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      14,
+      106,
+      327
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      14,
+      106,
+      306
+     ],
+     "top": [
+      -20,
+      324,
+      2,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      12,
+      101,
+      328
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      14,
+      101,
+      309
+     ],
+     "top": [
+      -26,
+      324,
+      -4,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      9,
+      97,
+      325
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      97,
+      308
+     ],
+     "top": [
+      -13,
+      324,
+      -11,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      6,
+      91,
+      325
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      91,
+      309
+     ],
+     "top": [
+      -18,
+      324,
+      -16,
+      325
+     ]
+    }
+   ]
+  },
+  "volume_rise": {
+   "frames": [
+    "res://assets/fighters/bass_riot/volume_rise/00.png",
+    "res://assets/fighters/bass_riot/volume_rise/01.png",
+    "res://assets/fighters/bass_riot/volume_rise/02.png",
+    "res://assets/fighters/bass_riot/volume_rise/03.png",
+    "res://assets/fighters/bass_riot/volume_rise/04.png",
+    "res://assets/fighters/bass_riot/volume_rise/05.png",
+    "res://assets/fighters/bass_riot/volume_rise/06.png",
+    "res://assets/fighters/bass_riot/volume_rise/07.png",
+    "res://assets/fighters/bass_riot/volume_rise/08.png",
+    "res://assets/fighters/bass_riot/volume_rise/09.png",
+    "res://assets/fighters/bass_riot/volume_rise/10.png",
+    "res://assets/fighters/bass_riot/volume_rise/11.png",
+    "res://assets/fighters/bass_riot/volume_rise/12.png",
+    "res://assets/fighters/bass_riot/volume_rise/13.png",
+    "res://assets/fighters/bass_riot/volume_rise/14.png",
+    "res://assets/fighters/bass_riot/volume_rise/15.png",
+    "res://assets/fighters/bass_riot/volume_rise/16.png",
+    "res://assets/fighters/bass_riot/volume_rise/17.png",
+    "res://assets/fighters/bass_riot/volume_rise/18.png",
+    "res://assets/fighters/bass_riot/volume_rise/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "volume_rise",
+   "boxes": [
+    {
+     "bbox": [
+      -65,
+      9,
+      97,
+      325
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      97,
+      307
+     ],
+     "top": [
+      -12,
+      324,
+      -10,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      7,
+      92,
+      325
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      92,
+      308
+     ],
+     "top": [
+      -18,
+      324,
+      -16,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      4,
+      85,
+      328
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      13,
+      85,
+      312
+     ],
+     "top": [
+      -35,
+      324,
+      -18,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      1,
+      79,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      245,
+      79,
+      288
+     ],
+     "top": [
+      -29,
+      324,
+      -24,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      1,
+      75,
+      329
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      267,
+      75,
+      288
+     ],
+     "top": [
+      -49,
+      324,
+      -27,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      -2,
+      69,
+      328
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      -49,
+      324,
+      -34,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      3,
+      81,
+      331
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      247,
+      81,
+      300
+     ],
+     "top": [
+      -43,
+      324,
+      -9,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      12,
+      103,
+      332
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      14,
+      103,
+      311
+     ],
+     "top": [
+      -21,
+      324,
+      13,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      16,
+      124,
+      331
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      16,
+      124,
+      304
+     ],
+     "top": [
+      -17,
+      324,
+      22,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      19,
+      147,
+      330
+     ],
+     "core": [
+      -58,
+      25,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      19,
+      147,
+      304
+     ],
+     "top": [
+      2,
+      324,
+      42,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      19,
+      146,
+      328
+     ],
+     "core": [
+      -58,
+      25,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      19,
+      146,
+      302
+     ],
+     "top": [
+      3,
+      324,
+      40,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      18,
+      140,
+      328
+     ],
+     "core": [
+      -58,
+      23,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      18,
+      140,
+      302
+     ],
+     "top": [
+      13,
+      324,
+      36,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      18,
+      136,
+      329
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      18,
+      136,
+      303
+     ],
+     "top": [
+      7,
+      324,
+      31,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      18,
+      130,
+      329
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      18,
+      130,
+      302
+     ],
+     "top": [
+      2,
+      324,
+      25,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      17,
+      123,
+      328
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      17,
+      123,
+      301
+     ],
+     "top": [
+      -4,
+      324,
+      18,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      16,
+      118,
+      328
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      16,
+      118,
+      302
+     ],
+     "top": [
+      -10,
+      324,
+      12,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      14,
+      113,
+      327
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      14,
+      113,
+      304
+     ],
+     "top": [
+      -14,
+      324,
+      9,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      13,
+      107,
+      327
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      13,
+      107,
+      305
+     ],
+     "top": [
+      -19,
+      324,
+      3,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      12,
+      103,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      14,
+      103,
+      305
+     ],
+     "top": [
+      -6,
+      324,
+      -3,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      9,
+      97,
+      325
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      97,
+      307
+     ],
+     "top": [
+      -12,
+      324,
+      -10,
+      325
+     ]
+    }
+   ]
+  },
+  "red_shift": {
+   "frames": [
+    "res://assets/fighters/bass_riot/red_shift/00.png",
+    "res://assets/fighters/bass_riot/red_shift/01.png",
+    "res://assets/fighters/bass_riot/red_shift/02.png",
+    "res://assets/fighters/bass_riot/red_shift/03.png",
+    "res://assets/fighters/bass_riot/red_shift/04.png",
+    "res://assets/fighters/bass_riot/red_shift/05.png",
+    "res://assets/fighters/bass_riot/red_shift/06.png",
+    "res://assets/fighters/bass_riot/red_shift/07.png",
+    "res://assets/fighters/bass_riot/red_shift/08.png",
+    "res://assets/fighters/bass_riot/red_shift/09.png",
+    "res://assets/fighters/bass_riot/red_shift/10.png",
+    "res://assets/fighters/bass_riot/red_shift/11.png",
+    "res://assets/fighters/bass_riot/red_shift/12.png",
+    "res://assets/fighters/bass_riot/red_shift/13.png",
+    "res://assets/fighters/bass_riot/red_shift/14.png",
+    "res://assets/fighters/bass_riot/red_shift/15.png",
+    "res://assets/fighters/bass_riot/red_shift/16.png",
+    "res://assets/fighters/bass_riot/red_shift/17.png",
+    "res://assets/fighters/bass_riot/red_shift/18.png",
+    "res://assets/fighters/bass_riot/red_shift/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "red_shift",
+   "boxes": [
+    {
+     "bbox": [
+      -65,
+      12,
+      104,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      14,
+      104,
+      305
+     ],
+     "top": [
+      -6,
+      324,
+      -2,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      9,
+      99,
+      326
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      99,
+      307
+     ],
+     "top": [
+      -11,
+      324,
+      -9,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      7,
+      93,
+      328
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      13,
+      93,
+      311
+     ],
+     "top": [
+      -33,
+      324,
+      -11,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      4,
+      87,
+      328
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      12,
+      87,
+      312
+     ],
+     "top": [
+      -33,
+      324,
+      -16,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      3,
+      80,
+      328
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      240,
+      80,
+      314
+     ],
+     "top": [
+      -38,
+      324,
+      -22,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      1,
+      75,
+      328
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      266,
+      75,
+      287
+     ],
+     "top": [
+      -44,
+      324,
+      -28,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      6,
+      87,
+      332
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      15,
+      87,
+      316
+     ],
+     "top": [
+      -36,
+      324,
+      -1,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      15,
+      110,
+      331
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      15,
+      110,
+      309
+     ],
+     "top": [
+      -18,
+      324,
+      9,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      18,
+      132,
+      331
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      18,
+      132,
+      303
+     ],
+     "top": [
+      -11,
+      324,
+      29,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      20,
+      153,
+      330
+     ],
+     "core": [
+      -56,
+      26,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      20,
+      153,
+      311
+     ],
+     "top": [
+      7,
+      324,
+      48,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -57,
+      20,
+      152,
+      328
+     ],
+     "core": [
+      -57,
+      27,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      20,
+      152,
+      301
+     ],
+     "top": [
+      5,
+      324,
+      46,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      19,
+      146,
+      328
+     ],
+     "core": [
+      -58,
+      25,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      19,
+      146,
+      302
+     ],
+     "top": [
+      4,
+      324,
+      41,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      19,
+      141,
+      329
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      19,
+      141,
+      303
+     ],
+     "top": [
+      -5,
+      324,
+      36,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      18,
+      136,
+      329
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      18,
+      136,
+      302
+     ],
+     "top": [
+      9,
+      324,
+      31,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      17,
+      131,
+      327
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      17,
+      131,
+      300
+     ],
+     "top": [
+      2,
+      324,
+      25,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      16,
+      124,
+      327
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      16,
+      124,
+      300
+     ],
+     "top": [
+      -3,
+      324,
+      19,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      15,
+      120,
+      328
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      15,
+      120,
+      302
+     ],
+     "top": [
+      -8,
+      324,
+      14,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      14,
+      114,
+      327
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      14,
+      114,
+      303
+     ],
+     "top": [
+      -14,
+      324,
+      9,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      15,
+      110,
+      326
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      15,
+      110,
+      304
+     ],
+     "top": [
+      0,
+      324,
+      4,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      12,
+      104,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      14,
+      104,
+      305
+     ],
+     "top": [
+      -6,
+      324,
+      -2,
+      326
+     ]
+    }
+   ]
+  },
+  "audio_counter": {
+   "frames": [
+    "res://assets/fighters/bass_riot/audio_counter/00.png",
+    "res://assets/fighters/bass_riot/audio_counter/01.png",
+    "res://assets/fighters/bass_riot/audio_counter/02.png",
+    "res://assets/fighters/bass_riot/audio_counter/03.png",
+    "res://assets/fighters/bass_riot/audio_counter/04.png",
+    "res://assets/fighters/bass_riot/audio_counter/05.png",
+    "res://assets/fighters/bass_riot/audio_counter/06.png",
+    "res://assets/fighters/bass_riot/audio_counter/07.png",
+    "res://assets/fighters/bass_riot/audio_counter/08.png",
+    "res://assets/fighters/bass_riot/audio_counter/09.png",
+    "res://assets/fighters/bass_riot/audio_counter/10.png",
+    "res://assets/fighters/bass_riot/audio_counter/11.png",
+    "res://assets/fighters/bass_riot/audio_counter/12.png",
+    "res://assets/fighters/bass_riot/audio_counter/13.png",
+    "res://assets/fighters/bass_riot/audio_counter/14.png",
+    "res://assets/fighters/bass_riot/audio_counter/15.png",
+    "res://assets/fighters/bass_riot/audio_counter/16.png",
+    "res://assets/fighters/bass_riot/audio_counter/17.png",
+    "res://assets/fighters/bass_riot/audio_counter/18.png",
+    "res://assets/fighters/bass_riot/audio_counter/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "audio_counter",
+   "boxes": [
+    {
+     "bbox": [
+      -64,
+      15,
+      111,
+      326
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      15,
+      111,
+      304
+     ],
+     "top": [
+      1,
+      324,
+      5,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      12,
+      105,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      14,
+      105,
+      305
+     ],
+     "top": [
+      -4,
+      324,
+      -1,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      9,
+      98,
+      329
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      13,
+      98,
+      309
+     ],
+     "top": [
+      -26,
+      324,
+      -5,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      7,
+      93,
+      328
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      13,
+      93,
+      311
+     ],
+     "top": [
+      -32,
+      324,
+      -11,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      5,
+      87,
+      328
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      13,
+      87,
+      312
+     ],
+     "top": [
+      -33,
+      324,
+      -16,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      3,
+      82,
+      328
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      240,
+      82,
+      314
+     ],
+     "top": [
+      -43,
+      324,
+      -22,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      9,
+      94,
+      331
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      15,
+      94,
+      314
+     ],
+     "top": [
+      -30,
+      324,
+      5,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      16,
+      116,
+      332
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      16,
+      116,
+      307
+     ],
+     "top": [
+      -12,
+      324,
+      15,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      18,
+      138,
+      330
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      18,
+      138,
+      304
+     ],
+     "top": [
+      -7,
+      324,
+      35,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      21,
+      157,
+      329
+     ],
+     "core": [
+      -56,
+      28,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      21,
+      157,
+      313
+     ],
+     "top": [
+      12,
+      324,
+      54,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      21,
+      156,
+      328
+     ],
+     "core": [
+      -56,
+      28,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      21,
+      156,
+      311
+     ],
+     "top": [
+      11,
+      324,
+      52,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -57,
+      20,
+      152,
+      328
+     ],
+     "core": [
+      -57,
+      26,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      20,
+      152,
+      301
+     ],
+     "top": [
+      6,
+      324,
+      47,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      18,
+      147,
+      328
+     ],
+     "core": [
+      -58,
+      25,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      18,
+      147,
+      302
+     ],
+     "top": [
+      2,
+      324,
+      42,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      19,
+      142,
+      329
+     ],
+     "core": [
+      -58,
+      24,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      19,
+      142,
+      303
+     ],
+     "top": [
+      -3,
+      324,
+      38,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      18,
+      137,
+      327
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      18,
+      137,
+      300
+     ],
+     "top": [
+      8,
+      324,
+      30,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      17,
+      131,
+      327
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      17,
+      131,
+      299
+     ],
+     "top": [
+      3,
+      324,
+      25,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      16,
+      126,
+      327
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      16,
+      126,
+      300
+     ],
+     "top": [
+      -2,
+      324,
+      19,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      15,
+      120,
+      327
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      15,
+      120,
+      302
+     ],
+     "top": [
+      -8,
+      324,
+      13,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      16,
+      116,
+      327
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      16,
+      116,
+      302
+     ],
+     "top": [
+      -6,
+      324,
+      11,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      15,
+      111,
+      326
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      15,
+      111,
+      304
+     ],
+     "top": [
+      1,
+      324,
+      5,
+      326
+     ]
+    }
+   ]
+  },
+  "the_skeeyee": {
+   "frames": [
+    "res://assets/fighters/bass_riot/the_skeeyee/00.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/01.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/02.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/03.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/04.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/05.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/06.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/07.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/08.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/09.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/10.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/11.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/12.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/13.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/14.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/15.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/16.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/17.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/18.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/19.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/20.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/21.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/22.png",
+    "res://assets/fighters/bass_riot/the_skeeyee/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_skeeyee",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      76,
+      327
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      257,
+      76,
+      285
+     ],
+     "top": [
+      -31,
+      324,
+      -27,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      -2,
+      75,
+      327
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      265,
+      75,
+      282
+     ],
+     "top": [
+      -30,
+      324,
+      -26,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      -5,
+      73,
+      327
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      268,
+      73,
+      279
+     ],
+     "top": [
+      -29,
+      324,
+      -25,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      -6,
+      72,
+      328
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      272,
+      72,
+      276
+     ],
+     "top": [
+      -44,
+      324,
+      -25,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -89,
+      -8,
+      70,
+      329
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      329
+     ],
+     "front": null,
+     "top": [
+      -43,
+      324,
+      -24,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -156,
+      -8,
+      118,
+      332
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      201,
+      118,
+      292
+     ],
+     "top": [
+      -60,
+      324,
+      -25,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -148,
+      -2,
+      121,
+      330
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      205,
+      121,
+      296
+     ],
+     "top": [
+      -64,
+      324,
+      -28,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      2,
+      132,
+      326
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      132,
+      301
+     ],
+     "top": [
+      -51,
+      324,
+      -32,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -118,
+      2,
+      141,
+      320
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      25,
+      141,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      4,
+      151,
+      315
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      40,
+      151,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      5,
+      161,
+      320
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      55,
+      161,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      159,
+      318
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      52,
+      159,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      156,
+      317
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      49,
+      156,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      5,
+      154,
+      315
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      46,
+      154,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      3,
+      151,
+      314
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      41,
+      151,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      3,
+      149,
+      316
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      38,
+      149,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      4,
+      147,
+      317
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      34,
+      147,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      4,
+      140,
+      325
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      30,
+      140,
+      313
+     ],
+     "top": [
+      -53,
+      324,
+      -35,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      4,
+      138,
+      327
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      27,
+      138,
+      313
+     ],
+     "top": [
+      -52,
+      324,
+      -32,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      4,
+      135,
+      328
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      23,
+      135,
+      311
+     ],
+     "top": [
+      -52,
+      324,
+      -23,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -122,
+      2,
+      134,
+      329
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      19,
+      134,
+      308
+     ],
+     "top": [
+      -65,
+      324,
+      -22,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      2,
+      131,
+      330
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      16,
+      131,
+      308
+     ],
+     "top": [
+      -68,
+      324,
+      -22,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      2,
+      129,
+      332
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      14,
+      129,
+      307
+     ],
+     "top": [
+      -67,
+      324,
+      -22,
+      332
+     ]
+    }
+   ]
+  },
+  "pound_town": {
+   "frames": [
+    "res://assets/fighters/bass_riot/pound_town/00.png",
+    "res://assets/fighters/bass_riot/pound_town/01.png",
+    "res://assets/fighters/bass_riot/pound_town/02.png",
+    "res://assets/fighters/bass_riot/pound_town/03.png",
+    "res://assets/fighters/bass_riot/pound_town/04.png",
+    "res://assets/fighters/bass_riot/pound_town/05.png",
+    "res://assets/fighters/bass_riot/pound_town/06.png",
+    "res://assets/fighters/bass_riot/pound_town/07.png",
+    "res://assets/fighters/bass_riot/pound_town/08.png",
+    "res://assets/fighters/bass_riot/pound_town/09.png",
+    "res://assets/fighters/bass_riot/pound_town/10.png",
+    "res://assets/fighters/bass_riot/pound_town/11.png",
+    "res://assets/fighters/bass_riot/pound_town/12.png",
+    "res://assets/fighters/bass_riot/pound_town/13.png",
+    "res://assets/fighters/bass_riot/pound_town/14.png",
+    "res://assets/fighters/bass_riot/pound_town/15.png",
+    "res://assets/fighters/bass_riot/pound_town/16.png",
+    "res://assets/fighters/bass_riot/pound_town/17.png",
+    "res://assets/fighters/bass_riot/pound_town/18.png",
+    "res://assets/fighters/bass_riot/pound_town/19.png",
+    "res://assets/fighters/bass_riot/pound_town/20.png",
+    "res://assets/fighters/bass_riot/pound_town/21.png",
+    "res://assets/fighters/bass_riot/pound_town/22.png",
+    "res://assets/fighters/bass_riot/pound_town/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "pound_town",
+   "boxes": [
+    {
+     "bbox": [
+      -74,
+      4,
+      85,
+      326
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      85,
+      311
+     ],
+     "top": [
+      -25,
+      325,
+      -23,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      1,
+      80,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      239,
+      80,
+      295
+     ],
+     "top": [
+      -29,
+      324,
+      -27,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      1,
+      76,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      259,
+      76,
+      286
+     ],
+     "top": [
+      -33,
+      324,
+      -29,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      -2,
+      69,
+      327
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -39,
+      324,
+      -34,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      -5,
+      68,
+      327
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -42,
+      324,
+      -38,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      -6,
+      65,
+      327
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -48,
+      324,
+      -43,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -94,
+      -8,
+      65,
+      327
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -52,
+      324,
+      -47,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      -5,
+      66,
+      331
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      331
+     ],
+     "front": null,
+     "top": [
+      -60,
+      324,
+      -27,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      4,
+      82,
+      331
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      238,
+      82,
+      317
+     ],
+     "top": [
+      -41,
+      324,
+      -7,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      11,
+      100,
+      331
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      14,
+      100,
+      312
+     ],
+     "top": [
+      -25,
+      324,
+      -2,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      16,
+      118,
+      332
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      16,
+      118,
+      306
+     ],
+     "top": [
+      -10,
+      324,
+      17,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      19,
+      137,
+      331
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      19,
+      137,
+      304
+     ],
+     "top": [
+      -7,
+      324,
+      33,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      17,
+      133,
+      329
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      17,
+      133,
+      302
+     ],
+     "top": [
+      6,
+      324,
+      29,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      18,
+      130,
+      330
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      18,
+      130,
+      302
+     ],
+     "top": [
+      2,
+      324,
+      25,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      16,
+      123,
+      329
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      16,
+      123,
+      303
+     ],
+     "top": [
+      -3,
+      324,
+      20,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      15,
+      120,
+      329
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      15,
+      120,
+      304
+     ],
+     "top": [
+      -7,
+      324,
+      16,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      16,
+      115,
+      330
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      16,
+      115,
+      306
+     ],
+     "top": [
+      -11,
+      324,
+      13,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      15,
+      110,
+      327
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      15,
+      110,
+      305
+     ],
+     "top": [
+      -15,
+      324,
+      6,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      13,
+      106,
+      327
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      14,
+      106,
+      306
+     ],
+     "top": [
+      -21,
+      324,
+      2,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      12,
+      102,
+      328
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      14,
+      102,
+      308
+     ],
+     "top": [
+      -25,
+      324,
+      -3,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      9,
+      97,
+      328
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      14,
+      97,
+      309
+     ],
+     "top": [
+      -29,
+      324,
+      -8,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -67,
+      7,
+      94,
+      325
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      12,
+      94,
+      308
+     ],
+     "top": [
+      -16,
+      324,
+      -14,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      6,
+      89,
+      326
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      14,
+      89,
+      310
+     ],
+     "top": [
+      -20,
+      324,
+      -15,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      4,
+      85,
+      326
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      85,
+      311
+     ],
+     "top": [
+      -25,
+      325,
+      -23,
+      326
+     ]
+    }
+   ]
+  },
+  "the_ultimate_afterparty": {
+   "frames": [
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/00.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/01.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/02.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/03.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/04.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/05.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/06.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/07.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/08.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/09.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/10.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/11.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/12.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/13.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/14.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/15.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/16.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/17.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/18.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/19.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/20.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/21.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/22.png",
+    "res://assets/fighters/bass_riot/the_ultimate_afterparty/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_ultimate_afterparty",
+   "boxes": [
+    {
+     "bbox": [
+      -68,
+      6,
+      91,
+      325
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      91,
+      309
+     ],
+     "top": [
+      -18,
+      324,
+      -16,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      4,
+      86,
+      325
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      12,
+      86,
+      309
+     ],
+     "top": [
+      -23,
+      324,
+      -21,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      3,
+      81,
+      325
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      14,
+      81,
+      311
+     ],
+     "top": [
+      -27,
+      324,
+      -25,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      1,
+      77,
+      328
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      257,
+      77,
+      289
+     ],
+     "top": [
+      -42,
+      324,
+      -26,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      -2,
+      71,
+      327
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -37,
+      324,
+      -32,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      -3,
+      68,
+      328
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      -51,
+      324,
+      -36,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      -5,
+      66,
+      328
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      -46,
+      324,
+      -41,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      -2,
+      69,
+      330
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      330
+     ],
+     "front": null,
+     "top": [
+      -53,
+      324,
+      -19,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      6,
+      88,
+      332
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      15,
+      88,
+      316
+     ],
+     "top": [
+      -36,
+      324,
+      -1,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      14,
+      105,
+      331
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      14,
+      105,
+      309
+     ],
+     "top": [
+      -19,
+      324,
+      4,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      17,
+      124,
+      331
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      17,
+      124,
+      304
+     ],
+     "top": [
+      -18,
+      324,
+      22,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      20,
+      142,
+      330
+     ],
+     "core": [
+      -58,
+      24,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      20,
+      142,
+      305
+     ],
+     "top": [
+      -3,
+      324,
+      39,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      18,
+      139,
+      328
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      18,
+      139,
+      302
+     ],
+     "top": [
+      12,
+      324,
+      35,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      18,
+      136,
+      329
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      18,
+      136,
+      302
+     ],
+     "top": [
+      8,
+      324,
+      31,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      17,
+      131,
+      329
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      17,
+      131,
+      301
+     ],
+     "top": [
+      4,
+      324,
+      26,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      16,
+      126,
+      329
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      16,
+      126,
+      302
+     ],
+     "top": [
+      -1,
+      324,
+      21,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      17,
+      121,
+      330
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      17,
+      121,
+      304
+     ],
+     "top": [
+      -5,
+      324,
+      18,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      16,
+      118,
+      328
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      16,
+      118,
+      304
+     ],
+     "top": [
+      -10,
+      324,
+      12,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      14,
+      112,
+      327
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      14,
+      112,
+      304
+     ],
+     "top": [
+      -15,
+      324,
+      8,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      15,
+      109,
+      328
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      15,
+      109,
+      306
+     ],
+     "top": [
+      -19,
+      324,
+      3,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      12,
+      104,
+      328
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      14,
+      104,
+      307
+     ],
+     "top": [
+      -23,
+      324,
+      -1,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      10,
+      100,
+      326
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      100,
+      306
+     ],
+     "top": [
+      -10,
+      325,
+      -8,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      9,
+      96,
+      326
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      14,
+      96,
+      308
+     ],
+     "top": [
+      -14,
+      324,
+      -10,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      6,
+      91,
+      325
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      91,
+      309
+     ],
+     "top": [
+      -18,
+      324,
+      -16,
+      325
+     ]
+    }
+   ]
+  },
+  "stand_block": {
+   "frames": [
+    "res://assets/fighters/bass_riot/stand_block/00.png",
+    "res://assets/fighters/bass_riot/stand_block/01.png",
+    "res://assets/fighters/bass_riot/stand_block/02.png",
+    "res://assets/fighters/bass_riot/stand_block/03.png",
+    "res://assets/fighters/bass_riot/stand_block/04.png",
+    "res://assets/fighters/bass_riot/stand_block/05.png",
+    "res://assets/fighters/bass_riot/stand_block/06.png",
+    "res://assets/fighters/bass_riot/stand_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "stand_block",
+   "boxes": [
+    {
+     "bbox": [
+      -132,
+      1,
+      132,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      132,
+      301
+     ],
+     "top": [
+      -51,
+      324,
+      -32,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      1,
+      118,
+      321
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      22,
+      118,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      1,
+      105,
+      314
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      30,
+      105,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      2,
+      102,
+      313
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      33,
+      102,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      2,
+      102,
+      315
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      32,
+      102,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      2,
+      102,
+      314
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      32,
+      102,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      1,
+      100,
+      312
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      34,
+      100,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      1,
+      96,
+      310
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      36,
+      96,
+      301
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_block": {
+   "frames": [
+    "res://assets/fighters/bass_riot/crouch_block/00.png",
+    "res://assets/fighters/bass_riot/crouch_block/01.png",
+    "res://assets/fighters/bass_riot/crouch_block/02.png",
+    "res://assets/fighters/bass_riot/crouch_block/03.png",
+    "res://assets/fighters/bass_riot/crouch_block/04.png",
+    "res://assets/fighters/bass_riot/crouch_block/05.png",
+    "res://assets/fighters/bass_riot/crouch_block/06.png",
+    "res://assets/fighters/bass_riot/crouch_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "crouch_block",
+   "boxes": [
+    {
+     "bbox": [
+      -100,
+      1,
+      101,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      10,
+      101,
+      313
+     ],
+     "top": [
+      -39,
+      324,
+      -35,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -109,
+      10,
+      94,
+      303
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      23,
+      94,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      17,
+      93,
+      280
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      280
+     ],
+     "front": [
+      72,
+      34,
+      93,
+      279
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      20,
+      93,
+      274
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      272
+     ],
+     "front": [
+      72,
+      38,
+      93,
+      262
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      19,
+      92,
+      278
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      277
+     ],
+     "front": [
+      72,
+      37,
+      92,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      20,
+      93,
+      277
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      276
+     ],
+     "front": [
+      72,
+      38,
+      93,
+      275
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      21,
+      92,
+      272
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      268
+     ],
+     "front": [
+      72,
+      41,
+      92,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      23,
+      92,
+      268
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      43,
+      92,
+      249
+     ],
+     "top": null
+    }
+   ]
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/bass_riot/elbow/00.png",
+    "res://assets/fighters/bass_riot/elbow/01.png",
+    "res://assets/fighters/bass_riot/elbow/02.png",
+    "res://assets/fighters/bass_riot/elbow/03.png",
+    "res://assets/fighters/bass_riot/elbow/04.png",
+    "res://assets/fighters/bass_riot/elbow/05.png",
+    "res://assets/fighters/bass_riot/elbow/06.png",
+    "res://assets/fighters/bass_riot/elbow/07.png",
+    "res://assets/fighters/bass_riot/elbow/08.png",
+    "res://assets/fighters/bass_riot/elbow/09.png",
+    "res://assets/fighters/bass_riot/elbow/10.png",
+    "res://assets/fighters/bass_riot/elbow/11.png",
+    "res://assets/fighters/bass_riot/elbow/12.png",
+    "res://assets/fighters/bass_riot/elbow/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "elbow",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      0,
+      81,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      231,
+      81,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      -3,
+      73,
+      314
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      259,
+      73,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      -4,
+      76,
+      309
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      243,
+      76,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -145,
+      -1,
+      170,
+      315
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      -1,
+      170,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      12,
+      156,
+      338
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      20,
+      156,
+      314
+     ],
+     "top": [
+      -56,
+      324,
+      -2,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -99,
+      9,
+      137,
+      355
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      355
+     ],
+     "front": [
+      72,
+      43,
+      137,
+      348
+     ],
+     "top": [
+      -84,
+      324,
+      136,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -93,
+      13,
+      146,
+      359
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      359
+     ],
+     "front": [
+      72,
+      45,
+      146,
+      347
+     ],
+     "top": [
+      -85,
+      324,
+      143,
+      359
+     ]
+    },
+    {
+     "bbox": [
+      -95,
+      14,
+      150,
+      354
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      354
+     ],
+     "front": [
+      72,
+      38,
+      150,
+      339
+     ],
+     "top": [
+      -79,
+      324,
+      140,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      15,
+      155,
+      349
+     ],
+     "core": [
+      -59,
+      41,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      32,
+      155,
+      331
+     ],
+     "top": [
+      -64,
+      324,
+      119,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      3,
+      130,
+      347
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      28,
+      130,
+      331
+     ],
+     "top": [
+      -82,
+      324,
+      114,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -115,
+      5,
+      135,
+      342
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      23,
+      135,
+      323
+     ],
+     "top": [
+      -76,
+      324,
+      71,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      123,
+      336
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      18,
+      123,
+      314
+     ],
+     "top": [
+      -73,
+      324,
+      -28,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      2,
+      129,
+      332
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      14,
+      129,
+      307
+     ],
+     "top": [
+      -67,
+      324,
+      -22,
+      332
+     ]
+    }
+   ]
+  },
+  "chase": {
+   "frames": [
+    "res://assets/fighters/bass_riot/chase/00.png",
+    "res://assets/fighters/bass_riot/chase/01.png",
+    "res://assets/fighters/bass_riot/chase/02.png",
+    "res://assets/fighters/bass_riot/chase/03.png",
+    "res://assets/fighters/bass_riot/chase/04.png",
+    "res://assets/fighters/bass_riot/chase/05.png",
+    "res://assets/fighters/bass_riot/chase/06.png",
+    "res://assets/fighters/bass_riot/chase/07.png",
+    "res://assets/fighters/bass_riot/chase/08.png",
+    "res://assets/fighters/bass_riot/chase/09.png",
+    "res://assets/fighters/bass_riot/chase/10.png",
+    "res://assets/fighters/bass_riot/chase/11.png",
+    "res://assets/fighters/bass_riot/chase/12.png",
+    "res://assets/fighters/bass_riot/chase/13.png",
+    "res://assets/fighters/bass_riot/chase/14.png",
+    "res://assets/fighters/bass_riot/chase/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "chase",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      -3,
+      68,
+      325
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      -40,
+      324,
+      -38,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -92,
+      -7,
+      62,
+      326
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -49,
+      324,
+      -45,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      -10,
+      58,
+      328
+     ],
+     "core": [
+      -59,
+      -10,
+      58,
+      328
+     ],
+     "front": null,
+     "top": [
+      -59,
+      324,
+      -54,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      -12,
+      71,
+      329
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -80,
+      324,
+      31,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      -2,
+      84,
+      326
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      12,
+      84,
+      285
+     ],
+     "top": [
+      -36,
+      324,
+      -32,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      6,
+      112,
+      322
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      10,
+      112,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      13,
+      152,
+      317
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      14,
+      152,
+      293
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      13,
+      152,
+      317
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      14,
+      152,
+      293
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      12,
+      142,
+      320
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      14,
+      142,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -82,
+      10,
+      133,
+      321
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      13,
+      133,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      8,
+      123,
+      322
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      11,
+      123,
+      299
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      5,
+      112,
+      323
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      10,
+      112,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      5,
+      103,
+      325
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      9,
+      103,
+      309
+     ],
+     "top": [
+      -25,
+      324,
+      -3,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      3,
+      92,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      10,
+      92,
+      312
+     ],
+     "top": [
+      -34,
+      324,
+      -12,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      1,
+      88,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      11,
+      88,
+      315
+     ],
+     "top": [
+      -42,
+      324,
+      -20,
+      327
+     ]
+    }
+   ]
+  },
+  "crash": {
+   "frames": [
+    "res://assets/fighters/bass_riot/crash/00.png",
+    "res://assets/fighters/bass_riot/crash/01.png",
+    "res://assets/fighters/bass_riot/crash/02.png",
+    "res://assets/fighters/bass_riot/crash/03.png",
+    "res://assets/fighters/bass_riot/crash/04.png",
+    "res://assets/fighters/bass_riot/crash/05.png",
+    "res://assets/fighters/bass_riot/crash/06.png",
+    "res://assets/fighters/bass_riot/crash/07.png",
+    "res://assets/fighters/bass_riot/crash/08.png",
+    "res://assets/fighters/bass_riot/crash/09.png",
+    "res://assets/fighters/bass_riot/crash/10.png",
+    "res://assets/fighters/bass_riot/crash/11.png",
+    "res://assets/fighters/bass_riot/crash/12.png",
+    "res://assets/fighters/bass_riot/crash/13.png",
+    "res://assets/fighters/bass_riot/crash/14.png",
+    "res://assets/fighters/bass_riot/crash/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "crash",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      0,
+      75,
+      326
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      263,
+      75,
+      284
+     ],
+     "top": [
+      -32,
+      324,
+      -30,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      -6,
+      59,
+      328
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      -52,
+      324,
+      -32,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      -7,
+      56,
+      329
+     ],
+     "core": [
+      -59,
+      -7,
+      56,
+      329
+     ],
+     "front": null,
+     "top": [
+      -52,
+      324,
+      -33,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      -9,
+      54,
+      329
+     ],
+     "core": [
+      -59,
+      -9,
+      54,
+      329
+     ],
+     "front": null,
+     "top": [
+      -53,
+      324,
+      -34,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -109,
+      -2,
+      152,
+      316
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      22,
+      152,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      165,
+      315
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      37,
+      165,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      1,
+      178,
+      323
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      52,
+      178,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      2,
+      193,
+      326
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      60,
+      193,
+      326
+     ],
+     "top": [
+      135,
+      324,
+      172,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      2,
+      186,
+      324
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      56,
+      186,
+      324
+     ],
+     "top": [
+      139,
+      324,
+      139,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      1,
+      183,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      52,
+      183,
+      321
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      2,
+      157,
+      324
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      37,
+      157,
+      317
+     ],
+     "top": [
+      -26,
+      324,
+      -26,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -94,
+      2,
+      155,
+      324
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      34,
+      155,
+      316
+     ],
+     "top": [
+      -40,
+      324,
+      -26,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -97,
+      1,
+      152,
+      325
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      30,
+      152,
+      314
+     ],
+     "top": [
+      -43,
+      324,
+      -25,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      2,
+      132,
+      331
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      16,
+      132,
+      308
+     ],
+     "top": [
+      -67,
+      324,
+      -21,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      2,
+      129,
+      332
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      14,
+      129,
+      307
+     ],
+     "top": [
+      -67,
+      324,
+      -22,
+      332
+     ]
+    }
+   ]
+  },
+  "exchange": {
+   "frames": [
+    "res://assets/fighters/bass_riot/exchange/00.png",
+    "res://assets/fighters/bass_riot/exchange/01.png",
+    "res://assets/fighters/bass_riot/exchange/02.png",
+    "res://assets/fighters/bass_riot/exchange/03.png",
+    "res://assets/fighters/bass_riot/exchange/04.png",
+    "res://assets/fighters/bass_riot/exchange/05.png",
+    "res://assets/fighters/bass_riot/exchange/06.png",
+    "res://assets/fighters/bass_riot/exchange/07.png",
+    "res://assets/fighters/bass_riot/exchange/08.png",
+    "res://assets/fighters/bass_riot/exchange/09.png",
+    "res://assets/fighters/bass_riot/exchange/10.png",
+    "res://assets/fighters/bass_riot/exchange/11.png",
+    "res://assets/fighters/bass_riot/exchange/12.png",
+    "res://assets/fighters/bass_riot/exchange/13.png",
+    "res://assets/fighters/bass_riot/exchange/14.png",
+    "res://assets/fighters/bass_riot/exchange/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "exchange",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      -2,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      13,
+      77,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      -6,
+      83,
+      313
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      16,
+      83,
+      30
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -102,
+      -9,
+      89,
+      311
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      18,
+      89,
+      36
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      -23,
+      110,
+      306
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      25,
+      110,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      -5,
+      126,
+      320
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      16,
+      126,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      6,
+      146,
+      340
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      206,
+      146,
+      305
+     ],
+     "top": [
+      -48,
+      324,
+      8,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      3,
+      163,
+      353
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      353
+     ],
+     "front": [
+      72,
+      193,
+      163,
+      301
+     ],
+     "top": [
+      -27,
+      324,
+      55,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      3,
+      163,
+      353
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      353
+     ],
+     "front": [
+      72,
+      193,
+      163,
+      301
+     ],
+     "top": [
+      -27,
+      324,
+      55,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      3,
+      160,
+      350
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      196,
+      160,
+      302
+     ],
+     "top": [
+      -30,
+      324,
+      44,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -148,
+      3,
+      156,
+      348
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      199,
+      156,
+      303
+     ],
+     "top": [
+      -42,
+      324,
+      29,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -145,
+      4,
+      151,
+      345
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      202,
+      151,
+      304
+     ],
+     "top": [
+      -51,
+      324,
+      18,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -140,
+      6,
+      145,
+      346
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      211,
+      145,
+      310
+     ],
+     "top": [
+      -59,
+      324,
+      17,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      9,
+      140,
+      343
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      215,
+      140,
+      311
+     ],
+     "top": [
+      -57,
+      324,
+      -1,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      8,
+      134,
+      337
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      11,
+      134,
+      308
+     ],
+     "top": [
+      -62,
+      324,
+      -12,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      2,
+      129,
+      332
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      14,
+      129,
+      307
+     ],
+     "top": [
+      -67,
+      324,
+      -22,
+      332
+     ]
+    }
+   ]
+  },
+  "reflect": {
+   "frames": [
+    "res://assets/fighters/bass_riot/reflect/00.png",
+    "res://assets/fighters/bass_riot/reflect/01.png",
+    "res://assets/fighters/bass_riot/reflect/02.png",
+    "res://assets/fighters/bass_riot/reflect/03.png",
+    "res://assets/fighters/bass_riot/reflect/04.png",
+    "res://assets/fighters/bass_riot/reflect/05.png",
+    "res://assets/fighters/bass_riot/reflect/06.png",
+    "res://assets/fighters/bass_riot/reflect/07.png",
+    "res://assets/fighters/bass_riot/reflect/08.png",
+    "res://assets/fighters/bass_riot/reflect/09.png",
+    "res://assets/fighters/bass_riot/reflect/10.png",
+    "res://assets/fighters/bass_riot/reflect/11.png",
+    "res://assets/fighters/bass_riot/reflect/12.png",
+    "res://assets/fighters/bass_riot/reflect/13.png",
+    "res://assets/fighters/bass_riot/reflect/14.png",
+    "res://assets/fighters/bass_riot/reflect/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "reflect",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      78,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      248,
+      78,
+      286
+     ],
+     "top": [
+      -31,
+      324,
+      -29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      1,
+      85,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      231,
+      85,
+      309
+     ],
+     "top": [
+      -23,
+      324,
+      -21,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      2,
+      91,
+      324
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      228,
+      91,
+      304
+     ],
+     "top": [
+      -16,
+      324,
+      -16,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      4,
+      99,
+      324
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      224,
+      99,
+      302
+     ],
+     "top": [
+      -9,
+      324,
+      -9,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      1,
+      105,
+      323
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      220,
+      105,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -73,
+      1,
+      85,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      231,
+      85,
+      309
+     ],
+     "top": [
+      -23,
+      324,
+      -21,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -93,
+      -2,
+      75,
+      325
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      19,
+      75,
+      30
+     ],
+     "top": [
+      -52,
+      324,
+      -50,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -115,
+      -4,
+      80,
+      331
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      30,
+      80,
+      44
+     ],
+     "top": [
+      5,
+      324,
+      12,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -138,
+      -17,
+      91,
+      326
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      32,
+      91,
+      307
+     ],
+     "top": [
+      38,
+      324,
+      41,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      -13,
+      90,
+      324
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      30,
+      90,
+      318
+     ],
+     "top": [
+      -78,
+      324,
+      49,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      -12,
+      96,
+      324
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      26,
+      96,
+      315
+     ],
+     "top": [
+      -72,
+      324,
+      -71,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      -9,
+      103,
+      325
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      24,
+      103,
+      311
+     ],
+     "top": [
+      -80,
+      324,
+      -61,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -122,
+      -7,
+      110,
+      324
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      21,
+      110,
+      312
+     ],
+     "top": [
+      -74,
+      324,
+      -55,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      -4,
+      117,
+      326
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      18,
+      117,
+      310
+     ],
+     "top": [
+      -66,
+      324,
+      -47,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      -1,
+      124,
+      325
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      16,
+      124,
+      305
+     ],
+     "top": [
+      -59,
+      324,
+      -40,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      1,
+      132,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      132,
+      301
+     ],
+     "top": [
+      -51,
+      324,
+      -32,
+      326
+     ]
+    }
+   ]
+  },
+  "surge": {
+   "frames": [
+    "res://assets/fighters/bass_riot/surge/00.png",
+    "res://assets/fighters/bass_riot/surge/01.png",
+    "res://assets/fighters/bass_riot/surge/02.png",
+    "res://assets/fighters/bass_riot/surge/03.png",
+    "res://assets/fighters/bass_riot/surge/04.png",
+    "res://assets/fighters/bass_riot/surge/05.png",
+    "res://assets/fighters/bass_riot/surge/06.png",
+    "res://assets/fighters/bass_riot/surge/07.png",
+    "res://assets/fighters/bass_riot/surge/08.png",
+    "res://assets/fighters/bass_riot/surge/09.png",
+    "res://assets/fighters/bass_riot/surge/10.png",
+    "res://assets/fighters/bass_riot/surge/11.png",
+    "res://assets/fighters/bass_riot/surge/12.png",
+    "res://assets/fighters/bass_riot/surge/13.png",
+    "res://assets/fighters/bass_riot/surge/14.png",
+    "res://assets/fighters/bass_riot/surge/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": true,
+   "total": 34,
+   "desc": "surge",
+   "boxes": [
+    {
+     "bbox": [
+      -82,
+      2,
+      82,
+      340
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      12,
+      82,
+      327
+     ],
+     "top": [
+      -67,
+      324,
+      73,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      2,
+      83,
+      342
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      12,
+      83,
+      330
+     ],
+     "top": [
+      -68,
+      324,
+      73,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      2,
+      83,
+      348
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      12,
+      83,
+      335
+     ],
+     "top": [
+      -68,
+      324,
+      73,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      2,
+      83,
+      350
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      12,
+      83,
+      337
+     ],
+     "top": [
+      -68,
+      324,
+      74,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      2,
+      84,
+      352
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      13,
+      84,
+      339
+     ],
+     "top": [
+      -71,
+      324,
+      74,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      1,
+      83,
+      356
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      356
+     ],
+     "front": [
+      72,
+      13,
+      83,
+      343
+     ],
+     "top": [
+      -74,
+      324,
+      74,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      2,
+      83,
+      357
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      14,
+      83,
+      344
+     ],
+     "top": [
+      -79,
+      324,
+      75,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      2,
+      84,
+      358
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      358
+     ],
+     "front": [
+      72,
+      14,
+      84,
+      345
+     ],
+     "top": [
+      -79,
+      324,
+      75,
+      358
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      2,
+      85,
+      356
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      356
+     ],
+     "front": [
+      72,
+      12,
+      85,
+      343
+     ],
+     "top": [
+      -74,
+      324,
+      76,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      2,
+      85,
+      355
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      355
+     ],
+     "front": [
+      72,
+      13,
+      85,
+      342
+     ],
+     "top": [
+      -73,
+      324,
+      76,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      1,
+      84,
+      354
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      354
+     ],
+     "front": [
+      72,
+      12,
+      84,
+      341
+     ],
+     "top": [
+      -72,
+      324,
+      74,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      2,
+      84,
+      351
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      351
+     ],
+     "front": [
+      72,
+      13,
+      84,
+      338
+     ],
+     "top": [
+      -72,
+      324,
+      74,
+      351
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      2,
+      83,
+      349
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      12,
+      83,
+      336
+     ],
+     "top": [
+      -69,
+      324,
+      74,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      2,
+      83,
+      347
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      12,
+      83,
+      334
+     ],
+     "top": [
+      -69,
+      324,
+      73,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      2,
+      83,
+      342
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      12,
+      83,
+      330
+     ],
+     "top": [
+      -68,
+      324,
+      73,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      2,
+      82,
+      340
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      12,
+      82,
+      327
+     ],
+     "top": [
+      -67,
+      324,
+      73,
+      340
+     ]
+    }
+   ]
+  }
+ },
+ "specials": [
+  {
+   "clip": "boombox_bash",
+   "name": "Boombox Bash",
+   "command": "236H",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "bass_slide",
+   "name": "Bass Slide",
+   "command": "66M",
+   "tier": "regular",
+   "startup": 5,
+   "active": 10,
+   "recovery": 14,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 5
+  },
+  {
+   "clip": "party_hop",
+   "name": "Party Hop",
+   "command": "236K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "divekick",
+   "air_only": true,
+   "tele_at": 6
+  },
+  {
+   "clip": "volume_rise",
+   "name": "Volume Rise",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 8,
+   "recovery": 20,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7
+  },
+  {
+   "clip": "red_shift",
+   "name": "Red Shift",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 8,
+   "active": 0,
+   "recovery": 16,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8
+  },
+  {
+   "clip": "audio_counter",
+   "name": "Audio Counter",
+   "command": "214M",
+   "tier": "regular",
+   "startup": 1,
+   "active": 12,
+   "recovery": 18,
+   "kind": "parry",
+   "air_only": false,
+   "tele_at": 1
+  },
+  {
+   "clip": "the_skeeyee",
+   "name": "The SkeeYee",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "pound_town",
+   "name": "Pound Town",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "grab",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "the_ultimate_afterparty",
+   "name": "The Ultimate Afterparty",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 32,
+   "active": 12,
+   "recovery": 10,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 32
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 5,
+   "active": 4,
+   "recovery": 12,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 7,
+   "active": 4,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 10,
+   "active": 5,
+   "recovery": 16,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 8,
+   "active": 4,
+   "recovery": 16,
+   "level": "low",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 10,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 4,
+   "active": 6,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 8,
+   "active": 8,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5M": {
+   "clip": "elbow",
+   "startup": 5,
+   "active": 4,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  }
+ },
+ "fx": {},
+ "style": {
+  "name": "Club Stack",
+  "cost": 500,
+  "steps": [
+   "boombox_bash",
+   "bass_slide",
+   "volume_rise"
+  ]
+ },
+ "portrait": {
+  "x": 163,
+  "y": 90,
+  "s": 185
+ },
+ "generated": true,
+ "size_locked": true,
+ "generated_cels": true
+}

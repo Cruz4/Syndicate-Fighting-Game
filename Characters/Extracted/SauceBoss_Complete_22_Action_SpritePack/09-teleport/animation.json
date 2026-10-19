@@ -1,0 +1,16 @@
+{
+  "action": "Teleport",
+  "folder": "09-teleport",
+  "frame_count": 6,
+  "description": "disappear in white cooking steam then reappear, ready, crouch, steam forming, empty steam silhouette, reform, recover; steam contained per cell",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "09-teleport/frames/SauceBoss_Teleport_001.png",
+    "09-teleport/frames/SauceBoss_Teleport_002.png",
+    "09-teleport/frames/SauceBoss_Teleport_003.png",
+    "09-teleport/frames/SauceBoss_Teleport_004.png",
+    "09-teleport/frames/SauceBoss_Teleport_005.png",
+    "09-teleport/frames/SauceBoss_Teleport_006.png"
+  ]
+}

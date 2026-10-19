@@ -1,0 +1,40 @@
+{
+  "action": "WebDash",
+  "folder": "15-web-dash",
+  "cel_count": 6,
+  "description": "signature high-projectile evasive floor slide, drops very low, one leg extends forward right while other tucked, palm near floor, friction brake, rises guard; root stationary",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "15-web-dash/frames/ByteBrawler_WebDash_001.png",
+    "15-web-dash/frames/ByteBrawler_WebDash_002.png",
+    "15-web-dash/frames/ByteBrawler_WebDash_003.png",
+    "15-web-dash/frames/ByteBrawler_WebDash_004.png",
+    "15-web-dash/frames/ByteBrawler_WebDash_005.png",
+    "15-web-dash/frames/ByteBrawler_WebDash_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "66M",
+  "gameplay_timing_proposal": {
+    "startup": 5,
+    "active": 8,
+    "recovery": 15,
+    "verified_in_engine": false
+  }
+}

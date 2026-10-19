@@ -1,0 +1,23 @@
+{
+  "name": "RubberBoat",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_001.png",
+    "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_002.png",
+    "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_003.png",
+    "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_004.png",
+    "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_005.png",
+    "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_006.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn at hand release during ToyToss; move in bouncing erratic arcs with engine collision."
+}

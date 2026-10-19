@@ -1,0 +1,28 @@
+{
+  "action": "Teleport",
+  "folder": "09-teleport",
+  "frame_count": 8,
+  "description": "generic short violet reflective teleport: guard, trace small violet portal, step into transparent reflected silhouette, dissolve, empty portal, reform, step out, guard; contained small effects",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    90,
+    70,
+    55,
+    65,
+    70,
+    65,
+    85,
+    110
+  ],
+  "frames": [
+    "09-teleport/frames/CommodiousSpells_Teleport_001.png",
+    "09-teleport/frames/CommodiousSpells_Teleport_002.png",
+    "09-teleport/frames/CommodiousSpells_Teleport_003.png",
+    "09-teleport/frames/CommodiousSpells_Teleport_004.png",
+    "09-teleport/frames/CommodiousSpells_Teleport_005.png",
+    "09-teleport/frames/CommodiousSpells_Teleport_006.png",
+    "09-teleport/frames/CommodiousSpells_Teleport_007.png",
+    "09-teleport/frames/CommodiousSpells_Teleport_008.png"
+  ]
+}

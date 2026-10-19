@@ -1,0 +1,16 @@
+{
+  "action": "OrderUp",
+  "folder": "19-order-up",
+  "frame_count": 6,
+  "description": "counter stance then catch incoming arm in empty air, twist and shoulder throw motion, palm strike punish, recover; no opponent",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "19-order-up/frames/SauceBoss_OrderUp_001.png",
+    "19-order-up/frames/SauceBoss_OrderUp_002.png",
+    "19-order-up/frames/SauceBoss_OrderUp_003.png",
+    "19-order-up/frames/SauceBoss_OrderUp_004.png",
+    "19-order-up/frames/SauceBoss_OrderUp_005.png",
+    "19-order-up/frames/SauceBoss_OrderUp_006.png"
+  ]
+}

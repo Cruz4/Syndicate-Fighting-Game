@@ -1,0 +1,2824 @@
+{
+  "character_frames": 184,
+  "pack_fit_factor": 0.7899581589958159,
+  "files": [
+    {
+      "file": "01-idle/frames/CommodiousSpells_Idle_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        172,
+        160,
+        364,
+        433
+      ],
+      "sha256": "91f3d493f32243a3b34f093bbf9e83b241438d24c78395b6b8994f9955f748e1"
+    },
+    {
+      "file": "01-idle/frames/CommodiousSpells_Idle_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        175,
+        160,
+        369,
+        433
+      ],
+      "sha256": "e72e4859bc970238776c96dfb9fe6bce903d1e3445b777d1de876c7084bb5ad5"
+    },
+    {
+      "file": "01-idle/frames/CommodiousSpells_Idle_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        167,
+        161,
+        358,
+        434
+      ],
+      "sha256": "1af1de0a43bcf7fa9027350ad5d91a028bdbb3f00d8693e031d1727aafae4570"
+    },
+    {
+      "file": "01-idle/frames/CommodiousSpells_Idle_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        167,
+        160,
+        352,
+        433
+      ],
+      "sha256": "ccc2be3a034aa237c840a33ab225f74cc1ff0c87f5e407ed3e55f5519e190f18"
+    },
+    {
+      "file": "01-idle/frames/CommodiousSpells_Idle_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        171,
+        167,
+        365,
+        433
+      ],
+      "sha256": "4aa400d8209157c68500c6011a0e50bd276539b46a853fed77199d1bda069da6"
+    },
+    {
+      "file": "01-idle/frames/CommodiousSpells_Idle_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        174,
+        166,
+        358,
+        433
+      ],
+      "sha256": "5fd6df6250eedf1cebfe6d277af8016d086d0453f061f2240aa3376323e2e6a3"
+    },
+    {
+      "file": "01-idle/frames/CommodiousSpells_Idle_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        159,
+        167,
+        375,
+        433
+      ],
+      "sha256": "2ee9ca5c92f551d38018ef0bc8c2f14341aa39127d9d554285c58629ce79ea20"
+    },
+    {
+      "file": "01-idle/frames/CommodiousSpells_Idle_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        170,
+        166,
+        356,
+        431
+      ],
+      "sha256": "eb3722ea86f28b117471c421d4499cc94109ab9c71c3823c25140885c2c1c4c7"
+    },
+    {
+      "file": "02-walk/forward/frames/CommodiousSpells_WalkForward_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        157,
+        189,
+        379,
+        431
+      ],
+      "sha256": "b78d92ef563de2af60aca87b3d012dbf5c2e80a2d186c0e8c6a20a4fcad714ee"
+    },
+    {
+      "file": "02-walk/forward/frames/CommodiousSpells_WalkForward_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        159,
+        197,
+        367,
+        432
+      ],
+      "sha256": "b1b3e8f27274dfe2f2c6722a67d05b6d099f84944da3b521e968f3cfcd8a67d4"
+    },
+    {
+      "file": "02-walk/forward/frames/CommodiousSpells_WalkForward_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        162,
+        195,
+        377,
+        430
+      ],
+      "sha256": "0e68bcb574aa5d8e35eb827533637c2a344b11aa7ab0e5b5bce7ad2a5175f293"
+    },
+    {
+      "file": "02-walk/forward/frames/CommodiousSpells_WalkForward_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        168,
+        197,
+        350,
+        433
+      ],
+      "sha256": "4123cbd162b92a3ac0a12ade7266a56a3cda9924814f22df0a3909ecccde754a"
+    },
+    {
+      "file": "02-walk/forward/frames/CommodiousSpells_WalkForward_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        159,
+        199,
+        364,
+        432
+      ],
+      "sha256": "d63d34f633b9926a97a48c483e807e382fc95889a887f04bc20d5d36f5770843"
+    },
+    {
+      "file": "02-walk/forward/frames/CommodiousSpells_WalkForward_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        164,
+        201,
+        364,
+        432
+      ],
+      "sha256": "4ec1092267033e271644340b5ea759898f1cf860cd948d646ebb05b58e10ed81"
+    },
+    {
+      "file": "02-walk/forward/frames/CommodiousSpells_WalkForward_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        170,
+        198,
+        401,
+        432
+      ],
+      "sha256": "d4accfe59f6c8266fce615507e8ce32403380608e48b4016e1efa23cd370e966"
+    },
+    {
+      "file": "02-walk/forward/frames/CommodiousSpells_WalkForward_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        181,
+        199,
+        383,
+        431
+      ],
+      "sha256": "909e6d539a18c2cab88477a1b67110e8a915bd2104580a04a47b0d4282cb6362"
+    },
+    {
+      "file": "02-walk/backward/frames/CommodiousSpells_WalkBackward_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        171,
+        179,
+        341,
+        432
+      ],
+      "sha256": "36bd85b38016a0dab5ecb0f150732349cd4e2b9fe4050eee558687cdd35c5eab"
+    },
+    {
+      "file": "02-walk/backward/frames/CommodiousSpells_WalkBackward_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        171,
+        182,
+        350,
+        431
+      ],
+      "sha256": "3c5e13e30e2df62d2f417f3eda04203a4d61750460c0bd7606c9e4367479bccc"
+    },
+    {
+      "file": "02-walk/backward/frames/CommodiousSpells_WalkBackward_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        181,
+        182,
+        352,
+        434
+      ],
+      "sha256": "f87f280d252b6d6c9d4402a0723d7ceb880d3cb9a33a2a3475169e62e0fe1ee0"
+    },
+    {
+      "file": "02-walk/backward/frames/CommodiousSpells_WalkBackward_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        174,
+        186,
+        352,
+        434
+      ],
+      "sha256": "d1e3b19c9a4cff896328f0d86ddb700262954e3c86b3ee3c3b20e97865b77b57"
+    },
+    {
+      "file": "02-walk/backward/frames/CommodiousSpells_WalkBackward_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        168,
+        181,
+        336,
+        433
+      ],
+      "sha256": "a0cb2d4f96d88705e8b9404f75dd328de28043092dc547063a61265e1588a899"
+    },
+    {
+      "file": "02-walk/backward/frames/CommodiousSpells_WalkBackward_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        170,
+        182,
+        346,
+        432
+      ],
+      "sha256": "765bd9499d9274653ea4eeac874cf2bddc43b702c55ab112454ce66964556691"
+    },
+    {
+      "file": "02-walk/backward/frames/CommodiousSpells_WalkBackward_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        175,
+        182,
+        339,
+        433
+      ],
+      "sha256": "24930f47aa72732b385986e76e488816a80d68931109eefc7f4952e9c8f638e2"
+    },
+    {
+      "file": "02-walk/backward/frames/CommodiousSpells_WalkBackward_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        173,
+        183,
+        343,
+        432
+      ],
+      "sha256": "cb33bd1ee34d7521b49144f4962f6f18d77a19dbe78277d899335010a9020607"
+    },
+    {
+      "file": "03-crouch/frames/CommodiousSpells_Crouch_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        161,
+        283,
+        341,
+        430
+      ],
+      "sha256": "d423f1fb81d76b621f8919c495772ca0c5853f445ae8a73e2fd6185cfc7c2a9f"
+    },
+    {
+      "file": "03-crouch/frames/CommodiousSpells_Crouch_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        154,
+        284,
+        353,
+        432
+      ],
+      "sha256": "cc6ab9c3fc48b8adfa0ab223420efa3d5625ff47de5c8b7a8b937142edc06ea8"
+    },
+    {
+      "file": "03-crouch/frames/CommodiousSpells_Crouch_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        152,
+        284,
+        378,
+        426
+      ],
+      "sha256": "1844579cea3da5f6a327d1f93d2bcb0e315342a57d4308006a37668f776f6c76"
+    },
+    {
+      "file": "03-crouch/frames/CommodiousSpells_Crouch_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        155,
+        274,
+        364,
+        432
+      ],
+      "sha256": "ec1aa3fcc427b32af44761f3eddeca30e3ad33f5d69fb46d8fea54520a19674c"
+    },
+    {
+      "file": "04-jump/frames/CommodiousSpells_Jump_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        146,
+        270,
+        386,
+        433
+      ],
+      "sha256": "ac28b68ec7b08e8f2e3436c208a58af2b0019d92d643e97e98c3ab2c657d6588"
+    },
+    {
+      "file": "04-jump/frames/CommodiousSpells_Jump_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        164,
+        225,
+        364,
+        433
+      ],
+      "sha256": "33e2a6ad3fdfd63a0e9f34d0174e0226aa9a8ee37e7fc5d5609f21d421ea524f"
+    },
+    {
+      "file": "04-jump/frames/CommodiousSpells_Jump_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        153,
+        202,
+        349,
+        433
+      ],
+      "sha256": "29465684be2834192c7bdcaa977cb9f26200fb6f302d4408b3713ed4f2a1a610"
+    },
+    {
+      "file": "04-jump/frames/CommodiousSpells_Jump_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        139,
+        186,
+        353,
+        364
+      ],
+      "sha256": "db6207ed111faa0f6ffc1a915a425ca6f53eaf2d450fd66f56927db367ac880e"
+    },
+    {
+      "file": "04-jump/frames/CommodiousSpells_Jump_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        177,
+        180,
+        371,
+        412
+      ],
+      "sha256": "3addba651afbb0d6e85364f8839638ce1bc91a9ef5ebf073439f3ca8991efd1d"
+    },
+    {
+      "file": "04-jump/frames/CommodiousSpells_Jump_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        163,
+        188,
+        381,
+        413
+      ],
+      "sha256": "9830f5d143f55d8fcec545751fe4e42caae55f17e95a7cf8dd407301ca1bc81e"
+    },
+    {
+      "file": "04-jump/frames/CommodiousSpells_Jump_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        150,
+        263,
+        360,
+        417
+      ],
+      "sha256": "3491d92a98216ed7317a09ab3b5279bb04cb26011909b09b01e3f62386462a5c"
+    },
+    {
+      "file": "04-jump/frames/CommodiousSpells_Jump_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        167,
+        193,
+        346,
+        419
+      ],
+      "sha256": "4bd3f5956d45cbbb09de19c340d586eb33e03215a13ed33f47dfce40339c09b0"
+    },
+    {
+      "file": "05-dash/frames/CommodiousSpells_Dash_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        131,
+        247,
+        394,
+        432
+      ],
+      "sha256": "ab5b94f251c1a7b700757368ffbf18a39a6614e28863b67b41ebc6f1f0771259"
+    },
+    {
+      "file": "05-dash/frames/CommodiousSpells_Dash_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        140,
+        240,
+        394,
+        430
+      ],
+      "sha256": "c72af2edc16b8b60ca777df9b0b0338afb7643ea7d18bcde067988381ad3952f"
+    },
+    {
+      "file": "05-dash/frames/CommodiousSpells_Dash_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        126,
+        259,
+        381,
+        429
+      ],
+      "sha256": "0bbab3c6541428e8e3636e53ad8ad60a3c6f497c4576a5cd8eb673e685e8f990"
+    },
+    {
+      "file": "05-dash/frames/CommodiousSpells_Dash_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        141,
+        240,
+        413,
+        427
+      ],
+      "sha256": "7ac28aa35b1dbb1d4272ebc1ed9d42719307afb994f4d8c385b41839634fbfde"
+    },
+    {
+      "file": "05-dash/frames/CommodiousSpells_Dash_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        161,
+        241,
+        364,
+        431
+      ],
+      "sha256": "87723b420879245de331c24dc7a2fe7120f419d3991ba58b65739de0f220931d"
+    },
+    {
+      "file": "05-dash/frames/CommodiousSpells_Dash_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        167,
+        207,
+        331,
+        433
+      ],
+      "sha256": "9eb1e645f064452dfbd39a228890b9b3f7187551a72630b5969c7740321e300a"
+    },
+    {
+      "file": "06-light-quick/frames/CommodiousSpells_LightQuick_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        136,
+        232,
+        347,
+        433
+      ],
+      "sha256": "e7545fe2222b217566b3c8d87727c69b5ed1e8f50692571cac1abe22b4c2e5bb"
+    },
+    {
+      "file": "06-light-quick/frames/CommodiousSpells_LightQuick_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        138,
+        239,
+        384,
+        433
+      ],
+      "sha256": "8f1f140636900f189b450f29c7c427218667e295e3fdc8dab8d2e48ec38b93d8"
+    },
+    {
+      "file": "06-light-quick/frames/CommodiousSpells_LightQuick_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        129,
+        241,
+        437,
+        431
+      ],
+      "sha256": "7cb2fdf6ba8fb25a86ac532b89f35fadd20e26351616e0c99e19e76320d93da5"
+    },
+    {
+      "file": "06-light-quick/frames/CommodiousSpells_LightQuick_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        164,
+        240,
+        378,
+        433
+      ],
+      "sha256": "82999ec80048099681b5a711e28e252b419111d452f765161ce2e01e89452a87"
+    },
+    {
+      "file": "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        148,
+        176,
+        367,
+        434
+      ],
+      "sha256": "da98201ef0abcfe8f01dcce098b7ab0fa386152a75f1c77cf0ad50e72b489aee"
+    },
+    {
+      "file": "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        130,
+        184,
+        394,
+        434
+      ],
+      "sha256": "2d6f2ae326cd7a46618eab7efde43facd49c004b5e7eb99bb4de37d31cbe2488"
+    },
+    {
+      "file": "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        121,
+        192,
+        385,
+        434
+      ],
+      "sha256": "0ea284f22862acba37ec8e7a9c90f3cbb54def1667583c21f29defa9b4e61399"
+    },
+    {
+      "file": "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        115,
+        176,
+        392,
+        433
+      ],
+      "sha256": "4b1671880cbcea6485ab28227cf13fe67c215303fa06ff6a4da71f874f38f505"
+    },
+    {
+      "file": "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        126,
+        178,
+        410,
+        433
+      ],
+      "sha256": "d5edd6be965b8510f92575ce5c0924c2961cbf1d3091d99c75979598425bd01f"
+    },
+    {
+      "file": "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        139,
+        179,
+        389,
+        433
+      ],
+      "sha256": "cfa0968fb3261a113905697d3ce94bbb908244f7ab097159c67d0a5a0a091f31"
+    },
+    {
+      "file": "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        160,
+        182,
+        370,
+        433
+      ],
+      "sha256": "57731457e6152cbb234f5405d7efcb5c208a8fe2cab13ab35f5bb4d5e3c9c2a1"
+    },
+    {
+      "file": "07-heavy-normal/frames/CommodiousSpells_HeavyNormal_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        149,
+        179,
+        360,
+        433
+      ],
+      "sha256": "f64ebdda22ee5d095527dd61d5d58c31765c4bbb3a6b39f051836cecb42d8d30"
+    },
+    {
+      "file": "08-aerial-attack/frames/CommodiousSpells_AerialAttack_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        123,
+        162,
+        351,
+        432
+      ],
+      "sha256": "ea8a5ac9014a6087053bfba010c92098dd3f3df3142eb252968c0c9dea3725e8"
+    },
+    {
+      "file": "08-aerial-attack/frames/CommodiousSpells_AerialAttack_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        99,
+        154,
+        339,
+        380
+      ],
+      "sha256": "aaf60f76b39d7d5bea68843992dc031292b4c0bc54ff2e245281ed81f12dd179"
+    },
+    {
+      "file": "08-aerial-attack/frames/CommodiousSpells_AerialAttack_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        108,
+        163,
+        378,
+        437
+      ],
+      "sha256": "c3dbfa1301736ed8b865f06b928e3d29250cba154dcb2244c95964dd21df04c0"
+    },
+    {
+      "file": "08-aerial-attack/frames/CommodiousSpells_AerialAttack_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        87,
+        180,
+        391,
+        400
+      ],
+      "sha256": "7012dfbb524de6839bb37ed851b08f4e661d453dd948d62f16968b540d7ac91a"
+    },
+    {
+      "file": "08-aerial-attack/frames/CommodiousSpells_AerialAttack_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        142,
+        152,
+        356,
+        383
+      ],
+      "sha256": "291c64b2969b2bde1f35cf175adb5883aecf2fb2ae7ab07f7060882d56d1a502"
+    },
+    {
+      "file": "08-aerial-attack/frames/CommodiousSpells_AerialAttack_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        128,
+        140,
+        366,
+        411
+      ],
+      "sha256": "d1132ae37f21cf2e54285abd50b1d40df00a215bf9069c98e1c84e2c09c5d739"
+    },
+    {
+      "file": "08-aerial-attack/frames/CommodiousSpells_AerialAttack_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        109,
+        225,
+        402,
+        412
+      ],
+      "sha256": "4576e4df3466c416c08f2599642eb01822fc19dff69293d9de4dddfbea64b449"
+    },
+    {
+      "file": "08-aerial-attack/frames/CommodiousSpells_AerialAttack_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        146,
+        154,
+        371,
+        409
+      ],
+      "sha256": "eae20cbd2f82d415375ecee762279ffbd185a8d5a3467d6e017df605fcb6d77b"
+    },
+    {
+      "file": "09-teleport/frames/CommodiousSpells_Teleport_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        143,
+        167,
+        366,
+        434
+      ],
+      "sha256": "3e27af9b39b4490e195c5d2ac34d0ec1a24d8a6d511aabfd0b3ddb75f6995e53"
+    },
+    {
+      "file": "09-teleport/frames/CommodiousSpells_Teleport_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        128,
+        147,
+        402,
+        434
+      ],
+      "sha256": "57a507d5ffdcf9e56cb3fbd1fc0971f4a917e6b2505742045002f7f8762e7325"
+    },
+    {
+      "file": "09-teleport/frames/CommodiousSpells_Teleport_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        156,
+        144,
+        385,
+        434
+      ],
+      "sha256": "ec8b02363669e905f08ed0bc44a2e61c11e9583a8cdae4022beba389e8881c3a"
+    },
+    {
+      "file": "09-teleport/frames/CommodiousSpells_Teleport_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        152,
+        173,
+        373,
+        432
+      ],
+      "sha256": "cfb41fd509f666d9d862315800a4d4489b4fb31357ed74014e34ce9e40564a27"
+    },
+    {
+      "file": "09-teleport/frames/CommodiousSpells_Teleport_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        202,
+        177,
+        337,
+        411
+      ],
+      "sha256": "4403c87a9e3d35584ee203853b611c1575e56aef585e0ca7155383d68cb01199"
+    },
+    {
+      "file": "09-teleport/frames/CommodiousSpells_Teleport_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        141,
+        163,
+        405,
+        430
+      ],
+      "sha256": "edd8cdfdacf34a2bc84bd8d4b608d1d8b51dca670412451fbf784a4149b7602e"
+    },
+    {
+      "file": "09-teleport/frames/CommodiousSpells_Teleport_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        135,
+        188,
+        400,
+        424
+      ],
+      "sha256": "52eadb9e16f2d2a455b17195d1fd63b2d3035fdefef640871dab324ea122a363"
+    },
+    {
+      "file": "09-teleport/frames/CommodiousSpells_Teleport_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        173,
+        180,
+        387,
+        434
+      ],
+      "sha256": "7870f88c9ebe563e62f569d1bfe65082df917420e54bbbc0310cca6b3b196a6f"
+    },
+    {
+      "file": "10-counter-parry/frames/CommodiousSpells_CounterParry_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        130,
+        183,
+        372,
+        432
+      ],
+      "sha256": "8de0ded4b401831e9a458e448782136616825987c0ae4b26f7d8eb01e93c883b"
+    },
+    {
+      "file": "10-counter-parry/frames/CommodiousSpells_CounterParry_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        123,
+        167,
+        380,
+        434
+      ],
+      "sha256": "83fbb2a018ae4f23ee99076afc3a681effd0e2a033e73773e391bec19e41648a"
+    },
+    {
+      "file": "10-counter-parry/frames/CommodiousSpells_CounterParry_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        126,
+        173,
+        382,
+        432
+      ],
+      "sha256": "3050088cb42113b906a71553e88b52e9f791da422c13178ff3e3791b34fa5306"
+    },
+    {
+      "file": "10-counter-parry/frames/CommodiousSpells_CounterParry_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        131,
+        186,
+        433,
+        433
+      ],
+      "sha256": "ed8bf2bce75c08ecd8cfd20709c424ed1423178666beecbec93a662c3a215af0"
+    },
+    {
+      "file": "10-counter-parry/frames/CommodiousSpells_CounterParry_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        146,
+        189,
+        372,
+        431
+      ],
+      "sha256": "83181a9c813ec227376f5936fe2217f68428e7d18f8e579ad446a950b5dbbf7f"
+    },
+    {
+      "file": "10-counter-parry/frames/CommodiousSpells_CounterParry_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        156,
+        190,
+        366,
+        433
+      ],
+      "sha256": "02b91991e13167209c4f909cc668fc380ad937a27b6e0334c3fe089e7941253a"
+    },
+    {
+      "file": "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        173,
+        177,
+        380,
+        433
+      ],
+      "sha256": "9b86b2a7f4a4af73165a8bd49569b1482c9b7e52b9e03479c1a515a608b9cd5b"
+    },
+    {
+      "file": "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        144,
+        182,
+        365,
+        434
+      ],
+      "sha256": "e30345aad257c727a3299c61da939f5e5d8ddd57aab22b0bedb3aa62fe4bd868"
+    },
+    {
+      "file": "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        166,
+        188,
+        383,
+        433
+      ],
+      "sha256": "da711e0dfa8e995f90904e03352b120633a568c314dcc7a9ed6e62a8c4f3097b"
+    },
+    {
+      "file": "11-light-hit-reaction/frames/CommodiousSpells_LightHitReaction_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        148,
+        181,
+        350,
+        433
+      ],
+      "sha256": "f7b892e5a2b54f59e26863c175b422221426fe6d1b6369c9f0a904ced506183d"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        120,
+        133,
+        419,
+        434
+      ],
+      "sha256": "55eedfdf9c6d16c653a0c7a19befc0cb653892fbe0d0dd419afa8331485d9467"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        141,
+        412,
+        433
+      ],
+      "sha256": "290723d5ec0aef89afb492bd33ec07826f05a9f890389f3b5594af491e83856d"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        121,
+        178,
+        373,
+        432
+      ],
+      "sha256": "abb7684cf5abbc4fade47e0c9694d1d937ae907500187c61597d898b28ea6bac"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        162,
+        200,
+        413,
+        433
+      ],
+      "sha256": "5d7d1a18c8bac7d11b8fa734924f828a588bc92dd174362a777401f393714c97"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        139,
+        155,
+        392,
+        433
+      ],
+      "sha256": "945787485436255fc9df05ff02e9e9fca6de1d4808b77f8e4ab76504a0135b56"
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/CommodiousSpells_HeavyHitReaction_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        149,
+        137,
+        369,
+        433
+      ],
+      "sha256": "dca3519d9dfaf4ce58e35eef0ad1ce0885a1863fb66c553ba1da7a0798dc90f2"
+    },
+    {
+      "file": "13-knockout/frames/CommodiousSpells_Knockout_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        139,
+        149,
+        399,
+        430
+      ],
+      "sha256": "8cf706776aea29f6e45b1fce6dbb031dc3eeb23e9405d37edefcae34cce45e46"
+    },
+    {
+      "file": "13-knockout/frames/CommodiousSpells_Knockout_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        141,
+        186,
+        387,
+        431
+      ],
+      "sha256": "baca60143f107ce1a4f27e291232c0cf43b0ff1a9a626a55a7fa7b0c6764d6ce"
+    },
+    {
+      "file": "13-knockout/frames/CommodiousSpells_Knockout_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        154,
+        217,
+        365,
+        436
+      ],
+      "sha256": "09803e04401099ee4b39d4e2eb493d92f75fcdd5df19278c3cec55c980c3b654"
+    },
+    {
+      "file": "13-knockout/frames/CommodiousSpells_Knockout_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        147,
+        246,
+        377,
+        425
+      ],
+      "sha256": "213aa4bcc8bd0a01db384d598aece530ff37c581e098344ec6092cab261f6676"
+    },
+    {
+      "file": "13-knockout/frames/CommodiousSpells_Knockout_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        115,
+        287,
+        392,
+        435
+      ],
+      "sha256": "8d29795617e3c2df7d5fb8784c2ab91c3bf1225d6320700733eb4e9e724d939b"
+    },
+    {
+      "file": "13-knockout/frames/CommodiousSpells_Knockout_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        115,
+        328,
+        407,
+        434
+      ],
+      "sha256": "ebd78335cbcf5592a08f4d92e11d97cdcf5e7796ea864597f16e8ce44a5a4b76"
+    },
+    {
+      "file": "13-knockout/frames/CommodiousSpells_Knockout_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        113,
+        332,
+        406,
+        419
+      ],
+      "sha256": "cf9c89d8f48d69dfb22c132c31535c83fe3c3ec895fafbea76d0dfbcb966263d"
+    },
+    {
+      "file": "13-knockout/frames/CommodiousSpells_Knockout_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        110,
+        350,
+        402,
+        420
+      ],
+      "sha256": "9dbcf68cbf735335562bbda46fdb0cd6889e44fce698e3090cef0f681e077352"
+    },
+    {
+      "file": "14-dread-lash/frames/CommodiousSpells_DreadLash_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        130,
+        181,
+        352,
+        432
+      ],
+      "sha256": "da446291d28ddfcae619b75c066323817e1533ec21c3bdb2f9551a0df623a49c"
+    },
+    {
+      "file": "14-dread-lash/frames/CommodiousSpells_DreadLash_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        105,
+        179,
+        343,
+        432
+      ],
+      "sha256": "fa567af256a0cbd3c94e313fbaf0b0202b60704a40b2f1bb0a93402326000485"
+    },
+    {
+      "file": "14-dread-lash/frames/CommodiousSpells_DreadLash_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        68,
+        214,
+        359,
+        432
+      ],
+      "sha256": "2ac847824e2aabc9b6bdd9ce574fce86469513556c3398fa19d6077b269eea06"
+    },
+    {
+      "file": "14-dread-lash/frames/CommodiousSpells_DreadLash_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        44,
+        187,
+        392,
+        432
+      ],
+      "sha256": "29d794a547631b32f2597c794e971ea7be5098dd2ceb076c9d56ed24f94acddb"
+    },
+    {
+      "file": "14-dread-lash/frames/CommodiousSpells_DreadLash_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        123,
+        186,
+        481,
+        431
+      ],
+      "sha256": "eb7e9e167b77fde7049db67dfbf0a0174eaf7229d66201b174773d78dd496491"
+    },
+    {
+      "file": "14-dread-lash/frames/CommodiousSpells_DreadLash_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        173,
+        209,
+        454,
+        431
+      ],
+      "sha256": "47b9e637a0bf831630b183c858e9fdc976b8763466a5b02093934f1e7570dff6"
+    },
+    {
+      "file": "14-dread-lash/frames/CommodiousSpells_DreadLash_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        183,
+        197,
+        436,
+        433
+      ],
+      "sha256": "e99e7cd8f452da52992fb055feb2b98f136f62761cae7469b4cf15c2238c6261"
+    },
+    {
+      "file": "14-dread-lash/frames/CommodiousSpells_DreadLash_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        178,
+        197,
+        388,
+        432
+      ],
+      "sha256": "a901a7b77424c53496a297d922a94e8c06deb617722d16d9721be484772689ef"
+    },
+    {
+      "file": "15-mirror-step/frames/CommodiousSpells_MirrorStep_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        148,
+        194,
+        369,
+        434
+      ],
+      "sha256": "6a42c49405e054485f1327bdbbd86601074cf520be9bcc1ab1f2e97d947e7a3f"
+    },
+    {
+      "file": "15-mirror-step/frames/CommodiousSpells_MirrorStep_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        132,
+        227,
+        390,
+        426
+      ],
+      "sha256": "d9571697f903b6be831beb2dc1cc5f4e91f150e7cb6ff7e23a8cc8f9df69e6c3"
+    },
+    {
+      "file": "15-mirror-step/frames/CommodiousSpells_MirrorStep_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        114,
+        218,
+        388,
+        429
+      ],
+      "sha256": "5e047fa236abd904419611d2ef1c6473fb61ce8d6fda4bf24a90c4ce0d0733ad"
+    },
+    {
+      "file": "15-mirror-step/frames/CommodiousSpells_MirrorStep_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        142,
+        223,
+        397,
+        430
+      ],
+      "sha256": "01c0674aaef1de82cc17243f83aff08027b1ac84bfab96866673f32293b27777"
+    },
+    {
+      "file": "15-mirror-step/frames/CommodiousSpells_MirrorStep_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        163,
+        195,
+        373,
+        432
+      ],
+      "sha256": "c440a6bd6591d6aba59ca30cda4a3a51d5acad6895d88c98745953285d79314c"
+    },
+    {
+      "file": "15-mirror-step/frames/CommodiousSpells_MirrorStep_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        160,
+        195,
+        359,
+        433
+      ],
+      "sha256": "b7f4c5715f9e4bdceaf81f15db11f1e7307a355cb899960475cbc9d2f0e089fd"
+    },
+    {
+      "file": "16-rune-palm/frames/CommodiousSpells_RunePalm_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        124,
+        175,
+        358,
+        432
+      ],
+      "sha256": "4b53a81380f34245e70e0737cc2bdba2cf5b1d1e9fa4d008fadb1d6ee953a538"
+    },
+    {
+      "file": "16-rune-palm/frames/CommodiousSpells_RunePalm_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        132,
+        179,
+        363,
+        434
+      ],
+      "sha256": "9599b619676f0fef9fa3eef8c1fa134827e82da1d702a8b3b52eb5130f918996"
+    },
+    {
+      "file": "16-rune-palm/frames/CommodiousSpells_RunePalm_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        115,
+        198,
+        392,
+        429
+      ],
+      "sha256": "262c17d384c66cba8d14fcab1ce7b6d2be95bb8cc369a70fe3e728696dc13c1d"
+    },
+    {
+      "file": "16-rune-palm/frames/CommodiousSpells_RunePalm_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        183,
+        394,
+        431
+      ],
+      "sha256": "445c771854ecb6aec25a2da03867a5ea9d62f6dab04ba1a5932a740be5238eba"
+    },
+    {
+      "file": "16-rune-palm/frames/CommodiousSpells_RunePalm_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        119,
+        179,
+        428,
+        433
+      ],
+      "sha256": "b22f7f9f540a8463e6fc602c3e2cfb397503d66f297e18bb1c1485f370b24161"
+    },
+    {
+      "file": "16-rune-palm/frames/CommodiousSpells_RunePalm_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        137,
+        196,
+        369,
+        433
+      ],
+      "sha256": "58bed506f4285980cf942c21f6d7f80b75be6dc3c48c044c088d78e4d121ab13"
+    },
+    {
+      "file": "16-rune-palm/frames/CommodiousSpells_RunePalm_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        121,
+        189,
+        362,
+        434
+      ],
+      "sha256": "3d33503df789af2c3d6fc744ce243c3fcdebc2e8cb1765c85d27b208e63629f3"
+    },
+    {
+      "file": "16-rune-palm/frames/CommodiousSpells_RunePalm_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        128,
+        193,
+        365,
+        432
+      ],
+      "sha256": "b7821cd6d6997c946495e832df9c47d92a61c112fbd7928f05febcc489916c6b"
+    },
+    {
+      "file": "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        133,
+        238,
+        393,
+        426
+      ],
+      "sha256": "72378f5f3b162c7130ba481a14ff4b67d2248fb2fff4d0f82092266e0442b9f5"
+    },
+    {
+      "file": "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        127,
+        123,
+        393,
+        429
+      ],
+      "sha256": "30d65e0bf52bcb8a99076713290ca9cd37ee9295955c5e2a76e5d910343df8b1"
+    },
+    {
+      "file": "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        146,
+        64,
+        390,
+        435
+      ],
+      "sha256": "a9eac25b23141e17a2dd853f9a9f2b74797ac2ac2a4274e66eace46658542c98"
+    },
+    {
+      "file": "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        139,
+        99,
+        411,
+        356
+      ],
+      "sha256": "ba39de4497b255b7dc1d8e9e6a1d26823a1a09de1f9a51ae4d95c508bdc3b863"
+    },
+    {
+      "file": "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        116,
+        120,
+        402,
+        356
+      ],
+      "sha256": "446965769254324a45364f209bb89e695eee612371b81c6568ae3df01dcf4df6"
+    },
+    {
+      "file": "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        117,
+        194,
+        400,
+        374
+      ],
+      "sha256": "710167ef90fae547fb0edd2c2f82876782a5a744c035d844af07de82ea04960a"
+    },
+    {
+      "file": "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        151,
+        149,
+        385,
+        381
+      ],
+      "sha256": "1fcc7a19945fc160cc51bdba9a2dd6504837204adb3b4e43ad92646581c48f03"
+    },
+    {
+      "file": "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        158,
+        133,
+        386,
+        382
+      ],
+      "sha256": "73f1cb42a09a2fb08ea242912897cf7a951d4a80325d20fafa6d08b779a33714"
+    },
+    {
+      "file": "18-double-take/frames/CommodiousSpells_DoubleTake_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        123,
+        131,
+        322,
+        434
+      ],
+      "sha256": "1bca8f94b4a0c5a41f6c197ff0e376de370b8f974941597c262aa5b0a4de9c95"
+    },
+    {
+      "file": "18-double-take/frames/CommodiousSpells_DoubleTake_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        48,
+        158,
+        433,
+        425
+      ],
+      "sha256": "6d5c05c9853512a9f9b858c0e1afe878163becc0579b55a551067ecdc9ff22da"
+    },
+    {
+      "file": "18-double-take/frames/CommodiousSpells_DoubleTake_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        135,
+        147,
+        483,
+        431
+      ],
+      "sha256": "acae8bca074b089d6bb826f03b0a184b0513467397e2e7070f8356f07ca087ad"
+    },
+    {
+      "file": "18-double-take/frames/CommodiousSpells_DoubleTake_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        195,
+        158,
+        396,
+        431
+      ],
+      "sha256": "bca13db817fd6a044b34b091762435b79b6c5d68131e9d70469ead62bbc8a75b"
+    },
+    {
+      "file": "18-double-take/frames/CommodiousSpells_DoubleTake_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        118,
+        167,
+        390,
+        430
+      ],
+      "sha256": "05df9a3c9e70b17fd2b15cc023b54b2d4426815aac7751a3848cdfe2097990cf"
+    },
+    {
+      "file": "18-double-take/frames/CommodiousSpells_DoubleTake_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        110,
+        167,
+        414,
+        419
+      ],
+      "sha256": "58175c215871924984fc98aeb8d5a0b65a42f38dd89bba18031ca94217e495fb"
+    },
+    {
+      "file": "18-double-take/frames/CommodiousSpells_DoubleTake_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        133,
+        165,
+        440,
+        434
+      ],
+      "sha256": "87e0a3b15cc2af1f532e8478f795820c0c2b84ceda3288d06dbfc7c47d166a5d"
+    },
+    {
+      "file": "18-double-take/frames/CommodiousSpells_DoubleTake_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        187,
+        151,
+        378,
+        434
+      ],
+      "sha256": "fe55c0aafb7a04dcdc7eda22866b82e97cca05b38d7bd0c726fb041d776f6f16"
+    },
+    {
+      "file": "19-identity-guard/frames/CommodiousSpells_IdentityGuard_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        134,
+        197,
+        385,
+        433
+      ],
+      "sha256": "08bad560366d5b6ca660cd8d9ccee4d68d347fa408eea2dcf5681c49d9b4276a"
+    },
+    {
+      "file": "19-identity-guard/frames/CommodiousSpells_IdentityGuard_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        144,
+        173,
+        374,
+        433
+      ],
+      "sha256": "86264a105615773f7b5492d69fd014ffa619f479a31b41ee8e29b5fbf0beac06"
+    },
+    {
+      "file": "19-identity-guard/frames/CommodiousSpells_IdentityGuard_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        137,
+        189,
+        386,
+        434
+      ],
+      "sha256": "c021e05f8a62b885237ce66bbabe4ad80f6734bc60c277a6083f0bcb179387ac"
+    },
+    {
+      "file": "19-identity-guard/frames/CommodiousSpells_IdentityGuard_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        129,
+        201,
+        450,
+        428
+      ],
+      "sha256": "f842b85ee4e51616bba2dfc2ed84a4084e17418d7ad8460c8a9fc45e7cfdc7c9"
+    },
+    {
+      "file": "19-identity-guard/frames/CommodiousSpells_IdentityGuard_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        157,
+        200,
+        394,
+        431
+      ],
+      "sha256": "761fc094db09d3976cad0383e1688419407f9b921b4f1f38f9931dfe6838026c"
+    },
+    {
+      "file": "19-identity-guard/frames/CommodiousSpells_IdentityGuard_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        150,
+        200,
+        358,
+        433
+      ],
+      "sha256": "0415da66daa583934e520b998acf841dc469b4c3f44ee64a5ac0f14372adb04d"
+    },
+    {
+      "file": "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        134,
+        173,
+        391,
+        434
+      ],
+      "sha256": "8e084c758ec77cab11f0891c1cc6e0a4689c0850cbb1108f3c1ccccba25f5bd1"
+    },
+    {
+      "file": "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        150,
+        124,
+        375,
+        434
+      ],
+      "sha256": "b7f369a81a5865c505f3e3663ceec2af58516025127e32ca6c9ce6f6415885ab"
+    },
+    {
+      "file": "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        158,
+        123,
+        408,
+        433
+      ],
+      "sha256": "18fc71f6fa48eddd9b9b482aaa9e112d6466dc08235e19cce06d0421717371f9"
+    },
+    {
+      "file": "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        138,
+        140,
+        391,
+        432
+      ],
+      "sha256": "d4d2b03568c468c6cac5b4ded33133ad87c9ba17f27533dd19086c393442b3f2"
+    },
+    {
+      "file": "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        149,
+        139,
+        383,
+        433
+      ],
+      "sha256": "87eaf542839c97139b66ec8e121415a6c3c98d574478f0eb01f8d2108bbb07d8"
+    },
+    {
+      "file": "20-borrowed-face/activation/frames/CommodiousSpells_BorrowedFaceActivation_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        183,
+        140,
+        391,
+        435
+      ],
+      "sha256": "f03eeaa499e709dc459a6cc97feef0168f50dbea9641fd6b16c372c70ea35792"
+    },
+    {
+      "file": "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        163,
+        173,
+        360,
+        433
+      ],
+      "sha256": "4cf2e7ca5e9b062046fa0d362a5d6bae3a9559d51c884a1095a74f27370585a5"
+    },
+    {
+      "file": "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        164,
+        185,
+        384,
+        433
+      ],
+      "sha256": "bba00b06d0c8ff560ad0fe3c5190f18d269bcd34a9a72137096024295556cea0"
+    },
+    {
+      "file": "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        166,
+        183,
+        369,
+        434
+      ],
+      "sha256": "6f1058d27a246f9a20b1e97654a07f592faa1ba5ca33ac3dbce420174d396d75"
+    },
+    {
+      "file": "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        156,
+        177,
+        375,
+        433
+      ],
+      "sha256": "7930ffc0327891728b7e7fc79fdf65e1f7fa1b3217ad374d011c0976cf0519ff"
+    },
+    {
+      "file": "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        154,
+        176,
+        374,
+        433
+      ],
+      "sha256": "93f5e4695585a473e8eead0154666244e57e9cfd725e363bfab93abb01eb9864"
+    },
+    {
+      "file": "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        164,
+        184,
+        365,
+        433
+      ],
+      "sha256": "8878cd2f69a2ae2a262fe3ea87dc589a59e176ed6da3b300c941a5777d3a8bea"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        154,
+        167,
+        379,
+        433
+      ],
+      "sha256": "abb5c7900dd0117291fb6b02b6d280c8e5ddde4a6925ae1ea894361491f35af6"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        141,
+        173,
+        370,
+        435
+      ],
+      "sha256": "0dce837afcd79f5fa072d948c90cd1b37c20bfd8d0cc50e8197557f19e13d93f"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        154,
+        169,
+        392,
+        435
+      ],
+      "sha256": "b9f43356bb8b4e3d08c61f61d99ab352f72a496e00c728bd36dd542c27ae70d3"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        113,
+        150,
+        400,
+        435
+      ],
+      "sha256": "ed2946215954159902851e3b9775fb1c811591b47b66abd9ba2e297cbc16de1d"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        129,
+        152,
+        396,
+        434
+      ],
+      "sha256": "9caa90a650d8167078c583a5a1a0a642bec88926b0cc6170d1f5fd5ad113f12f"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        97,
+        150,
+        427,
+        438
+      ],
+      "sha256": "b65ccd70e3e86f10c4882c0ee08cbcfd0b9fef26548261f6319a15d8f2b5c3e3"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        145,
+        169,
+        420,
+        435
+      ],
+      "sha256": "8fdfd81d302b2115cabc3dacd682b59e9775d43fca046ec293854d31d466ba87"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        102,
+        196,
+        437,
+        435
+      ],
+      "sha256": "feaa96820068b08fe3b0c5bc6d9b90aa356b3596fdc308bcb0abd5dc5616b8d7"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_009.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        86,
+        209,
+        482,
+        424
+      ],
+      "sha256": "5025cefe52673456603f3fb36a1943702da7d63b61a5b3a4b11c7ecacb881811"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_010.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        134,
+        204,
+        437,
+        419
+      ],
+      "sha256": "ccb4436e7ab1619801944b77698c7d53113227e542f9aba71b022fc7005e14b6"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_011.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        108,
+        210,
+        449,
+        431
+      ],
+      "sha256": "d9fc83c5fccf3664955741b8188338747a9d3141d324efe44e9c4ca1e9283554"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_012.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        162,
+        428,
+        437
+      ],
+      "sha256": "fb66513d8c5390a6d9dbf4830958d97f8329271dbed16ddb29167adcfd02f96d"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_013.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        173,
+        169,
+        392,
+        430
+      ],
+      "sha256": "af093ea7e671fb78b087957a2047edefccc9a2cf03eec259270295b100718fd9"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_014.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        165,
+        163,
+        373,
+        404
+      ],
+      "sha256": "5d506710299b9fba3d65d773f0d7d044d58f94dddceebf54762e574e950da373"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_015.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        138,
+        226,
+        405,
+        425
+      ],
+      "sha256": "2919504c9320fe2527d4adc1ed9afb6166fac12e91c8af09d27527ea7fa08cc0"
+    },
+    {
+      "file": "21-dread-constellation/frames/CommodiousSpells_DreadConstellation_016.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        149,
+        182,
+        365,
+        434
+      ],
+      "sha256": "bb17aceaa8ac1dfaa7f03c6b9c1c1d96b741c853eab8c6d0ece5e05870d5b503"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        101,
+        102,
+        355,
+        432
+      ],
+      "sha256": "27581d6babae3ec8704e3bccbd839093fd7acf88205eca1be0f84fbc0a45c2ff"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        84,
+        109,
+        306,
+        435
+      ],
+      "sha256": "31ce9fa2a3b391ba41319fd29fa48524a87addd4bc5e9bf658315b02fb27052c"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        27,
+        89,
+        393,
+        427
+      ],
+      "sha256": "28abaf6445aa926a2d863d5e49fab958f7f319e8c4d5b46f548ecdad873384fd"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        60,
+        89,
+        426,
+        426
+      ],
+      "sha256": "3e53ecacdc43a02b85a153e7c587614306a6fc0c90eb2a6bc3038e5206fa339d"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        115,
+        101,
+        390,
+        428
+      ],
+      "sha256": "3df14cfd1f2a4c350668c75b7be2bb11595bdb7f33bb3cb0c013755776400146"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        65,
+        145,
+        415,
+        422
+      ],
+      "sha256": "47dfdd5917c86b1332ea1220ba46c48260905862a101ce67c1d13691397249f4"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_007.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        113,
+        185,
+        466,
+        433
+      ],
+      "sha256": "6a46de957ad2785fca97b535cdf042df635602ad37aef8a4900bacca0b33b8bc"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_008.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        135,
+        138,
+        436,
+        421
+      ],
+      "sha256": "f5a6c58ec7d9867750becef11dd1beae53d3379e6dc522d025d797cc1900a1cf"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_009.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        116,
+        140,
+        430,
+        428
+      ],
+      "sha256": "28c8e33fee10acdbc74cac2d6ac1529d2f8864b40441dc6bdc19afedffe9cc03"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_010.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        91,
+        149,
+        423,
+        423
+      ],
+      "sha256": "5af490793ca2a798903c3c2db4f72f9f6fab147b2935a489d3c8ee888e624e92"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_011.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        92,
+        125,
+        417,
+        435
+      ],
+      "sha256": "c96b7cd1c66b463863c166ff1617d0a92a102d5e78887d7a888f9eb948faed36"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_012.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        88,
+        104,
+        407,
+        434
+      ],
+      "sha256": "08b8eccb2d18c17d8c7f123cf0b8d67511a968befeaf2dfdd44fcf67c1cfd9ae"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_013.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        103,
+        138,
+        490,
+        425
+      ],
+      "sha256": "051b8f4269f5beea93cbf1539d8d81ee79ba3e7b81565e0cd4beb014032f0645"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_014.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        112,
+        149,
+        435,
+        428
+      ],
+      "sha256": "89051478291f7b23fe080c7dce5a3e0e74a69ae44dbb97ebb101ccea817e4775"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_015.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        71,
+        132,
+        440,
+        428
+      ],
+      "sha256": "343d072b13638f3f4da192643a1bf4968861c9cac8da572a760c0ff9e4c56b84"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_016.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        164,
+        133,
+        364,
+        434
+      ],
+      "sha256": "0cfc39626c087437a337988a5d17a7dc92bb42a783919492fe8f021217b154a1"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_017.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        166,
+        133,
+        344,
+        434
+      ],
+      "sha256": "303b3dcdc7184ab21b6c154c66969c2c05f85d851525b5b4efb72c027020471d"
+    },
+    {
+      "file": "22-house-of-many-faces/frames/CommodiousSpells_HouseOfManyFaces_018.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        113,
+        188,
+        384,
+        428
+      ],
+      "sha256": "918f327b595138fbe3d147c5d4783eba42c381ccf08de068f2aedd7c96d77609"
+    }
+  ],
+  "effect_frames": 6,
+  "total_png_files": 190,
+  "effects": [
+    {
+      "file": "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_001.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "afaea5aa0ad00d99d6ca1121648f7177e89949ac39c1d3ee87d7edf3fcf5c01a"
+    },
+    {
+      "file": "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_002.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8696bf42323edeb156e50da09545e9e8750a9b41e92527ccc820347e69daff0d"
+    },
+    {
+      "file": "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_003.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a1806e46e57aa53cfbe958a1ad3bc5c29e29a4f3bfd81e08cbff3e793500704f"
+    },
+    {
+      "file": "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_004.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e3bbf99760468219b08037622331ccf39f2dae5f568aa8b16e7118d443a6bb24"
+    },
+    {
+      "file": "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_005.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "1abb506d8b81ba917d808a107b9b80517a6270b176046df74df05580dbd19b27"
+    },
+    {
+      "file": "effects/RunePalmSigil/frames/CommodiousSpells_RunePalmSigil_006.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "80c07929f079e76f14d675bdef485dfe2c7377a58946cbd8b5594473a400784a"
+    }
+  ]
+}

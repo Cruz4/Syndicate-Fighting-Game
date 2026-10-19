@@ -1,0 +1,24 @@
+{
+  "name": "MasterpieceImpactWords",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_001.png",
+    "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_002.png",
+    "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_003.png",
+    "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_004.png",
+    "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_005.png",
+    "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_006.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "sustain_loop_frame_range": null,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn at confirmed opponent hit location on TheMasterpiece cel 10; word impact and opponent recoil are separate actors."
+}

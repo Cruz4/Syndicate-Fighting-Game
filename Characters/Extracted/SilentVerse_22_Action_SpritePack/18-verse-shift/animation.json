@@ -1,0 +1,44 @@
+{
+  "action": "VerseShift",
+  "folder": "18-verse-shift",
+  "cel_count": 8,
+  "description": "signature teleport: serene guard, two wrapped fingers lift to forehead, body dissolves into golden letter-like small flecks, sparse golden floating glyph mirage without body, flecks arc, body reforms, fingers lower, guard. Full letters supplied separate effect; no background",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    6
+  ],
+  "frames": [
+    "18-verse-shift/frames/SilentVerse_VerseShift_001.png",
+    "18-verse-shift/frames/SilentVerse_VerseShift_002.png",
+    "18-verse-shift/frames/SilentVerse_VerseShift_003.png",
+    "18-verse-shift/frames/SilentVerse_VerseShift_004.png",
+    "18-verse-shift/frames/SilentVerse_VerseShift_005.png",
+    "18-verse-shift/frames/SilentVerse_VerseShift_006.png",
+    "18-verse-shift/frames/SilentVerse_VerseShift_007.png",
+    "18-verse-shift/frames/SilentVerse_VerseShift_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "22M",
+  "gameplay_timing_proposal": {
+    "startup": 8,
+    "active": 0,
+    "recovery": 25,
+    "verified_in_engine": false
+  }
+}

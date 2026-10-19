@@ -1,0 +1,44 @@
+{
+  "action": "RisingWave",
+  "folder": "17-rising-wave",
+  "cel_count": 8,
+  "description": "signature anti-air vertical jump kick: crouch load, rising knee chamber, boot extends sharply upward right, airborne kick peak, retract knee, descend land and guard; wheel secured",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    3,
+    3,
+    5,
+    4,
+    4,
+    5,
+    9
+  ],
+  "frames": [
+    "17-rising-wave/frames/TidalCaptain_RisingWave_001.png",
+    "17-rising-wave/frames/TidalCaptain_RisingWave_002.png",
+    "17-rising-wave/frames/TidalCaptain_RisingWave_003.png",
+    "17-rising-wave/frames/TidalCaptain_RisingWave_004.png",
+    "17-rising-wave/frames/TidalCaptain_RisingWave_005.png",
+    "17-rising-wave/frames/TidalCaptain_RisingWave_006.png",
+    "17-rising-wave/frames/TidalCaptain_RisingWave_007.png",
+    "17-rising-wave/frames/TidalCaptain_RisingWave_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "623K",
+  "gameplay_timing_proposal": {
+    "startup": 7,
+    "active": 8,
+    "recovery": 22,
+    "verified_in_engine": false
+  }
+}

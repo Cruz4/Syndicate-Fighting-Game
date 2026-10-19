@@ -1,0 +1,33 @@
+{
+  "action": "Teleport",
+  "folder": "09-teleport",
+  "cel_count": 6,
+  "description": "generic salt-spray blink character-only, wheel rotates at chest, body becomes watery pale silhouette then sparse droplets, reforms and guard; no giant bubble",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "09-teleport/frames/TidalCaptain_Teleport_001.png",
+    "09-teleport/frames/TidalCaptain_Teleport_002.png",
+    "09-teleport/frames/TidalCaptain_Teleport_003.png",
+    "09-teleport/frames/TidalCaptain_Teleport_004.png",
+    "09-teleport/frames/TidalCaptain_Teleport_005.png",
+    "09-teleport/frames/TidalCaptain_Teleport_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

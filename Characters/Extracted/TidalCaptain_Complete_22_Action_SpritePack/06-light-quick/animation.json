@@ -1,0 +1,29 @@
+{
+  "action": "LightQuick",
+  "folder": "06-light-quick",
+  "cel_count": 4,
+  "description": "fast open-palm slap right with free hand while other grips toy wheel at waist, immediate recoil",
+  "loop": false,
+  "suggested_fps": 16,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    2,
+    2,
+    7
+  ],
+  "frames": [
+    "06-light-quick/frames/TidalCaptain_LightQuick_001.png",
+    "06-light-quick/frames/TidalCaptain_LightQuick_002.png",
+    "06-light-quick/frames/TidalCaptain_LightQuick_003.png",
+    "06-light-quick/frames/TidalCaptain_LightQuick_004.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

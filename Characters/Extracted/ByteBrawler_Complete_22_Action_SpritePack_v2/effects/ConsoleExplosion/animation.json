@@ -1,0 +1,25 @@
+{
+  "name": "ConsoleExplosion",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_001.png",
+    "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_002.png",
+    "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_003.png",
+    "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_004.png",
+    "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_005.png",
+    "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_006.png",
+    "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_007.png",
+    "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_008.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn at console collision; damage and hitstop implemented separately."
+}

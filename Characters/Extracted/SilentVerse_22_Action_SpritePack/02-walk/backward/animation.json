@@ -1,0 +1,33 @@
+{
+  "action": "WalkBackward",
+  "folder": "02-walk/backward",
+  "cel_count": 6,
+  "description": "precise retreating footwork IN PLACE while facing RIGHT: rear foot reaches left first, front foot follows, stable stance width, controlled heel lift, complete loop, never turn away",
+  "loop": true,
+  "suggested_fps": 10,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    6,
+    4,
+    4,
+    6,
+    4,
+    4
+  ],
+  "frames": [
+    "02-walk/backward/frames/SilentVerse_WalkBackward_001.png",
+    "02-walk/backward/frames/SilentVerse_WalkBackward_002.png",
+    "02-walk/backward/frames/SilentVerse_WalkBackward_003.png",
+    "02-walk/backward/frames/SilentVerse_WalkBackward_004.png",
+    "02-walk/backward/frames/SilentVerse_WalkBackward_005.png",
+    "02-walk/backward/frames/SilentVerse_WalkBackward_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

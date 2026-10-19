@@ -1,0 +1,28 @@
+{
+  "action": "DreadLash",
+  "folder": "14-dread-lash",
+  "frame_count": 8,
+  "description": "snap long animated locs forward to right as a coherent mid-range hair whip: head windup, locs sweep back, forward lash, full extended loc tips, impact violet glint, retract, settle, guard; never detach hair",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    90,
+    75,
+    50,
+    45,
+    85,
+    60,
+    80,
+    110
+  ],
+  "frames": [
+    "14-dread-lash/frames/CommodiousSpells_DreadLash_001.png",
+    "14-dread-lash/frames/CommodiousSpells_DreadLash_002.png",
+    "14-dread-lash/frames/CommodiousSpells_DreadLash_003.png",
+    "14-dread-lash/frames/CommodiousSpells_DreadLash_004.png",
+    "14-dread-lash/frames/CommodiousSpells_DreadLash_005.png",
+    "14-dread-lash/frames/CommodiousSpells_DreadLash_006.png",
+    "14-dread-lash/frames/CommodiousSpells_DreadLash_007.png",
+    "14-dread-lash/frames/CommodiousSpells_DreadLash_008.png"
+  ]
+}

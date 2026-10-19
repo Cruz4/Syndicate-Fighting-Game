@@ -1,0 +1,29 @@
+{
+  "name": "DeepDiveLamp",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_001.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_002.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_003.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_004.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_005.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_006.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_007.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_008.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_009.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_010.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_011.png",
+    "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_012.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn around confirmed opponent during DeepDive capture gesture; composite opponent into transparent glass chamber, pressure-build then shatter during sonic cue."
+}

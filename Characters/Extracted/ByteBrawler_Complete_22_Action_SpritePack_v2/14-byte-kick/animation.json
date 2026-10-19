@@ -1,0 +1,44 @@
+{
+  "action": "ByteKick",
+  "folder": "14-byte-kick",
+  "cel_count": 8,
+  "description": "signature quick hopping kick, load knees, spring upward, front knee chambers, foot snaps right at chest level, retract, descend land and recover; tiny cyan pixels only near heel",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "14-byte-kick/frames/ByteBrawler_ByteKick_001.png",
+    "14-byte-kick/frames/ByteBrawler_ByteKick_002.png",
+    "14-byte-kick/frames/ByteBrawler_ByteKick_003.png",
+    "14-byte-kick/frames/ByteBrawler_ByteKick_004.png",
+    "14-byte-kick/frames/ByteBrawler_ByteKick_005.png",
+    "14-byte-kick/frames/ByteBrawler_ByteKick_006.png",
+    "14-byte-kick/frames/ByteBrawler_ByteKick_007.png",
+    "14-byte-kick/frames/ByteBrawler_ByteKick_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236K",
+  "gameplay_timing_proposal": {
+    "startup": 6,
+    "active": 5,
+    "recovery": 18,
+    "verified_in_engine": false
+  }
+}

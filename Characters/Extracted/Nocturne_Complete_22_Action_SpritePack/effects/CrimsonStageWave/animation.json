@@ -1,0 +1,23 @@
+{
+  "name": "CrimsonStageWave",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_001.png",
+    "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_002.png",
+    "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_003.png",
+    "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_004.png",
+    "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_005.png",
+    "effects/CrimsonStageWave/frames/Nocturne_FX_CrimsonStageWave_006.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn at outstretched palms on CrimsonStage cel 8; travel toward facing direction."
+}

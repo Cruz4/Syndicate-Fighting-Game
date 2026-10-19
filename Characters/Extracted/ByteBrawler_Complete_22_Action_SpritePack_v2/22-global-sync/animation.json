@@ -1,0 +1,64 @@
+{
+  "action": "GlobalSync",
+  "folder": "22-global-sync",
+  "cel_count": 18,
+  "description": "FINISHER hacker spell choreography, guarded start, taps visor, types virtual keys, arms open to frame imaginary screen, palms pull inward to command opponent capture, fingers clench collapsing monitor, fists compress, one finger confirms detonation, shields visor from flash, relaxed celebratory two-finger gesture and returns guard. NO monitor or opponent or giant explosion in character cels; those are separate effects",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    6,
+    5,
+    5,
+    4,
+    4,
+    6,
+    5,
+    5,
+    4,
+    10,
+    6,
+    6,
+    5,
+    4,
+    5,
+    5,
+    6,
+    9
+  ],
+  "frames": [
+    "22-global-sync/frames/ByteBrawler_GlobalSync_001.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_002.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_003.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_004.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_005.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_006.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_007.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_008.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_009.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_010.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_011.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_012.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_013.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_014.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_015.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_016.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_017.png",
+    "22-global-sync/frames/ByteBrawler_GlobalSync_018.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236236H",
+  "gameplay_timing_proposal": {
+    "startup": 38,
+    "active": 12,
+    "recovery": 9,
+    "verified_in_engine": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "action": "LightQuick",
+  "folder": "06-light-quick",
+  "frame_count": 4,
+  "description": "one fast open palm jab to right; ready, extend, contact, retract",
+  "loop": false,
+  "suggested_fps": 14,
+  "frames": [
+    "06-light-quick/frames/SauceBoss_LightQuick_001.png",
+    "06-light-quick/frames/SauceBoss_LightQuick_002.png",
+    "06-light-quick/frames/SauceBoss_LightQuick_003.png",
+    "06-light-quick/frames/SauceBoss_LightQuick_004.png"
+  ]
+}

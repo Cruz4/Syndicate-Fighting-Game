@@ -1,0 +1,6238 @@
+{
+ "id": "byte_brawler",
+ "name": "Byte Brawler",
+ "identity": "Light-skinned Black male arcade hacker",
+ "archetype": "Digital Trickster / Gadget Zoner",
+ "appearance": "Light-brown skin, cyan-tipped black curls, giant yellow visor, blue and yellow high-collar windbreaker, loose black tech pants, pixel-screen high tops.",
+ "stats": {
+  "STR": 2,
+  "SPD": 4,
+  "DEF": 2,
+  "TECH": 5
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.039,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/idle/00.png",
+    "res://assets/fighters/byte_brawler/idle/01.png",
+    "res://assets/fighters/byte_brawler/idle/02.png",
+    "res://assets/fighters/byte_brawler/idle/03.png",
+    "res://assets/fighters/byte_brawler/idle/04.png",
+    "res://assets/fighters/byte_brawler/idle/05.png",
+    "res://assets/fighters/byte_brawler/idle/06.png",
+    "res://assets/fighters/byte_brawler/idle/07.png"
+   ],
+   "ticks": [
+    8,
+    9,
+    8,
+    7,
+    8,
+    9,
+    8,
+    7
+   ],
+   "loop": true,
+   "total": 64,
+   "boxes": [
+    {
+     "bbox": [
+      -77,
+      0,
+      118,
+      327
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      5,
+      118,
+      263
+     ],
+     "top": [
+      16,
+      324,
+      39,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      105,
+      326
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      9,
+      105,
+      231
+     ],
+     "top": [
+      10,
+      324,
+      21,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      0,
+      115,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      5,
+      115,
+      234
+     ],
+     "top": [
+      -2,
+      324,
+      21,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      93,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      5,
+      93,
+      85
+     ],
+     "top": [
+      -12,
+      324,
+      10,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      0,
+      113,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      3,
+      113,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      0,
+      101,
+      315
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      3,
+      101,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -102,
+      0,
+      92,
+      315
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      3,
+      92,
+      116
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -102,
+      0,
+      93,
+      317
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      5,
+      93,
+      86
+     ],
+     "top": null
+    }
+   ],
+   "desc": "playful gamer guard, subtle alternating heel rock and relaxed finger taps on glove, breathing and jacket settling, feet planted, seamless loop"
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/walk_forward/00.png",
+    "res://assets/fighters/byte_brawler/walk_forward/01.png",
+    "res://assets/fighters/byte_brawler/walk_forward/02.png",
+    "res://assets/fighters/byte_brawler/walk_forward/03.png",
+    "res://assets/fighters/byte_brawler/walk_forward/04.png",
+    "res://assets/fighters/byte_brawler/walk_forward/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 26,
+   "boxes": [
+    {
+     "bbox": [
+      -124,
+      0,
+      120,
+      319
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      3,
+      120,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      0,
+      121,
+      317
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      1,
+      121,
+      79
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      97,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      2,
+      97,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      150,
+      314
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      0,
+      150,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      122,
+      312
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      0,
+      122,
+      72
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      0,
+      116,
+      314
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      0,
+      116,
+      253
+     ],
+     "top": null
+    }
+   ],
+   "desc": "in-place forward swagger shuffle facing right, lead foot steps then rear follows, loose guarded hands, full gait cycle"
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/walk_backward/00.png",
+    "res://assets/fighters/byte_brawler/walk_backward/01.png",
+    "res://assets/fighters/byte_brawler/walk_backward/02.png",
+    "res://assets/fighters/byte_brawler/walk_backward/03.png",
+    "res://assets/fighters/byte_brawler/walk_backward/04.png",
+    "res://assets/fighters/byte_brawler/walk_backward/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 26,
+   "boxes": [
+    {
+     "bbox": [
+      -100,
+      0,
+      116,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      5,
+      116,
+      292
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      -1,
+      87,
+      308
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      0,
+      87,
+      19
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      83,
+      309
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      2,
+      83,
+      20
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      131,
+      303
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      0,
+      131,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      69,
+      300
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      300
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      0,
+      91,
+      305
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      2,
+      91,
+      108
+     ],
+     "top": null
+    }
+   ],
+   "desc": "in-place backward guarded shuffle facing right, rear foot retreats first and front follows, cautious head tilt, full loop"
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/crouch/00.png",
+    "res://assets/fighters/byte_brawler/crouch/01.png",
+    "res://assets/fighters/byte_brawler/crouch/02.png",
+    "res://assets/fighters/byte_brawler/crouch/03.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 17,
+   "boxes": [
+    {
+     "bbox": [
+      -128,
+      0,
+      123,
+      351
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      351
+     ],
+     "front": [
+      72,
+      11,
+      123,
+      287
+     ],
+     "top": [
+      -12,
+      324,
+      67,
+      351
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      108,
+      290
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      10,
+      108,
+      273
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      111,
+      249
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      249
+     ],
+     "front": [
+      72,
+      13,
+      111,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -96,
+      0,
+      103,
+      220
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      220
+     ],
+     "front": [
+      72,
+      61,
+      103,
+      195
+     ],
+     "top": null
+    }
+   ],
+   "desc": "guard to compact knees-bent crouch, elbows protect visor, holds low"
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/jump/00.png",
+    "res://assets/fighters/byte_brawler/jump/01.png",
+    "res://assets/fighters/byte_brawler/jump/02.png",
+    "res://assets/fighters/byte_brawler/jump/03.png",
+    "res://assets/fighters/byte_brawler/jump/04.png",
+    "res://assets/fighters/byte_brawler/jump/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    7,
+    4,
+    5,
+    6
+   ],
+   "loop": false,
+   "total": 31,
+   "boxes": [
+    {
+     "bbox": [
+      -131,
+      0,
+      132,
+      209
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      205
+     ],
+     "front": [
+      72,
+      5,
+      132,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      -1,
+      134,
+      290
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      269
+     ],
+     "front": [
+      72,
+      96,
+      134,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      109,
+      233
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      233
+     ],
+     "front": [
+      72,
+      147,
+      109,
+      179
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      -1,
+      184,
+      287
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      28,
+      184,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -82,
+      0,
+      176,
+      221
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      221
+     ],
+     "front": [
+      72,
+      10,
+      176,
+      202
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      0,
+      113,
+      329
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      13,
+      113,
+      260
+     ],
+     "top": [
+      -4,
+      324,
+      35,
+      329
+     ]
+    }
+   ],
+   "desc": "crouch load, takeoff, knees tucked apex, descent, landing compression, recover; airborne vertical motion visible"
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/dash/00.png",
+    "res://assets/fighters/byte_brawler/dash/01.png",
+    "res://assets/fighters/byte_brawler/dash/02.png",
+    "res://assets/fighters/byte_brawler/dash/03.png",
+    "res://assets/fighters/byte_brawler/dash/04.png",
+    "res://assets/fighters/byte_brawler/dash/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -125,
+      -1,
+      153,
+      284
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      246
+     ],
+     "front": [
+      72,
+      61,
+      153,
+      284
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      162,
+      296
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      268
+     ],
+     "front": [
+      72,
+      24,
+      162,
+      296
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      -1,
+      152,
+      265
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      247
+     ],
+     "front": [
+      72,
+      1,
+      152,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      0,
+      151,
+      302
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      277
+     ],
+     "front": [
+      72,
+      0,
+      151,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      205,
+      265
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      244
+     ],
+     "front": [
+      72,
+      4,
+      205,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      0,
+      140,
+      308
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      18,
+      140,
+      308
+     ],
+     "top": null
+    }
+   ],
+   "desc": "quick upright running burst in place with forward lean and pumping arms, brake and recover; distinct from low Web Dash"
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/light_quick/00.png",
+    "res://assets/fighters/byte_brawler/light_quick/01.png",
+    "res://assets/fighters/byte_brawler/light_quick/02.png",
+    "res://assets/fighters/byte_brawler/light_quick/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -121,
+      0,
+      116,
+      307
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      9,
+      116,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      0,
+      139,
+      302
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      9,
+      139,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      0,
+      124,
+      305
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      8,
+      124,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      0,
+      116,
+      297
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      297
+     ],
+     "front": [
+      72,
+      10,
+      116,
+      210
+     ],
+     "top": null
+    }
+   ],
+   "desc": "snappy lead fist jab to right, minimal windup, full contact and recoil"
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/heavy_normal/00.png",
+    "res://assets/fighters/byte_brawler/heavy_normal/01.png",
+    "res://assets/fighters/byte_brawler/heavy_normal/02.png",
+    "res://assets/fighters/byte_brawler/heavy_normal/03.png",
+    "res://assets/fighters/byte_brawler/heavy_normal/04.png",
+    "res://assets/fighters/byte_brawler/heavy_normal/05.png",
+    "res://assets/fighters/byte_brawler/heavy_normal/06.png",
+    "res://assets/fighters/byte_brawler/heavy_normal/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -123,
+      0,
+      122,
+      290
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      6,
+      122,
+      188
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      146,
+      280
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      280
+     ],
+     "front": [
+      72,
+      5,
+      146,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      149,
+      317
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      5,
+      149,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      0,
+      149,
+      273
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      6,
+      149,
+      262
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      0,
+      163,
+      278
+     ],
+     "core": [
+      -59,
+      41,
+      59,
+      278
+     ],
+     "front": [
+      72,
+      7,
+      163,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      144,
+      281
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      281
+     ],
+     "front": [
+      72,
+      7,
+      144,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      128,
+      283
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      283
+     ],
+     "front": [
+      72,
+      6,
+      128,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      0,
+      125,
+      284
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      4,
+      125,
+      176
+     ],
+     "top": null
+    }
+   ],
+   "desc": "rear fist overhand punch with hip windup, shoulder rotation, forceful contact and deliberate guard recovery"
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/low_sweep/00.png",
+    "res://assets/fighters/byte_brawler/low_sweep/01.png",
+    "res://assets/fighters/byte_brawler/low_sweep/02.png",
+    "res://assets/fighters/byte_brawler/low_sweep/03.png",
+    "res://assets/fighters/byte_brawler/low_sweep/04.png",
+    "res://assets/fighters/byte_brawler/low_sweep/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -112,
+      0,
+      107,
+      315
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      8,
+      107,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      0,
+      111,
+      298
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      9,
+      111,
+      224
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      164,
+      296
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      66,
+      164,
+      171
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      0,
+      163,
+      291
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      127,
+      163,
+      206
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      0,
+      95,
+      301
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      71,
+      95,
+      185
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      101,
+      313
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      7,
+      101,
+      242
+     ],
+     "top": null
+    }
+   ],
+   "desc": "ordinary short low shin kick, dip knee extend foot right retract and return guard; distinct from spinning Grid Sweep"
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/teleport/00.png",
+    "res://assets/fighters/byte_brawler/teleport/01.png",
+    "res://assets/fighters/byte_brawler/teleport/02.png",
+    "res://assets/fighters/byte_brawler/teleport/03.png",
+    "res://assets/fighters/byte_brawler/teleport/04.png",
+    "res://assets/fighters/byte_brawler/teleport/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -105,
+      0,
+      103,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      11,
+      103,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      113,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      11,
+      113,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      0,
+      123,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      11,
+      123,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      130,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      15,
+      130,
+      299
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      155,
+      301
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      25,
+      155,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      120,
+      314
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      19,
+      120,
+      286
+     ],
+     "top": null
+    }
+   ],
+   "desc": "generic blink animation, glove taps visor, compact cyan silhouette, sparse digital traces, reforms and guard"
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/counter_parry/00.png",
+    "res://assets/fighters/byte_brawler/counter_parry/01.png",
+    "res://assets/fighters/byte_brawler/counter_parry/02.png",
+    "res://assets/fighters/byte_brawler/counter_parry/03.png",
+    "res://assets/fighters/byte_brawler/counter_parry/04.png",
+    "res://assets/fighters/byte_brawler/counter_parry/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -117,
+      0,
+      107,
+      309
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      4,
+      107,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      0,
+      114,
+      305
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      5,
+      114,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      0,
+      126,
+      309
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      5,
+      126,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      0,
+      140,
+      302
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      5,
+      140,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      112,
+      302
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      4,
+      112,
+      204
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      0,
+      112,
+      303
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      4,
+      112,
+      200
+     ],
+     "top": null
+    }
+   ],
+   "desc": "ordinary forearm deflect followed by quick elbow punish right, recover; no console prop"
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/light_hit_reaction/00.png",
+    "res://assets/fighters/byte_brawler/light_hit_reaction/01.png",
+    "res://assets/fighters/byte_brawler/light_hit_reaction/02.png",
+    "res://assets/fighters/byte_brawler/light_hit_reaction/03.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 17,
+   "boxes": [
+    {
+     "bbox": [
+      -118,
+      0,
+      112,
+      308
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      2,
+      112,
+      206
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      110,
+      301
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      255
+     ],
+     "front": [
+      72,
+      2,
+      110,
+      224
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      0,
+      145,
+      265
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      265
+     ],
+     "front": [
+      72,
+      5,
+      145,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      0,
+      110,
+      298
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      2,
+      110,
+      199
+     ],
+     "top": null
+    }
+   ],
+   "desc": "small chest hit recoil, visor tilts slightly, feet catch balance, regain guard"
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/heavy_hit_reaction/00.png",
+    "res://assets/fighters/byte_brawler/heavy_hit_reaction/01.png",
+    "res://assets/fighters/byte_brawler/heavy_hit_reaction/02.png",
+    "res://assets/fighters/byte_brawler/heavy_hit_reaction/03.png",
+    "res://assets/fighters/byte_brawler/heavy_hit_reaction/04.png",
+    "res://assets/fighters/byte_brawler/heavy_hit_reaction/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -129,
+      0,
+      114,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      6,
+      114,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      0,
+      121,
+      287
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      287
+     ],
+     "front": [
+      72,
+      0,
+      121,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      124,
+      246
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      241
+     ],
+     "front": [
+      72,
+      6,
+      124,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      178,
+      211
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      210
+     ],
+     "front": [
+      72,
+      11,
+      178,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      117,
+      286
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      13,
+      117,
+      286
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      0,
+      111,
+      306
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      14,
+      111,
+      244
+     ],
+     "top": null
+    }
+   ],
+   "desc": "heavy impact bends torso backward then forward, stumbling foot catches weight, guarded recovery"
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/knockout/00.png",
+    "res://assets/fighters/byte_brawler/knockout/01.png",
+    "res://assets/fighters/byte_brawler/knockout/02.png",
+    "res://assets/fighters/byte_brawler/knockout/03.png",
+    "res://assets/fighters/byte_brawler/knockout/04.png",
+    "res://assets/fighters/byte_brawler/knockout/05.png",
+    "res://assets/fighters/byte_brawler/knockout/06.png",
+    "res://assets/fighters/byte_brawler/knockout/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    5,
+    5,
+    6,
+    8,
+    12,
+    30
+   ],
+   "loop": false,
+   "total": 74,
+   "boxes": [
+    {
+     "bbox": [
+      -103,
+      0,
+      101,
+      330
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      5,
+      101,
+      245
+     ],
+     "top": [
+      6,
+      324,
+      52,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      0,
+      100,
+      330
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      6,
+      100,
+      273
+     ],
+     "top": [
+      -100,
+      324,
+      -70,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      -1,
+      153,
+      301
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      -1,
+      153,
+      114
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -171,
+      -1,
+      148,
+      264
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      264
+     ],
+     "front": [
+      72,
+      -1,
+      148,
+      198
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      -1,
+      176,
+      142
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      138
+     ],
+     "front": [
+      72,
+      6,
+      176,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -1,
+      167,
+      119
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      115
+     ],
+     "front": [
+      72,
+      1,
+      167,
+      119
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      -1,
+      177,
+      89
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      84
+     ],
+     "front": [
+      72,
+      -1,
+      177,
+      89
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      169,
+      77
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      72
+     ],
+     "front": [
+      72,
+      0,
+      169,
+      77
+     ],
+     "top": null
+    }
+   ],
+   "desc": "knees buckle, torso tips, falls onto side, lands and settles fully prone defeated, full head and both shoes visible"
+  },
+  "byte_kick": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/byte_kick/00.png",
+    "res://assets/fighters/byte_brawler/byte_kick/01.png",
+    "res://assets/fighters/byte_brawler/byte_kick/02.png",
+    "res://assets/fighters/byte_brawler/byte_kick/03.png",
+    "res://assets/fighters/byte_brawler/byte_kick/04.png",
+    "res://assets/fighters/byte_brawler/byte_kick/05.png",
+    "res://assets/fighters/byte_brawler/byte_kick/06.png",
+    "res://assets/fighters/byte_brawler/byte_kick/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -121,
+      0,
+      115,
+      295
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      295
+     ],
+     "front": [
+      72,
+      5,
+      115,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      99,
+      249
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      249
+     ],
+     "front": [
+      72,
+      55,
+      99,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      0,
+      64,
+      252
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      252
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -187,
+      0,
+      148,
+      242
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      238
+     ],
+     "front": [
+      72,
+      81,
+      148,
+      198
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      -1,
+      103,
+      255
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      255
+     ],
+     "front": [
+      72,
+      34,
+      103,
+      164
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      91,
+      294
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      0,
+      91,
+      192
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      123,
+      258
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      258
+     ],
+     "front": [
+      72,
+      10,
+      123,
+      129
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      -1,
+      122,
+      291
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      6,
+      122,
+      125
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature quick hopping kick, load knees, spring upward, front knee chambers, foot snaps right at chest level, retract, descend land and recover; tiny cyan pixels only near heel"
+  },
+  "web_dash": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/web_dash/00.png",
+    "res://assets/fighters/byte_brawler/web_dash/01.png",
+    "res://assets/fighters/byte_brawler/web_dash/02.png",
+    "res://assets/fighters/byte_brawler/web_dash/03.png",
+    "res://assets/fighters/byte_brawler/web_dash/04.png",
+    "res://assets/fighters/byte_brawler/web_dash/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -135,
+      0,
+      113,
+      309
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      7,
+      113,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      157,
+      254
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      218
+     ],
+     "front": [
+      72,
+      49,
+      157,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -129,
+      0,
+      156,
+      210
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      208
+     ],
+     "front": [
+      72,
+      20,
+      156,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      0,
+      207,
+      195
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      195
+     ],
+     "front": [
+      72,
+      13,
+      207,
+      171
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      0,
+      179,
+      235
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      235
+     ],
+     "front": [
+      72,
+      0,
+      179,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      0,
+      148,
+      304
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      16,
+      148,
+      299
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature high-projectile evasive floor slide, drops very low, one leg extends forward right while other tucked, palm near floor, friction brake, rises guard; root stationary"
+  },
+  "console_parry": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/console_parry/00.png",
+    "res://assets/fighters/byte_brawler/console_parry/01.png",
+    "res://assets/fighters/byte_brawler/console_parry/02.png",
+    "res://assets/fighters/byte_brawler/console_parry/03.png",
+    "res://assets/fighters/byte_brawler/console_parry/04.png",
+    "res://assets/fighters/byte_brawler/console_parry/05.png"
+   ],
+   "ticks": [
+    4,
+    2,
+    2,
+    4,
+    4,
+    8
+   ],
+   "loop": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -118,
+      0,
+      116,
+      319
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      7,
+      116,
+      232
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      127,
+      316
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      5,
+      127,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      0,
+      134,
+      317
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      6,
+      134,
+      279
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      0,
+      136,
+      301
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      10,
+      136,
+      273
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      0,
+      108,
+      313
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      7,
+      108,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      0,
+      119,
+      304
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      11,
+      119,
+      210
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature defensive mirror stance, both gloved hands hold small retro handheld console chest-high facing right as shield, precise timed outward tilt, mirrored glint, retract and guard"
+  },
+  "retro_uppercut": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/retro_uppercut/00.png",
+    "res://assets/fighters/byte_brawler/retro_uppercut/01.png",
+    "res://assets/fighters/byte_brawler/retro_uppercut/02.png",
+    "res://assets/fighters/byte_brawler/retro_uppercut/03.png",
+    "res://assets/fighters/byte_brawler/retro_uppercut/04.png",
+    "res://assets/fighters/byte_brawler/retro_uppercut/05.png",
+    "res://assets/fighters/byte_brawler/retro_uppercut/06.png",
+    "res://assets/fighters/byte_brawler/retro_uppercut/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -110,
+      0,
+      115,
+      257
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      257
+     ],
+     "front": [
+      72,
+      10,
+      115,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      0,
+      120,
+      196
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      196
+     ],
+     "front": [
+      72,
+      10,
+      120,
+      173
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      -1,
+      96,
+      251
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      251
+     ],
+     "front": [
+      72,
+      9,
+      96,
+      107
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      92,
+      341
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      10,
+      92,
+      33
+     ],
+     "top": [
+      -30,
+      324,
+      5,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -89,
+      0,
+      105,
+      302
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      123,
+      105,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      0,
+      109,
+      237
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      237
+     ],
+     "front": [
+      72,
+      93,
+      109,
+      226
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      100,
+      180
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      180
+     ],
+     "front": [
+      72,
+      1,
+      100,
+      169
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      112,
+      262
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      262
+     ],
+     "front": [
+      72,
+      5,
+      112,
+      176
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature rising rear fist uppercut, deep crouch load, hip corkscrew, fist rises right above head, small upward hop, falling recoil, land and recover"
+  },
+  "data_stream": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/data_stream/00.png",
+    "res://assets/fighters/byte_brawler/data_stream/01.png",
+    "res://assets/fighters/byte_brawler/data_stream/02.png",
+    "res://assets/fighters/byte_brawler/data_stream/03.png",
+    "res://assets/fighters/byte_brawler/data_stream/04.png",
+    "res://assets/fighters/byte_brawler/data_stream/05.png",
+    "res://assets/fighters/byte_brawler/data_stream/06.png",
+    "res://assets/fighters/byte_brawler/data_stream/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -115,
+      0,
+      115,
+      322
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      5,
+      115,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      0,
+      182,
+      303
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      8,
+      182,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      0,
+      189,
+      298
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      64,
+      189,
+      296
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -145,
+      0,
+      165,
+      277
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      271
+     ],
+     "front": [
+      72,
+      78,
+      165,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -93,
+      0,
+      122,
+      219
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      207
+     ],
+     "front": [
+      72,
+      111,
+      122,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      176,
+      274
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      250
+     ],
+     "front": [
+      72,
+      1,
+      176,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      0,
+      165,
+      270
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      254
+     ],
+     "front": [
+      72,
+      9,
+      165,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      150,
+      309
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      7,
+      150,
+      297
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature short forward teleport casting, hands type in air, body breaks into sparse cyan pixel bands, silhouette disappears to small traces, reassembles, guard; stay centered"
+  },
+  "grid_sweep": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/grid_sweep/00.png",
+    "res://assets/fighters/byte_brawler/grid_sweep/01.png",
+    "res://assets/fighters/byte_brawler/grid_sweep/02.png",
+    "res://assets/fighters/byte_brawler/grid_sweep/03.png",
+    "res://assets/fighters/byte_brawler/grid_sweep/04.png",
+    "res://assets/fighters/byte_brawler/grid_sweep/05.png",
+    "res://assets/fighters/byte_brawler/grid_sweep/06.png",
+    "res://assets/fighters/byte_brawler/grid_sweep/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -120,
+      0,
+      117,
+      316
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      9,
+      117,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      0,
+      163,
+      269
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      259
+     ],
+     "front": [
+      72,
+      47,
+      163,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      0,
+      156,
+      217
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      217
+     ],
+     "front": [
+      72,
+      12,
+      156,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      144,
+      222
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      222
+     ],
+     "front": [
+      72,
+      2,
+      144,
+      166
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      224,
+      225
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      225
+     ],
+     "front": [
+      72,
+      14,
+      224,
+      182
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      0,
+      176,
+      223
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      223
+     ],
+     "front": [
+      72,
+      0,
+      176,
+      159
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      -1,
+      169,
+      236
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      232
+     ],
+     "front": [
+      72,
+      5,
+      169,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      0,
+      117,
+      311
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      14,
+      117,
+      239
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature spinning crouch sweep, sinks low and plants one hand, rotates hips and extends lead leg along ground right, sweeping arc, tucked recovery and guard"
+  },
+  "viral_upload": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/viral_upload/00.png",
+    "res://assets/fighters/byte_brawler/viral_upload/01.png",
+    "res://assets/fighters/byte_brawler/viral_upload/02.png",
+    "res://assets/fighters/byte_brawler/viral_upload/03.png",
+    "res://assets/fighters/byte_brawler/viral_upload/04.png",
+    "res://assets/fighters/byte_brawler/viral_upload/05.png",
+    "res://assets/fighters/byte_brawler/viral_upload/06.png",
+    "res://assets/fighters/byte_brawler/viral_upload/07.png",
+    "res://assets/fighters/byte_brawler/viral_upload/08.png",
+    "res://assets/fighters/byte_brawler/viral_upload/09.png",
+    "res://assets/fighters/byte_brawler/viral_upload/10.png",
+    "res://assets/fighters/byte_brawler/viral_upload/11.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 41,
+   "boxes": [
+    {
+     "bbox": [
+      -122,
+      0,
+      112,
+      307
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      4,
+      112,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      0,
+      126,
+      294
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      4,
+      126,
+      187
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      0,
+      100,
+      300
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      4,
+      100,
+      31
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      105,
+      294
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      5,
+      105,
+      245
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      143,
+      286
+     ],
+     "core": [
+      -59,
+      44,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      5,
+      143,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      156,
+      282
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      282
+     ],
+     "front": [
+      72,
+      13,
+      156,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -157,
+      0,
+      166,
+      282
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      282
+     ],
+     "front": [
+      72,
+      5,
+      166,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      0,
+      146,
+      277
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      277
+     ],
+     "front": [
+      72,
+      4,
+      146,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      0,
+      201,
+      289
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      5,
+      201,
+      289
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      140,
+      291
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      5,
+      140,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      0,
+      105,
+      291
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      5,
+      105,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      0,
+      110,
+      296
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      4,
+      110,
+      228
+     ],
+     "top": null
+    }
+   ],
+   "desc": "SUPER throw retro handheld console, reaches jacket pocket, draws compact console, primes glowing screen, winds arm back, steps and throws right, released empty hand, followthrough, pulls hand back, resets guard. Flying console and explosion separate"
+  },
+  "the_trendsetter": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/the_trendsetter/00.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/01.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/02.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/03.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/04.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/05.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/06.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/07.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/08.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/09.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/10.png",
+    "res://assets/fighters/byte_brawler/the_trendsetter/11.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 41,
+   "boxes": [
+    {
+     "bbox": [
+      -85,
+      0,
+      89,
+      312
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      3,
+      89,
+      21
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      0,
+      83,
+      309
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      3,
+      83,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      0,
+      82,
+      311
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      3,
+      82,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -87,
+      0,
+      81,
+      310
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      3,
+      81,
+      19
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      100,
+      311
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      3,
+      100,
+      224
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      0,
+      128,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      3,
+      128,
+      324
+     ],
+     "top": [
+      124,
+      324,
+      126,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -99,
+      0,
+      166,
+      306
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      3,
+      166,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      0,
+      89,
+      310
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      3,
+      89,
+      22
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -81,
+      0,
+      102,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      3,
+      102,
+      218
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      99,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      4,
+      99,
+      189
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      0,
+      93,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      3,
+      93,
+      193
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      0,
+      115,
+      301
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      9,
+      115,
+      239
+     ],
+     "top": null
+    }
+   ],
+   "desc": "SUPER deploy flying pixel drone, taps visor, raises compact remote controller, thumbs operate controls, gestures upward launch command, points right to target flashbang drop, watches target then stows remote and recovers. Drone and flashbang separate"
+  },
+  "global_sync": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/global_sync/00.png",
+    "res://assets/fighters/byte_brawler/global_sync/01.png",
+    "res://assets/fighters/byte_brawler/global_sync/02.png",
+    "res://assets/fighters/byte_brawler/global_sync/03.png",
+    "res://assets/fighters/byte_brawler/global_sync/04.png",
+    "res://assets/fighters/byte_brawler/global_sync/05.png",
+    "res://assets/fighters/byte_brawler/global_sync/06.png",
+    "res://assets/fighters/byte_brawler/global_sync/07.png",
+    "res://assets/fighters/byte_brawler/global_sync/08.png",
+    "res://assets/fighters/byte_brawler/global_sync/09.png",
+    "res://assets/fighters/byte_brawler/global_sync/10.png",
+    "res://assets/fighters/byte_brawler/global_sync/11.png",
+    "res://assets/fighters/byte_brawler/global_sync/12.png",
+    "res://assets/fighters/byte_brawler/global_sync/13.png",
+    "res://assets/fighters/byte_brawler/global_sync/14.png",
+    "res://assets/fighters/byte_brawler/global_sync/15.png",
+    "res://assets/fighters/byte_brawler/global_sync/16.png",
+    "res://assets/fighters/byte_brawler/global_sync/17.png"
+   ],
+   "ticks": [
+    6,
+    5,
+    5,
+    4,
+    4,
+    6,
+    5,
+    5,
+    4,
+    10,
+    6,
+    6,
+    5,
+    4,
+    5,
+    5,
+    6,
+    9
+   ],
+   "loop": false,
+   "total": 100,
+   "boxes": [
+    {
+     "bbox": [
+      -115,
+      0,
+      114,
+      326
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      114,
+      233
+     ],
+     "top": [
+      10,
+      324,
+      37,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      99,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      99,
+      251
+     ],
+     "top": [
+      -3,
+      324,
+      22,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      105,
+      322
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      7,
+      105,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      0,
+      90,
+      314
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      7,
+      90,
+      214
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      0,
+      145,
+      311
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      8,
+      145,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      0,
+      114,
+      296
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      9,
+      114,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      0,
+      132,
+      291
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      7,
+      132,
+      233
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      0,
+      118,
+      291
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      8,
+      118,
+      208
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      114,
+      292
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      7,
+      114,
+      115
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      0,
+      107,
+      292
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      9,
+      107,
+      100
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      98,
+      294
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      11,
+      98,
+      241
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      120,
+      290
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      6,
+      120,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -81,
+      0,
+      113,
+      286
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      7,
+      113,
+      179
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -89,
+      0,
+      121,
+      270
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      270
+     ],
+     "front": [
+      72,
+      7,
+      121,
+      83
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      0,
+      96,
+      271
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      271
+     ],
+     "front": [
+      72,
+      7,
+      96,
+      34
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      0,
+      97,
+      263
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      7,
+      97,
+      35
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      104,
+      229
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      229
+     ],
+     "front": [
+      72,
+      9,
+      104,
+      43
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      0,
+      104,
+      261
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      261
+     ],
+     "front": [
+      72,
+      8,
+      104,
+      96
+     ],
+     "top": null
+    }
+   ],
+   "desc": "FINISHER hacker spell choreography, guarded start, taps visor, types virtual keys, arms open to frame imaginary screen, palms pull inward to command opponent capture, fingers clench collapsing monitor, fists compress, one finger confirms detonation, shields visor from flash, relaxed celebratory two-finger gesture and returns guard. NO monitor or opponent or giant explosion in character cels; those are separate effects"
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/light_b/00.png",
+    "res://assets/fighters/byte_brawler/light_b/01.png",
+    "res://assets/fighters/byte_brawler/light_b/02.png",
+    "res://assets/fighters/byte_brawler/light_b/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -63,
+      0,
+      178,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      44,
+      178,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      0,
+      165,
+      316
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      45,
+      165,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      0,
+      187,
+      313
+     ],
+     "core": [
+      -58,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      43,
+      187,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      -1,
+      178,
+      307
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      42,
+      178,
+      261
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/light_c/00.png",
+    "res://assets/fighters/byte_brawler/light_c/01.png",
+    "res://assets/fighters/byte_brawler/light_c/02.png",
+    "res://assets/fighters/byte_brawler/light_c/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -179,
+      0,
+      75,
+      296
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      174,
+      75,
+      196
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -197,
+      0,
+      132,
+      291
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      184,
+      132,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      0,
+      78,
+      300
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      179,
+      78,
+      214
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -171,
+      0,
+      67,
+      288
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      288
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/elbow/00.png",
+    "res://assets/fighters/byte_brawler/elbow/01.png",
+    "res://assets/fighters/byte_brawler/elbow/02.png",
+    "res://assets/fighters/byte_brawler/elbow/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -51,
+      0,
+      174,
+      352
+     ],
+     "core": [
+      -51,
+      0,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      57,
+      174,
+      284
+     ],
+     "top": [
+      -21,
+      324,
+      46,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      -1,
+      159,
+      348
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      58,
+      159,
+      319
+     ],
+     "top": [
+      -30,
+      324,
+      35,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -57,
+      0,
+      181,
+      343
+     ],
+     "core": [
+      -57,
+      0,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      57,
+      181,
+      285
+     ],
+     "top": [
+      -32,
+      324,
+      33,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -51,
+      -1,
+      172,
+      337
+     ],
+     "core": [
+      -51,
+      -1,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      55,
+      172,
+      262
+     ],
+     "top": [
+      -17,
+      324,
+      36,
+      337
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/crouch_light/00.png",
+    "res://assets/fighters/byte_brawler/crouch_light/01.png",
+    "res://assets/fighters/byte_brawler/crouch_light/02.png",
+    "res://assets/fighters/byte_brawler/crouch_light/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -146,
+      0,
+      105,
+      263
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      0,
+      105,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      0,
+      150,
+      259
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      259
+     ],
+     "front": [
+      72,
+      0,
+      150,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      0,
+      115,
+      265
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      265
+     ],
+     "front": [
+      72,
+      0,
+      115,
+      208
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      0,
+      107,
+      256
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      256
+     ],
+     "front": [
+      72,
+      0,
+      107,
+      193
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/air_l/00.png",
+    "res://assets/fighters/byte_brawler/air_l/01.png",
+    "res://assets/fighters/byte_brawler/air_l/02.png",
+    "res://assets/fighters/byte_brawler/air_l/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -158,
+      -1,
+      90,
+      302
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      -1,
+      90,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -178,
+      0,
+      145,
+      298
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      196,
+      145,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      0,
+      92,
+      305
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      0,
+      92,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      0,
+      85,
+      294
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      0,
+      85,
+      210
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/heavy_b/00.png",
+    "res://assets/fighters/byte_brawler/heavy_b/01.png",
+    "res://assets/fighters/byte_brawler/heavy_b/02.png",
+    "res://assets/fighters/byte_brawler/heavy_b/03.png",
+    "res://assets/fighters/byte_brawler/heavy_b/04.png",
+    "res://assets/fighters/byte_brawler/heavy_b/05.png",
+    "res://assets/fighters/byte_brawler/heavy_b/06.png",
+    "res://assets/fighters/byte_brawler/heavy_b/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -190,
+      0,
+      66,
+      283
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      283
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -194,
+      0,
+      92,
+      291
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      0,
+      92,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -192,
+      0,
+      95,
+      322
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      0,
+      95,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -197,
+      -1,
+      144,
+      259
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      259
+     ],
+     "front": [
+      72,
+      -1,
+      144,
+      247
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -196,
+      0,
+      154,
+      263
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      0,
+      154,
+      252
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -193,
+      0,
+      91,
+      278
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      278
+     ],
+     "front": [
+      72,
+      0,
+      91,
+      171
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -192,
+      0,
+      75,
+      277
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      277
+     ],
+     "front": [
+      72,
+      0,
+      75,
+      12
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -194,
+      -1,
+      71,
+      281
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      281
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/crouch_heavy/00.png",
+    "res://assets/fighters/byte_brawler/crouch_heavy/01.png",
+    "res://assets/fighters/byte_brawler/crouch_heavy/02.png",
+    "res://assets/fighters/byte_brawler/crouch_heavy/03.png",
+    "res://assets/fighters/byte_brawler/crouch_heavy/04.png",
+    "res://assets/fighters/byte_brawler/crouch_heavy/05.png",
+    "res://assets/fighters/byte_brawler/crouch_heavy/06.png",
+    "res://assets/fighters/byte_brawler/crouch_heavy/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -70,
+      0,
+      190,
+      264
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      264
+     ],
+     "front": [
+      72,
+      38,
+      190,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      0,
+      217,
+      249
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      249
+     ],
+     "front": [
+      72,
+      40,
+      217,
+      248
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      -1,
+      220,
+      280
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      280
+     ],
+     "front": [
+      72,
+      41,
+      220,
+      252
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -79,
+      0,
+      207,
+      255
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      245
+     ],
+     "front": [
+      72,
+      38,
+      207,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -79,
+      0,
+      209,
+      259
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      251
+     ],
+     "front": [
+      72,
+      39,
+      209,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      217,
+      258
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      258
+     ],
+     "front": [
+      72,
+      43,
+      217,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      199,
+      259
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      258
+     ],
+     "front": [
+      72,
+      39,
+      199,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      -1,
+      197,
+      257
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      257
+     ],
+     "front": [
+      72,
+      37,
+      197,
+      242
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/air_m/00.png",
+    "res://assets/fighters/byte_brawler/air_m/01.png",
+    "res://assets/fighters/byte_brawler/air_m/02.png",
+    "res://assets/fighters/byte_brawler/air_m/03.png",
+    "res://assets/fighters/byte_brawler/air_m/04.png",
+    "res://assets/fighters/byte_brawler/air_m/05.png",
+    "res://assets/fighters/byte_brawler/air_m/06.png",
+    "res://assets/fighters/byte_brawler/air_m/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -86,
+      0,
+      169,
+      296
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      32,
+      169,
+      233
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      0,
+      194,
+      280
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      280
+     ],
+     "front": [
+      72,
+      34,
+      194,
+      273
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      0,
+      197,
+      315
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      34,
+      197,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      0,
+      184,
+      282
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      282
+     ],
+     "front": [
+      72,
+      32,
+      184,
+      280
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      0,
+      188,
+      287
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      33,
+      188,
+      286
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      0,
+      192,
+      286
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      36,
+      192,
+      234
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      -1,
+      175,
+      287
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      287
+     ],
+     "front": [
+      72,
+      32,
+      175,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      0,
+      172,
+      288
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      288
+     ],
+     "front": [
+      72,
+      31,
+      172,
+      233
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/air_h/00.png",
+    "res://assets/fighters/byte_brawler/air_h/01.png",
+    "res://assets/fighters/byte_brawler/air_h/02.png",
+    "res://assets/fighters/byte_brawler/air_h/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -191,
+      -1,
+      78,
+      283
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      283
+     ],
+     "front": [
+      72,
+      159,
+      78,
+      189
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -210,
+      -1,
+      139,
+      279
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      169,
+      139,
+      211
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -185,
+      0,
+      81,
+      290
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      170,
+      81,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -187,
+      0,
+      67,
+      277
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      277
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/air_k/00.png",
+    "res://assets/fighters/byte_brawler/air_k/01.png",
+    "res://assets/fighters/byte_brawler/air_k/02.png",
+    "res://assets/fighters/byte_brawler/air_k/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    7
+   ],
+   "loop": false,
+   "total": 14,
+   "boxes": [
+    {
+     "bbox": [
+      -52,
+      0,
+      183,
+      308
+     ],
+     "core": [
+      -52,
+      0,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      70,
+      183,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -81,
+      0,
+      170,
+      307
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      71,
+      170,
+      298
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      0,
+      192,
+      298
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      69,
+      192,
+      262
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      0,
+      183,
+      295
+     ],
+     "core": [
+      -50,
+      0,
+      59,
+      295
+     ],
+     "front": [
+      72,
+      67,
+      183,
+      249
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/run/00.png",
+    "res://assets/fighters/byte_brawler/run/01.png",
+    "res://assets/fighters/byte_brawler/run/02.png",
+    "res://assets/fighters/byte_brawler/run/03.png",
+    "res://assets/fighters/byte_brawler/run/04.png",
+    "res://assets/fighters/byte_brawler/run/05.png"
+   ],
+   "ticks": [
+    4,
+    3,
+    3,
+    4,
+    3,
+    3
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -124,
+      0,
+      120,
+      319
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      3,
+      120,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      0,
+      121,
+      317
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      1,
+      121,
+      79
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      97,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      2,
+      97,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      150,
+      314
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      0,
+      150,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      122,
+      312
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      0,
+      122,
+      72
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      0,
+      116,
+      314
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      0,
+      116,
+      253
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/charge/00.png",
+    "res://assets/fighters/byte_brawler/charge/01.png",
+    "res://assets/fighters/byte_brawler/charge/02.png",
+    "res://assets/fighters/byte_brawler/charge/03.png",
+    "res://assets/fighters/byte_brawler/charge/04.png",
+    "res://assets/fighters/byte_brawler/charge/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -96,
+      0,
+      103,
+      220
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      220
+     ],
+     "front": [
+      72,
+      61,
+      103,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      0,
+      101,
+      212
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      212
+     ],
+     "front": [
+      72,
+      60,
+      101,
+      188
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      105,
+      206
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      206
+     ],
+     "front": [
+      72,
+      15,
+      105,
+      183
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      0,
+      101,
+      212
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      212
+     ],
+     "front": [
+      72,
+      60,
+      101,
+      188
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      105,
+      220
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      220
+     ],
+     "front": [
+      72,
+      16,
+      105,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -96,
+      0,
+      103,
+      212
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      212
+     ],
+     "front": [
+      72,
+      59,
+      103,
+      189
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  }
+ },
+ "specials": [
+  {
+   "clip": "byte_kick",
+   "name": "Byte Kick",
+   "command": "236K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 18,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "web_dash",
+   "name": "Web Dash",
+   "command": "66M",
+   "tier": "regular",
+   "startup": 5,
+   "active": 8,
+   "recovery": 15,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 5,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "console_parry",
+   "name": "Console Parry",
+   "command": "214M",
+   "tier": "regular",
+   "startup": 5,
+   "active": 2,
+   "recovery": 20,
+   "kind": "parry",
+   "air_only": false,
+   "tele_at": 5,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "retro_uppercut",
+   "name": "Retro Uppercut",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 7,
+   "recovery": 22,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "data_stream",
+   "name": "Data Stream",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 10,
+   "active": 7,
+   "recovery": 28,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "grid_sweep",
+   "name": "Grid Sweep",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 8,
+   "active": 6,
+   "recovery": 24,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "viral_upload",
+   "name": "Viral Upload",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 12,
+   "active": 6,
+   "recovery": 23,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 12,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "the_trendsetter",
+   "name": "The Trendsetter",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 20,
+   "active": 6,
+   "recovery": 21,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 20,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "global_sync",
+   "name": "Global Sync",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 38,
+   "active": 12,
+   "recovery": 9,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 38,
+   "timing_from_pack": true
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 3,
+   "active": 2,
+   "recovery": 9,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    1,
+    1
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 5,
+   "active": 4,
+   "recovery": 8,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    3
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 6,
+   "active": 3,
+   "recovery": 11,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    1,
+    1
+   ],
+   "tier": "K"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 9,
+   "active": 5,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    4
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 9,
+   "active": 6,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 3,
+   "active": 2,
+   "recovery": 9,
+   "level": "low",
+   "air": false,
+   "cels": [
+    1,
+    1
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 6,
+   "active": 5,
+   "recovery": 11,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    3
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 9,
+   "active": 6,
+   "recovery": 17,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    1,
+    3
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 3,
+   "active": 9,
+   "recovery": 9,
+   "level": "high",
+   "air": true,
+   "cels": [
+    1,
+    1
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 6,
+   "active": 9,
+   "recovery": 17,
+   "level": "high",
+   "air": true,
+   "cels": [
+    1,
+    3
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 9,
+   "active": 9,
+   "recovery": 13,
+   "level": "high",
+   "air": true,
+   "cels": [
+    1,
+    1
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 9,
+   "recovery": 11,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    3
+   ],
+   "tier": "K"
+  }
+ },
+ "style": {
+  "name": "Pixel Storm",
+  "steps": [
+   "data_stream",
+   "byte_kick",
+   "retro_uppercut"
+  ],
+  "cost": 500
+ },
+ "fx": {
+  "console_explosion": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/fx/console_explosion/00.png",
+    "res://assets/fighters/byte_brawler/fx/console_explosion/01.png",
+    "res://assets/fighters/byte_brawler/fx/console_explosion/02.png",
+    "res://assets/fighters/byte_brawler/fx/console_explosion/03.png",
+    "res://assets/fighters/byte_brawler/fx/console_explosion/04.png",
+    "res://assets/fighters/byte_brawler/fx/console_explosion/05.png",
+    "res://assets/fighters/byte_brawler/fx/console_explosion/06.png",
+    "res://assets/fighters/byte_brawler/fx/console_explosion/07.png"
+   ],
+   "ticks": 3
+  },
+  "console_projectile": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/fx/console_projectile/00.png",
+    "res://assets/fighters/byte_brawler/fx/console_projectile/01.png",
+    "res://assets/fighters/byte_brawler/fx/console_projectile/02.png",
+    "res://assets/fighters/byte_brawler/fx/console_projectile/03.png",
+    "res://assets/fighters/byte_brawler/fx/console_projectile/04.png",
+    "res://assets/fighters/byte_brawler/fx/console_projectile/05.png"
+   ],
+   "ticks": 3
+  },
+  "flashbang": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/fx/flashbang/00.png",
+    "res://assets/fighters/byte_brawler/fx/flashbang/01.png",
+    "res://assets/fighters/byte_brawler/fx/flashbang/02.png",
+    "res://assets/fighters/byte_brawler/fx/flashbang/03.png",
+    "res://assets/fighters/byte_brawler/fx/flashbang/04.png",
+    "res://assets/fighters/byte_brawler/fx/flashbang/05.png"
+   ],
+   "ticks": 3
+  },
+  "glitch_transition": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/fx/glitch_transition/00.png",
+    "res://assets/fighters/byte_brawler/fx/glitch_transition/01.png",
+    "res://assets/fighters/byte_brawler/fx/glitch_transition/02.png",
+    "res://assets/fighters/byte_brawler/fx/glitch_transition/03.png",
+    "res://assets/fighters/byte_brawler/fx/glitch_transition/04.png",
+    "res://assets/fighters/byte_brawler/fx/glitch_transition/05.png"
+   ],
+   "ticks": 3
+  },
+  "global_sync_detonation": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/fx/global_sync_detonation/00.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_detonation/01.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_detonation/02.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_detonation/03.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_detonation/04.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_detonation/05.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_detonation/06.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_detonation/07.png"
+   ],
+   "ticks": 3
+  },
+  "global_sync_monitor": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/00.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/01.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/02.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/03.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/04.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/05.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/06.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/07.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/08.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/09.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/10.png",
+    "res://assets/fighters/byte_brawler/fx/global_sync_monitor/11.png"
+   ],
+   "ticks": 3
+  },
+  "pixel_drone": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/fx/pixel_drone/00.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_drone/01.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_drone/02.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_drone/03.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_drone/04.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_drone/05.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_drone/06.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_drone/07.png"
+   ],
+   "ticks": 3
+  },
+  "pixel_kick_trail": {
+   "frames": [
+    "res://assets/fighters/byte_brawler/fx/pixel_kick_trail/00.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_kick_trail/01.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_kick_trail/02.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_kick_trail/03.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_kick_trail/04.png",
+    "res://assets/fighters/byte_brawler/fx/pixel_kick_trail/05.png"
+   ],
+   "ticks": 3
+  }
+ },
+ "portrait": {
+  "x": 176.0,
+  "y": 96.3,
+  "s": 160.0,
+  "file": "res://assets/fighters/byte_brawler/portrait.png",
+  "clip": "idle",
+  "cel": 4
+ }
+}

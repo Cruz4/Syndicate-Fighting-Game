@@ -1,0 +1,18 @@
+{
+  "action": "KitchenRise",
+  "folder": "17-kitchen-rise",
+  "frame_count": 8,
+  "description": "command grapple without opponent: reach right low, grasp in empty air, lift captured opponent overhead, then slam downward with both hands and recover; no drawn opponent",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "17-kitchen-rise/frames/SauceBoss_KitchenRise_001.png",
+    "17-kitchen-rise/frames/SauceBoss_KitchenRise_002.png",
+    "17-kitchen-rise/frames/SauceBoss_KitchenRise_003.png",
+    "17-kitchen-rise/frames/SauceBoss_KitchenRise_004.png",
+    "17-kitchen-rise/frames/SauceBoss_KitchenRise_005.png",
+    "17-kitchen-rise/frames/SauceBoss_KitchenRise_006.png",
+    "17-kitchen-rise/frames/SauceBoss_KitchenRise_007.png",
+    "17-kitchen-rise/frames/SauceBoss_KitchenRise_008.png"
+  ]
+}

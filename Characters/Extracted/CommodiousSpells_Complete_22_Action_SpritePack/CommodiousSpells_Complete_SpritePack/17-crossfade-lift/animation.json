@@ -1,0 +1,28 @@
+{
+  "action": "CrossfadeLift",
+  "folder": "17-crossfade-lift",
+  "frame_count": 8,
+  "description": "rising spiral anti-air: crouch coil, launch upward palm, long locs spiral upward into helix, rising strike contact, airborne twist, descend, land, guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    75,
+    50,
+    45,
+    70,
+    80,
+    65,
+    90,
+    110
+  ],
+  "frames": [
+    "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_001.png",
+    "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_002.png",
+    "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_003.png",
+    "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_004.png",
+    "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_005.png",
+    "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_006.png",
+    "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_007.png",
+    "17-crossfade-lift/frames/CommodiousSpells_CrossfadeLift_008.png"
+  ]
+}

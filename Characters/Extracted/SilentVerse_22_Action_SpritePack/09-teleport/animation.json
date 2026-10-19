@@ -1,0 +1,33 @@
+{
+  "action": "Teleport",
+  "folder": "09-teleport",
+  "cel_count": 6,
+  "description": "generic grounded ink-brush fade: calm guard, hands meet at chest, body becomes grey brushstroke silhouette, sparse empty grey strokes, body reforms, guard. No golden letters; those are exclusive to Verse Shift",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    5,
+    4,
+    5,
+    4,
+    6
+  ],
+  "frames": [
+    "09-teleport/frames/SilentVerse_Teleport_001.png",
+    "09-teleport/frames/SilentVerse_Teleport_002.png",
+    "09-teleport/frames/SilentVerse_Teleport_003.png",
+    "09-teleport/frames/SilentVerse_Teleport_004.png",
+    "09-teleport/frames/SilentVerse_Teleport_005.png",
+    "09-teleport/frames/SilentVerse_Teleport_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

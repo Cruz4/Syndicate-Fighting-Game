@@ -1,0 +1,33 @@
+{
+  "action": "AerialAttack",
+  "folder": "08-aerial-attack",
+  "cel_count": 6,
+  "description": "airborne twisting horizontal boot strike to right, coil, knee leads, side kick impact, leg retract, turn into falling guard; separate from downward Vamp Kick",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    5
+  ],
+  "frames": [
+    "08-aerial-attack/frames/Nocturne_AerialAttack_001.png",
+    "08-aerial-attack/frames/Nocturne_AerialAttack_002.png",
+    "08-aerial-attack/frames/Nocturne_AerialAttack_003.png",
+    "08-aerial-attack/frames/Nocturne_AerialAttack_004.png",
+    "08-aerial-attack/frames/Nocturne_AerialAttack_005.png",
+    "08-aerial-attack/frames/Nocturne_AerialAttack_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

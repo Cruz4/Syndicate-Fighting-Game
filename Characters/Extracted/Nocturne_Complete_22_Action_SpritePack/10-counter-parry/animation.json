@@ -1,0 +1,33 @@
+{
+  "action": "CounterParry",
+  "folder": "10-counter-parry",
+  "cel_count": 6,
+  "description": "vampire elegant open claw deflection right, blade-like forearm turn, wrist redirects unseen strike, head slips aside, short elbow punish, guard; no drawn opponent",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    2,
+    3,
+    3,
+    4,
+    6
+  ],
+  "frames": [
+    "10-counter-parry/frames/Nocturne_CounterParry_001.png",
+    "10-counter-parry/frames/Nocturne_CounterParry_002.png",
+    "10-counter-parry/frames/Nocturne_CounterParry_003.png",
+    "10-counter-parry/frames/Nocturne_CounterParry_004.png",
+    "10-counter-parry/frames/Nocturne_CounterParry_005.png",
+    "10-counter-parry/frames/Nocturne_CounterParry_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

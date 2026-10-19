@@ -1,0 +1,23 @@
+{
+  "name": "HarpoonLine",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_001.png",
+    "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_002.png",
+    "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_003.png",
+    "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_004.png",
+    "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_005.png",
+    "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_006.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn at outstretched casting hand during HarpoonHook; extend toward opponent, on confirmed command grab pull opponent closer then retract."
+}

@@ -1,0 +1,258 @@
+{
+  "mode": "built-in image generation",
+  "prompts": [
+    {
+      "index": 0,
+      "a": [
+        "01-idle",
+        "Idle",
+        8,
+        "unique sea-legs idle: relaxed wide knees and gentle rhythmic torso sway, toy wheel turns slightly left right as if steering a rocking ship, coat hems and locs lag, both boots planted, seamless loop"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas Idle. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 8 DISTINCT sequential full body cels in strict 4 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: unique sea-legs idle: relaxed wide knees and gentle rhythmic torso sway, toy wheel turns slightly left right as if steering a rocking ship, coat hems and locs lag, both boots planted, seamless loop. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-65042e24-2110-43b2-bc91-a735b972f170.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 1,
+      "a": [
+        "02-walk/forward",
+        "WalkForward",
+        6,
+        "in-place forward sailor shuffle, rolling heel-to-toe boots, wide sea legs, toy wheel held chest height, relaxed shoulders, full gait cycle"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas WalkForward. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 6 DISTINCT sequential full body cels in strict 3 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: in-place forward sailor shuffle, rolling heel-to-toe boots, wide sea legs, toy wheel held chest height, relaxed shoulders, full gait cycle. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-a7901c69-0dc9-431e-98af-d6682c3eec4e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 2,
+      "a": [
+        "02-walk/backward",
+        "WalkBackward",
+        6,
+        "in-place backward cautious sailor shuffle facing right, rear boot retreats first, rocking balance, toy wheel guarded, full cycle"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas WalkBackward. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 6 DISTINCT sequential full body cels in strict 3 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: in-place backward cautious sailor shuffle facing right, rear boot retreats first, rocking balance, toy wheel guarded, full cycle. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-96646cbd-951e-4098-8d9a-a5f12761d492.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 3,
+      "a": [
+        "03-crouch",
+        "Crouch",
+        4,
+        "knees bend into compact guarded squat, wheel held close chest, coat bunches, settles low"
+      ],
+      "prompt": "Tidal Captain same exact reference identity and costume. Transparent animation atlas FOUR full-body crouch cels in 2 columns x2 rows. Guard stance, half crouch, low squat, held squat. Each SMALL figure uses ONLY central 60% of cell width/height, at least 18% EMPTY margin ABOVE HAT and below BOOTS and sides. Absolutely complete hat top, no image-edge contact. Both feet baseline85%, root horizontalcenter. Fixed anatomical scale across poses. Reference dark Black mature captain locs greybeard blue glasses white anchorhat redcoat black trousers orange mismatched boots aqua toywheel held chest. Facing right. No background/shadows/glow/gridlines/text.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-39cb690b-44ae-4dfa-9a29-9fbbcacfb665.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 4,
+      "a": [
+        "04-jump",
+        "Jump",
+        6,
+        "knee load, spring upward, knees tucked at apex with wheel secure, descent, boot landing compression, return sea legs"
+      ],
+      "prompt": "Tidal Captain jump animation, exact reference Black mature captain redcoat orange boots aqua wheel white hat locs grey beard. SIX SMALL fullbody figures in 3 columns x2 rows. Sequential crouch, takeoff, airborne tucked apex, descent, landing, guard. Each figure uses ONLY central 55% cell height. All hats MUST have big empty space above; every hat and boot fully visible with at least 18% empty margin from image outer edges and each invisible cell edge. Do NOT enlarge figures to fill cells. Fixed camera scale root horizontalcenter, groundbaseline80%, airborne apex rises slightly within cell. True transparent background no glow/backdrop/ground/shadow/lines/text. Bold cel shaded ink style exactly reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-5dc6bfdc-0baf-4ec3-ac0c-10dfabe41e7b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 5,
+      "a": [
+        "05-dash",
+        "Dash",
+        6,
+        "quick upright sailor sprint burst in place, short pumping steps and forward lean while clutching wheel, brake recover; no slide"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas Dash. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 6 DISTINCT sequential full body cels in strict 3 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: quick upright sailor sprint burst in place, short pumping steps and forward lean while clutching wheel, brake recover; no slide. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-f63db070-5b46-42d6-a418-cc72cba6afc6.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 6,
+      "a": [
+        "06-light-quick",
+        "LightQuick",
+        4,
+        "fast open-palm slap right with free hand while other grips toy wheel at waist, immediate recoil"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas LightQuick. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 4 DISTINCT sequential full body cels in strict 2 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: fast open-palm slap right with free hand while other grips toy wheel at waist, immediate recoil. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-4cb0febe-6112-4615-b93a-8ebcef6034f7.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 7,
+      "a": [
+        "07-heavy-normal",
+        "HeavyNormal",
+        8,
+        "big shoulder-and-hip windup, drives toy steering wheel forward with both hands for heavy body bash, recoil and guard"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas HeavyNormal. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 8 DISTINCT sequential full body cels in strict 4 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: big shoulder-and-hip windup, drives toy steering wheel forward with both hands for heavy body bash, recoil and guard. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-7dda698b-90d3-4719-8be0-3216253d1ed3.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 8,
+      "a": [
+        "08-low-sweep",
+        "LowSweep",
+        6,
+        "ordinary short low boot kick to right shin, weight dip, extend boot, retract, guard; no full spin"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas LowSweep. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 6 DISTINCT sequential full body cels in strict 3 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: ordinary short low boot kick to right shin, weight dip, extend boot, retract, guard; no full spin. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-a1fe218e-4f22-47f7-8d5a-b8fe7c28336b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 9,
+      "a": [
+        "09-teleport",
+        "Teleport",
+        6,
+        "generic salt-spray blink character-only, wheel rotates at chest, body becomes watery pale silhouette then sparse droplets, reforms and guard; no giant bubble"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas Teleport. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 6 DISTINCT sequential full body cels in strict 3 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: generic salt-spray blink character-only, wheel rotates at chest, body becomes watery pale silhouette then sparse droplets, reforms and guard; no giant bubble. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-abf9ae7f-d405-4776-a460-8c0b6977813e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 10,
+      "a": [
+        "10-counter-parry",
+        "CounterParry",
+        6,
+        "wheel raised to deflect right, quick wrist rotation catches imagined strike, free hand backfist punish, guard"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas CounterParry. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 6 DISTINCT sequential full body cels in strict 3 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: wheel raised to deflect right, quick wrist rotation catches imagined strike, free hand backfist punish, guard. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-aa55e68d-6258-48ac-bae0-2f6485c5fb44.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 11,
+      "a": [
+        "11-light-hit-reaction",
+        "LightHitReaction",
+        4,
+        "small shoulder recoil and head flinch, hands tighten on wheel, knees catch balance, guard"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas LightHitReaction. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 4 DISTINCT sequential full body cels in strict 2 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: small shoulder recoil and head flinch, hands tighten on wheel, knees catch balance, guard. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-f3437c75-bbb2-491b-8aac-cafee5236aeb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 12,
+      "a": [
+        "12-heavy-hit-reaction",
+        "HeavyHitReaction",
+        6,
+        "heavy chest impact bends torso backward then forward, boot stumbles to catch balance, wheel clutched, recover"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas HeavyHitReaction. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 6 DISTINCT sequential full body cels in strict 3 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: heavy chest impact bends torso backward then forward, boot stumbles to catch balance, wheel clutched, recover. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-7b5d1af3-dd63-4072-abd3-2299ed0f9db8.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 13,
+      "a": [
+        "13-knockout",
+        "Knockout",
+        8,
+        "knees buckle, tips sideways clutching wheel, falls on side, full head hat and both boots visible, coat settles prone defeated hold"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas Knockout. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 8 DISTINCT sequential full body cels in strict 4 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: knees buckle, tips sideways clutching wheel, falls on side, full head hat and both boots visible, coat settles prone defeated hold. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-24cb933d-e68f-453e-ad8b-0499656bcb20.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 14,
+      "a": [
+        "14-anchor-kick",
+        "AnchorKick",
+        8,
+        "signature heavy spinning kick: wheel tucked one hand, pivots supporting boot, torso spins, sweeping rear heel extends right with strong hip rotation, full spin completes, retract and guard"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas AnchorKick. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 8 DISTINCT sequential full body cels in strict 4 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: signature heavy spinning kick: wheel tucked one hand, pivots supporting boot, torso spins, sweeping rear heel extends right with strong hip rotation, full spin completes, retract and guard. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-fec1efed-931a-430c-ad40-db995dd721cc.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 15,
+      "a": [
+        "15-slide-deck",
+        "SlideDeck",
+        6,
+        "signature slippery low slide: drops hip, extends one boot far right along floor other knee tucked, wheel braced at torso, low travel pose, friction brake, rises; root in place engine handles travel"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas SlideDeck. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 6 DISTINCT sequential full body cels in strict 3 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: signature slippery low slide: drops hip, extends one boot far right along floor other knee tucked, wheel braced at torso, low travel pose, friction brake, rises; root in place engine handles travel. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-d4008508-aa28-48c7-aeb8-6622817aa3e0.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 16,
+      "a": [
+        "16-toy-toss",
+        "ToyToss",
+        8,
+        "signature throws small rubber toy boat: one hand secures wheel, free hand draws compact yellow pink boat, winds back, releases right underhand, followthrough, retract and guard. No detached flying boat in cels"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas ToyToss. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 8 DISTINCT sequential full body cels in strict 4 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: signature throws small rubber toy boat: one hand secures wheel, free hand draws compact yellow pink boat, winds back, releases right underhand, followthrough, retract and guard. No detached flying boat in cels. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-026ff3ae-a448-4259-806a-04ec93c195cf.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 17,
+      "a": [
+        "17-rising-wave",
+        "RisingWave",
+        8,
+        "signature anti-air vertical jump kick: crouch load, rising knee chamber, boot extends sharply upward right, airborne kick peak, retract knee, descend land and guard; wheel secured"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas RisingWave. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 8 DISTINCT sequential full body cels in strict 4 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: signature anti-air vertical jump kick: crouch load, rising knee chamber, boot extends sharply upward right, airborne kick peak, retract knee, descend land and guard; wheel secured. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-0b9fc72b-3f5f-46db-95ba-b1550e300278.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 18,
+      "a": [
+        "18-bubble-warp",
+        "BubbleWarp",
+        8,
+        "signature bubble teleport body-only: wheel rotates, knees tuck, body becomes translucent watery silhouette, sparse tiny droplets where body disappears, reforms crouched then pops upright guard. Giant soap bubble supplied separately"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas BubbleWarp. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 8 DISTINCT sequential full body cels in strict 4 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: signature bubble teleport body-only: wheel rotates, knees tuck, body becomes translucent watery silhouette, sparse tiny droplets where body disappears, reforms crouched then pops upright guard. Giant soap bubble supplied separately. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-7a5bca9a-feac-4c77-856c-6d3b06d819c6.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 19,
+      "a": [
+        "19-harpoon-hook",
+        "HarpoonHook",
+        8,
+        "signature command grab cast-and-reel: wheel secured left hand, right hand reaches forward with small blunt toy hook handle, casts gesture right, arm extends, braces boots and pulls fist back strongly, recovers. No detached hook or long rope in body cels"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas HarpoonHook. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 8 DISTINCT sequential full body cels in strict 4 columns x 2 rows equal invisible square cells, read left-right top-bottom. Action: signature command grab cast-and-reel: wheel secured left hand, right hand reaches forward with small blunt toy hook handle, casts gesture right, arm extends, braces boots and pulls fist back strongly, recovers. No detached hook or long rope in body cels. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-21c161fc-1567-47b8-8fca-bfe9aa3dc467.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 20,
+      "a": [
+        "20-the-yacht-party",
+        "TheYachtParty",
+        12,
+        "SUPER submarine summon character-only: sea legs guard, cranks toy wheel, points right grandly, plants boots, sweeps free arm forward like launching ship, salutes, gives exuberant thumbs-up, returns wheel guard. NO submarine or detached object in cels"
+      ],
+      "prompt": "Tidal Captain exact reference identity/costume/style. Transparent CHARACTER ONLY super animation atlas TWELVE distinct cels, 4 columns x3 rows equal invisible cells. SUPER submarine summon character-only: sea legs guard, cranks toy wheel, points right grandly, plants boots, sweeps free arm forward like launching ship, salutes, gives exuberant thumbs-up, returns wheel guard. NO submarine or detached object in cels. SMALL fullbody figures, entire figure including pointing hand and toy wheel confined to central 55% of EACH CELL. Leave huge 20% transparent margin all sides: NO hand/wheel/hat/boot touches image edge. Keep every pose centered under its own cell center, especially rightmost column. Do not travel right; summon gesture stationary. Fixed camera scale. Black captain locs grey beard blueglasses whiteanchorhat redraincoat stripedwhite shirt blackpants mismatchedorangeboots aquatoywheel. No submarine/effects/opponent/backdrop/ground/shadow/gridlines/text. Actual alpha.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-2f519354-c0c1-433a-9a2e-b17d73c9afec.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 21,
+      "a": [
+        "21-neon-aquarium",
+        "NeonAquarium",
+        12,
+        "SUPER slick spill character-only: wheel held one hand, draws small neon canister from coat, uncaps, crouches and tilts spout toward floor right, pours gesture, lifts empty canister, stows, stands guard. NO puddle/oil stream in cels, effect separate"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas NeonAquarium. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 12 DISTINCT sequential full body cels in strict 4 columns x 3 rows equal invisible square cells, read left-right top-bottom. Action: SUPER slick spill character-only: wheel held one hand, draws small neon canister from coat, uncaps, crouches and tilts spout toward floor right, pours gesture, lifts empty canister, stows, stands guard. NO puddle/oil stream in cels, effect separate. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-ed45561c-1d02-4bff-bed1-3b7586570f55.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "index": 22,
+      "a": [
+        "22-deep-dive",
+        "DeepDive",
+        18,
+        "FINISHER lava lamp trap command character-only: sea legs guard, raises wheel like sonic control, rotates wheel deliberately, points to victim right, arms frame tall imaginary lamp, palms press inward increasing pressure, turns wheel abruptly, snaps fingers commanding sonic bass, braces for shatter, shields face, coat settles, tips captain hat, smiles and returns guard. No lamp/opponent/shards/giant effect in character cels"
+      ],
+      "prompt": "Production transparent TIDAL CAPTAIN animation atlas DeepDive. Exact reference identity/costume/ink cel-shading: mature dark-brown Black man long gold-tied dreadlocks salt-and-pepper beard round blue glasses white gold-anchor captain hat red shiny raincoat striped white sailor shirt black rolled pants mismatched orange rain boots, small aqua translucent toy steering wheel. 18 DISTINCT sequential full body cels in strict 6 columns x 3 rows equal invisible square cells, read left-right top-bottom. Action: FINISHER lava lamp trap command character-only: sea legs guard, raises wheel like sonic control, rotates wheel deliberately, points to victim right, arms frame tall imaginary lamp, palms press inward increasing pressure, turns wheel abruptly, snaps fingers commanding sonic bass, braces for shatter, shields face, coat settles, tips captain hat, smiles and returns guard. No lamp/opponent/shards/giant effect in character cels. Facing RIGHT, fixed camera and anatomical scale. Pelvis root at exact cell horizontal center, baseline 82% cell height. SMALL figures standing height 60% of cell; EVERY extremity hat locs coat hands boots fully contained in own cell with 12% empty margin on all sides including bottom row. Preserve intentional airborne height. No detached effects/props, flying objects, opponents, duplicate poses or extra arms. No background, floor, shadows, backdrop glow, gradients, lines, borders, panels, text or labels. Actual transparent alpha. All detail matches canonical reference.",
+      "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-5d55ad7c-b7af-4ad8-a16e-256ca0ded628.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "action": "VampKick",
+  "folder": "16-vamp-kick",
+  "cel_count": 8,
+  "description": "air-only special downward divekick: airborne high knee coil, leg chambers, steep DOWN-RIGHT extended boot, descending impact, low landing, cape whiplash, spring recovery, guard. Keep root x fixed and clear ground baseline",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "frames": [
+    "16-vamp-kick/frames/Nocturne_VampKick_001.png",
+    "16-vamp-kick/frames/Nocturne_VampKick_002.png",
+    "16-vamp-kick/frames/Nocturne_VampKick_003.png",
+    "16-vamp-kick/frames/Nocturne_VampKick_004.png",
+    "16-vamp-kick/frames/Nocturne_VampKick_005.png",
+    "16-vamp-kick/frames/Nocturne_VampKick_006.png",
+    "16-vamp-kick/frames/Nocturne_VampKick_007.png",
+    "16-vamp-kick/frames/Nocturne_VampKick_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "air 214K",
+  "gameplay_timing_proposal": {
+    "startup": 8,
+    "active": 6,
+    "recovery": 16,
+    "verified_in_engine": false
+  }
+}

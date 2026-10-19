@@ -1,0 +1,66 @@
+[
+  {
+    "name": "ConsoleExplosion",
+    "n": 8,
+    "cols": 4,
+    "rows": 2,
+    "prompt": "Use case: stylized-concept. Transparent game effect atlas matching BYTE BRAWLER's bold black ink cel-shaded neon cyan yellow arcade style. Exactly 8 sequential distinct cels in 4 columns by 2 rows, equal invisible square cells. pixelated cyan yellow console explosion grows from compact spark to square energy burst then dissipates into pixel debris. Every effect centered in its own cell and contained in central 65% width/height, generous empty gutters, no touching cells, no crop. Fixed scale and camera. Actual alpha transparency, no background, no floor, no panel/grid lines or labels, no character, no text.",
+    "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-61ec1e79-c797-4c6d-8d1b-fafc0b50aad6.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "name": "ConsoleProjectile",
+    "n": 6,
+    "cols": 3,
+    "rows": 2,
+    "prompt": "Use case: stylized-concept. Transparent game effect atlas matching BYTE BRAWLER's bold black ink cel-shaded neon cyan yellow arcade style. Exactly 6 sequential distinct cels in 3 columns by 2 rows, equal invisible square cells. single small blue black yellow retro handheld game console rotating right in six sequential angles, bright cyan screen, no words. Every effect centered in its own cell and contained in central 65% width/height, generous empty gutters, no touching cells, no crop. Fixed scale and camera. Actual alpha transparency, no background, no floor, no panel/grid lines or labels, no character, no text.",
+    "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-5251d494-1b0b-49dd-bb4d-1f66f18e2edd.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "name": "Flashbang",
+    "n": 6,
+    "cols": 3,
+    "rows": 2,
+    "prompt": "Use case: stylized-concept. Transparent game effect atlas matching BYTE BRAWLER's bold black ink cel-shaded neon cyan yellow arcade style. Exactly 6 sequential distinct cels in 3 columns by 2 rows, equal invisible square cells. single small yellow blue flashbang falls and flashes, compact charge then bright white cyan angular flash and fade. Every effect centered in its own cell and contained in central 65% width/height, generous empty gutters, no touching cells, no crop. Fixed scale and camera. Actual alpha transparency, no background, no floor, no panel/grid lines or labels, no character, no text.",
+    "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-1fae86ee-68a9-43c5-a933-d23a650640f9.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "name": "GlitchTransition",
+    "n": 6,
+    "cols": 3,
+    "rows": 2,
+    "prompt": "Use case: stylized-concept. Transparent game effect atlas matching BYTE BRAWLER's bold black ink cel-shaded neon cyan yellow arcade style. Exactly 6 sequential distinct cels in 3 columns by 2 rows, equal invisible square cells. cyan rectangular digital glitch fragments, vertical humanoid-sized abstract bands gather distort disperse and reform, no actual person. Every effect centered in its own cell and contained in central 65% width/height, generous empty gutters, no touching cells, no crop. Fixed scale and camera. Actual alpha transparency, no background, no floor, no panel/grid lines or labels, no character, no text.",
+    "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-18e48f31-37d6-4a9f-866d-6d6d12955497.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "name": "GlobalSyncDetonation",
+    "n": 8,
+    "cols": 4,
+    "rows": 2,
+    "prompt": "Use case: stylized-concept. Transparent game effect atlas matching BYTE BRAWLER's bold black ink cel-shaded neon cyan yellow arcade style. Exactly 8 sequential distinct cels in 4 columns by 2 rows, equal invisible square cells. massive stylized 8-bit cyan yellow white implosion explosion sequence, compact compressed square core expands into angular pixel shockwave and fades, no text. Every effect centered in its own cell and contained in central 65% width/height, generous empty gutters, no touching cells, no crop. Fixed scale and camera. Actual alpha transparency, no background, no floor, no panel/grid lines or labels, no character, no text.",
+    "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-baf86690-61fe-4b2e-ac10-32c57693e3c8.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "name": "GlobalSyncMonitor",
+    "n": 12,
+    "cols": 4,
+    "rows": 3,
+    "prompt": "Use case: stylized-concept. Transparent game effect atlas matching BYTE BRAWLER's bold black ink cel-shaded neon cyan yellow arcade style. Exactly 12 sequential distinct cels in 4 columns by 3 rows, equal invisible square cells. large beige 1990s CRT desktop monitor trap prop with cyan screen, appears as wireframe, becomes solid, screen opens empty luminous portal, chassis collapses inward and crumples progressively, implosion spark then pixel debris. No person or victim. Every effect centered in its own cell and contained in central 65% width/height, generous empty gutters, no touching cells, no crop. Fixed scale and camera. Actual alpha transparency, no background, no floor, no panel/grid lines or labels, no character, no text.",
+    "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-6bde8b62-8af3-4f18-a46c-58900a5bded2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "name": "PixelDrone",
+    "n": 8,
+    "cols": 4,
+    "rows": 2,
+    "prompt": "Use case: stylized-concept. Transparent game effect atlas matching BYTE BRAWLER's bold black ink cel-shaded neon cyan yellow arcade style. Exactly 8 sequential distinct cels in 4 columns by 2 rows, equal invisible square cells. single compact blue yellow hovering arcade drone, two rotor pods and cyan pixel lens, sequential rotor spin and yellow payload hatch opening, same center. Every effect centered in its own cell and contained in central 65% width/height, generous empty gutters, no touching cells, no crop. Fixed scale and camera. Actual alpha transparency, no background, no floor, no panel/grid lines or labels, no character, no text.",
+    "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-58818167-e606-4760-b597-6a8d05c9e29e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  },
+  {
+    "name": "PixelKickTrail",
+    "n": 6,
+    "cols": 3,
+    "rows": 2,
+    "prompt": "Use case: stylized-concept. Transparent game effect atlas matching BYTE BRAWLER's bold black ink cel-shaded neon cyan yellow arcade style. Exactly 6 sequential distinct cels in 3 columns by 2 rows, equal invisible square cells. cyan and yellow chunky 8-bit pixel kick arc, small sparks build then arc extends right and dissipates. Every effect centered in its own cell and contained in central 65% width/height, generous empty gutters, no touching cells, no crop. Fixed scale and camera. Actual alpha transparency, no background, no floor, no panel/grid lines or labels, no character, no text.",
+    "hint": "Generated images are saved to /workspace/scratch/edffd6768671/generated_images as /workspace/scratch/edffd6768671/generated_images/exec-426e3305-cfc1-4750-8a9c-a0c561900887.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+  }
+]

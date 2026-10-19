@@ -1,0 +1,16 @@
+{
+  "action": "CounterParry",
+  "folder": "10-counter-parry",
+  "frame_count": 6,
+  "description": "open hand grappler parry, catch incoming wrist in empty air, turn shoulder, defensive palm shove, recover; no opponent",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "10-counter-parry/frames/SauceBoss_CounterParry_001.png",
+    "10-counter-parry/frames/SauceBoss_CounterParry_002.png",
+    "10-counter-parry/frames/SauceBoss_CounterParry_003.png",
+    "10-counter-parry/frames/SauceBoss_CounterParry_004.png",
+    "10-counter-parry/frames/SauceBoss_CounterParry_005.png",
+    "10-counter-parry/frames/SauceBoss_CounterParry_006.png"
+  ]
+}

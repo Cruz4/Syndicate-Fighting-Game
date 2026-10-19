@@ -1,0 +1,1888 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+== iron_bastion
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      1 in=2 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      2 in=18 a.st=8 mv=2L mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      3 in=0 a.st=8 mv=2L mt=1 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      4 in=0 a.st=8 mv=2L mt=2 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      5 in=0 a.st=8 mv=2L mt=3 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      6 in=0 a.st=8 mv=2L mt=4 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      7 in=0 a.st=8 mv=2L mt=5 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      8 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      9 in=64 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      10 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      11 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      12 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      13 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      14 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      15 in=0 a.st=8 mv=5H mt=0 y=0 ax=-62 bx=65 hits=1 b.st=9 b.y=0
+      16 in=0 a.st=8 mv=5H mt=1 y=0 ax=-62 bx=68 hits=1 b.st=9 b.y=0
+      17 in=0 a.st=8 mv=5H mt=2 y=0 ax=-62 bx=70 hits=1 b.st=9 b.y=0
+      18 in=0 a.st=8 mv=5H mt=3 y=0 ax=-62 bx=72 hits=1 b.st=9 b.y=0
+      19 in=0 a.st=8 mv=5H mt=4 y=0 ax=-62 bx=73 hits=1 b.st=9 b.y=0
+      20 in=0 a.st=8 mv=5H mt=5 y=0 ax=-62 bx=75 hits=1 b.st=9 b.y=0
+      21 in=0 a.st=8 mv=5H mt=6 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      22 in=0 a.st=8 mv=5H mt=7 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      23 in=0 a.st=8 mv=5H mt=8 y=0 ax=-62 bx=77 hits=1 b.st=9 b.y=0
+      24 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      25 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      26 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      27 in=6 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      28 in=6 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      29 in=4 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      30 in=132 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      31 in=128 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      32 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      33 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      34 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      35 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      36 in=0 a.st=8 mv=Club Sweep mt=0 y=0 ax=-62 bx=85 hits=2 b.st=9 b.y=0
+      37 in=0 a.st=8 mv=Club Sweep mt=1 y=0 ax=-62 bx=91 hits=2 b.st=9 b.y=0
+      38 in=0 a.st=8 mv=Club Sweep mt=2 y=0 ax=-62 bx=96 hits=2 b.st=9 b.y=0
+      39 in=0 a.st=8 mv=Club Sweep mt=3 y=0 ax=-62 bx=100 hits=2 b.st=9 b.y=0
+      40 in=0 a.st=8 mv=Club Sweep mt=4 y=0 ax=-62 bx=103 hits=2 b.st=9 b.y=0
+      41 in=0 a.st=8 mv=Club Sweep mt=5 y=0 ax=-62 bx=106 hits=2 b.st=9 b.y=0
+      42 in=0 a.st=8 mv=Club Sweep mt=6 y=0 ax=-62 bx=108 hits=2 b.st=9 b.y=0
+      43 in=0 a.st=8 mv=Club Sweep mt=7 y=0 ax=-62 bx=110 hits=2 b.st=9 b.y=0
+      44 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      45 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      46 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      47 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      48 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      49 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      50 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      51 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      52 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      53 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      54 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=-62 bx=111 hits=3 b.st=11 b.y=0
+      55 in=0 a.st=8 mv=Club Sweep mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=13
+      56 in=0 a.st=8 mv=Club Sweep mt=10 y=0 ax=-62 bx=123 hits=3 b.st=11 b.y=25
+      57 in=0 a.st=8 mv=Club Sweep mt=11 y=0 ax=-62 bx=128 hits=3 b.st=11 b.y=36
+      58 in=0 a.st=8 mv=Club Sweep mt=12 y=0 ax=-62 bx=134 hits=3 b.st=11 b.y=47
+      59 in=0 a.st=8 mv=Club Sweep mt=13 y=0 ax=-62 bx=140 hits=3 b.st=11 b.y=56
+      60 in=0 a.st=8 mv=Club Sweep mt=14 y=0 ax=-62 bx=145 hits=3 b.st=11 b.y=65
+      61 in=0 a.st=8 mv=Club Sweep mt=15 y=0 ax=-62 bx=151 hits=3 b.st=11 b.y=72
+      62 in=0 a.st=8 mv=Club Sweep mt=16 y=0 ax=-62 bx=157 hits=3 b.st=11 b.y=79
+      63 in=0 a.st=8 mv=Club Sweep mt=17 y=0 ax=-62 bx=162 hits=3 b.st=11 b.y=85
+      64 in=0 a.st=8 mv=Club Sweep mt=18 y=0 ax=-62 bx=168 hits=3 b.st=11 b.y=90
+      65 in=0 a.st=8 mv=Club Sweep mt=19 y=0 ax=-62 bx=174 hits=3 b.st=11 b.y=94
+      66 in=0 a.st=8 mv=Club Sweep mt=20 y=0 ax=-62 bx=179 hits=3 b.st=11 b.y=97
+      67 in=0 a.st=8 mv=Club Sweep mt=21 y=0 ax=-62 bx=185 hits=3 b.st=11 b.y=100
+      68 in=0 a.st=8 mv=Club Sweep mt=22 y=0 ax=-62 bx=191 hits=3 b.st=11 b.y=101
+      69 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=196 hits=3 b.st=11 b.y=102
+      70 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=202 hits=3 b.st=11 b.y=101
+      71 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=208 hits=3 b.st=11 b.y=100
+      72 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=213 hits=3 b.st=11 b.y=98
+      73 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=219 hits=3 b.st=11 b.y=95
+      74 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=224 hits=3 b.st=11 b.y=91
+      75 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=230 hits=3 b.st=11 b.y=86
+      76 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=236 hits=3 b.st=11 b.y=80
+      77 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=241 hits=3 b.st=11 b.y=73
+      78 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=247 hits=3 b.st=11 b.y=66
+      79 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=253 hits=3 b.st=11 b.y=57
+      80 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=258 hits=3 b.st=11 b.y=48
+      81 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=264 hits=3 b.st=11 b.y=37
+      82 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=270 hits=3 b.st=11 b.y=26
+      83 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=275 hits=3 b.st=11 b.y=14
+      84 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=11 b.y=1
+      85 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      86 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      87 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      88 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      89 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      90 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      91 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      92 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      93 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      94 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      95 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      96 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      97 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      98 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      99 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      100 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      101 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      102 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      103 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      104 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      105 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      106 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      107 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      108 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      109 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      110 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      111 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      112 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      113 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      114 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      115 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      116 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      117 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      118 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      119 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      120 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      121 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      122 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=3 b.st=12 b.y=0
+      123 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      124 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      125 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      126 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      127 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      128 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      129 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      130 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      131 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      132 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      133 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      134 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      135 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      136 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=13 b.y=0
+      137 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=0 b.y=0
+      138 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=281 hits=0 b.st=0 b.y=0
+   1 Bunker Breaker         VERIFIED  hits=3  2L > 5H > [Club Sweep]
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      1 in=8 a.st=1 mv=- mt=0 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      2 in=0 a.st=0 mv=- mt=0 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      3 in=8 a.st=6 mv=- mt=0 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      4 in=0 a.st=6 mv=- mt=0 y=0 ax=-55 bx=69 hits=0 b.st=0 b.y=0
+      5 in=2 a.st=6 mv=- mt=0 y=0 ax=-49 bx=74 hits=0 b.st=0 b.y=0
+      6 in=2 a.st=6 mv=- mt=0 y=0 ax=-44 bx=80 hits=0 b.st=0 b.y=0
+      7 in=10 a.st=6 mv=- mt=0 y=0 ax=-39 bx=85 hits=0 b.st=0 b.y=0
+      8 in=10 a.st=6 mv=- mt=0 y=0 ax=-34 bx=90 hits=0 b.st=0 b.y=0
+      9 in=8 a.st=6 mv=- mt=0 y=0 ax=-28 bx=95 hits=0 b.st=0 b.y=0
+      10 in=24 a.st=8 mv=Shield Charge mt=0 y=0 ax=-28 bx=95 hits=0 b.st=0 b.y=0
+      11 in=0 a.st=8 mv=Shield Charge mt=1 y=0 ax=-28 bx=95 hits=0 b.st=0 b.y=0
+      12 in=0 a.st=8 mv=Shield Charge mt=2 y=0 ax=-28 bx=95 hits=0 b.st=0 b.y=0
+      13 in=0 a.st=8 mv=Shield Charge mt=3 y=0 ax=-28 bx=95 hits=0 b.st=0 b.y=0
+      14 in=0 a.st=8 mv=Shield Charge mt=4 y=0 ax=-28 bx=95 hits=0 b.st=0 b.y=0
+      15 in=0 a.st=8 mv=Shield Charge mt=5 y=0 ax=-28 bx=95 hits=0 b.st=0 b.y=0
+      16 in=0 a.st=8 mv=Shield Charge mt=6 y=0 ax=-28 bx=95 hits=0 b.st=0 b.y=0
+      17 in=0 a.st=8 mv=Shield Charge mt=7 y=0 ax=-28 bx=95 hits=0 b.st=0 b.y=0
+      18 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      19 in=64 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      20 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      21 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      22 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      23 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      24 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      25 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      26 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      27 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      28 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-28 bx=95 hits=1 b.st=11 b.y=0
+      29 in=0 a.st=8 mv=Shield Charge mt=9 y=0 ax=-18 bx=101 hits=1 b.st=11 b.y=13
+      30 in=0 a.st=8 mv=Shield Charge mt=10 y=0 ax=-8 bx=107 hits=1 b.st=11 b.y=25
+      31 in=0 a.st=8 mv=Shield Charge mt=11 y=0 ax=1 bx=112 hits=1 b.st=11 b.y=36
+      32 in=0 a.st=8 mv=Shield Charge mt=12 y=0 ax=11 bx=118 hits=1 b.st=11 b.y=47
+      33 in=0 a.st=8 mv=Shield Charge mt=13 y=0 ax=21 bx=124 hits=1 b.st=11 b.y=56
+      34 in=0 a.st=8 mv=Shield Charge mt=14 y=0 ax=31 bx=129 hits=1 b.st=11 b.y=65
+      35 in=0 a.st=8 mv=Shield Charge mt=15 y=0 ax=38 bx=135 hits=1 b.st=11 b.y=72
+      36 in=0 a.st=8 mv=Shield Charge mt=16 y=0 ax=42 bx=141 hits=1 b.st=11 b.y=79
+      37 in=0 a.st=8 mv=Shield Charge mt=17 y=0 ax=46 bx=146 hits=1 b.st=11 b.y=85
+      38 in=0 a.st=8 mv=Shield Charge mt=18 y=0 ax=48 bx=152 hits=1 b.st=11 b.y=90
+      39 in=0 a.st=8 mv=Shield Charge mt=19 y=0 ax=50 bx=158 hits=1 b.st=11 b.y=94
+      40 in=0 a.st=8 mv=Shield Charge mt=20 y=0 ax=51 bx=163 hits=1 b.st=11 b.y=97
+      41 in=0 a.st=8 mv=Shield Charge mt=21 y=0 ax=52 bx=169 hits=1 b.st=11 b.y=100
+      42 in=0 a.st=8 mv=Shield Charge mt=22 y=0 ax=53 bx=175 hits=1 b.st=11 b.y=101
+      43 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=180 hits=1 b.st=11 b.y=102
+      44 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=186 hits=1 b.st=11 b.y=101
+      45 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=191 hits=1 b.st=11 b.y=100
+      46 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=197 hits=1 b.st=11 b.y=98
+      47 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=203 hits=1 b.st=11 b.y=95
+      48 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=208 hits=1 b.st=11 b.y=91
+      49 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=214 hits=1 b.st=11 b.y=86
+      50 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=220 hits=1 b.st=11 b.y=80
+      51 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=225 hits=1 b.st=11 b.y=73
+      52 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=231 hits=1 b.st=11 b.y=66
+      53 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=237 hits=1 b.st=11 b.y=57
+      54 in=0 a.st=0 mv=- mt=23 y=0 ax=53 bx=242 hits=1 b.st=11 b.y=48
+      55 in=64 a.st=8 mv=5H mt=0 y=0 ax=53 bx=248 hits=1 b.st=11 b.y=37
+      56 in=0 a.st=8 mv=5H mt=1 y=0 ax=53 bx=254 hits=1 b.st=11 b.y=26
+      57 in=0 a.st=8 mv=5H mt=2 y=0 ax=53 bx=259 hits=1 b.st=11 b.y=14
+      58 in=0 a.st=8 mv=5H mt=3 y=0 ax=53 bx=265 hits=1 b.st=11 b.y=1
+      59 in=0 a.st=8 mv=5H mt=4 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      60 in=0 a.st=8 mv=5H mt=5 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      61 in=0 a.st=8 mv=5H mt=6 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      62 in=0 a.st=8 mv=5H mt=7 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      63 in=0 a.st=8 mv=5H mt=8 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      64 in=0 a.st=8 mv=5H mt=9 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      65 in=0 a.st=8 mv=5H mt=10 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      66 in=0 a.st=8 mv=5H mt=11 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      67 in=0 a.st=8 mv=5H mt=12 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      68 in=0 a.st=8 mv=5H mt=13 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      69 in=0 a.st=8 mv=5H mt=14 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      70 in=0 a.st=8 mv=5H mt=15 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      71 in=0 a.st=8 mv=5H mt=16 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      72 in=0 a.st=8 mv=5H mt=17 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      73 in=0 a.st=8 mv=5H mt=18 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      74 in=0 a.st=8 mv=5H mt=19 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      75 in=0 a.st=8 mv=5H mt=20 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      76 in=0 a.st=8 mv=5H mt=21 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      77 in=0 a.st=8 mv=5H mt=22 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      78 in=0 a.st=8 mv=5H mt=23 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      79 in=0 a.st=8 mv=5H mt=24 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      80 in=0 a.st=8 mv=5H mt=25 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      81 in=0 a.st=8 mv=5H mt=26 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      82 in=0 a.st=8 mv=5H mt=27 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      83 in=0 a.st=0 mv=- mt=28 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      84 in=2 a.st=2 mv=- mt=28 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      85 in=2 a.st=2 mv=- mt=28 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      86 in=10 a.st=2 mv=- mt=28 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      87 in=10 a.st=2 mv=- mt=28 y=0 ax=53 bx=265 hits=1 b.st=12 b.y=0
+      88 in=8 a.st=1 mv=- mt=28 y=0 ax=57 bx=265 hits=1 b.st=12 b.y=0
+      89 in=72 a.st=8 mv=Basement Slam mt=0 y=0 ax=57 bx=265 hits=1 b.st=12 b.y=0
+      90 in=0 a.st=8 mv=Basement Slam mt=1 y=0 ax=57 bx=265 hits=1 b.st=12 b.y=0
+      91 in=0 a.st=8 mv=Basement Slam mt=2 y=0 ax=57 bx=265 hits=1 b.st=12 b.y=0
+      92 in=0 a.st=8 mv=Basement Slam mt=3 y=0 ax=57 bx=265 hits=1 b.st=12 b.y=0
+      93 in=0 a.st=8 mv=Basement Slam mt=4 y=0 ax=57 bx=265 hits=1 b.st=12 b.y=0
+      94 in=0 a.st=8 mv=Basement Slam mt=5 y=0 ax=57 bx=265 hits=1 b.st=12 b.y=0
+      95 in=0 a.st=8 mv=Basement Slam mt=6 y=0 ax=57 bx=265 hits=1 b.st=12 b.y=0
+      96 in=0 a.st=8 mv=Basement Slam mt=7 y=0 ax=57 bx=265 hits=1 b.st=12 b.y=0
+      97 in=0 a.st=8 mv=Basement Slam mt=8 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      98 in=0 a.st=8 mv=Basement Slam mt=9 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      99 in=0 a.st=8 mv=Basement Slam mt=10 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      100 in=0 a.st=8 mv=Basement Slam mt=11 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      101 in=0 a.st=8 mv=Basement Slam mt=12 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      102 in=0 a.st=8 mv=Basement Slam mt=13 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      103 in=0 a.st=8 mv=Basement Slam mt=14 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      104 in=0 a.st=8 mv=Basement Slam mt=15 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      105 in=0 a.st=8 mv=Basement Slam mt=16 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      106 in=0 a.st=8 mv=Basement Slam mt=17 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      107 in=0 a.st=8 mv=Basement Slam mt=18 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      108 in=0 a.st=8 mv=Basement Slam mt=19 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      109 in=0 a.st=8 mv=Basement Slam mt=20 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      110 in=0 a.st=8 mv=Basement Slam mt=21 y=0 ax=57 bx=265 hits=0 b.st=13 b.y=0
+      111 in=0 a.st=8 mv=Basement Slam mt=22 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      112 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      113 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      114 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      115 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      116 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      117 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      118 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      119 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      120 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      121 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      122 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      123 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      124 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      125 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      126 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      127 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      128 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      129 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      130 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      131 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      132 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      133 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      134 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      135 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      136 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      137 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      138 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      139 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      140 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      141 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      142 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      143 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      144 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      145 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      146 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      147 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      148 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      149 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      150 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      151 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      152 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      153 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      154 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      155 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      156 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      157 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      158 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      159 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      160 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      161 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      162 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      163 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      164 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      165 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      166 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      167 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      168 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      169 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      170 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      171 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      172 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      173 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      174 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      175 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      176 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      177 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      178 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      179 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      180 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      181 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      182 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      183 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      184 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      185 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      186 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      187 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      188 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      189 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      190 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+      191 in=0 a.st=0 mv=- mt=23 y=0 ax=57 bx=265 hits=0 b.st=0 b.y=0
+   2 Shieldwall Drive       PARTIAL   hits=1  66 > [Shield Charge] > 5H > [Basement Slam]   [1/3 attacks connected]
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      1 in=9 a.st=3 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      2 in=0 a.st=3 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      3 in=0 a.st=3 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      4 in=0 a.st=3 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      5 in=0 a.st=4 mv=- mt=0 y=0 ax=-94 bx=100 hits=0 b.st=0 b.y=0
+      6 in=0 a.st=4 mv=- mt=0 y=21 ax=-89 bx=100 hits=0 b.st=0 b.y=0
+      7 in=0 a.st=4 mv=- mt=0 y=42 ax=-84 bx=100 hits=0 b.st=0 b.y=0
+      8 in=0 a.st=4 mv=- mt=0 y=62 ax=-79 bx=100 hits=0 b.st=0 b.y=0
+      9 in=0 a.st=4 mv=- mt=0 y=81 ax=-74 bx=100 hits=0 b.st=0 b.y=0
+      10 in=0 a.st=4 mv=- mt=0 y=99 ax=-68 bx=100 hits=0 b.st=0 b.y=0
+      11 in=0 a.st=4 mv=- mt=0 y=116 ax=-63 bx=100 hits=0 b.st=0 b.y=0
+      12 in=0 a.st=4 mv=- mt=0 y=132 ax=-58 bx=100 hits=0 b.st=0 b.y=0
+      13 in=0 a.st=4 mv=- mt=0 y=147 ax=-53 bx=100 hits=0 b.st=0 b.y=0
+      14 in=0 a.st=4 mv=- mt=0 y=162 ax=-48 bx=100 hits=0 b.st=0 b.y=0
+      15 in=0 a.st=4 mv=- mt=0 y=175 ax=-42 bx=100 hits=0 b.st=0 b.y=0
+      16 in=0 a.st=4 mv=- mt=0 y=188 ax=-37 bx=100 hits=0 b.st=0 b.y=0
+      17 in=0 a.st=4 mv=- mt=0 y=199 ax=-32 bx=100 hits=0 b.st=0 b.y=0
+      18 in=0 a.st=4 mv=- mt=0 y=210 ax=-27 bx=100 hits=0 b.st=0 b.y=0
+      19 in=0 a.st=4 mv=- mt=0 y=220 ax=-22 bx=100 hits=0 b.st=0 b.y=0
+      20 in=0 a.st=4 mv=- mt=0 y=229 ax=-16 bx=100 hits=0 b.st=0 b.y=0
+      21 in=0 a.st=4 mv=- mt=0 y=237 ax=-11 bx=100 hits=0 b.st=0 b.y=0
+      22 in=0 a.st=4 mv=- mt=0 y=244 ax=-6 bx=100 hits=0 b.st=0 b.y=0
+      23 in=0 a.st=4 mv=- mt=0 y=251 ax=-1 bx=100 hits=0 b.st=0 b.y=0
+      24 in=0 a.st=4 mv=- mt=0 y=256 ax=4 bx=100 hits=0 b.st=0 b.y=0
+      25 in=0 a.st=4 mv=- mt=0 y=261 ax=9 bx=100 hits=0 b.st=0 b.y=0
+      26 in=0 a.st=4 mv=- mt=0 y=264 ax=14 bx=100 hits=0 b.st=0 b.y=0
+      27 in=0 a.st=4 mv=- mt=0 y=267 ax=19 bx=100 hits=0 b.st=0 b.y=0
+      28 in=0 a.st=4 mv=- mt=0 y=269 ax=24 bx=100 hits=0 b.st=0 b.y=0
+      29 in=0 a.st=4 mv=- mt=0 y=270 ax=30 bx=100 hits=0 b.st=0 b.y=0
+      30 in=0 a.st=4 mv=- mt=0 y=270 ax=35 bx=100 hits=0 b.st=0 b.y=0
+      31 in=64 a.st=8 mv=jH mt=0 y=269 ax=40 bx=100 hits=0 b.st=0 b.y=0
+      32 in=0 a.st=8 mv=jH mt=1 y=267 ax=45 bx=100 hits=0 b.st=0 b.y=0
+      33 in=0 a.st=8 mv=jH mt=2 y=264 ax=50 bx=100 hits=0 b.st=0 b.y=0
+      34 in=0 a.st=8 mv=jH mt=3 y=261 ax=56 bx=100 hits=0 b.st=0 b.y=0
+      35 in=0 a.st=8 mv=jH mt=4 y=256 ax=61 bx=100 hits=0 b.st=0 b.y=0
+      36 in=0 a.st=8 mv=jH mt=5 y=251 ax=66 bx=100 hits=0 b.st=0 b.y=0
+      37 in=0 a.st=8 mv=jH mt=6 y=244 ax=71 bx=100 hits=0 b.st=0 b.y=0
+      38 in=0 a.st=8 mv=jH mt=7 y=237 ax=76 bx=100 hits=0 b.st=0 b.y=0
+      39 in=0 a.st=8 mv=jH mt=8 y=229 ax=82 bx=100 hits=0 b.st=0 b.y=0
+      40 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      41 in=16 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      42 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      43 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      44 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      45 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      46 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      47 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      48 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      49 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      50 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      51 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      52 in=0 a.st=8 mv=jH mt=10 y=210 ax=92 bx=104 hits=1 b.st=9 b.y=0
+      53 in=0 a.st=8 mv=jH mt=11 y=199 ax=97 bx=108 hits=1 b.st=9 b.y=0
+      54 in=0 a.st=8 mv=jH mt=12 y=188 ax=102 bx=112 hits=1 b.st=9 b.y=0
+      55 in=0 a.st=8 mv=jH mt=13 y=175 ax=108 bx=114 hits=1 b.st=9 b.y=0
+      56 in=0 a.st=8 mv=jH mt=14 y=162 ax=113 bx=117 hits=1 b.st=9 b.y=0
+      57 in=0 a.st=8 mv=jH mt=15 y=147 ax=118 bx=118 hits=1 b.st=9 b.y=0
+      58 in=0 a.st=8 mv=jH mt=16 y=132 ax=184 bx=59 hits=1 b.st=9 b.y=0
+      59 in=0 a.st=8 mv=jH mt=17 y=116 ax=189 bx=60 hits=1 b.st=9 b.y=0
+      60 in=0 a.st=8 mv=jH mt=18 y=99 ax=194 bx=61 hits=1 b.st=9 b.y=0
+      61 in=0 a.st=8 mv=jH mt=19 y=81 ax=200 bx=62 hits=1 b.st=9 b.y=0
+      62 in=0 a.st=8 mv=jH mt=20 y=62 ax=205 bx=63 hits=1 b.st=9 b.y=0
+      63 in=0 a.st=8 mv=jH mt=21 y=42 ax=210 bx=63 hits=1 b.st=9 b.y=0
+      64 in=0 a.st=8 mv=jH mt=22 y=21 ax=215 bx=64 hits=1 b.st=9 b.y=0
+      65 in=0 a.st=5 mv=- mt=22 y=0 ax=215 bx=64 hits=1 b.st=9 b.y=0
+      66 in=0 a.st=5 mv=- mt=22 y=0 ax=215 bx=64 hits=1 b.st=9 b.y=0
+      67 in=0 a.st=5 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      68 in=0 a.st=5 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      69 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      70 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      71 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      72 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      73 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      74 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      75 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      76 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      77 in=16 a.st=8 mv=5L mt=0 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      78 in=0 a.st=8 mv=5L mt=1 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      79 in=0 a.st=8 mv=5L mt=2 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      80 in=0 a.st=8 mv=5L mt=3 y=0 ax=215 bx=65 hits=0 b.st=0 b.y=0
+      81 in=0 a.st=8 mv=5L mt=4 y=0 ax=215 bx=65 hits=0 b.st=0 b.y=0
+      82 in=0 a.st=8 mv=5L mt=5 y=0 ax=215 bx=65 hits=0 b.st=0 b.y=0
+      83 in=0 a.st=8 mv=5L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      84 in=0 a.st=8 mv=5L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      85 in=0 a.st=8 mv=5L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      86 in=0 a.st=8 mv=5L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      87 in=0 a.st=8 mv=5L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      88 in=0 a.st=8 mv=5L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      89 in=0 a.st=8 mv=5L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      90 in=0 a.st=8 mv=5L mt=7 y=0 ax=215 bx=62 hits=1 b.st=9 b.y=0
+      91 in=0 a.st=8 mv=5L mt=8 y=0 ax=215 bx=59 hits=1 b.st=9 b.y=0
+      92 in=0 a.st=8 mv=5L mt=9 y=0 ax=215 bx=57 hits=1 b.st=9 b.y=0
+      93 in=0 a.st=8 mv=5L mt=10 y=0 ax=215 bx=55 hits=1 b.st=9 b.y=0
+      94 in=0 a.st=8 mv=5L mt=11 y=0 ax=215 bx=54 hits=1 b.st=9 b.y=0
+      95 in=0 a.st=8 mv=5L mt=12 y=0 ax=215 bx=53 hits=1 b.st=9 b.y=0
+      96 in=0 a.st=8 mv=5L mt=13 y=0 ax=215 bx=52 hits=1 b.st=9 b.y=0
+      97 in=0 a.st=8 mv=5L mt=14 y=0 ax=215 bx=51 hits=1 b.st=9 b.y=0
+      98 in=0 a.st=8 mv=5L mt=15 y=0 ax=215 bx=50 hits=1 b.st=9 b.y=0
+      99 in=0 a.st=8 mv=5L mt=16 y=0 ax=215 bx=50 hits=1 b.st=9 b.y=0
+      100 in=0 a.st=8 mv=5L mt=17 y=0 ax=215 bx=49 hits=1 b.st=9 b.y=0
+      101 in=0 a.st=8 mv=5L mt=18 y=0 ax=215 bx=49 hits=1 b.st=9 b.y=0
+      102 in=0 a.st=8 mv=5L mt=19 y=0 ax=215 bx=49 hits=1 b.st=9 b.y=0
+      103 in=0 a.st=0 mv=- mt=20 y=0 ax=215 bx=49 hits=1 b.st=9 b.y=0
+      104 in=64 a.st=8 mv=5H mt=0 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      105 in=0 a.st=8 mv=5H mt=1 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      106 in=0 a.st=8 mv=5H mt=2 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      107 in=0 a.st=8 mv=5H mt=3 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      108 in=0 a.st=8 mv=5H mt=4 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      109 in=0 a.st=8 mv=5H mt=5 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      110 in=0 a.st=8 mv=5H mt=6 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      111 in=0 a.st=8 mv=5H mt=7 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      112 in=0 a.st=8 mv=5H mt=8 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      113 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      114 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      115 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      116 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      117 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      118 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      119 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      120 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      121 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      122 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      123 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      124 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      125 in=0 a.st=8 mv=5H mt=10 y=0 ax=215 bx=41 hits=1 b.st=9 b.y=0
+      126 in=0 a.st=8 mv=5H mt=11 y=0 ax=215 bx=35 hits=1 b.st=9 b.y=0
+      127 in=0 a.st=8 mv=5H mt=12 y=0 ax=215 bx=30 hits=1 b.st=9 b.y=0
+      128 in=0 a.st=8 mv=5H mt=13 y=0 ax=215 bx=26 hits=1 b.st=9 b.y=0
+      129 in=0 a.st=8 mv=5H mt=14 y=0 ax=215 bx=22 hits=1 b.st=9 b.y=0
+      130 in=0 a.st=8 mv=5H mt=15 y=0 ax=215 bx=20 hits=1 b.st=9 b.y=0
+      131 in=0 a.st=8 mv=5H mt=16 y=0 ax=215 bx=17 hits=1 b.st=9 b.y=0
+      132 in=0 a.st=8 mv=5H mt=17 y=0 ax=215 bx=15 hits=1 b.st=9 b.y=0
+      133 in=0 a.st=8 mv=5H mt=18 y=0 ax=215 bx=14 hits=1 b.st=9 b.y=0
+      134 in=0 a.st=8 mv=5H mt=19 y=0 ax=215 bx=13 hits=1 b.st=9 b.y=0
+      135 in=0 a.st=8 mv=5H mt=20 y=0 ax=215 bx=12 hits=1 b.st=9 b.y=0
+      136 in=0 a.st=8 mv=5H mt=21 y=0 ax=215 bx=11 hits=1 b.st=9 b.y=0
+      137 in=0 a.st=8 mv=5H mt=22 y=0 ax=215 bx=10 hits=1 b.st=9 b.y=0
+      138 in=0 a.st=8 mv=5H mt=23 y=0 ax=215 bx=10 hits=1 b.st=9 b.y=0
+      139 in=0 a.st=8 mv=5H mt=24 y=0 ax=215 bx=9 hits=1 b.st=9 b.y=0
+      140 in=0 a.st=8 mv=5H mt=25 y=0 ax=215 bx=9 hits=1 b.st=9 b.y=0
+      141 in=0 a.st=8 mv=5H mt=26 y=0 ax=215 bx=9 hits=1 b.st=9 b.y=0
+      142 in=0 a.st=8 mv=5H mt=27 y=0 ax=215 bx=8 hits=1 b.st=9 b.y=0
+      143 in=0 a.st=0 mv=- mt=28 y=0 ax=215 bx=8 hits=1 b.st=9 b.y=0
+      144 in=4 a.st=1 mv=- mt=28 y=0 ax=211 bx=8 hits=1 b.st=9 b.y=0
+      145 in=4 a.st=1 mv=- mt=28 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      146 in=2 a.st=2 mv=- mt=28 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      147 in=2 a.st=2 mv=- mt=28 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      148 in=6 a.st=2 mv=- mt=28 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      149 in=70 a.st=8 mv=Riot Uppercut mt=0 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      150 in=0 a.st=8 mv=Riot Uppercut mt=1 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      151 in=0 a.st=8 mv=Riot Uppercut mt=2 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      152 in=0 a.st=8 mv=Riot Uppercut mt=3 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      153 in=0 a.st=8 mv=Riot Uppercut mt=4 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      154 in=0 a.st=8 mv=Riot Uppercut mt=5 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      155 in=0 a.st=8 mv=Riot Uppercut mt=6 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      156 in=0 a.st=8 mv=Riot Uppercut mt=7 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      157 in=0 a.st=8 mv=Riot Uppercut mt=8 y=0 ax=207 bx=8 hits=0 b.st=0 b.y=0
+      158 in=0 a.st=8 mv=Riot Uppercut mt=9 y=16 ax=206 bx=8 hits=0 b.st=0 b.y=0
+      159 in=0 a.st=8 mv=Riot Uppercut mt=10 y=31 ax=204 bx=8 hits=0 b.st=0 b.y=0
+      160 in=0 a.st=8 mv=Riot Uppercut mt=11 y=45 ax=203 bx=8 hits=0 b.st=0 b.y=0
+      161 in=0 a.st=8 mv=Riot Uppercut mt=12 y=59 ax=202 bx=8 hits=0 b.st=0 b.y=0
+      162 in=0 a.st=8 mv=Riot Uppercut mt=13 y=71 ax=200 bx=8 hits=0 b.st=0 b.y=0
+      163 in=0 a.st=8 mv=Riot Uppercut mt=14 y=83 ax=199 bx=8 hits=0 b.st=0 b.y=0
+      164 in=0 a.st=8 mv=Riot Uppercut mt=15 y=93 ax=198 bx=8 hits=0 b.st=0 b.y=0
+      165 in=0 a.st=8 mv=Riot Uppercut mt=16 y=103 ax=197 bx=8 hits=0 b.st=0 b.y=0
+      166 in=0 a.st=8 mv=Riot Uppercut mt=17 y=112 ax=196 bx=8 hits=0 b.st=0 b.y=0
+      167 in=0 a.st=8 mv=Riot Uppercut mt=18 y=120 ax=195 bx=8 hits=0 b.st=0 b.y=0
+      168 in=0 a.st=8 mv=Riot Uppercut mt=19 y=127 ax=194 bx=8 hits=0 b.st=0 b.y=0
+      169 in=0 a.st=8 mv=Riot Uppercut mt=20 y=133 ax=194 bx=8 hits=0 b.st=0 b.y=0
+      170 in=0 a.st=8 mv=Riot Uppercut mt=21 y=139 ax=193 bx=8 hits=0 b.st=0 b.y=0
+      171 in=0 a.st=8 mv=Riot Uppercut mt=22 y=143 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      172 in=0 a.st=4 mv=- mt=23 y=147 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      173 in=0 a.st=4 mv=- mt=23 y=149 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      174 in=0 a.st=4 mv=- mt=23 y=151 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      175 in=0 a.st=4 mv=- mt=23 y=152 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      176 in=0 a.st=4 mv=- mt=23 y=152 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      177 in=0 a.st=4 mv=- mt=23 y=151 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      178 in=0 a.st=4 mv=- mt=23 y=149 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      179 in=0 a.st=4 mv=- mt=23 y=146 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      180 in=0 a.st=4 mv=- mt=23 y=142 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      181 in=0 a.st=4 mv=- mt=23 y=138 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      182 in=0 a.st=4 mv=- mt=23 y=132 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      183 in=0 a.st=4 mv=- mt=23 y=126 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      184 in=0 a.st=4 mv=- mt=23 y=118 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      185 in=0 a.st=4 mv=- mt=23 y=110 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      186 in=0 a.st=4 mv=- mt=23 y=101 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      187 in=0 a.st=4 mv=- mt=23 y=91 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      188 in=0 a.st=4 mv=- mt=23 y=80 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      189 in=0 a.st=4 mv=- mt=23 y=68 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      190 in=0 a.st=4 mv=- mt=23 y=56 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      191 in=0 a.st=4 mv=- mt=23 y=42 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      192 in=0 a.st=4 mv=- mt=23 y=28 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      193 in=0 a.st=4 mv=- mt=23 y=12 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      194 in=0 a.st=5 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      195 in=0 a.st=5 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      196 in=0 a.st=5 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      197 in=0 a.st=5 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      198 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      199 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      200 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      201 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      202 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      203 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      204 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      205 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      206 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      207 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      208 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      209 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      210 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      211 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      212 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      213 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      214 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      215 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      216 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      217 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      218 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      219 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      220 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      221 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      222 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      223 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      224 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      225 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      226 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      227 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      228 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      229 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      230 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      231 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      232 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      233 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      234 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      235 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      236 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      237 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      238 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      239 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      240 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      241 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      242 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      243 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      244 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      245 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      246 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      247 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      248 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      249 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      250 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+      251 in=0 a.st=0 mv=- mt=23 y=0 ax=192 bx=8 hits=0 b.st=0 b.y=0
+   3 Concrete Lift          PARTIAL   hits=1  j.H > 5L > 5H > [Riot Uppercut]   [2/4 attacks connected]
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      1 in=2 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      2 in=18 a.st=8 mv=2L mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      3 in=0 a.st=8 mv=2L mt=1 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      4 in=0 a.st=8 mv=2L mt=2 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      5 in=0 a.st=8 mv=2L mt=3 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      6 in=0 a.st=8 mv=2L mt=4 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      7 in=0 a.st=8 mv=2L mt=5 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      8 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      9 in=2 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      10 in=66 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      11 in=2 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      12 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      13 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      14 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      15 in=0 a.st=8 mv=5H mt=0 y=0 ax=-62 bx=65 hits=1 b.st=9 b.y=0
+      16 in=0 a.st=8 mv=5H mt=1 y=0 ax=-62 bx=68 hits=1 b.st=9 b.y=0
+      17 in=0 a.st=8 mv=5H mt=2 y=0 ax=-62 bx=70 hits=1 b.st=9 b.y=0
+      18 in=0 a.st=8 mv=5H mt=3 y=0 ax=-62 bx=72 hits=1 b.st=9 b.y=0
+      19 in=0 a.st=8 mv=5H mt=4 y=0 ax=-62 bx=73 hits=1 b.st=9 b.y=0
+      20 in=0 a.st=8 mv=5H mt=5 y=0 ax=-62 bx=75 hits=1 b.st=9 b.y=0
+      21 in=0 a.st=8 mv=5H mt=6 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      22 in=0 a.st=8 mv=5H mt=7 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      23 in=0 a.st=8 mv=5H mt=8 y=0 ax=-62 bx=77 hits=1 b.st=9 b.y=0
+      24 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      25 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      26 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      27 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      28 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      29 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      30 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      31 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      32 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      33 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      34 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      35 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      36 in=0 a.st=8 mv=5H mt=10 y=0 ax=-62 bx=85 hits=2 b.st=9 b.y=0
+      37 in=0 a.st=8 mv=5H mt=11 y=0 ax=-62 bx=91 hits=2 b.st=9 b.y=0
+      38 in=0 a.st=8 mv=5H mt=12 y=0 ax=-62 bx=96 hits=2 b.st=9 b.y=0
+      39 in=0 a.st=8 mv=5H mt=13 y=0 ax=-62 bx=100 hits=2 b.st=9 b.y=0
+      40 in=0 a.st=8 mv=5H mt=14 y=0 ax=-62 bx=103 hits=2 b.st=9 b.y=0
+      41 in=0 a.st=8 mv=5H mt=15 y=0 ax=-62 bx=106 hits=2 b.st=9 b.y=0
+      42 in=0 a.st=8 mv=5H mt=16 y=0 ax=-62 bx=108 hits=2 b.st=9 b.y=0
+      43 in=0 a.st=8 mv=5H mt=17 y=0 ax=-62 bx=110 hits=2 b.st=9 b.y=0
+      44 in=0 a.st=8 mv=5H mt=18 y=0 ax=-62 bx=111 hits=2 b.st=9 b.y=0
+      45 in=2 a.st=8 mv=5H mt=19 y=0 ax=-62 bx=113 hits=2 b.st=9 b.y=0
+      46 in=66 a.st=8 mv=2H mt=0 y=0 ax=-62 bx=114 hits=2 b.st=9 b.y=0
+      47 in=0 a.st=8 mv=2H mt=1 y=0 ax=-62 bx=115 hits=2 b.st=9 b.y=0
+      48 in=0 a.st=8 mv=2H mt=2 y=0 ax=-62 bx=115 hits=2 b.st=9 b.y=0
+      49 in=0 a.st=8 mv=2H mt=3 y=0 ax=-62 bx=116 hits=2 b.st=9 b.y=0
+      50 in=0 a.st=8 mv=2H mt=4 y=0 ax=-62 bx=116 hits=2 b.st=9 b.y=0
+      51 in=0 a.st=8 mv=2H mt=5 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      52 in=0 a.st=8 mv=2H mt=6 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      53 in=0 a.st=8 mv=2H mt=7 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      54 in=0 a.st=8 mv=2H mt=8 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      55 in=0 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      56 in=2 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      57 in=2 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      58 in=10 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      59 in=10 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      60 in=8 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      61 in=136 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      62 in=128 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      63 in=0 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      64 in=0 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      65 in=0 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      66 in=0 a.st=8 mv=2H mt=9 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      67 in=0 a.st=8 mv=Tactical Stomp mt=0 y=0 ax=-62 bx=120 hits=3 b.st=11 b.y=17
+      68 in=0 a.st=8 mv=Tactical Stomp mt=1 y=0 ax=-62 bx=122 hits=3 b.st=11 b.y=33
+      69 in=0 a.st=8 mv=Tactical Stomp mt=2 y=0 ax=-62 bx=124 hits=3 b.st=11 b.y=48
+      70 in=0 a.st=8 mv=Tactical Stomp mt=3 y=0 ax=-62 bx=126 hits=3 b.st=11 b.y=63
+      71 in=0 a.st=8 mv=Tactical Stomp mt=4 y=0 ax=-62 bx=128 hits=3 b.st=11 b.y=76
+      72 in=0 a.st=8 mv=Tactical Stomp mt=5 y=0 ax=-62 bx=131 hits=3 b.st=11 b.y=89
+      73 in=0 a.st=8 mv=Tactical Stomp mt=6 y=0 ax=-62 bx=133 hits=3 b.st=11 b.y=100
+      74 in=0 a.st=8 mv=Tactical Stomp mt=7 y=0 ax=-62 bx=135 hits=3 b.st=11 b.y=111
+      75 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      76 in=64 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      77 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      78 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      79 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      80 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      81 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      82 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      83 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      84 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      85 in=0 a.st=8 mv=Tactical Stomp mt=8 y=0 ax=-62 bx=137 hits=4 b.st=11 b.y=121
+      86 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      87 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      88 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      89 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      90 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      91 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      92 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      93 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      94 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      95 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      96 in=0 a.st=8 mv=Tactical Stomp mt=9 y=0 ax=-62 bx=139 hits=5 b.st=11 b.y=128
+      97 in=0 a.st=8 mv=Tactical Stomp mt=10 y=0 ax=-62 bx=141 hits=5 b.st=11 b.y=134
+      98 in=0 a.st=8 mv=Tactical Stomp mt=11 y=0 ax=-62 bx=143 hits=5 b.st=11 b.y=138
+      99 in=0 a.st=8 mv=Tactical Stomp mt=12 y=0 ax=-62 bx=144 hits=5 b.st=11 b.y=142
+      100 in=0 a.st=8 mv=Tactical Stomp mt=13 y=0 ax=-62 bx=146 hits=5 b.st=11 b.y=145
+      101 in=0 a.st=8 mv=Tactical Stomp mt=14 y=0 ax=-62 bx=148 hits=5 b.st=11 b.y=147
+      102 in=0 a.st=8 mv=Tactical Stomp mt=15 y=0 ax=-62 bx=150 hits=5 b.st=11 b.y=149
+      103 in=0 a.st=8 mv=Tactical Stomp mt=16 y=0 ax=-62 bx=152 hits=5 b.st=11 b.y=149
+      104 in=0 a.st=8 mv=Tactical Stomp mt=17 y=0 ax=-62 bx=153 hits=5 b.st=11 b.y=148
+      105 in=0 a.st=8 mv=Tactical Stomp mt=18 y=0 ax=-62 bx=155 hits=5 b.st=11 b.y=147
+      106 in=0 a.st=8 mv=Tactical Stomp mt=19 y=0 ax=-62 bx=157 hits=5 b.st=11 b.y=144
+      107 in=0 a.st=8 mv=Tactical Stomp mt=20 y=0 ax=-62 bx=159 hits=5 b.st=11 b.y=141
+      108 in=0 a.st=8 mv=Tactical Stomp mt=21 y=0 ax=-62 bx=161 hits=5 b.st=11 b.y=137
+      109 in=0 a.st=8 mv=Tactical Stomp mt=22 y=0 ax=-62 bx=162 hits=5 b.st=11 b.y=132
+      110 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=164 hits=5 b.st=11 b.y=126
+      111 in=0 a.st=0 mv=- mt=23 y=0 ax=-62 bx=166 hits=5 b.st=11 b.y=119
+      112 in=64 a.st=8 mv=5H mt=0 y=0 ax=-62 bx=168 hits=5 b.st=11 b.y=111
+      113 in=0 a.st=8 mv=5H mt=1 y=0 ax=-62 bx=170 hits=5 b.st=11 b.y=102
+      114 in=0 a.st=8 mv=5H mt=2 y=0 ax=-62 bx=171 hits=5 b.st=11 b.y=93
+      115 in=0 a.st=8 mv=5H mt=3 y=0 ax=-62 bx=173 hits=5 b.st=11 b.y=82
+      116 in=0 a.st=8 mv=5H mt=4 y=0 ax=-62 bx=175 hits=5 b.st=11 b.y=71
+      117 in=0 a.st=8 mv=5H mt=5 y=0 ax=-62 bx=177 hits=5 b.st=11 b.y=59
+      118 in=0 a.st=8 mv=5H mt=6 y=0 ax=-62 bx=179 hits=5 b.st=11 b.y=45
+      119 in=0 a.st=8 mv=5H mt=7 y=0 ax=-62 bx=180 hits=5 b.st=11 b.y=31
+      120 in=0 a.st=8 mv=5H mt=8 y=0 ax=-62 bx=182 hits=5 b.st=11 b.y=16
+      121 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      122 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      123 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      124 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      125 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      126 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      127 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      128 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      129 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      130 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      131 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      132 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=184 hits=6 b.st=11 b.y=0
+      133 in=0 a.st=8 mv=5H mt=10 y=0 ax=-62 bx=186 hits=6 b.st=11 b.y=5
+      134 in=0 a.st=8 mv=5H mt=11 y=0 ax=-62 bx=188 hits=6 b.st=11 b.y=9
+      135 in=0 a.st=8 mv=5H mt=12 y=0 ax=-62 bx=189 hits=6 b.st=11 b.y=11
+      136 in=0 a.st=8 mv=5H mt=13 y=0 ax=-62 bx=191 hits=6 b.st=11 b.y=13
+      137 in=0 a.st=8 mv=5H mt=14 y=0 ax=-62 bx=193 hits=6 b.st=11 b.y=14
+      138 in=0 a.st=8 mv=5H mt=15 y=0 ax=-62 bx=195 hits=6 b.st=11 b.y=14
+      139 in=0 a.st=8 mv=5H mt=16 y=0 ax=-62 bx=197 hits=6 b.st=11 b.y=13
+      140 in=0 a.st=8 mv=5H mt=17 y=0 ax=-62 bx=198 hits=6 b.st=11 b.y=11
+      141 in=0 a.st=8 mv=5H mt=18 y=0 ax=-62 bx=200 hits=6 b.st=11 b.y=9
+      142 in=0 a.st=8 mv=5H mt=19 y=0 ax=-62 bx=202 hits=6 b.st=11 b.y=5
+      143 in=0 a.st=8 mv=5H mt=20 y=0 ax=-62 bx=204 hits=6 b.st=11 b.y=0
+      144 in=0 a.st=8 mv=5H mt=21 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      145 in=0 a.st=8 mv=5H mt=22 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      146 in=0 a.st=8 mv=5H mt=23 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      147 in=0 a.st=8 mv=5H mt=24 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      148 in=0 a.st=8 mv=5H mt=25 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      149 in=0 a.st=8 mv=5H mt=26 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      150 in=0 a.st=8 mv=5H mt=27 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      151 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      152 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      153 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      154 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      155 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      156 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      157 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      158 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      159 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      160 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      161 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      162 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      163 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      164 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      165 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      166 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      167 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      168 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      169 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      170 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      171 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      172 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      173 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      174 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      175 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      176 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      177 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      178 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      179 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      180 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      181 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=6 b.st=12 b.y=0
+      182 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      183 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      184 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      185 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      186 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      187 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      188 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      189 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      190 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      191 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      192 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      193 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      194 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      195 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=13 b.y=0
+      196 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      197 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      198 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      199 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      200 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      201 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      202 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      203 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      204 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      205 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      206 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      207 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      208 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      209 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      210 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      211 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      212 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      213 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+      214 in=0 a.st=0 mv=- mt=28 y=0 ax=-62 bx=204 hits=0 b.st=0 b.y=0
+   4 Stomp Quake            VERIFIED  hits=6  2L > 2H > [Tactical Stomp] > 5H
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      1 in=2 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      2 in=2 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      3 in=6 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      4 in=6 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      5 in=4 a.st=1 mv=- mt=0 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      6 in=20 a.st=8 mv=Iron Stand mt=0 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      7 in=0 a.st=8 mv=Iron Stand mt=1 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      8 in=0 a.st=8 mv=Iron Stand mt=2 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      9 in=0 a.st=8 mv=Iron Stand mt=3 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      10 in=0 a.st=8 mv=Iron Stand mt=4 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      11 in=0 a.st=8 mv=Iron Stand mt=5 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      12 in=0 a.st=8 mv=Iron Stand mt=6 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      13 in=0 a.st=8 mv=Iron Stand mt=7 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      14 in=0 a.st=8 mv=Iron Stand mt=8 y=0 ax=-65 bx=62 hits=0 b.st=0 b.y=0
+      15 in=0 a.st=8 mv=Iron Stand mt=9 y=0 ax=192 bx=62 hits=0 b.st=0 b.y=0
+      16 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      17 in=16 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      18 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      19 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      20 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      21 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      22 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      23 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      24 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      25 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      26 in=0 a.st=8 mv=Iron Stand mt=10 y=0 ax=192 bx=62 hits=1 b.st=9 b.y=0
+      27 in=0 a.st=8 mv=Iron Stand mt=11 y=0 ax=192 bx=55 hits=1 b.st=9 b.y=0
+      28 in=0 a.st=8 mv=Iron Stand mt=12 y=0 ax=192 bx=50 hits=1 b.st=9 b.y=0
+      29 in=0 a.st=8 mv=Iron Stand mt=13 y=0 ax=192 bx=46 hits=1 b.st=9 b.y=0
+      30 in=0 a.st=8 mv=Iron Stand mt=14 y=0 ax=192 bx=42 hits=1 b.st=9 b.y=0
+      31 in=0 a.st=8 mv=Iron Stand mt=15 y=0 ax=192 bx=39 hits=1 b.st=9 b.y=0
+      32 in=0 a.st=8 mv=Iron Stand mt=16 y=0 ax=192 bx=37 hits=1 b.st=9 b.y=0
+      33 in=0 a.st=8 mv=Iron Stand mt=17 y=0 ax=192 bx=35 hits=1 b.st=9 b.y=0
+      34 in=0 a.st=8 mv=Iron Stand mt=18 y=0 ax=192 bx=33 hits=1 b.st=9 b.y=0
+      35 in=0 a.st=8 mv=Iron Stand mt=19 y=0 ax=192 bx=32 hits=1 b.st=9 b.y=0
+      36 in=0 a.st=8 mv=Iron Stand mt=20 y=0 ax=192 bx=31 hits=1 b.st=9 b.y=0
+      37 in=0 a.st=8 mv=Iron Stand mt=21 y=0 ax=192 bx=30 hits=1 b.st=9 b.y=0
+      38 in=0 a.st=8 mv=Iron Stand mt=22 y=0 ax=192 bx=29 hits=1 b.st=9 b.y=0
+      39 in=0 a.st=8 mv=Iron Stand mt=23 y=0 ax=192 bx=28 hits=1 b.st=9 b.y=0
+      40 in=0 a.st=8 mv=Iron Stand mt=24 y=0 ax=192 bx=28 hits=1 b.st=9 b.y=0
+      41 in=0 a.st=8 mv=Iron Stand mt=25 y=0 ax=192 bx=28 hits=1 b.st=9 b.y=0
+      42 in=0 a.st=8 mv=Iron Stand mt=26 y=0 ax=192 bx=27 hits=1 b.st=9 b.y=0
+      43 in=0 a.st=8 mv=Iron Stand mt=27 y=0 ax=192 bx=27 hits=1 b.st=9 b.y=0
+      44 in=0 a.st=8 mv=Iron Stand mt=28 y=0 ax=192 bx=27 hits=1 b.st=9 b.y=0
+      45 in=0 a.st=8 mv=Iron Stand mt=29 y=0 ax=192 bx=27 hits=1 b.st=9 b.y=0
+      46 in=0 a.st=8 mv=Iron Stand mt=30 y=0 ax=192 bx=27 hits=1 b.st=9 b.y=0
+      47 in=0 a.st=8 mv=Iron Stand mt=31 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      48 in=0 a.st=0 mv=- mt=32 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      49 in=0 a.st=0 mv=- mt=32 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      50 in=0 a.st=0 mv=- mt=32 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      51 in=0 a.st=0 mv=- mt=32 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      52 in=0 a.st=0 mv=- mt=32 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      53 in=16 a.st=8 mv=5L mt=0 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      54 in=0 a.st=8 mv=5L mt=1 y=0 ax=192 bx=26 hits=0 b.st=0 b.y=0
+      55 in=0 a.st=8 mv=5L mt=2 y=0 ax=192 bx=26 hits=0 b.st=0 b.y=0
+      56 in=0 a.st=8 mv=5L mt=3 y=0 ax=192 bx=26 hits=0 b.st=0 b.y=0
+      57 in=0 a.st=8 mv=5L mt=4 y=0 ax=192 bx=26 hits=0 b.st=0 b.y=0
+      58 in=0 a.st=8 mv=5L mt=5 y=0 ax=192 bx=26 hits=0 b.st=0 b.y=0
+      59 in=0 a.st=8 mv=5L mt=6 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      60 in=0 a.st=8 mv=5L mt=6 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      61 in=0 a.st=8 mv=5L mt=6 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      62 in=0 a.st=8 mv=5L mt=6 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      63 in=0 a.st=8 mv=5L mt=6 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      64 in=0 a.st=8 mv=5L mt=6 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      65 in=0 a.st=8 mv=5L mt=6 y=0 ax=192 bx=26 hits=1 b.st=9 b.y=0
+      66 in=0 a.st=8 mv=5L mt=7 y=0 ax=192 bx=23 hits=1 b.st=9 b.y=0
+      67 in=0 a.st=8 mv=5L mt=8 y=0 ax=192 bx=20 hits=1 b.st=9 b.y=0
+      68 in=0 a.st=8 mv=5L mt=9 y=0 ax=192 bx=18 hits=1 b.st=9 b.y=0
+      69 in=0 a.st=8 mv=5L mt=10 y=0 ax=192 bx=16 hits=1 b.st=9 b.y=0
+      70 in=0 a.st=8 mv=5L mt=11 y=0 ax=192 bx=15 hits=1 b.st=9 b.y=0
+      71 in=0 a.st=8 mv=5L mt=12 y=0 ax=192 bx=14 hits=1 b.st=9 b.y=0
+      72 in=0 a.st=8 mv=5L mt=13 y=0 ax=192 bx=13 hits=1 b.st=9 b.y=0
+      73 in=0 a.st=8 mv=5L mt=14 y=0 ax=192 bx=12 hits=1 b.st=9 b.y=0
+      74 in=0 a.st=8 mv=5L mt=15 y=0 ax=192 bx=11 hits=1 b.st=9 b.y=0
+      75 in=0 a.st=8 mv=5L mt=16 y=0 ax=192 bx=11 hits=1 b.st=9 b.y=0
+      76 in=0 a.st=8 mv=5L mt=17 y=0 ax=192 bx=10 hits=1 b.st=9 b.y=0
+      77 in=0 a.st=8 mv=5L mt=18 y=0 ax=192 bx=10 hits=1 b.st=9 b.y=0
+      78 in=0 a.st=8 mv=5L mt=19 y=0 ax=192 bx=10 hits=1 b.st=9 b.y=0
+      79 in=0 a.st=0 mv=- mt=20 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      80 in=64 a.st=8 mv=5H mt=0 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      81 in=0 a.st=8 mv=5H mt=1 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      82 in=0 a.st=8 mv=5H mt=2 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      83 in=0 a.st=8 mv=5H mt=3 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      84 in=0 a.st=8 mv=5H mt=4 y=0 ax=192 bx=9 hits=0 b.st=0 b.y=0
+      85 in=0 a.st=8 mv=5H mt=5 y=0 ax=192 bx=9 hits=0 b.st=0 b.y=0
+      86 in=0 a.st=8 mv=5H mt=6 y=0 ax=192 bx=9 hits=0 b.st=0 b.y=0
+      87 in=0 a.st=8 mv=5H mt=7 y=0 ax=192 bx=9 hits=0 b.st=0 b.y=0
+      88 in=0 a.st=8 mv=5H mt=8 y=0 ax=192 bx=9 hits=0 b.st=0 b.y=0
+      89 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      90 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      91 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      92 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      93 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      94 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      95 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      96 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      97 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      98 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      99 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      100 in=0 a.st=8 mv=5H mt=9 y=0 ax=192 bx=9 hits=1 b.st=9 b.y=0
+      101 in=0 a.st=8 mv=5H mt=10 y=0 ax=192 bx=1 hits=1 b.st=9 b.y=0
+      102 in=0 a.st=8 mv=5H mt=11 y=0 ax=192 bx=-4 hits=1 b.st=9 b.y=0
+      103 in=0 a.st=8 mv=5H mt=12 y=0 ax=192 bx=-9 hits=1 b.st=9 b.y=0
+      104 in=0 a.st=8 mv=5H mt=13 y=0 ax=192 bx=-13 hits=1 b.st=9 b.y=0
+      105 in=0 a.st=8 mv=5H mt=14 y=0 ax=192 bx=-16 hits=1 b.st=9 b.y=0
+      106 in=0 a.st=8 mv=5H mt=15 y=0 ax=192 bx=-19 hits=1 b.st=9 b.y=0
+      107 in=0 a.st=8 mv=5H mt=16 y=0 ax=192 bx=-21 hits=1 b.st=9 b.y=0
+      108 in=0 a.st=8 mv=5H mt=17 y=0 ax=192 bx=-23 hits=1 b.st=9 b.y=0
+      109 in=0 a.st=8 mv=5H mt=18 y=0 ax=192 bx=-24 hits=1 b.st=9 b.y=0
+      110 in=0 a.st=8 mv=5H mt=19 y=0 ax=192 bx=-25 hits=1 b.st=9 b.y=0
+      111 in=0 a.st=8 mv=5H mt=20 y=0 ax=192 bx=-26 hits=1 b.st=9 b.y=0
+      112 in=0 a.st=8 mv=5H mt=21 y=0 ax=192 bx=-27 hits=1 b.st=9 b.y=0
+      113 in=0 a.st=8 mv=5H mt=22 y=0 ax=192 bx=-28 hits=1 b.st=9 b.y=0
+      114 in=0 a.st=8 mv=5H mt=23 y=0 ax=192 bx=-28 hits=1 b.st=9 b.y=0
+      115 in=0 a.st=8 mv=5H mt=24 y=0 ax=192 bx=-29 hits=1 b.st=9 b.y=0
+      116 in=0 a.st=8 mv=5H mt=25 y=0 ax=192 bx=-29 hits=1 b.st=9 b.y=0
+      117 in=0 a.st=8 mv=5H mt=26 y=0 ax=192 bx=-30 hits=1 b.st=9 b.y=0
+      118 in=0 a.st=8 mv=5H mt=27 y=0 ax=192 bx=-30 hits=1 b.st=9 b.y=0
+      119 in=0 a.st=0 mv=- mt=28 y=0 ax=192 bx=-30 hits=1 b.st=9 b.y=0
+      120 in=4 a.st=1 mv=- mt=28 y=0 ax=188 bx=-30 hits=1 b.st=9 b.y=0
+      121 in=4 a.st=1 mv=- mt=28 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      122 in=2 a.st=2 mv=- mt=28 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      123 in=2 a.st=2 mv=- mt=28 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      124 in=6 a.st=2 mv=- mt=28 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      125 in=70 a.st=8 mv=Riot Uppercut mt=0 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      126 in=0 a.st=8 mv=Riot Uppercut mt=1 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      127 in=0 a.st=8 mv=Riot Uppercut mt=2 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      128 in=0 a.st=8 mv=Riot Uppercut mt=3 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      129 in=0 a.st=8 mv=Riot Uppercut mt=4 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      130 in=0 a.st=8 mv=Riot Uppercut mt=5 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      131 in=0 a.st=8 mv=Riot Uppercut mt=6 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      132 in=0 a.st=8 mv=Riot Uppercut mt=7 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      133 in=0 a.st=8 mv=Riot Uppercut mt=8 y=0 ax=184 bx=-30 hits=0 b.st=0 b.y=0
+      134 in=0 a.st=8 mv=Riot Uppercut mt=9 y=16 ax=182 bx=-30 hits=0 b.st=0 b.y=0
+      135 in=0 a.st=8 mv=Riot Uppercut mt=10 y=31 ax=181 bx=-30 hits=0 b.st=0 b.y=0
+      136 in=0 a.st=8 mv=Riot Uppercut mt=11 y=45 ax=180 bx=-30 hits=0 b.st=0 b.y=0
+      137 in=0 a.st=8 mv=Riot Uppercut mt=12 y=59 ax=178 bx=-30 hits=0 b.st=0 b.y=0
+      138 in=0 a.st=8 mv=Riot Uppercut mt=13 y=71 ax=177 bx=-30 hits=0 b.st=0 b.y=0
+      139 in=0 a.st=8 mv=Riot Uppercut mt=14 y=83 ax=176 bx=-30 hits=0 b.st=0 b.y=0
+      140 in=0 a.st=8 mv=Riot Uppercut mt=15 y=93 ax=175 bx=-30 hits=0 b.st=0 b.y=0
+      141 in=0 a.st=8 mv=Riot Uppercut mt=16 y=103 ax=174 bx=-30 hits=0 b.st=0 b.y=0
+      142 in=0 a.st=8 mv=Riot Uppercut mt=17 y=112 ax=173 bx=-30 hits=0 b.st=0 b.y=0
+      143 in=0 a.st=8 mv=Riot Uppercut mt=18 y=120 ax=172 bx=-30 hits=0 b.st=0 b.y=0
+      144 in=0 a.st=8 mv=Riot Uppercut mt=19 y=127 ax=171 bx=-30 hits=0 b.st=0 b.y=0
+      145 in=0 a.st=8 mv=Riot Uppercut mt=20 y=133 ax=170 bx=-30 hits=0 b.st=0 b.y=0
+      146 in=0 a.st=8 mv=Riot Uppercut mt=21 y=139 ax=170 bx=-30 hits=0 b.st=0 b.y=0
+      147 in=0 a.st=8 mv=Riot Uppercut mt=22 y=143 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      148 in=0 a.st=4 mv=- mt=23 y=147 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      149 in=0 a.st=4 mv=- mt=23 y=149 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      150 in=0 a.st=4 mv=- mt=23 y=151 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      151 in=0 a.st=4 mv=- mt=23 y=152 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      152 in=0 a.st=4 mv=- mt=23 y=152 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      153 in=0 a.st=4 mv=- mt=23 y=151 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      154 in=0 a.st=4 mv=- mt=23 y=149 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      155 in=0 a.st=4 mv=- mt=23 y=146 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      156 in=0 a.st=4 mv=- mt=23 y=142 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      157 in=0 a.st=4 mv=- mt=23 y=138 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      158 in=0 a.st=4 mv=- mt=23 y=132 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      159 in=0 a.st=4 mv=- mt=23 y=126 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      160 in=0 a.st=4 mv=- mt=23 y=118 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      161 in=0 a.st=4 mv=- mt=23 y=110 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      162 in=0 a.st=4 mv=- mt=23 y=101 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      163 in=0 a.st=4 mv=- mt=23 y=91 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      164 in=0 a.st=4 mv=- mt=23 y=80 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      165 in=0 a.st=4 mv=- mt=23 y=68 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      166 in=0 a.st=4 mv=- mt=23 y=56 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      167 in=0 a.st=4 mv=- mt=23 y=42 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      168 in=0 a.st=4 mv=- mt=23 y=28 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      169 in=0 a.st=4 mv=- mt=23 y=12 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      170 in=0 a.st=5 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      171 in=0 a.st=5 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      172 in=0 a.st=5 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      173 in=0 a.st=5 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      174 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      175 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      176 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      177 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      178 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      179 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      180 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      181 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      182 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      183 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      184 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      185 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      186 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      187 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      188 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      189 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      190 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      191 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      192 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      193 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      194 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      195 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      196 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      197 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      198 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      199 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      200 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      201 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      202 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      203 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      204 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      205 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      206 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      207 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      208 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      209 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      210 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      211 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      212 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      213 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      214 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      215 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      216 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      217 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      218 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      219 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      220 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      221 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      222 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      223 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      224 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      225 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      226 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+      227 in=0 a.st=0 mv=- mt=23 y=0 ax=169 bx=-30 hits=0 b.st=0 b.y=0
+   5 Bunker Ambush          PARTIAL   hits=1  [Iron Stand] > 6L > 5H > [Riot Uppercut]   [2/4 attacks connected]
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      1 in=2 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      2 in=2 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      3 in=10 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      4 in=10 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      5 in=8 a.st=1 mv=- mt=0 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      6 in=24 a.st=8 mv=Shield Charge mt=0 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      7 in=0 a.st=8 mv=Shield Charge mt=1 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      8 in=0 a.st=8 mv=Shield Charge mt=2 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      9 in=0 a.st=8 mv=Shield Charge mt=3 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      10 in=0 a.st=8 mv=Shield Charge mt=4 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      11 in=0 a.st=8 mv=Shield Charge mt=5 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      12 in=0 a.st=8 mv=Shield Charge mt=6 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      13 in=0 a.st=8 mv=Shield Charge mt=7 y=0 ax=-60 bx=64 hits=0 b.st=0 b.y=0
+      14 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      15 in=64 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      16 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      17 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      18 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      19 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      20 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      21 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      22 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      23 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      24 in=0 a.st=8 mv=Shield Charge mt=8 y=0 ax=-60 bx=64 hits=1 b.st=11 b.y=0
+      25 in=0 a.st=8 mv=Shield Charge mt=9 y=0 ax=-50 bx=70 hits=1 b.st=11 b.y=13
+      26 in=0 a.st=8 mv=Shield Charge mt=10 y=0 ax=-40 bx=75 hits=1 b.st=11 b.y=25
+      27 in=0 a.st=8 mv=Shield Charge mt=11 y=0 ax=-30 bx=81 hits=1 b.st=11 b.y=36
+      28 in=0 a.st=8 mv=Shield Charge mt=12 y=0 ax=-20 bx=87 hits=1 b.st=11 b.y=47
+      29 in=0 a.st=8 mv=Shield Charge mt=13 y=0 ax=-10 bx=92 hits=1 b.st=11 b.y=56
+      30 in=0 a.st=8 mv=Shield Charge mt=14 y=0 ax=0 bx=98 hits=1 b.st=11 b.y=65
+      31 in=0 a.st=8 mv=Shield Charge mt=15 y=0 ax=6 bx=103 hits=1 b.st=11 b.y=72
+      32 in=0 a.st=8 mv=Shield Charge mt=16 y=0 ax=11 bx=109 hits=1 b.st=11 b.y=79
+      33 in=0 a.st=8 mv=Shield Charge mt=17 y=0 ax=14 bx=115 hits=1 b.st=11 b.y=85
+      34 in=0 a.st=8 mv=Shield Charge mt=18 y=0 ax=17 bx=120 hits=1 b.st=11 b.y=90
+      35 in=0 a.st=8 mv=Shield Charge mt=19 y=0 ax=18 bx=126 hits=1 b.st=11 b.y=94
+      36 in=0 a.st=8 mv=Shield Charge mt=20 y=0 ax=20 bx=132 hits=1 b.st=11 b.y=97
+      37 in=0 a.st=8 mv=Shield Charge mt=21 y=0 ax=20 bx=137 hits=1 b.st=11 b.y=100
+      38 in=0 a.st=8 mv=Shield Charge mt=22 y=0 ax=21 bx=143 hits=1 b.st=11 b.y=101
+      39 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=149 hits=1 b.st=11 b.y=102
+      40 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=154 hits=1 b.st=11 b.y=101
+      41 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=160 hits=1 b.st=11 b.y=100
+      42 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=166 hits=1 b.st=11 b.y=98
+      43 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=171 hits=1 b.st=11 b.y=95
+      44 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=177 hits=1 b.st=11 b.y=91
+      45 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=183 hits=1 b.st=11 b.y=86
+      46 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=188 hits=1 b.st=11 b.y=80
+      47 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=194 hits=1 b.st=11 b.y=73
+      48 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=200 hits=1 b.st=11 b.y=66
+      49 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=205 hits=1 b.st=11 b.y=57
+      50 in=0 a.st=0 mv=- mt=23 y=0 ax=21 bx=211 hits=1 b.st=11 b.y=48
+      51 in=64 a.st=8 mv=5H mt=0 y=0 ax=21 bx=216 hits=1 b.st=11 b.y=37
+      52 in=0 a.st=8 mv=5H mt=1 y=0 ax=21 bx=222 hits=1 b.st=11 b.y=26
+      53 in=0 a.st=8 mv=5H mt=2 y=0 ax=21 bx=228 hits=1 b.st=11 b.y=14
+      54 in=0 a.st=8 mv=5H mt=3 y=0 ax=21 bx=233 hits=1 b.st=11 b.y=1
+      55 in=0 a.st=8 mv=5H mt=4 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      56 in=0 a.st=8 mv=5H mt=5 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      57 in=0 a.st=8 mv=5H mt=6 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      58 in=0 a.st=8 mv=5H mt=7 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      59 in=0 a.st=8 mv=5H mt=8 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      60 in=0 a.st=8 mv=5H mt=9 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      61 in=0 a.st=8 mv=5H mt=10 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      62 in=0 a.st=8 mv=5H mt=11 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      63 in=0 a.st=8 mv=5H mt=12 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      64 in=0 a.st=8 mv=5H mt=13 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      65 in=0 a.st=8 mv=5H mt=14 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      66 in=0 a.st=8 mv=5H mt=15 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      67 in=0 a.st=8 mv=5H mt=16 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      68 in=0 a.st=8 mv=5H mt=17 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      69 in=0 a.st=8 mv=5H mt=18 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      70 in=0 a.st=8 mv=5H mt=19 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      71 in=0 a.st=8 mv=5H mt=20 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      72 in=0 a.st=8 mv=5H mt=21 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      73 in=0 a.st=8 mv=5H mt=22 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      74 in=0 a.st=8 mv=5H mt=23 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      75 in=0 a.st=8 mv=5H mt=24 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      76 in=0 a.st=8 mv=5H mt=25 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      77 in=0 a.st=8 mv=5H mt=26 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      78 in=0 a.st=8 mv=5H mt=27 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      79 in=0 a.st=0 mv=- mt=28 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      80 in=2 a.st=2 mv=- mt=28 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      81 in=2 a.st=2 mv=- mt=28 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      82 in=10 a.st=2 mv=- mt=28 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      83 in=10 a.st=2 mv=- mt=28 y=0 ax=21 bx=233 hits=1 b.st=12 b.y=0
+      84 in=8 a.st=1 mv=- mt=28 y=0 ax=25 bx=233 hits=1 b.st=12 b.y=0
+      85 in=72 a.st=8 mv=Basement Slam mt=0 y=0 ax=25 bx=233 hits=1 b.st=12 b.y=0
+      86 in=0 a.st=8 mv=Basement Slam mt=1 y=0 ax=25 bx=233 hits=1 b.st=12 b.y=0
+      87 in=0 a.st=8 mv=Basement Slam mt=2 y=0 ax=25 bx=233 hits=1 b.st=12 b.y=0
+      88 in=0 a.st=8 mv=Basement Slam mt=3 y=0 ax=25 bx=233 hits=1 b.st=12 b.y=0
+      89 in=0 a.st=8 mv=Basement Slam mt=4 y=0 ax=25 bx=233 hits=1 b.st=12 b.y=0
+      90 in=0 a.st=8 mv=Basement Slam mt=5 y=0 ax=25 bx=233 hits=1 b.st=12 b.y=0
+      91 in=0 a.st=8 mv=Basement Slam mt=6 y=0 ax=25 bx=233 hits=1 b.st=12 b.y=0
+      92 in=0 a.st=8 mv=Basement Slam mt=7 y=0 ax=25 bx=233 hits=1 b.st=12 b.y=0
+      93 in=0 a.st=8 mv=Basement Slam mt=8 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      94 in=0 a.st=8 mv=Basement Slam mt=9 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      95 in=0 a.st=8 mv=Basement Slam mt=10 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      96 in=0 a.st=8 mv=Basement Slam mt=11 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      97 in=0 a.st=8 mv=Basement Slam mt=12 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      98 in=0 a.st=8 mv=Basement Slam mt=13 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      99 in=0 a.st=8 mv=Basement Slam mt=14 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      100 in=0 a.st=8 mv=Basement Slam mt=15 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      101 in=0 a.st=8 mv=Basement Slam mt=16 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      102 in=0 a.st=8 mv=Basement Slam mt=17 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      103 in=0 a.st=8 mv=Basement Slam mt=18 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      104 in=0 a.st=8 mv=Basement Slam mt=19 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      105 in=0 a.st=8 mv=Basement Slam mt=20 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      106 in=0 a.st=8 mv=Basement Slam mt=21 y=0 ax=25 bx=233 hits=0 b.st=13 b.y=0
+      107 in=0 a.st=8 mv=Basement Slam mt=22 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      108 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      109 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      110 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      111 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      112 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      113 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      114 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      115 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      116 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      117 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      118 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      119 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      120 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      121 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      122 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      123 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      124 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      125 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      126 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      127 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      128 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      129 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      130 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      131 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      132 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      133 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      134 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      135 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      136 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      137 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      138 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      139 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      140 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      141 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      142 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      143 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      144 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      145 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      146 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      147 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      148 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      149 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      150 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      151 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      152 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      153 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      154 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      155 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      156 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      157 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      158 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      159 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      160 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      161 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      162 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      163 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      164 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      165 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      166 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      167 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      168 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      169 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      170 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      171 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      172 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      173 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      174 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      175 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      176 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      177 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      178 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      179 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      180 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      181 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      182 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      183 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      184 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      185 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      186 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+      187 in=0 a.st=0 mv=- mt=23 y=0 ax=25 bx=233 hits=0 b.st=0 b.y=0
+   6 Armor Ram              PARTIAL   hits=1  [Shield Charge] > 6H > [Basement Slam]   [1/3 attacks connected]
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      1 in=9 a.st=3 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      2 in=0 a.st=3 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      3 in=0 a.st=3 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      4 in=0 a.st=3 mv=- mt=0 y=0 ax=-100 bx=100 hits=0 b.st=0 b.y=0
+      5 in=0 a.st=4 mv=- mt=0 y=0 ax=-94 bx=100 hits=0 b.st=0 b.y=0
+      6 in=0 a.st=4 mv=- mt=0 y=21 ax=-89 bx=100 hits=0 b.st=0 b.y=0
+      7 in=0 a.st=4 mv=- mt=0 y=42 ax=-84 bx=100 hits=0 b.st=0 b.y=0
+      8 in=0 a.st=4 mv=- mt=0 y=62 ax=-79 bx=100 hits=0 b.st=0 b.y=0
+      9 in=0 a.st=4 mv=- mt=0 y=81 ax=-74 bx=100 hits=0 b.st=0 b.y=0
+      10 in=0 a.st=4 mv=- mt=0 y=99 ax=-68 bx=100 hits=0 b.st=0 b.y=0
+      11 in=0 a.st=4 mv=- mt=0 y=116 ax=-63 bx=100 hits=0 b.st=0 b.y=0
+      12 in=0 a.st=4 mv=- mt=0 y=132 ax=-58 bx=100 hits=0 b.st=0 b.y=0
+      13 in=0 a.st=4 mv=- mt=0 y=147 ax=-53 bx=100 hits=0 b.st=0 b.y=0
+      14 in=0 a.st=4 mv=- mt=0 y=162 ax=-48 bx=100 hits=0 b.st=0 b.y=0
+      15 in=0 a.st=4 mv=- mt=0 y=175 ax=-42 bx=100 hits=0 b.st=0 b.y=0
+      16 in=0 a.st=4 mv=- mt=0 y=188 ax=-37 bx=100 hits=0 b.st=0 b.y=0
+      17 in=0 a.st=4 mv=- mt=0 y=199 ax=-32 bx=100 hits=0 b.st=0 b.y=0
+      18 in=0 a.st=4 mv=- mt=0 y=210 ax=-27 bx=100 hits=0 b.st=0 b.y=0
+      19 in=0 a.st=4 mv=- mt=0 y=220 ax=-22 bx=100 hits=0 b.st=0 b.y=0
+      20 in=0 a.st=4 mv=- mt=0 y=229 ax=-16 bx=100 hits=0 b.st=0 b.y=0
+      21 in=0 a.st=4 mv=- mt=0 y=237 ax=-11 bx=100 hits=0 b.st=0 b.y=0
+      22 in=0 a.st=4 mv=- mt=0 y=244 ax=-6 bx=100 hits=0 b.st=0 b.y=0
+      23 in=0 a.st=4 mv=- mt=0 y=251 ax=-1 bx=100 hits=0 b.st=0 b.y=0
+      24 in=0 a.st=4 mv=- mt=0 y=256 ax=4 bx=100 hits=0 b.st=0 b.y=0
+      25 in=0 a.st=4 mv=- mt=0 y=261 ax=9 bx=100 hits=0 b.st=0 b.y=0
+      26 in=0 a.st=4 mv=- mt=0 y=264 ax=14 bx=100 hits=0 b.st=0 b.y=0
+      27 in=0 a.st=4 mv=- mt=0 y=267 ax=19 bx=100 hits=0 b.st=0 b.y=0
+      28 in=0 a.st=4 mv=- mt=0 y=269 ax=24 bx=100 hits=0 b.st=0 b.y=0
+      29 in=0 a.st=4 mv=- mt=0 y=270 ax=30 bx=100 hits=0 b.st=0 b.y=0
+      30 in=0 a.st=4 mv=- mt=0 y=270 ax=35 bx=100 hits=0 b.st=0 b.y=0
+      31 in=64 a.st=8 mv=jH mt=0 y=269 ax=40 bx=100 hits=0 b.st=0 b.y=0
+      32 in=0 a.st=8 mv=jH mt=1 y=267 ax=45 bx=100 hits=0 b.st=0 b.y=0
+      33 in=0 a.st=8 mv=jH mt=2 y=264 ax=50 bx=100 hits=0 b.st=0 b.y=0
+      34 in=0 a.st=8 mv=jH mt=3 y=261 ax=56 bx=100 hits=0 b.st=0 b.y=0
+      35 in=0 a.st=8 mv=jH mt=4 y=256 ax=61 bx=100 hits=0 b.st=0 b.y=0
+      36 in=0 a.st=8 mv=jH mt=5 y=251 ax=66 bx=100 hits=0 b.st=0 b.y=0
+      37 in=0 a.st=8 mv=jH mt=6 y=244 ax=71 bx=100 hits=0 b.st=0 b.y=0
+      38 in=0 a.st=8 mv=jH mt=7 y=237 ax=76 bx=100 hits=0 b.st=0 b.y=0
+      39 in=0 a.st=8 mv=jH mt=8 y=229 ax=82 bx=100 hits=0 b.st=0 b.y=0
+      40 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      41 in=2 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      42 in=18 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      43 in=2 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      44 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      45 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      46 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      47 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      48 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      49 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      50 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      51 in=0 a.st=8 mv=jH mt=9 y=220 ax=87 bx=100 hits=1 b.st=9 b.y=0
+      52 in=0 a.st=8 mv=jH mt=10 y=210 ax=92 bx=104 hits=1 b.st=9 b.y=0
+      53 in=0 a.st=8 mv=jH mt=11 y=199 ax=97 bx=108 hits=1 b.st=9 b.y=0
+      54 in=0 a.st=8 mv=jH mt=12 y=188 ax=102 bx=112 hits=1 b.st=9 b.y=0
+      55 in=0 a.st=8 mv=jH mt=13 y=175 ax=108 bx=114 hits=1 b.st=9 b.y=0
+      56 in=0 a.st=8 mv=jH mt=14 y=162 ax=113 bx=117 hits=1 b.st=9 b.y=0
+      57 in=0 a.st=8 mv=jH mt=15 y=147 ax=118 bx=118 hits=1 b.st=9 b.y=0
+      58 in=0 a.st=8 mv=jH mt=16 y=132 ax=184 bx=59 hits=1 b.st=9 b.y=0
+      59 in=0 a.st=8 mv=jH mt=17 y=116 ax=189 bx=60 hits=1 b.st=9 b.y=0
+      60 in=0 a.st=8 mv=jH mt=18 y=99 ax=194 bx=61 hits=1 b.st=9 b.y=0
+      61 in=0 a.st=8 mv=jH mt=19 y=81 ax=200 bx=62 hits=1 b.st=9 b.y=0
+      62 in=0 a.st=8 mv=jH mt=20 y=62 ax=205 bx=63 hits=1 b.st=9 b.y=0
+      63 in=0 a.st=8 mv=jH mt=21 y=42 ax=210 bx=63 hits=1 b.st=9 b.y=0
+      64 in=0 a.st=8 mv=jH mt=22 y=21 ax=215 bx=64 hits=1 b.st=9 b.y=0
+      65 in=0 a.st=5 mv=- mt=22 y=0 ax=215 bx=64 hits=1 b.st=9 b.y=0
+      66 in=0 a.st=5 mv=- mt=22 y=0 ax=215 bx=64 hits=1 b.st=9 b.y=0
+      67 in=0 a.st=5 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      68 in=0 a.st=5 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      69 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      70 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      71 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      72 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      73 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      74 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      75 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      76 in=0 a.st=0 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      77 in=2 a.st=2 mv=- mt=22 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      78 in=18 a.st=8 mv=2L mt=0 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      79 in=0 a.st=8 mv=2L mt=1 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      80 in=0 a.st=8 mv=2L mt=2 y=0 ax=215 bx=65 hits=0 b.st=0 b.y=0
+      81 in=0 a.st=8 mv=2L mt=3 y=0 ax=215 bx=65 hits=0 b.st=0 b.y=0
+      82 in=0 a.st=8 mv=2L mt=4 y=0 ax=215 bx=65 hits=0 b.st=0 b.y=0
+      83 in=0 a.st=8 mv=2L mt=5 y=0 ax=215 bx=65 hits=0 b.st=0 b.y=0
+      84 in=0 a.st=8 mv=2L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      85 in=0 a.st=8 mv=2L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      86 in=0 a.st=8 mv=2L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      87 in=0 a.st=8 mv=2L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      88 in=0 a.st=8 mv=2L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      89 in=0 a.st=8 mv=2L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      90 in=0 a.st=8 mv=2L mt=6 y=0 ax=215 bx=65 hits=1 b.st=9 b.y=0
+      91 in=0 a.st=8 mv=2L mt=7 y=0 ax=215 bx=62 hits=1 b.st=9 b.y=0
+      92 in=0 a.st=8 mv=2L mt=8 y=0 ax=215 bx=59 hits=1 b.st=9 b.y=0
+      93 in=0 a.st=8 mv=2L mt=9 y=0 ax=215 bx=57 hits=1 b.st=9 b.y=0
+      94 in=0 a.st=8 mv=2L mt=10 y=0 ax=215 bx=55 hits=1 b.st=9 b.y=0
+      95 in=0 a.st=8 mv=2L mt=11 y=0 ax=215 bx=54 hits=1 b.st=9 b.y=0
+      96 in=0 a.st=8 mv=2L mt=12 y=0 ax=215 bx=53 hits=1 b.st=9 b.y=0
+      97 in=0 a.st=8 mv=2L mt=13 y=0 ax=215 bx=52 hits=1 b.st=9 b.y=0
+      98 in=0 a.st=8 mv=2L mt=14 y=0 ax=215 bx=51 hits=1 b.st=9 b.y=0
+      99 in=0 a.st=8 mv=2L mt=15 y=0 ax=215 bx=50 hits=1 b.st=9 b.y=0
+      100 in=0 a.st=8 mv=2L mt=16 y=0 ax=215 bx=50 hits=1 b.st=9 b.y=0
+      101 in=0 a.st=8 mv=2L mt=17 y=0 ax=215 bx=49 hits=1 b.st=9 b.y=0
+      102 in=0 a.st=0 mv=- mt=18 y=0 ax=215 bx=49 hits=1 b.st=9 b.y=0
+      103 in=64 a.st=8 mv=5H mt=0 y=0 ax=215 bx=49 hits=1 b.st=9 b.y=0
+      104 in=0 a.st=8 mv=5H mt=1 y=0 ax=215 bx=49 hits=1 b.st=9 b.y=0
+      105 in=0 a.st=8 mv=5H mt=2 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      106 in=0 a.st=8 mv=5H mt=3 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      107 in=0 a.st=8 mv=5H mt=4 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      108 in=0 a.st=8 mv=5H mt=5 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      109 in=0 a.st=8 mv=5H mt=6 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      110 in=0 a.st=8 mv=5H mt=7 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      111 in=0 a.st=8 mv=5H mt=8 y=0 ax=215 bx=48 hits=0 b.st=0 b.y=0
+      112 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      113 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      114 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      115 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      116 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      117 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      118 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      119 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      120 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      121 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      122 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      123 in=0 a.st=8 mv=5H mt=9 y=0 ax=215 bx=48 hits=1 b.st=9 b.y=0
+      124 in=0 a.st=8 mv=5H mt=10 y=0 ax=215 bx=41 hits=1 b.st=9 b.y=0
+      125 in=0 a.st=8 mv=5H mt=11 y=0 ax=215 bx=35 hits=1 b.st=9 b.y=0
+      126 in=0 a.st=8 mv=5H mt=12 y=0 ax=215 bx=30 hits=1 b.st=9 b.y=0
+      127 in=0 a.st=8 mv=5H mt=13 y=0 ax=215 bx=26 hits=1 b.st=9 b.y=0
+      128 in=0 a.st=8 mv=5H mt=14 y=0 ax=215 bx=22 hits=1 b.st=9 b.y=0
+      129 in=0 a.st=8 mv=5H mt=15 y=0 ax=215 bx=20 hits=1 b.st=9 b.y=0
+      130 in=0 a.st=8 mv=5H mt=16 y=0 ax=215 bx=17 hits=1 b.st=9 b.y=0
+      131 in=0 a.st=8 mv=5H mt=17 y=0 ax=215 bx=16 hits=1 b.st=9 b.y=0
+      132 in=0 a.st=8 mv=5H mt=18 y=0 ax=215 bx=14 hits=1 b.st=9 b.y=0
+      133 in=0 a.st=8 mv=5H mt=19 y=0 ax=215 bx=13 hits=1 b.st=9 b.y=0
+      134 in=0 a.st=8 mv=5H mt=20 y=0 ax=215 bx=12 hits=1 b.st=9 b.y=0
+      135 in=0 a.st=8 mv=5H mt=21 y=0 ax=215 bx=11 hits=1 b.st=9 b.y=0
+      136 in=0 a.st=8 mv=5H mt=22 y=0 ax=215 bx=10 hits=1 b.st=9 b.y=0
+      137 in=0 a.st=8 mv=5H mt=23 y=0 ax=215 bx=10 hits=1 b.st=9 b.y=0
+      138 in=0 a.st=8 mv=5H mt=24 y=0 ax=215 bx=9 hits=1 b.st=9 b.y=0
+      139 in=0 a.st=8 mv=5H mt=25 y=0 ax=215 bx=9 hits=1 b.st=9 b.y=0
+      140 in=0 a.st=8 mv=5H mt=26 y=0 ax=215 bx=9 hits=1 b.st=9 b.y=0
+      141 in=0 a.st=8 mv=5H mt=27 y=0 ax=215 bx=9 hits=1 b.st=9 b.y=0
+      142 in=0 a.st=0 mv=- mt=28 y=0 ax=215 bx=8 hits=1 b.st=9 b.y=0
+      143 in=2 a.st=2 mv=- mt=28 y=0 ax=215 bx=8 hits=1 b.st=9 b.y=0
+      144 in=2 a.st=2 mv=- mt=28 y=0 ax=215 bx=8 hits=0 b.st=0 b.y=0
+      145 in=10 a.st=2 mv=- mt=28 y=0 ax=215 bx=8 hits=0 b.st=0 b.y=0
+      146 in=10 a.st=2 mv=- mt=28 y=0 ax=215 bx=8 hits=0 b.st=0 b.y=0
+      147 in=8 a.st=1 mv=- mt=28 y=0 ax=218 bx=8 hits=0 b.st=0 b.y=0
+      148 in=136 a.st=8 mv=Club Sweep mt=0 y=0 ax=218 bx=8 hits=0 b.st=0 b.y=0
+      149 in=0 a.st=8 mv=Club Sweep mt=1 y=0 ax=218 bx=8 hits=0 b.st=0 b.y=0
+      150 in=0 a.st=8 mv=Club Sweep mt=2 y=0 ax=218 bx=8 hits=0 b.st=0 b.y=0
+      151 in=0 a.st=8 mv=Club Sweep mt=3 y=0 ax=218 bx=8 hits=0 b.st=0 b.y=0
+      152 in=0 a.st=8 mv=Club Sweep mt=4 y=0 ax=218 bx=8 hits=0 b.st=0 b.y=0
+      153 in=0 a.st=8 mv=Club Sweep mt=5 y=0 ax=218 bx=8 hits=0 b.st=0 b.y=0
+      154 in=0 a.st=8 mv=Club Sweep mt=6 y=0 ax=218 bx=8 hits=0 b.st=0 b.y=0
+      155 in=0 a.st=8 mv=Club Sweep mt=7 y=0 ax=218 bx=8 hits=0 b.st=0 b.y=0
+      156 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      157 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      158 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      159 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      160 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      161 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      162 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      163 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      164 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      165 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      166 in=0 a.st=8 mv=Club Sweep mt=8 y=0 ax=218 bx=8 hits=1 b.st=11 b.y=0
+      167 in=0 a.st=8 mv=Club Sweep mt=9 y=0 ax=218 bx=2 hits=1 b.st=11 b.y=13
+      168 in=0 a.st=8 mv=Club Sweep mt=10 y=0 ax=218 bx=-2 hits=1 b.st=11 b.y=25
+      169 in=0 a.st=8 mv=Club Sweep mt=11 y=0 ax=218 bx=-8 hits=1 b.st=11 b.y=36
+      170 in=0 a.st=8 mv=Club Sweep mt=12 y=0 ax=218 bx=-13 hits=1 b.st=11 b.y=47
+      171 in=0 a.st=8 mv=Club Sweep mt=13 y=0 ax=218 bx=-19 hits=1 b.st=11 b.y=56
+      172 in=0 a.st=8 mv=Club Sweep mt=14 y=0 ax=218 bx=-25 hits=1 b.st=11 b.y=65
+      173 in=0 a.st=8 mv=Club Sweep mt=15 y=0 ax=218 bx=-30 hits=1 b.st=11 b.y=72
+      174 in=0 a.st=8 mv=Club Sweep mt=16 y=0 ax=218 bx=-36 hits=1 b.st=11 b.y=79
+      175 in=0 a.st=8 mv=Club Sweep mt=17 y=0 ax=218 bx=-42 hits=1 b.st=11 b.y=85
+      176 in=0 a.st=8 mv=Club Sweep mt=18 y=0 ax=218 bx=-47 hits=1 b.st=11 b.y=90
+      177 in=0 a.st=8 mv=Club Sweep mt=19 y=0 ax=218 bx=-53 hits=1 b.st=11 b.y=94
+      178 in=0 a.st=8 mv=Club Sweep mt=20 y=0 ax=218 bx=-59 hits=1 b.st=11 b.y=97
+      179 in=0 a.st=8 mv=Club Sweep mt=21 y=0 ax=218 bx=-64 hits=1 b.st=11 b.y=100
+      180 in=0 a.st=8 mv=Club Sweep mt=22 y=0 ax=218 bx=-70 hits=1 b.st=11 b.y=101
+      181 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-76 hits=1 b.st=11 b.y=102
+      182 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-81 hits=1 b.st=11 b.y=101
+      183 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-87 hits=1 b.st=11 b.y=100
+      184 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-93 hits=1 b.st=11 b.y=98
+      185 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-98 hits=1 b.st=11 b.y=95
+      186 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-104 hits=1 b.st=11 b.y=91
+      187 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-110 hits=1 b.st=11 b.y=86
+      188 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-115 hits=1 b.st=11 b.y=80
+      189 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-121 hits=1 b.st=11 b.y=73
+      190 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-126 hits=1 b.st=11 b.y=66
+      191 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-132 hits=1 b.st=11 b.y=57
+      192 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-138 hits=1 b.st=11 b.y=48
+      193 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-143 hits=1 b.st=11 b.y=37
+      194 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-149 hits=1 b.st=11 b.y=26
+      195 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-155 hits=1 b.st=11 b.y=14
+      196 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=11 b.y=1
+      197 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      198 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      199 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      200 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      201 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      202 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      203 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      204 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      205 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      206 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      207 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      208 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      209 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      210 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      211 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      212 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      213 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      214 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      215 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      216 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      217 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      218 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      219 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      220 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      221 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      222 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      223 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      224 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      225 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      226 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      227 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      228 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      229 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      230 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      231 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      232 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      233 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      234 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=1 b.st=12 b.y=0
+      235 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      236 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      237 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      238 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      239 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      240 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      241 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      242 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      243 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      244 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      245 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      246 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      247 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      248 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=13 b.y=0
+      249 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=0 b.y=0
+      250 in=0 a.st=0 mv=- mt=23 y=0 ax=218 bx=-160 hits=0 b.st=0 b.y=0
+   7 Iron Ceiling           PARTIAL   hits=1  j.H > 2L > 5H > [Club Sweep]   [2/4 attacks connected]
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      1 in=16 a.st=8 mv=5L mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      2 in=0 a.st=8 mv=5L mt=1 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      3 in=0 a.st=8 mv=5L mt=2 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      4 in=0 a.st=8 mv=5L mt=3 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      5 in=0 a.st=8 mv=5L mt=4 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      6 in=0 a.st=8 mv=5L mt=5 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      7 in=0 a.st=8 mv=5L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      8 in=64 a.st=8 mv=5L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      9 in=0 a.st=8 mv=5L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      10 in=0 a.st=8 mv=5L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      11 in=0 a.st=8 mv=5L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      12 in=0 a.st=8 mv=5L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      13 in=0 a.st=8 mv=5L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      14 in=0 a.st=8 mv=5H mt=0 y=0 ax=-62 bx=65 hits=1 b.st=9 b.y=0
+      15 in=0 a.st=8 mv=5H mt=1 y=0 ax=-62 bx=68 hits=1 b.st=9 b.y=0
+      16 in=0 a.st=8 mv=5H mt=2 y=0 ax=-62 bx=70 hits=1 b.st=9 b.y=0
+      17 in=0 a.st=8 mv=5H mt=3 y=0 ax=-62 bx=72 hits=1 b.st=9 b.y=0
+      18 in=0 a.st=8 mv=5H mt=4 y=0 ax=-62 bx=73 hits=1 b.st=9 b.y=0
+      19 in=0 a.st=8 mv=5H mt=5 y=0 ax=-62 bx=75 hits=1 b.st=9 b.y=0
+      20 in=0 a.st=8 mv=5H mt=6 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      21 in=0 a.st=8 mv=5H mt=7 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      22 in=0 a.st=8 mv=5H mt=8 y=0 ax=-62 bx=77 hits=1 b.st=9 b.y=0
+      23 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      24 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      25 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      26 in=6 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      27 in=6 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      28 in=4 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      29 in=4 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      30 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      31 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      32 in=6 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      33 in=6 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      34 in=4 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      35 in=20 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      36 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      37 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      38 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      39 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      40 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      41 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      42 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      43 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      44 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      45 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      46 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      47 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      48 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      49 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      50 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      51 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      52 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      53 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      54 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      55 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      56 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      57 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      58 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      59 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      60 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      61 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      62 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      63 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      64 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      65 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      66 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      67 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      68 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      69 in=0 a.st=8 mv=Vanguard Strike mt=0 y=0 ax=-62 bx=85 hits=2 b.st=9 b.y=0
+      70 in=0 a.st=8 mv=Vanguard Strike mt=1 y=0 ax=-62 bx=91 hits=2 b.st=9 b.y=0
+      71 in=0 a.st=8 mv=Vanguard Strike mt=2 y=0 ax=-62 bx=96 hits=2 b.st=9 b.y=0
+      72 in=0 a.st=8 mv=Vanguard Strike mt=3 y=0 ax=-62 bx=100 hits=2 b.st=9 b.y=0
+      73 in=0 a.st=8 mv=Vanguard Strike mt=4 y=0 ax=-62 bx=103 hits=2 b.st=9 b.y=0
+      74 in=0 a.st=8 mv=Vanguard Strike mt=5 y=0 ax=-62 bx=106 hits=2 b.st=9 b.y=0
+      75 in=0 a.st=8 mv=Vanguard Strike mt=6 y=0 ax=-62 bx=108 hits=2 b.st=9 b.y=0
+      76 in=0 a.st=8 mv=Vanguard Strike mt=7 y=0 ax=-62 bx=110 hits=2 b.st=9 b.y=0
+      77 in=0 a.st=8 mv=Vanguard Strike mt=8 y=0 ax=-62 bx=111 hits=2 b.st=9 b.y=0
+      78 in=0 a.st=8 mv=Vanguard Strike mt=9 y=0 ax=-62 bx=113 hits=2 b.st=9 b.y=0
+      79 in=0 a.st=8 mv=Vanguard Strike mt=10 y=0 ax=-62 bx=114 hits=2 b.st=9 b.y=0
+      80 in=0 a.st=8 mv=Vanguard Strike mt=11 y=0 ax=-62 bx=115 hits=2 b.st=9 b.y=0
+      81 in=0 a.st=8 mv=Vanguard Strike mt=12 y=0 ax=-62 bx=115 hits=2 b.st=9 b.y=0
+      82 in=0 a.st=8 mv=Vanguard Strike mt=13 y=0 ax=-62 bx=116 hits=2 b.st=9 b.y=0
+      83 in=0 a.st=8 mv=Vanguard Strike mt=14 y=0 ax=-62 bx=116 hits=2 b.st=9 b.y=0
+      84 in=0 a.st=8 mv=Vanguard Strike mt=15 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      85 in=0 a.st=8 mv=Vanguard Strike mt=16 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      86 in=0 a.st=8 mv=Vanguard Strike mt=17 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      87 in=0 a.st=8 mv=Vanguard Strike mt=18 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      88 in=0 a.st=8 mv=Vanguard Strike mt=19 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      89 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      90 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      91 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      92 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      93 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      94 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      95 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      96 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      97 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      98 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      99 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      100 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      101 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      102 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      103 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      104 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      105 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      106 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      107 in=0 a.st=8 mv=Vanguard Strike mt=20 y=0 ax=-62 bx=117 hits=3 b.st=11 b.y=0
+      108 in=0 a.st=8 mv=Vanguard Strike mt=21 y=0 ax=-52 bx=124 hits=3 b.st=11 b.y=13
+      109 in=0 a.st=8 mv=Vanguard Strike mt=22 y=0 ax=-42 bx=131 hits=3 b.st=11 b.y=25
+      110 in=0 a.st=8 mv=Vanguard Strike mt=23 y=0 ax=-32 bx=138 hits=3 b.st=11 b.y=36
+      111 in=0 a.st=8 mv=Vanguard Strike mt=24 y=0 ax=-22 bx=145 hits=3 b.st=11 b.y=47
+      112 in=0 a.st=8 mv=Vanguard Strike mt=25 y=0 ax=-12 bx=152 hits=3 b.st=11 b.y=56
+      113 in=0 a.st=8 mv=Vanguard Strike mt=26 y=0 ax=-2 bx=159 hits=3 b.st=11 b.y=65
+      114 in=0 a.st=8 mv=Vanguard Strike mt=27 y=0 ax=7 bx=166 hits=3 b.st=11 b.y=72
+      115 in=0 a.st=8 mv=Vanguard Strike mt=28 y=0 ax=14 bx=173 hits=3 b.st=11 b.y=79
+      116 in=0 a.st=8 mv=Vanguard Strike mt=29 y=0 ax=19 bx=180 hits=3 b.st=11 b.y=85
+      117 in=0 a.st=8 mv=Vanguard Strike mt=30 y=0 ax=22 bx=187 hits=3 b.st=11 b.y=90
+      118 in=0 a.st=8 mv=Vanguard Strike mt=31 y=0 ax=25 bx=194 hits=3 b.st=11 b.y=94
+      119 in=0 a.st=8 mv=Vanguard Strike mt=32 y=0 ax=26 bx=201 hits=3 b.st=11 b.y=97
+      120 in=0 a.st=8 mv=Vanguard Strike mt=33 y=0 ax=28 bx=208 hits=3 b.st=11 b.y=100
+      121 in=0 a.st=8 mv=Vanguard Strike mt=34 y=0 ax=28 bx=215 hits=3 b.st=11 b.y=101
+      122 in=0 a.st=8 mv=Vanguard Strike mt=35 y=0 ax=29 bx=222 hits=3 b.st=11 b.y=102
+      123 in=0 a.st=8 mv=Vanguard Strike mt=36 y=0 ax=29 bx=229 hits=3 b.st=11 b.y=101
+      124 in=0 a.st=8 mv=Vanguard Strike mt=37 y=0 ax=30 bx=236 hits=3 b.st=11 b.y=100
+      125 in=0 a.st=8 mv=Vanguard Strike mt=38 y=0 ax=30 bx=243 hits=3 b.st=11 b.y=98
+      126 in=0 a.st=8 mv=Vanguard Strike mt=39 y=0 ax=30 bx=250 hits=3 b.st=11 b.y=95
+      127 in=0 a.st=8 mv=Vanguard Strike mt=40 y=0 ax=30 bx=257 hits=3 b.st=11 b.y=91
+      128 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=264 hits=3 b.st=11 b.y=86
+      129 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=271 hits=3 b.st=11 b.y=80
+      130 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=278 hits=3 b.st=11 b.y=73
+      131 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=285 hits=3 b.st=11 b.y=66
+      132 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=292 hits=3 b.st=11 b.y=57
+      133 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=299 hits=3 b.st=11 b.y=48
+      134 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=306 hits=3 b.st=11 b.y=37
+      135 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=313 hits=3 b.st=11 b.y=26
+      136 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=320 hits=3 b.st=11 b.y=14
+      137 in=0 a.st=0 mv=- mt=41 y=0 ax=30 bx=327 hits=3 b.st=11 b.y=1
+   8 Vanguard Wallbreak     VERIFIED  hits=3  5L > 5H > SP-[Vanguard Strike]
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      1 in=2 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      2 in=18 a.st=8 mv=2L mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      3 in=0 a.st=8 mv=2L mt=1 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      4 in=0 a.st=8 mv=2L mt=2 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      5 in=0 a.st=8 mv=2L mt=3 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      6 in=0 a.st=8 mv=2L mt=4 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      7 in=0 a.st=8 mv=2L mt=5 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      8 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      9 in=64 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      10 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      11 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      12 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      13 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      14 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      15 in=0 a.st=8 mv=5H mt=0 y=0 ax=-62 bx=65 hits=1 b.st=9 b.y=0
+      16 in=0 a.st=8 mv=5H mt=1 y=0 ax=-62 bx=68 hits=1 b.st=9 b.y=0
+      17 in=0 a.st=8 mv=5H mt=2 y=0 ax=-62 bx=70 hits=1 b.st=9 b.y=0
+      18 in=0 a.st=8 mv=5H mt=3 y=0 ax=-62 bx=72 hits=1 b.st=9 b.y=0
+      19 in=0 a.st=8 mv=5H mt=4 y=0 ax=-62 bx=73 hits=1 b.st=9 b.y=0
+      20 in=0 a.st=8 mv=5H mt=5 y=0 ax=-62 bx=75 hits=1 b.st=9 b.y=0
+      21 in=0 a.st=8 mv=5H mt=6 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      22 in=0 a.st=8 mv=5H mt=7 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      23 in=0 a.st=8 mv=5H mt=8 y=0 ax=-62 bx=77 hits=1 b.st=9 b.y=0
+      24 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      25 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      26 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      27 in=10 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      28 in=10 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      29 in=8 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      30 in=8 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      31 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      32 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      33 in=10 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      34 in=10 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      35 in=8 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      36 in=24 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      37 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      38 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      39 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      40 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      41 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      42 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      43 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      44 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      45 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      46 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      47 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      48 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      49 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      50 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      51 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      52 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      53 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      54 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      55 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      56 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      57 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      58 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      59 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      60 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      61 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      62 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      63 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      64 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      65 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      66 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      67 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      68 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      69 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      70 in=0 a.st=8 mv=Bulletproof mt=0 y=0 ax=-62 bx=85 hits=2 b.st=9 b.y=0
+      71 in=0 a.st=8 mv=Bulletproof mt=1 y=0 ax=-62 bx=91 hits=2 b.st=9 b.y=0
+      72 in=0 a.st=8 mv=Bulletproof mt=2 y=0 ax=-62 bx=96 hits=2 b.st=9 b.y=0
+      73 in=0 a.st=8 mv=Bulletproof mt=3 y=0 ax=-62 bx=100 hits=2 b.st=9 b.y=0
+      74 in=0 a.st=8 mv=Bulletproof mt=4 y=0 ax=-62 bx=103 hits=2 b.st=9 b.y=0
+      75 in=0 a.st=8 mv=Bulletproof mt=5 y=0 ax=-62 bx=106 hits=2 b.st=9 b.y=0
+      76 in=0 a.st=8 mv=Bulletproof mt=6 y=0 ax=-62 bx=108 hits=2 b.st=9 b.y=0
+      77 in=0 a.st=8 mv=Bulletproof mt=7 y=0 ax=-62 bx=110 hits=2 b.st=9 b.y=0
+      78 in=0 a.st=8 mv=Bulletproof mt=8 y=0 ax=-62 bx=111 hits=2 b.st=9 b.y=0
+      79 in=0 a.st=8 mv=Bulletproof mt=9 y=0 ax=-62 bx=113 hits=2 b.st=9 b.y=0
+      80 in=0 a.st=8 mv=Bulletproof mt=10 y=0 ax=-62 bx=114 hits=2 b.st=9 b.y=0
+      81 in=0 a.st=8 mv=Bulletproof mt=11 y=0 ax=-62 bx=115 hits=2 b.st=9 b.y=0
+      82 in=0 a.st=8 mv=Bulletproof mt=12 y=0 ax=-62 bx=115 hits=2 b.st=9 b.y=0
+      83 in=0 a.st=8 mv=Bulletproof mt=13 y=0 ax=-62 bx=116 hits=2 b.st=9 b.y=0
+      84 in=0 a.st=8 mv=Bulletproof mt=14 y=0 ax=-62 bx=116 hits=2 b.st=9 b.y=0
+      85 in=0 a.st=8 mv=Bulletproof mt=15 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      86 in=0 a.st=8 mv=Bulletproof mt=16 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      87 in=0 a.st=8 mv=Bulletproof mt=17 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      88 in=0 a.st=8 mv=Bulletproof mt=18 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      89 in=0 a.st=8 mv=Bulletproof mt=19 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      90 in=0 a.st=8 mv=Bulletproof mt=20 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      91 in=0 a.st=8 mv=Bulletproof mt=21 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      92 in=0 a.st=8 mv=Bulletproof mt=22 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      93 in=0 a.st=8 mv=Bulletproof mt=23 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      94 in=0 a.st=8 mv=Bulletproof mt=24 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      95 in=0 a.st=8 mv=Bulletproof mt=25 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      96 in=0 a.st=8 mv=Bulletproof mt=26 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      97 in=0 a.st=8 mv=Bulletproof mt=27 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      98 in=0 a.st=8 mv=Bulletproof mt=28 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      99 in=0 a.st=8 mv=Bulletproof mt=29 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      100 in=0 a.st=8 mv=Bulletproof mt=30 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      101 in=0 a.st=8 mv=Bulletproof mt=31 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      102 in=0 a.st=8 mv=Bulletproof mt=32 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      103 in=0 a.st=8 mv=Bulletproof mt=33 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      104 in=0 a.st=8 mv=Bulletproof mt=34 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      105 in=0 a.st=8 mv=Bulletproof mt=35 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      106 in=0 a.st=8 mv=Bulletproof mt=36 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      107 in=0 a.st=8 mv=Bulletproof mt=37 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      108 in=0 a.st=8 mv=Bulletproof mt=38 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      109 in=0 a.st=8 mv=Bulletproof mt=39 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      110 in=0 a.st=8 mv=Bulletproof mt=40 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      111 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      112 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      113 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      114 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      115 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      116 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      117 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      118 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      119 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      120 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      121 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      122 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      123 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      124 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      125 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      126 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      127 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      128 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      129 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      130 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      131 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      132 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      133 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      134 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      135 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      136 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      137 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      138 in=0 a.st=0 mv=- mt=41 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+   9 Bulletproof Advance    VERIFIED  hits=2  2L > 5H > SP-[Bulletproof]
+      0 in=0 a.st=0 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      1 in=2 a.st=2 mv=- mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      2 in=18 a.st=8 mv=2L mt=0 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      3 in=0 a.st=8 mv=2L mt=1 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      4 in=0 a.st=8 mv=2L mt=2 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      5 in=0 a.st=8 mv=2L mt=3 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      6 in=0 a.st=8 mv=2L mt=4 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      7 in=0 a.st=8 mv=2L mt=5 y=0 ax=-62 bx=62 hits=0 b.st=0 b.y=0
+      8 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      9 in=64 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      10 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      11 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      12 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      13 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      14 in=0 a.st=8 mv=2L mt=6 y=0 ax=-62 bx=62 hits=1 b.st=9 b.y=0
+      15 in=0 a.st=8 mv=5H mt=0 y=0 ax=-62 bx=65 hits=1 b.st=9 b.y=0
+      16 in=0 a.st=8 mv=5H mt=1 y=0 ax=-62 bx=68 hits=1 b.st=9 b.y=0
+      17 in=0 a.st=8 mv=5H mt=2 y=0 ax=-62 bx=70 hits=1 b.st=9 b.y=0
+      18 in=0 a.st=8 mv=5H mt=3 y=0 ax=-62 bx=72 hits=1 b.st=9 b.y=0
+      19 in=0 a.st=8 mv=5H mt=4 y=0 ax=-62 bx=73 hits=1 b.st=9 b.y=0
+      20 in=0 a.st=8 mv=5H mt=5 y=0 ax=-62 bx=75 hits=1 b.st=9 b.y=0
+      21 in=0 a.st=8 mv=5H mt=6 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      22 in=0 a.st=8 mv=5H mt=7 y=0 ax=-62 bx=76 hits=1 b.st=9 b.y=0
+      23 in=0 a.st=8 mv=5H mt=8 y=0 ax=-62 bx=77 hits=1 b.st=9 b.y=0
+      24 in=0 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      25 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      26 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      27 in=10 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      28 in=10 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      29 in=8 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      30 in=8 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      31 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      32 in=2 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      33 in=10 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      34 in=10 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      35 in=8 a.st=8 mv=5H mt=9 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      36 in=72 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      37 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      38 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      39 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      40 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      41 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      42 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      43 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      44 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      45 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      46 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      47 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      48 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      49 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      50 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      51 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      52 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      53 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      54 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      55 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      56 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      57 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      58 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      59 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      60 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      61 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      62 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      63 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      64 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      65 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      66 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      67 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      68 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      69 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      70 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      71 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      72 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      73 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      74 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      75 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      76 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      77 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      78 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      79 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      80 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      81 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      82 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      83 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      84 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      85 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      86 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      87 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=77 hits=2 b.st=9 b.y=0
+      88 in=0 a.st=8 mv=The Gold Mine mt=0 y=0 ax=-62 bx=85 hits=2 b.st=9 b.y=0
+      89 in=0 a.st=8 mv=The Gold Mine mt=1 y=0 ax=-62 bx=91 hits=2 b.st=9 b.y=0
+      90 in=0 a.st=8 mv=The Gold Mine mt=2 y=0 ax=-62 bx=96 hits=2 b.st=9 b.y=0
+      91 in=0 a.st=8 mv=The Gold Mine mt=3 y=0 ax=-62 bx=100 hits=2 b.st=9 b.y=0
+      92 in=0 a.st=8 mv=The Gold Mine mt=4 y=0 ax=-62 bx=103 hits=2 b.st=9 b.y=0
+      93 in=0 a.st=8 mv=The Gold Mine mt=5 y=0 ax=-62 bx=106 hits=2 b.st=9 b.y=0
+      94 in=0 a.st=8 mv=The Gold Mine mt=6 y=0 ax=-62 bx=108 hits=2 b.st=9 b.y=0
+      95 in=0 a.st=8 mv=The Gold Mine mt=7 y=0 ax=-62 bx=110 hits=2 b.st=9 b.y=0
+      96 in=0 a.st=8 mv=The Gold Mine mt=8 y=0 ax=-62 bx=111 hits=2 b.st=9 b.y=0
+      97 in=0 a.st=8 mv=The Gold Mine mt=9 y=0 ax=-62 bx=113 hits=2 b.st=9 b.y=0
+      98 in=0 a.st=8 mv=The Gold Mine mt=10 y=0 ax=-62 bx=114 hits=2 b.st=9 b.y=0
+      99 in=0 a.st=8 mv=The Gold Mine mt=11 y=0 ax=-62 bx=115 hits=2 b.st=9 b.y=0
+      100 in=0 a.st=8 mv=The Gold Mine mt=12 y=0 ax=-62 bx=115 hits=2 b.st=9 b.y=0
+      101 in=0 a.st=8 mv=The Gold Mine mt=13 y=0 ax=-62 bx=116 hits=2 b.st=9 b.y=0
+      102 in=0 a.st=8 mv=The Gold Mine mt=14 y=0 ax=-62 bx=116 hits=2 b.st=9 b.y=0
+      103 in=0 a.st=8 mv=The Gold Mine mt=15 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      104 in=0 a.st=8 mv=The Gold Mine mt=16 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      105 in=0 a.st=8 mv=The Gold Mine mt=17 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      106 in=0 a.st=8 mv=The Gold Mine mt=18 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      107 in=0 a.st=8 mv=The Gold Mine mt=19 y=0 ax=-62 bx=117 hits=2 b.st=9 b.y=0
+      108 in=0 a.st=8 mv=The Gold Mine mt=20 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      109 in=0 a.st=8 mv=The Gold Mine mt=21 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      110 in=0 a.st=8 mv=The Gold Mine mt=22 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      111 in=0 a.st=8 mv=The Gold Mine mt=23 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      112 in=0 a.st=8 mv=The Gold Mine mt=24 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      113 in=0 a.st=8 mv=The Gold Mine mt=25 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      114 in=0 a.st=8 mv=The Gold Mine mt=26 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      115 in=0 a.st=8 mv=The Gold Mine mt=27 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      116 in=0 a.st=8 mv=The Gold Mine mt=28 y=0 ax=-62 bx=117 hits=0 b.st=0 b.y=0
+      117 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      118 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      119 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      120 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      121 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      122 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      123 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      124 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      125 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      126 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      127 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      128 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      129 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      130 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      131 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0
+      132 in=0 a.st=8 mv=The Gold Mine mt=29 y=0 ax=-62 bx=117 hits=1 b.st=11 b.y=0

@@ -1,0 +1,18 @@
+SCRIPT ERROR: Parse Error: Could not find type "StartMenu" in the current scope.
+   at: GDScript::reload (res://scripts/main.gd:14)
+SCRIPT ERROR: Parse Error: Could not find type "NetPlay" in the current scope.
+   at: GDScript::reload (res://scripts/main.gd:15)
+SCRIPT ERROR: Parse Error: Identifier "NetPlay" not declared in the current scope.
+   at: GDScript::reload (res://scripts/main.gd:34)
+SCRIPT ERROR: Parse Error: Identifier "_on_net_linked" not declared in the current scope.
+   at: GDScript::reload (res://scripts/main.gd:36)
+SCRIPT ERROR: Parse Error: Identifier "_on_net_dropped" not declared in the current scope.
+   at: GDScript::reload (res://scripts/main.gd:37)
+SCRIPT ERROR: Parse Error: Identifier "_on_net_fight" not declared in the current scope.
+   at: GDScript::reload (res://scripts/main.gd:38)
+SCRIPT ERROR: Parse Error: Too many arguments for "_show_select()" call. Expected at most 0 but received 1.
+   at: GDScript::reload (res://scripts/main.gd:45)
+SCRIPT ERROR: Parse Error: Function "_show_menu()" not found in base self.
+   at: GDScript::reload (res://scripts/main.gd:53)
+ERROR: Failed to load script "res://scripts/main.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)

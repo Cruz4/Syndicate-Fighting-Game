@@ -1,0 +1,44 @@
+{
+  "action": "MistDisplace",
+  "folder": "18-mist-displace",
+  "cel_count": 8,
+  "description": "aerial bat teleport: airborne tuck, cape wraps, body dissolves into six compact bats, bats wheel into tight spiral, empty bat swarm, torso reforms, legs reform, airborne guard. Same identity and scale",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+  ],
+  "frames": [
+    "18-mist-displace/frames/Nocturne_MistDisplace_001.png",
+    "18-mist-displace/frames/Nocturne_MistDisplace_002.png",
+    "18-mist-displace/frames/Nocturne_MistDisplace_003.png",
+    "18-mist-displace/frames/Nocturne_MistDisplace_004.png",
+    "18-mist-displace/frames/Nocturne_MistDisplace_005.png",
+    "18-mist-displace/frames/Nocturne_MistDisplace_006.png",
+    "18-mist-displace/frames/Nocturne_MistDisplace_007.png",
+    "18-mist-displace/frames/Nocturne_MistDisplace_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "air 22M",
+  "gameplay_timing_proposal": {
+    "startup": 4,
+    "active": 0,
+    "recovery": 14,
+    "verified_in_engine": false
+  }
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "name": "BubbleWarpShell",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_001.png",
+      "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_002.png",
+      "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_003.png",
+      "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_004.png",
+      "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_005.png",
+      "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_006.png",
+      "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_007.png",
+      "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_008.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Center on fighter during BubbleWarp dissolve and reform; pop at exit, relocate fighter through engine."
+  },
+  {
+    "name": "DeepDiveLamp",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_001.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_002.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_003.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_004.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_005.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_006.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_007.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_008.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_009.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_010.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_011.png",
+      "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_012.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn around confirmed opponent during DeepDive capture gesture; composite opponent into transparent glass chamber, pressure-build then shatter during sonic cue."
+  },
+  {
+    "name": "HarpoonLine",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_001.png",
+      "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_002.png",
+      "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_003.png",
+      "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_004.png",
+      "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_005.png",
+      "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_006.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn at outstretched casting hand during HarpoonHook; extend toward opponent, on confirmed command grab pull opponent closer then retract."
+  },
+  {
+    "name": "NeonOilSlick",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_001.png",
+      "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_002.png",
+      "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_003.png",
+      "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_004.png",
+      "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_005.png",
+      "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_006.png",
+      "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_007.png",
+      "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_008.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn under pour hand during NeonAquarium; persist on ground and trigger slip on opponent overlap; duration and re-trip cooldown require playtesting."
+  },
+  {
+    "name": "PinkSubmarine",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_001.png",
+      "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_002.png",
+      "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_003.png",
+      "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_004.png",
+      "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_005.png",
+      "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_006.png",
+      "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_007.png",
+      "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_008.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn in front of fighter after TheYachtParty launch gesture; slowly traverse stage. Screen-control setup requires collision."
+  },
+  {
+    "name": "RubberBoat",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_001.png",
+      "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_002.png",
+      "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_003.png",
+      "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_004.png",
+      "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_005.png",
+      "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_006.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn at hand release during ToyToss; move in bouncing erratic arcs with engine collision."
+  },
+  {
+    "name": "SonicShatter",
+    "canvas": [
+      512,
+      512
+    ],
+    "origin": [
+      256,
+      256
+    ],
+    "frames": [
+      "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_001.png",
+      "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_002.png",
+      "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_003.png",
+      "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_004.png",
+      "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_005.png",
+      "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_006.png",
+      "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_007.png",
+      "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_008.png"
+    ],
+    "suggested_fps": 12,
+    "loop": false,
+    "layer": "separate from character",
+    "spawn_instructions": "Spawn at lava lamp during DeepDive sonic cue; hide intact lamp and release cinematic after final shard decay."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "action": "LowSweep",
+  "folder": "08-low-sweep",
+  "cel_count": 6,
+  "description": "ordinary short low shin kick, dip knee extend foot right retract and return guard; distinct from spinning Grid Sweep",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "08-low-sweep/frames/ByteBrawler_LowSweep_001.png",
+    "08-low-sweep/frames/ByteBrawler_LowSweep_002.png",
+    "08-low-sweep/frames/ByteBrawler_LowSweep_003.png",
+    "08-low-sweep/frames/ByteBrawler_LowSweep_004.png",
+    "08-low-sweep/frames/ByteBrawler_LowSweep_005.png",
+    "08-low-sweep/frames/ByteBrawler_LowSweep_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

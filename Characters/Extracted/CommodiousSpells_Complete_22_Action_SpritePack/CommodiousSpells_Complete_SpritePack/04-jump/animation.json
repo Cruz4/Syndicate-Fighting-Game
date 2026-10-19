@@ -1,0 +1,28 @@
+{
+  "action": "Jump",
+  "folder": "04-jump",
+  "frame_count": 8,
+  "description": "anticipation crouch, push off, rising with one knee, airborne apex, turn hips, descent, soft landing and guard; locs arc naturally with momentum",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    80,
+    65,
+    70,
+    100,
+    80,
+    65,
+    90,
+    110
+  ],
+  "frames": [
+    "04-jump/frames/CommodiousSpells_Jump_001.png",
+    "04-jump/frames/CommodiousSpells_Jump_002.png",
+    "04-jump/frames/CommodiousSpells_Jump_003.png",
+    "04-jump/frames/CommodiousSpells_Jump_004.png",
+    "04-jump/frames/CommodiousSpells_Jump_005.png",
+    "04-jump/frames/CommodiousSpells_Jump_006.png",
+    "04-jump/frames/CommodiousSpells_Jump_007.png",
+    "04-jump/frames/CommodiousSpells_Jump_008.png"
+  ]
+}

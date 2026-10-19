@@ -1,0 +1,1949 @@
+{
+  "character_frame_count": 170,
+  "frames": [
+    {
+      "file": "01-idle/frames/ByteBrawler_Idle_001.png",
+      "sha256": "0d46a2b9b8b5dfde27d6ee57d124099f4b62c6cfc2b40e3ba49357b02fbb2a16",
+      "alpha_bbox": [
+        179,
+        114,
+        369,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/ByteBrawler_Idle_002.png",
+      "sha256": "0ee7d60b15d9a42ea7587e12f43c261c11ba8589a131b4db26702efde86ded75",
+      "alpha_bbox": [
+        162,
+        114,
+        357,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/ByteBrawler_Idle_003.png",
+      "sha256": "ef566cf907bc4f897a9ae7cd7215494c9b5a1f3ea091c85b6f958e23783e8886",
+      "alpha_bbox": [
+        157,
+        114,
+        367,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/ByteBrawler_Idle_004.png",
+      "sha256": "87d03345e2a3a1d73be847de5ab94c578d9f5901cc60ed651e22f27550324626",
+      "alpha_bbox": [
+        150,
+        114,
+        346,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/ByteBrawler_Idle_005.png",
+      "sha256": "7efc06537809443a4a554d59eb90146e0826a9fbc432d4568d09e49161d3f4a6",
+      "alpha_bbox": [
+        177,
+        124,
+        364,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/ByteBrawler_Idle_006.png",
+      "sha256": "6b774b4bec53ce11e435b72ba479207888bfb0f62034f2ae4d5fb72d35b9bc43",
+      "alpha_bbox": [
+        163,
+        124,
+        354,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/ByteBrawler_Idle_007.png",
+      "sha256": "fc1b5ff68ede2d2fd2b0f2f482aecb152ac87e33331bb9ec91fd2cf0ded5404b",
+      "alpha_bbox": [
+        155,
+        125,
+        344,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/ByteBrawler_Idle_008.png",
+      "sha256": "889fbb080d3d726410a0dd4188a6304f9dc485eb8d849832a0ce996e0471adaa",
+      "alpha_bbox": [
+        154,
+        123,
+        346,
+        431
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/ByteBrawler_WalkForward_001.png",
+      "sha256": "ab9b59ba91be898fd82b1cd9015bc46983fcf360c2549d867d3d6e3e3f6e3868",
+      "alpha_bbox": [
+        151,
+        120,
+        388,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/ByteBrawler_WalkForward_002.png",
+      "sha256": "a67808c3bd457d58c79c6010f9cb68b74f079ec4dbbed06fdf31129578ceb876",
+      "alpha_bbox": [
+        137,
+        123,
+        389,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/ByteBrawler_WalkForward_003.png",
+      "sha256": "68a64aa1dc981a33e9ca3d227cbf2f677b452de2f7bdea1e8730fe5a468459c0",
+      "alpha_bbox": [
+        124,
+        123,
+        366,
+        429
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/ByteBrawler_WalkForward_004.png",
+      "sha256": "7f613c7562d105fcbd1b70ee7f5bbbec57742b6f82fc624479af92681f6980d9",
+      "alpha_bbox": [
+        139,
+        124,
+        418,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/ByteBrawler_WalkForward_005.png",
+      "sha256": "4f00352c736d4e719909f7caa0b96a0d3410c57f1cde6e266687427778051614",
+      "alpha_bbox": [
+        141,
+        127,
+        390,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/ByteBrawler_WalkForward_006.png",
+      "sha256": "58ff214f35a52feb61a68c664f5ccb9b69518df1d692b128d0fc61e3a5f3ce91",
+      "alpha_bbox": [
+        137,
+        125,
+        384,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/ByteBrawler_WalkBackward_001.png",
+      "sha256": "27b40a7a34bba6bab72e60bb9c8f741f06f4101ac24c221c4cb09caf62820ca8",
+      "alpha_bbox": [
+        170,
+        124,
+        380,
+        431
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/ByteBrawler_WalkBackward_002.png",
+      "sha256": "b6c2bd98e030c00e525cd663b531e8d9589d27ae6dd25407fe6baa873ab1b900",
+      "alpha_bbox": [
+        155,
+        127,
+        353,
+        426
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/ByteBrawler_WalkBackward_003.png",
+      "sha256": "58c83e3e06924ba62bdd55958b68129a0b60895b6b2974239cf7fc63b780fcba",
+      "alpha_bbox": [
+        136,
+        127,
+        349,
+        426
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/ByteBrawler_WalkBackward_004.png",
+      "sha256": "4dad78f6fb847ad0327c05d695653435248ec4adad99a487ac9c1fa408c710ac",
+      "alpha_bbox": [
+        164,
+        135,
+        395,
+        429
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/ByteBrawler_WalkBackward_005.png",
+      "sha256": "31382b82cb08bf25eea59387d738547c8f89d94564225e95f6e87f7d1414dd32",
+      "alpha_bbox": [
+        192,
+        135,
+        335,
+        426
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/ByteBrawler_WalkBackward_006.png",
+      "sha256": "b72e70ba900332c948000801fd93d817f00c4be420f2d0719a5aaac7d932fe50",
+      "alpha_bbox": [
+        156,
+        134,
+        356,
+        430
+      ]
+    },
+    {
+      "file": "03-crouch/frames/ByteBrawler_Crouch_001.png",
+      "sha256": "f9448f300262adbf3b7796e3d2f44e480608162373cd5451789cdc0f04342c63",
+      "alpha_bbox": [
+        142,
+        89,
+        387,
+        429
+      ]
+    },
+    {
+      "file": "03-crouch/frames/ByteBrawler_Crouch_002.png",
+      "sha256": "98a5c195a949ed272115a04b902603fc65e34b41536ba6f840f8eabe8e9d5595",
+      "alpha_bbox": [
+        136,
+        149,
+        373,
+        430
+      ]
+    },
+    {
+      "file": "03-crouch/frames/ByteBrawler_Crouch_003.png",
+      "sha256": "50f4c1ee19c4b2ee06d0d95844048f012ba9366284d78ac014d56183d9a9a76f",
+      "alpha_bbox": [
+        167,
+        188,
+        377,
+        430
+      ]
+    },
+    {
+      "file": "03-crouch/frames/ByteBrawler_Crouch_004.png",
+      "sha256": "d57adafe886a609c9dcfb147a7a1488f30ca854afcfebdea2a240406000e6838",
+      "alpha_bbox": [
+        178,
+        217,
+        372,
+        431
+      ]
+    },
+    {
+      "file": "04-jump/frames/ByteBrawler_Jump_001.png",
+      "sha256": "1b5664dbefc30fc4eaf3c1af06e2ecb4693c11c3eefe9f88b25e17e1f35f1fe6",
+      "alpha_bbox": [
+        143,
+        226,
+        399,
+        430
+      ]
+    },
+    {
+      "file": "04-jump/frames/ByteBrawler_Jump_002.png",
+      "sha256": "30c9c6e6afef2fae38782e44ef59bb8432cb832a96c1386eda4b2dd6935dcdf4",
+      "alpha_bbox": [
+        134,
+        148,
+        396,
+        431
+      ]
+    },
+    {
+      "file": "04-jump/frames/ByteBrawler_Jump_003.png",
+      "sha256": "909dd59b05f9c12019c25cc330f02b0d0c26f3b847e3bb74a1df0cb0b76b07e4",
+      "alpha_bbox": [
+        136,
+        130,
+        368,
+        357
+      ]
+    },
+    {
+      "file": "04-jump/frames/ByteBrawler_Jump_004.png",
+      "sha256": "82e54a8886d1bde932a2108d12b96f86ca5e5d4048f5a068cd5dbbe7b2280bb1",
+      "alpha_bbox": [
+        137,
+        128,
+        437,
+        407
+      ]
+    },
+    {
+      "file": "04-jump/frames/ByteBrawler_Jump_005.png",
+      "sha256": "7a770137defbf0d71287ccb8303f1e57e87cec4c2772b519f90b915238c31e61",
+      "alpha_bbox": [
+        175,
+        213,
+        426,
+        428
+      ]
+    },
+    {
+      "file": "04-jump/frames/ByteBrawler_Jump_006.png",
+      "sha256": "0f5bfc34654283b60875baa66e4a7e971de734b24468ccee752d6b9cd4698188",
+      "alpha_bbox": [
+        149,
+        107,
+        361,
+        427
+      ]
+    },
+    {
+      "file": "05-dash/frames/ByteBrawler_Dash_001.png",
+      "sha256": "c3582ee390a30b1d5756321ac08c1ad680569ef9d448e1b2368dd2a73bac8739",
+      "alpha_bbox": [
+        124,
+        150,
+        395,
+        426
+      ]
+    },
+    {
+      "file": "05-dash/frames/ByteBrawler_Dash_002.png",
+      "sha256": "c775523b8e7873873af3c35b0466c52fb99ef9d378cc63abb36f0d671b6ab48f",
+      "alpha_bbox": [
+        126,
+        144,
+        403,
+        431
+      ]
+    },
+    {
+      "file": "05-dash/frames/ByteBrawler_Dash_003.png",
+      "sha256": "f96ea7f93d43df00e8060a34dc13dec09f39e0aae4ca3c7a14dc2a0c94efa5ab",
+      "alpha_bbox": [
+        134,
+        135,
+        395,
+        393
+      ]
+    },
+    {
+      "file": "05-dash/frames/ByteBrawler_Dash_004.png",
+      "sha256": "4fdae626297bd3c8cd030c60b45887ee8d7c8c7dd64e98c5febf2a4edde77dac",
+      "alpha_bbox": [
+        130,
+        131,
+        393,
+        423
+      ]
+    },
+    {
+      "file": "05-dash/frames/ByteBrawler_Dash_005.png",
+      "sha256": "27e62ff63fbf25438941dbdc8a438bddf4f80e2c8bbfc673c337971921a7d3d6",
+      "alpha_bbox": [
+        125,
+        160,
+        446,
+        417
+      ]
+    },
+    {
+      "file": "05-dash/frames/ByteBrawler_Dash_006.png",
+      "sha256": "6eb7a6f3eeb45b9b5640654a5a17a4964d4d16c9327b30fb2a9f36df50a9aca2",
+      "alpha_bbox": [
+        152,
+        132,
+        383,
+        431
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/ByteBrawler_LightQuick_001.png",
+      "sha256": "2a51b9af6d0d9937ae1ddd6c115b06e66789451050438440f84351233c6c9b49",
+      "alpha_bbox": [
+        148,
+        132,
+        378,
+        430
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/ByteBrawler_LightQuick_002.png",
+      "sha256": "0167dc9ed254436dd762634f21c1011321e90aeabdb4383d4e8cfcd80e554db1",
+      "alpha_bbox": [
+        125,
+        137,
+        396,
+        430
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/ByteBrawler_LightQuick_003.png",
+      "sha256": "0b08a5dc113867eafa188a5e0412bcdb630d3469a6d395b07e14373d95a36abf",
+      "alpha_bbox": [
+        146,
+        135,
+        379,
+        430
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/ByteBrawler_LightQuick_004.png",
+      "sha256": "193d07e29c91d160685ef2842cecf5581b091089d16926b885da4664ccc942aa",
+      "alpha_bbox": [
+        141,
+        142,
+        367,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/ByteBrawler_HeavyNormal_001.png",
+      "sha256": "63d6953d52e64c24da671f17706bde1053317cf13e57905ceb6c6107eb149460",
+      "alpha_bbox": [
+        126,
+        149,
+        364,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/ByteBrawler_HeavyNormal_002.png",
+      "sha256": "c6c761476a86272f4e0e7dd93ffcc6e935e01df9810e96a2a31ca8c100044c35",
+      "alpha_bbox": [
+        123,
+        159,
+        388,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/ByteBrawler_HeavyNormal_003.png",
+      "sha256": "7f67e4a8cc51967f2c6c4c0bb95288096245d1bf350bc6bd21f0787a43b5ef0f",
+      "alpha_bbox": [
+        123,
+        122,
+        392,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/ByteBrawler_HeavyNormal_004.png",
+      "sha256": "4aca1a7aa492005b26e13048f447f89cfff86600b7b54870b4d833192864176c",
+      "alpha_bbox": [
+        118,
+        165,
+        393,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/ByteBrawler_HeavyNormal_005.png",
+      "sha256": "3d6e2e693899cb913038a15a4ce45d8f4c6a4e46568cd0c11446fe0b196334bb",
+      "alpha_bbox": [
+        120,
+        162,
+        407,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/ByteBrawler_HeavyNormal_006.png",
+      "sha256": "3eb8f0ea7683b8fe87ec9f2bd62aa462b72022a4132f680d4cec36e70e60199b",
+      "alpha_bbox": [
+        126,
+        157,
+        388,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/ByteBrawler_HeavyNormal_007.png",
+      "sha256": "da80154e4344b75ef638fb265b776cf6b7e298c1fed5d89c2f8b2db43d12e0c5",
+      "alpha_bbox": [
+        127,
+        156,
+        374,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/ByteBrawler_HeavyNormal_008.png",
+      "sha256": "e915c98525cbc8024d3505314154a5edbf05a88594c67df8b64e7d87731675ba",
+      "alpha_bbox": [
+        125,
+        155,
+        372,
+        431
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/ByteBrawler_LowSweep_001.png",
+      "sha256": "208066bc9f3ab79ffc0556a9a2867b2abba39d3de539afa1ff623a34af71c4bb",
+      "alpha_bbox": [
+        131,
+        126,
+        343,
+        431
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/ByteBrawler_LowSweep_002.png",
+      "sha256": "88f8ce122033ace942015d2303177c9990856fb3fcbdfaeae99a2eff9dee980d",
+      "alpha_bbox": [
+        123,
+        142,
+        349,
+        430
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/ByteBrawler_LowSweep_003.png",
+      "sha256": "ee7309f004798ea83dce5660718eedc99cdd315163dbd51c1d44a74225c530b8",
+      "alpha_bbox": [
+        123,
+        136,
+        403,
+        423
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/ByteBrawler_LowSweep_004.png",
+      "sha256": "e1b902e8029c73ef0e4079038ef2822054795f4765dd110fb356522f815e0930",
+      "alpha_bbox": [
+        115,
+        141,
+        405,
+        424
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/ByteBrawler_LowSweep_005.png",
+      "sha256": "50e465a80f463a3a33db0094f3bc92fdaf56e47250a0c78b2fdb393499a8c621",
+      "alpha_bbox": [
+        160,
+        130,
+        341,
+        423
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/ByteBrawler_LowSweep_006.png",
+      "sha256": "305e50f166a9b97cb1e08e4cd1ff83a31a34cc18485cd030e0564fbb79773773",
+      "alpha_bbox": [
+        148,
+        127,
+        349,
+        430
+      ]
+    },
+    {
+      "file": "09-teleport/frames/ByteBrawler_Teleport_001.png",
+      "sha256": "afae32dd24268e617a2f6da0fea0404c6937b42eb7c46b403a6fdf9e43b500e4",
+      "alpha_bbox": [
+        146,
+        119,
+        351,
+        430
+      ]
+    },
+    {
+      "file": "09-teleport/frames/ByteBrawler_Teleport_002.png",
+      "sha256": "4477a6d89bb62d337a63df15d55aa4382534d7ed3758c914df0f24c9ed651726",
+      "alpha_bbox": [
+        157,
+        123,
+        360,
+        430
+      ]
+    },
+    {
+      "file": "09-teleport/frames/ByteBrawler_Teleport_003.png",
+      "sha256": "73c6ad6e3f0b01b4119c6bde49e2a2e638133fbc12b742b517f0775068141dfc",
+      "alpha_bbox": [
+        154,
+        119,
+        369,
+        431
+      ]
+    },
+    {
+      "file": "09-teleport/frames/ByteBrawler_Teleport_004.png",
+      "sha256": "58828d616af58933842378bceca74c4a9e6d308986b95ed145df7218684c319a",
+      "alpha_bbox": [
+        146,
+        125,
+        377,
+        431
+      ]
+    },
+    {
+      "file": "09-teleport/frames/ByteBrawler_Teleport_005.png",
+      "sha256": "d187e7c9205e0f9738874ed41b4dff3c38e228a9602a8879a62424b8fb637997",
+      "alpha_bbox": [
+        157,
+        135,
+        401,
+        426
+      ]
+    },
+    {
+      "file": "09-teleport/frames/ByteBrawler_Teleport_006.png",
+      "sha256": "2836f20481320080114eeaf17aaf3d65684a76b39af5b1d8f3c741458a0c7f11",
+      "alpha_bbox": [
+        158,
+        127,
+        366,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/ByteBrawler_CounterParry_001.png",
+      "sha256": "ac23dc5955f282bccac21d581864dac85a77318352763feea8352a851ea0e867",
+      "alpha_bbox": [
+        146,
+        131,
+        363,
+        430
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/ByteBrawler_CounterParry_002.png",
+      "sha256": "221213a490ef48e8fa531ee92eb5d36f31ff055d92217fcbf9feb2bc2db1f60f",
+      "alpha_bbox": [
+        135,
+        134,
+        371,
+        430
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/ByteBrawler_CounterParry_003.png",
+      "sha256": "e3179fa7bd67ac46a17fabbb9c7c1ffea20e89337c9ecea63ae0e2ab42d095db",
+      "alpha_bbox": [
+        145,
+        130,
+        383,
+        430
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/ByteBrawler_CounterParry_004.png",
+      "sha256": "067985b30d426717450bf16a34e1e2c1bf7d15fa8f61e3ed8110fc64e81811df",
+      "alpha_bbox": [
+        152,
+        137,
+        396,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/ByteBrawler_CounterParry_005.png",
+      "sha256": "3f380323a4785b676458042f172af05aa328d306006e5d233a4caed79b285ad4",
+      "alpha_bbox": [
+        137,
+        137,
+        370,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/ByteBrawler_CounterParry_006.png",
+      "sha256": "ae4aba1c14e2d0783edc83e061aea5b2708ed2ae3a9a2b39657fc3ca035f6f32",
+      "alpha_bbox": [
+        148,
+        137,
+        370,
+        431
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/ByteBrawler_LightHitReaction_001.png",
+      "sha256": "ad03d74300617517bb6252e9d513d2737126fc25a979c4e7d48880398a1d476b",
+      "alpha_bbox": [
+        146,
+        133,
+        369,
+        431
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/ByteBrawler_LightHitReaction_002.png",
+      "sha256": "9a42ec2184bd5e436ba4c376a8d6e56c4c8982e81a2f3eb19b88f71263c5a641",
+      "alpha_bbox": [
+        133,
+        140,
+        367,
+        431
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/ByteBrawler_LightHitReaction_003.png",
+      "sha256": "ce908235dc7499ae6ab940ae664abc71f29c3c6129e1fa61399cad7a1ca663d0",
+      "alpha_bbox": [
+        148,
+        173,
+        401,
+        431
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/ByteBrawler_LightHitReaction_004.png",
+      "sha256": "52b1dd1f597abe8ca122322cdb0e0ae4bd58b69e897371f550d8abae6d05d345",
+      "alpha_bbox": [
+        153,
+        142,
+        367,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_001.png",
+      "sha256": "d07889dfb80e9c5ceeff7eac60814eefb60acb3ff51caf4b80ea5dfd1a081ba4",
+      "alpha_bbox": [
+        148,
+        120,
+        385,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_002.png",
+      "sha256": "3c16aee6bb09d3c14ebf13a00545b9b47c4bd43dfbe3c34e76bd63235a1e38d4",
+      "alpha_bbox": [
+        153,
+        152,
+        388,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_003.png",
+      "sha256": "cec39dd14adfa02702825fe77eafac82f95cdee81a8aed536827631033de50cb",
+      "alpha_bbox": [
+        124,
+        192,
+        388,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_004.png",
+      "sha256": "c6ac71100e8f3fa4a67c101cc6ca85b68d0712734863b73b316d4bac779a79fb",
+      "alpha_bbox": [
+        129,
+        220,
+        436,
+        425
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_005.png",
+      "sha256": "43c93b22382fdc8c67bdfb84b71e946fff00045c5b22eb9e974d0ccdc56f08fb",
+      "alpha_bbox": [
+        150,
+        153,
+        373,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_006.png",
+      "sha256": "3b8a11a5fc9ebd605cfa404d6c3e327e40c6d0d776d0a892710f275c4bba7b4c",
+      "alpha_bbox": [
+        150,
+        134,
+        364,
+        431
+      ]
+    },
+    {
+      "file": "13-knockout/frames/ByteBrawler_Knockout_001.png",
+      "sha256": "abd53fb0f9d7a169a1c43e86b0e404cb2612247af83993b5b7b18a9a249c6ba3",
+      "alpha_bbox": [
+        141,
+        106,
+        340,
+        427
+      ]
+    },
+    {
+      "file": "13-knockout/frames/ByteBrawler_Knockout_002.png",
+      "sha256": "1e2fc27058ef66bad1cdc5db71e2cc28dd8b2ee9c561e701ef005ca79c206150",
+      "alpha_bbox": [
+        116,
+        110,
+        339,
+        430
+      ]
+    },
+    {
+      "file": "13-knockout/frames/ByteBrawler_Knockout_003.png",
+      "sha256": "cbe5808921bd3e0ca14c946c6a58105d3e50e00c7d5e50b569c3dd2ff5049c1f",
+      "alpha_bbox": [
+        94,
+        136,
+        391,
+        429
+      ]
+    },
+    {
+      "file": "13-knockout/frames/ByteBrawler_Knockout_004.png",
+      "sha256": "b6ff5ca3c514e80a1f621938aaeef421eefdcf87abf3c5d74ff21fa0ee362f41",
+      "alpha_bbox": [
+        74,
+        160,
+        385,
+        418
+      ]
+    },
+    {
+      "file": "13-knockout/frames/ByteBrawler_Knockout_005.png",
+      "sha256": "63875f6328e5ea11853ff0f027ff0c724abfa11161089f57f42f69413bf98948",
+      "alpha_bbox": [
+        104,
+        287,
+        412,
+        427
+      ]
+    },
+    {
+      "file": "13-knockout/frames/ByteBrawler_Knockout_006.png",
+      "sha256": "fc0c3074257700265c9a9208debddbc4e58b627171fe2c39b3fdfaad23fa7aaa",
+      "alpha_bbox": [
+        99,
+        312,
+        404,
+        429
+      ]
+    },
+    {
+      "file": "13-knockout/frames/ByteBrawler_Knockout_007.png",
+      "sha256": "0c1fa77f00f983e4f152628c3f9555e6063e2b23a968c47fa91717e6a833c087",
+      "alpha_bbox": [
+        88,
+        342,
+        413,
+        430
+      ]
+    },
+    {
+      "file": "13-knockout/frames/ByteBrawler_Knockout_008.png",
+      "sha256": "f6bfb92970bccf1aad61cf365168933712a8b8c59671061e040ee16f289848db",
+      "alpha_bbox": [
+        100,
+        350,
+        406,
+        428
+      ]
+    },
+    {
+      "file": "14-byte-kick/frames/ByteBrawler_ByteKick_001.png",
+      "sha256": "1fc6da8d8113b57eb01002c977839c55d3f30e8d89894343a543f72db50a0acd",
+      "alpha_bbox": [
+        127,
+        145,
+        356,
+        430
+      ]
+    },
+    {
+      "file": "14-byte-kick/frames/ByteBrawler_ByteKick_002.png",
+      "sha256": "0c203da057c8ef55b1bc3db0c44e9d6bd2c2902bb1c4048a7225f02d902ba3c9",
+      "alpha_bbox": [
+        129,
+        188,
+        344,
+        430
+      ]
+    },
+    {
+      "file": "14-byte-kick/frames/ByteBrawler_ByteKick_003.png",
+      "sha256": "dce0e80a5514811cdc0ea581a1b2e75ee861e65d3e8045f09b685466ae12d6c8",
+      "alpha_bbox": [
+        96,
+        123,
+        314,
+        369
+      ]
+    },
+    {
+      "file": "14-byte-kick/frames/ByteBrawler_ByteKick_004.png",
+      "sha256": "b7f5f875f1d91fc6822cd5a7cfca732337c58809b84f96bf7a77dc3b40d7c6eb",
+      "alpha_bbox": [
+        72,
+        147,
+        396,
+        382
+      ]
+    },
+    {
+      "file": "14-byte-kick/frames/ByteBrawler_ByteKick_005.png",
+      "sha256": "b796fd23311bce39b11e47281580a93bec3a9e74e6b8c697c80ca5b8bb90772b",
+      "alpha_bbox": [
+        140,
+        128,
+        356,
+        376
+      ]
+    },
+    {
+      "file": "14-byte-kick/frames/ByteBrawler_ByteKick_006.png",
+      "sha256": "08c234cbfa9fb5377eb813b486a78bd4358fee91027dcf34c87d0dc9583f366a",
+      "alpha_bbox": [
+        135,
+        128,
+        348,
+        414
+      ]
+    },
+    {
+      "file": "14-byte-kick/frames/ByteBrawler_ByteKick_007.png",
+      "sha256": "c0f56338fdaa330007e18fa2ee94ce6df3613e9168947493ce8454dc16a14871",
+      "alpha_bbox": [
+        115,
+        173,
+        380,
+        423
+      ]
+    },
+    {
+      "file": "14-byte-kick/frames/ByteBrawler_ByteKick_008.png",
+      "sha256": "67c024af6be70251ef051d1886f2199336122faad9473dd8d352757424ae3802",
+      "alpha_bbox": [
+        139,
+        140,
+        382,
+        423
+      ]
+    },
+    {
+      "file": "15-web-dash/frames/ByteBrawler_WebDash_001.png",
+      "sha256": "c61261bad6134f28d199abddfabc46df03bc2e0524ca50911162e619bb5c91de",
+      "alpha_bbox": [
+        109,
+        130,
+        351,
+        430
+      ]
+    },
+    {
+      "file": "15-web-dash/frames/ByteBrawler_WebDash_002.png",
+      "sha256": "28e3e0afd682bec01315920a6baa08688751510ff94b5cacdfa4d7a9941f9400",
+      "alpha_bbox": [
+        107,
+        173,
+        393,
+        419
+      ]
+    },
+    {
+      "file": "15-web-dash/frames/ByteBrawler_WebDash_003.png",
+      "sha256": "963b6afc7e277cfb5422839ab22a8d74ea0a9e9ed5d0dec8cbd47bffb5a2aa26",
+      "alpha_bbox": [
+        115,
+        215,
+        392,
+        420
+      ]
+    },
+    {
+      "file": "15-web-dash/frames/ByteBrawler_WebDash_004.png",
+      "sha256": "87c8caec4ad55f61c070a02befb9e8146292a82ff3d7da35ea9ef5d78a5178cd",
+      "alpha_bbox": [
+        102,
+        220,
+        441,
+        410
+      ]
+    },
+    {
+      "file": "15-web-dash/frames/ByteBrawler_WebDash_005.png",
+      "sha256": "ec723ecd247b86674cfb12bda13e39046f0603b3370b93cf8d20a1d62e066508",
+      "alpha_bbox": [
+        146,
+        194,
+        414,
+        422
+      ]
+    },
+    {
+      "file": "15-web-dash/frames/ByteBrawler_WebDash_006.png",
+      "sha256": "591ffe1dcc7277613cd635e977334bacf51ca7cf88597639831dfaa6ad31db2f",
+      "alpha_bbox": [
+        129,
+        135,
+        384,
+        431
+      ]
+    },
+    {
+      "file": "16-console-parry/frames/ByteBrawler_ConsoleParry_001.png",
+      "sha256": "7303a78e8d9d837bb217f3e3afe6473367eb286343579591a7a671d556940c6e",
+      "alpha_bbox": [
+        141,
+        122,
+        368,
+        431
+      ]
+    },
+    {
+      "file": "16-console-parry/frames/ByteBrawler_ConsoleParry_002.png",
+      "sha256": "e9bdca6ae400424eb8777cbb7e67cb122529751445fe244eb13926af4c0e07b2",
+      "alpha_bbox": [
+        129,
+        124,
+        379,
+        430
+      ]
+    },
+    {
+      "file": "16-console-parry/frames/ByteBrawler_ConsoleParry_003.png",
+      "sha256": "03bff65d28caf3d1d07eaa14fdc0bb1df512170d6f38bc44db4981e1c5ba5253",
+      "alpha_bbox": [
+        116,
+        124,
+        384,
+        431
+      ]
+    },
+    {
+      "file": "16-console-parry/frames/ByteBrawler_ConsoleParry_004.png",
+      "sha256": "4299a460c07cc5ae3b75a399e929f4577691058e345f43000ce007188240059f",
+      "alpha_bbox": [
+        147,
+        136,
+        386,
+        428
+      ]
+    },
+    {
+      "file": "16-console-parry/frames/ByteBrawler_ConsoleParry_005.png",
+      "sha256": "4575121b4c9f14ec39cf04974c34a0ffec2da582bd4ef759d949318d43e6d93e",
+      "alpha_bbox": [
+        137,
+        127,
+        359,
+        430
+      ]
+    },
+    {
+      "file": "16-console-parry/frames/ByteBrawler_ConsoleParry_006.png",
+      "sha256": "79d4982d862f5fa0d8ede59e696eee6d7cdd13ad61bae9944fe3cb53be63fd99",
+      "alpha_bbox": [
+        145,
+        134,
+        369,
+        428
+      ]
+    },
+    {
+      "file": "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_001.png",
+      "sha256": "f2b967f089e7d22033d0e0c7d3b13928bfe45d131362e9a0a57aaa0ee94d1dc1",
+      "alpha_bbox": [
+        161,
+        180,
+        379,
+        430
+      ]
+    },
+    {
+      "file": "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_002.png",
+      "sha256": "2ed96a0294ffb8bdbb7a0feafa4b87eccce1a2a21ff73f5474bf2a1daa12db2a",
+      "alpha_bbox": [
+        167,
+        240,
+        382,
+        430
+      ]
+    },
+    {
+      "file": "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_003.png",
+      "sha256": "5fc808071ad1b678b772682d0c42fddefc5c320bee41b0385b847cf16c5abc2b",
+      "alpha_bbox": [
+        153,
+        186,
+        358,
+        430
+      ]
+    },
+    {
+      "file": "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_004.png",
+      "sha256": "729540615d87acaec4a1fb040c930653c69bfc0bcef2a977fd34ad27a92eb57c",
+      "alpha_bbox": [
+        146,
+        98,
+        351,
+        430
+      ]
+    },
+    {
+      "file": "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_005.png",
+      "sha256": "638b4e55245a1bd43ab403b501c13455bcd857b7c525f5e42a3ddf7212a7bb96",
+      "alpha_bbox": [
+        173,
+        105,
+        363,
+        397
+      ]
+    },
+    {
+      "file": "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_006.png",
+      "sha256": "5af69a3c8f1f12da558ea66159c2e5f5ad67db3bfe047c294eae55c83daa7e8a",
+      "alpha_bbox": [
+        157,
+        169,
+        364,
+        399
+      ]
+    },
+    {
+      "file": "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_007.png",
+      "sha256": "681f781e2fed6a5c48d7bd9ae14fd12adcd29a536b3c125c59f31dae8e71d564",
+      "alpha_bbox": [
+        152,
+        233,
+        354,
+        408
+      ]
+    },
+    {
+      "file": "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_008.png",
+      "sha256": "fda421dffe76f1fc94fdb383260c2222c9f3eb4d168f9fafd76bac9d8b4936d6",
+      "alpha_bbox": [
+        144,
+        153,
+        362,
+        408
+      ]
+    },
+    {
+      "file": "18-data-stream/frames/ByteBrawler_DataStream_001.png",
+      "sha256": "d458273cbf4390c69364da2dd30f7e213d968ed312630caa17fa01405fc2ed10",
+      "alpha_bbox": [
+        123,
+        119,
+        347,
+        430
+      ]
+    },
+    {
+      "file": "18-data-stream/frames/ByteBrawler_DataStream_002.png",
+      "sha256": "7f9ae986ec5049c5256e0bb2936b3ce29f702c5cc3779367b9a3c578c20aaf8e",
+      "alpha_bbox": [
+        103,
+        136,
+        412,
+        430
+      ]
+    },
+    {
+      "file": "18-data-stream/frames/ByteBrawler_DataStream_003.png",
+      "sha256": "d07bf23da358df0b104665e47da0002107d46d769c3e88a9263c0d9443a4ce53",
+      "alpha_bbox": [
+        124,
+        136,
+        419,
+        426
+      ]
+    },
+    {
+      "file": "18-data-stream/frames/ByteBrawler_DataStream_004.png",
+      "sha256": "1f52403a8219cf2cb144b9a4aca5f91464d7005087d829ee69e14879e52b989f",
+      "alpha_bbox": [
+        94,
+        151,
+        396,
+        420
+      ]
+    },
+    {
+      "file": "18-data-stream/frames/ByteBrawler_DataStream_005.png",
+      "sha256": "86467416b8e372de0a2671572f0899ef535c2264ddd35ac4f51af521d04abb40",
+      "alpha_bbox": [
+        144,
+        189,
+        355,
+        402
+      ]
+    },
+    {
+      "file": "18-data-stream/frames/ByteBrawler_DataStream_006.png",
+      "sha256": "3543d5b41fbb94585a8b877caf3cc1349f1bddbf9d560be7d04ec1ff703e9f39",
+      "alpha_bbox": [
+        112,
+        151,
+        406,
+        417
+      ]
+    },
+    {
+      "file": "18-data-stream/frames/ByteBrawler_DataStream_007.png",
+      "sha256": "7273d2001799fd376d4c63d419f6687968abc4fb00a858771a3e46e87ca192e8",
+      "alpha_bbox": [
+        118,
+        159,
+        395,
+        420
+      ]
+    },
+    {
+      "file": "18-data-stream/frames/ByteBrawler_DataStream_008.png",
+      "sha256": "54852a4d111b5f7c15631df2ce27f22d0fe74b44159185f837ddae5c71635270",
+      "alpha_bbox": [
+        143,
+        130,
+        381,
+        431
+      ]
+    },
+    {
+      "file": "19-grid-sweep/frames/ByteBrawler_GridSweep_001.png",
+      "sha256": "75cee619642d0ea11b92f2b090ac06f60c967ede732b48da218ef60d8557199f",
+      "alpha_bbox": [
+        134,
+        120,
+        366,
+        428
+      ]
+    },
+    {
+      "file": "19-grid-sweep/frames/ByteBrawler_GridSweep_002.png",
+      "sha256": "8f567e7448893336fcb8335bd0c7b76099efe763f092db2e6b25f6cb7c6abc97",
+      "alpha_bbox": [
+        170,
+        164,
+        410,
+        425
+      ]
+    },
+    {
+      "file": "19-grid-sweep/frames/ByteBrawler_GridSweep_003.png",
+      "sha256": "23f1111cdaa0954140a47a9c2bc11b3cf0322ac37a57de34da3645390029b61b",
+      "alpha_bbox": [
+        141,
+        220,
+        405,
+        431
+      ]
+    },
+    {
+      "file": "19-grid-sweep/frames/ByteBrawler_GridSweep_004.png",
+      "sha256": "efd202e437ee71885717a0a0f2a11d7e74d2779c9867d1b1c8c48f8ee0d1b769",
+      "alpha_bbox": [
+        121,
+        205,
+        395,
+        420
+      ]
+    },
+    {
+      "file": "19-grid-sweep/frames/ByteBrawler_GridSweep_005.png",
+      "sha256": "bd24d6db51b3753ea57b10ddbb30b949b4e0925177b6fa788f8d809aaf4c626e",
+      "alpha_bbox": [
+        113,
+        194,
+        471,
+        412
+      ]
+    },
+    {
+      "file": "19-grid-sweep/frames/ByteBrawler_GridSweep_006.png",
+      "sha256": "21eea5d88ca8cedc2fb521f45b56b28369b62c8570b84c4c9f2b47d7117e1ce2",
+      "alpha_bbox": [
+        165,
+        186,
+        426,
+        403
+      ]
+    },
+    {
+      "file": "19-grid-sweep/frames/ByteBrawler_GridSweep_007.png",
+      "sha256": "3e26210ddedf629c42e7406bb3b51be405da55f71d5638a6699887e10badb313",
+      "alpha_bbox": [
+        171,
+        190,
+        420,
+        420
+      ]
+    },
+    {
+      "file": "19-grid-sweep/frames/ByteBrawler_GridSweep_008.png",
+      "sha256": "e1f6ab9170013e1c7189664f31af44bf0cd4bafd8f249d2d60ed892990d01281",
+      "alpha_bbox": [
+        145,
+        128,
+        371,
+        431
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_001.png",
+      "sha256": "b0caeea0e97d88a482199f244282f1caad6e4f31535bcaa61156e7b5ff67f183",
+      "alpha_bbox": [
+        141,
+        132,
+        369,
+        430
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_002.png",
+      "sha256": "af47e818be7e9994c9e153490602b36201975afef6e2636398e883c489db0e34",
+      "alpha_bbox": [
+        153,
+        145,
+        384,
+        430
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_003.png",
+      "sha256": "02669174b00720d1d316324a6f529b63c75c57450960e1f616903183a0274f92",
+      "alpha_bbox": [
+        154,
+        139,
+        358,
+        431
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_004.png",
+      "sha256": "29ff0342d7459f85600fc9f6200067795481ab1506c3674e9f69c1169550fa67",
+      "alpha_bbox": [
+        128,
+        147,
+        363,
+        431
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_005.png",
+      "sha256": "3bbcdaea4d309f159a9621a42b239e079d5d45a90d0adf2bc90bb37f83f95e14",
+      "alpha_bbox": [
+        140,
+        154,
+        399,
+        431
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_006.png",
+      "sha256": "65e146e71feae1d31f85882a7e83132468ba26f382ccf3285d022dd06d266ccc",
+      "alpha_bbox": [
+        136,
+        156,
+        414,
+        430
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_007.png",
+      "sha256": "691b4426c79cdfcb1105677a1a6a8905cbad80e248d696cd812257f2f20181dc",
+      "alpha_bbox": [
+        108,
+        157,
+        422,
+        431
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_008.png",
+      "sha256": "e0861c30bb92a6a0061fc25038b144becc31d17d77f91dbc6686e13f65e6604a",
+      "alpha_bbox": [
+        110,
+        162,
+        403,
+        431
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_009.png",
+      "sha256": "9fe160d204fd7ed03be92b1328667b761afb1cd9cee7f4e73ecd7957ddfa3d63",
+      "alpha_bbox": [
+        123,
+        150,
+        457,
+        430
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_010.png",
+      "sha256": "7b1a405b7ca145010cb6fca5c49782bebb970c1d58853948a0c39d49c345bc97",
+      "alpha_bbox": [
+        157,
+        147,
+        398,
+        430
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_011.png",
+      "sha256": "fca2dd7dc7e0d6a9299dbb9533a36aa104a74c320b8206a629cc21f4f4b7519b",
+      "alpha_bbox": [
+        151,
+        147,
+        366,
+        430
+      ]
+    },
+    {
+      "file": "20-viral-upload/frames/ByteBrawler_ViralUpload_012.png",
+      "sha256": "e937bf554ebcb4acff86160e013a9c03f00e94bd89919a4201fa9bfc409f1ade",
+      "alpha_bbox": [
+        150,
+        143,
+        370,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_001.png",
+      "sha256": "3a263fac2dcf02b46e64664736a867c60c318199c90170080498e831bd43881b",
+      "alpha_bbox": [
+        177,
+        128,
+        347,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_002.png",
+      "sha256": "46bed13de695b46b4450f925052082539ee40fd6a5290fb9e9de3a46005e48fd",
+      "alpha_bbox": [
+        171,
+        131,
+        339,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_003.png",
+      "sha256": "bda883e10807c6c0852edcad148dd2d176ffd8d56680e1f1b3e51a40621b340b",
+      "alpha_bbox": [
+        169,
+        130,
+        337,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_004.png",
+      "sha256": "11a3ead8af0a201713d4164d2332d5f4f20a3f41a3fd998db88de952a0cbadf3",
+      "alpha_bbox": [
+        171,
+        131,
+        335,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_005.png",
+      "sha256": "cdb0ee40356cbbb1a69002097b3d9d245c363e9981954ecc5498764bc1d1a6b8",
+      "alpha_bbox": [
+        184,
+        128,
+        352,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_006.png",
+      "sha256": "92bf4e638d2b4e310048ee8e5c6de837f7f2301b80c43b77b6d54cdcbdd15da1",
+      "alpha_bbox": [
+        163,
+        117,
+        378,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_007.png",
+      "sha256": "a6df733f7016d560e21cab0fc7bf08201aa7bee4230e3548164ab4dedc7b8750",
+      "alpha_bbox": [
+        155,
+        134,
+        413,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_008.png",
+      "sha256": "492e403ded6a1f6ebb377f2e909791cbe5dbf58c3784d15cf5ef24e50a437484",
+      "alpha_bbox": [
+        178,
+        129,
+        338,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_009.png",
+      "sha256": "2e25a5acaaf3e269c6003324d4108f63210ab1f876a9a4058261b6e3ab001221",
+      "alpha_bbox": [
+        169,
+        127,
+        349,
+        430
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_010.png",
+      "sha256": "76e4e03cc4d3799dd751b908a10a76692538308c22c010b69400098bd5f983ad",
+      "alpha_bbox": [
+        173,
+        126,
+        346,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_011.png",
+      "sha256": "c655f872fcb6091bdccd37ee393457fbdfef4b853c86100e6d4a53ed5cf41d8d",
+      "alpha_bbox": [
+        162,
+        126,
+        339,
+        431
+      ]
+    },
+    {
+      "file": "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_012.png",
+      "sha256": "21f99b669e5963e7bb675bf195261531e8e90cbf27f88162798f968850917386",
+      "alpha_bbox": [
+        139,
+        138,
+        358,
+        430
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_001.png",
+      "sha256": "e00e6d7b08252ba99b41c5d1fedb3becbad3d3287cbcace4795d3f95cf3b4cb6",
+      "alpha_bbox": [
+        152,
+        113,
+        376,
+        429
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_002.png",
+      "sha256": "6eedc377844956a773626e4912c548a74a5a5fe919929056c6e7ac4d70e8c0ca",
+      "alpha_bbox": [
+        140,
+        113,
+        360,
+        429
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_003.png",
+      "sha256": "390a9180274f6033c2e3c1ede01039722871f8e7da9b5e7c15b336f6cbe27323",
+      "alpha_bbox": [
+        138,
+        118,
+        364,
+        429
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_004.png",
+      "sha256": "ed6b6fb3f94420a1122959d61c95d95d6c015efbb847d18e4b94f19a58e92145",
+      "alpha_bbox": [
+        122,
+        126,
+        348,
+        431
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_005.png",
+      "sha256": "dcb55bdeb56e0d57ee928cb1fa3a9ed3459fdd8f5925daac1c43ddcf6e290ae0",
+      "alpha_bbox": [
+        92,
+        128,
+        400,
+        430
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_006.png",
+      "sha256": "0a0ad27c388edc3bf811bdefa4cfdc8c000f2d27cb198963471b594b665e4c07",
+      "alpha_bbox": [
+        107,
+        144,
+        368,
+        430
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_007.png",
+      "sha256": "78a8af8053f1392dcdc868ba5a141f906ade398fb2ca10349f73498a83ec99db",
+      "alpha_bbox": [
+        142,
+        144,
+        385,
+        427
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_008.png",
+      "sha256": "0fd56b515db3d56c26f7e06b7860cec86d438df6f04671c200765db4798d0971",
+      "alpha_bbox": [
+        141,
+        146,
+        369,
+        428
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_009.png",
+      "sha256": "995a462d1821bed53854e91438c3de71e84ca235999b9552cd91469225aad28e",
+      "alpha_bbox": [
+        132,
+        144,
+        363,
+        427
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_010.png",
+      "sha256": "398a58afab04be2e36d2edc288187075fa1a41305dd1e5c5c5c468c85e664c2c",
+      "alpha_bbox": [
+        133,
+        145,
+        354,
+        429
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_011.png",
+      "sha256": "27d639fb347b51522b3f8a09bc3f9741a302a5cb3795a489f577bf44aa5b5e4c",
+      "alpha_bbox": [
+        117,
+        147,
+        345,
+        431
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_012.png",
+      "sha256": "a8646cae6222b820135d35c57f915b8ea528a72bba5b8a1c85dcff602ffab19e",
+      "alpha_bbox": [
+        125,
+        144,
+        365,
+        426
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_013.png",
+      "sha256": "9e835fe30909ba3ccbfee041fa4bd557c4407b093d8d2ea5ac5babd5667a0ce8",
+      "alpha_bbox": [
+        168,
+        152,
+        356,
+        430
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_014.png",
+      "sha256": "035d4b0bf8af871534251fcf510add41ddede4249300cd3a495d8ece312c132d",
+      "alpha_bbox": [
+        158,
+        168,
+        362,
+        431
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_015.png",
+      "sha256": "3821b4661c9e85ef61112725a8aa0853df914c72b80bf31e25d88211d8469634",
+      "alpha_bbox": [
+        145,
+        165,
+        337,
+        430
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_016.png",
+      "sha256": "80739105a3e4eb2a83ccf646ffa4cb67f2e9e8753c29b11ad6a9335bf62efd49",
+      "alpha_bbox": [
+        129,
+        168,
+        336,
+        425
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_017.png",
+      "sha256": "4338befcf0e6e21e650fba7b24eb460d21c71bbc5aa0cf956491cb10a4caf55d",
+      "alpha_bbox": [
+        136,
+        201,
+        342,
+        424
+      ]
+    },
+    {
+      "file": "22-global-sync/frames/ByteBrawler_GlobalSync_018.png",
+      "sha256": "63133edc46f7d095053c73b8b1ec567014b63475f30a0a9c2a5740dd48e4cae2",
+      "alpha_bbox": [
+        142,
+        168,
+        341,
+        423
+      ]
+    }
+  ],
+  "source_edge_flags": [],
+  "effects": [
+    {
+      "file": "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_001.png",
+      "sha256": "44f1a447717f6f029641783549a98d21f9a9f46294e1a4d81754c8ae22dbc1b3"
+    },
+    {
+      "file": "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_002.png",
+      "sha256": "3554314c2407de7567480fa6e611bee3c9e1c557fdbe023eb13682304f3ee3bf"
+    },
+    {
+      "file": "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_003.png",
+      "sha256": "594946ae8123a5e4caae99d6704cc4b1c30892fbbaf5f2b2356b8e6327d6fb7a"
+    },
+    {
+      "file": "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_004.png",
+      "sha256": "5c24444dd9b0ba515cfb514aa88e0485213d81646609eac1fee21dc3642d7b96"
+    },
+    {
+      "file": "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_005.png",
+      "sha256": "95a1ba77d0c12c731718d5762f0880b42bf20f859a18fadb6672fef116ecee59"
+    },
+    {
+      "file": "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_006.png",
+      "sha256": "05ed2c130bffa9b92c1fb41c7c54016e7f770fee3ca0ca4ebfee9e08df613b52"
+    },
+    {
+      "file": "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_007.png",
+      "sha256": "7689c215fd5cd4f5b90750242fc8e8e8100891f682237c9a7edd571ab04a1008"
+    },
+    {
+      "file": "effects/ConsoleExplosion/frames/ByteBrawler_FX_ConsoleExplosion_008.png",
+      "sha256": "4fe50de7cca46bd52a9f865628516297c6f1aeaae9a67a6fab38a5e056c653d5"
+    },
+    {
+      "file": "effects/ConsoleProjectile/frames/ByteBrawler_FX_ConsoleProjectile_001.png",
+      "sha256": "9ea74d5de7029dea69da8a9d2da09d998482effe0b982c146266d7d1e8c1ec6a"
+    },
+    {
+      "file": "effects/ConsoleProjectile/frames/ByteBrawler_FX_ConsoleProjectile_002.png",
+      "sha256": "9faf55f2aef8f456b0ccb0842ec873a2928b091f00d3654825f0a7db74ae9b04"
+    },
+    {
+      "file": "effects/ConsoleProjectile/frames/ByteBrawler_FX_ConsoleProjectile_003.png",
+      "sha256": "3cf2dfc8b4c3947cad423e516c63476c56978751bf54f746c09129de1cba110b"
+    },
+    {
+      "file": "effects/ConsoleProjectile/frames/ByteBrawler_FX_ConsoleProjectile_004.png",
+      "sha256": "4926b14b2dbb50277dcdbb5bab6a4a54ac233ca68c500803d43691132744df2c"
+    },
+    {
+      "file": "effects/ConsoleProjectile/frames/ByteBrawler_FX_ConsoleProjectile_005.png",
+      "sha256": "3175021242ae7e90d2967e02dcc9a26ac30446034125397ad97faae8baac2e05"
+    },
+    {
+      "file": "effects/ConsoleProjectile/frames/ByteBrawler_FX_ConsoleProjectile_006.png",
+      "sha256": "b3f3f28288d702c14b821d9cf25f1f646cd59bed5711f008391da99ade42f2fd"
+    },
+    {
+      "file": "effects/Flashbang/frames/ByteBrawler_FX_Flashbang_001.png",
+      "sha256": "b61d4fe82f7faf45b0449aac6bf8351a28f8951865c67d73db0396d87ef27466"
+    },
+    {
+      "file": "effects/Flashbang/frames/ByteBrawler_FX_Flashbang_002.png",
+      "sha256": "d99307ff38311e4748b3005dd8aa4c5b2f105af9b87065e3db0b08685a6ceacd"
+    },
+    {
+      "file": "effects/Flashbang/frames/ByteBrawler_FX_Flashbang_003.png",
+      "sha256": "d8b1254736b2e5e9a2e0c4d1eb8847a204f20f28d63a8cc60f857afa98e24ee4"
+    },
+    {
+      "file": "effects/Flashbang/frames/ByteBrawler_FX_Flashbang_004.png",
+      "sha256": "1469b015185062e0f591d65fb36e3dcf0c2ba44d8a9e2c8b47e90be8754f7179"
+    },
+    {
+      "file": "effects/Flashbang/frames/ByteBrawler_FX_Flashbang_005.png",
+      "sha256": "2d9b542ab036d7fdd56def15afdcd40dd28ab660715f46d5e04cf434afc688fa"
+    },
+    {
+      "file": "effects/Flashbang/frames/ByteBrawler_FX_Flashbang_006.png",
+      "sha256": "a0a770aad2d8baca38fcb3a760c17827b01f257e73a2ea96a7a02fff6118a203"
+    },
+    {
+      "file": "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_001.png",
+      "sha256": "e41e581310fef063b5f8842c20efbcd49240f99d2fe2992eaea1d61c4810ec30"
+    },
+    {
+      "file": "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_002.png",
+      "sha256": "3ca16b5429d8303f54dcbf1dfef36a0fe59beb5d44dfc45f839bf5af220c5e5c"
+    },
+    {
+      "file": "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_003.png",
+      "sha256": "6a53d3b7e1853abcfb077ac0333bfcb2d378716795e7d0ebf830b5fb9d2d5654"
+    },
+    {
+      "file": "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_004.png",
+      "sha256": "adf606135a3527b5bdadf9a3cdc3b33c8d7e25213db73ecd3af19b8f92daea64"
+    },
+    {
+      "file": "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_005.png",
+      "sha256": "96257141d2125b1c7690b7175d22e0f854ccab18b01405e18f518c73d1aa7434"
+    },
+    {
+      "file": "effects/GlitchTransition/frames/ByteBrawler_FX_GlitchTransition_006.png",
+      "sha256": "4d135239e23ffba80790891a4ee6729baa89694a4873126adaf25951b500272c"
+    },
+    {
+      "file": "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_001.png",
+      "sha256": "f771def4e3c1256dba431a71afa1c90e0845ebb84f21c3b99bf4c564e08c0d5b"
+    },
+    {
+      "file": "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_002.png",
+      "sha256": "2655f9d57b3220e0eb15420edcbfaefd5fd7352baae4bfadde3cbcaef5c13c96"
+    },
+    {
+      "file": "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_003.png",
+      "sha256": "3c86b158e242da90d5703db3c6fa6f6b9fc50ec9c06220ddcbc68ecd919689d2"
+    },
+    {
+      "file": "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_004.png",
+      "sha256": "4aebad5d41170de64be2446eeb0272eb2b774fc9ef8238a9705b403c96f4a0f5"
+    },
+    {
+      "file": "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_005.png",
+      "sha256": "950fea077c73f3d279763401e0dc8c107194a249ce15a7770439f8c978ceb2d0"
+    },
+    {
+      "file": "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_006.png",
+      "sha256": "c240ee274d512dd4bdeaf0aa1eaec2baf1c04baa88dcbf630ecf780966693857"
+    },
+    {
+      "file": "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_007.png",
+      "sha256": "5400a0bf059c17f3eafc28c461a7f706d425943e992fb2a181b7f42209618b70"
+    },
+    {
+      "file": "effects/GlobalSyncDetonation/frames/ByteBrawler_FX_GlobalSyncDetonation_008.png",
+      "sha256": "74260a51ea67487e9349dcc27dae19e52201c03ed4981aa598bb2ca867de1642"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_001.png",
+      "sha256": "713bb51a0b29d3ea6e20652761b22f63c1a642abd7fb8530d53c938f38a0c441"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_002.png",
+      "sha256": "cb4e89af4e31f4b3f6150820d25d99d2ae568da1fb7aba20479cd65f3723fb2d"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_003.png",
+      "sha256": "d03b046d67dfb7ffdd4b522c542159dc57cf53040e49be56fc8192d842e503cb"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_004.png",
+      "sha256": "3c6ea4d5bc8ef52dc7fcf3e703be9b5183795a878d05481c8485594b7e72c949"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_005.png",
+      "sha256": "61c705af4facfd14997abb24e650d9aaff6334c8572bc74b8f959a722aeb6d61"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_006.png",
+      "sha256": "3545b490c3d49d6fd2b024b23bc82ce9791720e984086c63ac597215541a56da"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_007.png",
+      "sha256": "ab65c9269e9826bd1f75873aae9163db0b7cc4ed112a3630b2630d3abd1e2c2e"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_008.png",
+      "sha256": "5d7cf0199e8ef9b71e5aeb4680c60a1a87c4d0e9f123470b29522b38e6b1e2bc"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_009.png",
+      "sha256": "f539fc95598e279a7439f66df86d198426a5d1ff578a8cd6cca9c0544fa089c2"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_010.png",
+      "sha256": "8a1bdfeaad7b8ce10c74e67734f85276a7cc9c1e916ed26ed19094d6affb7a35"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_011.png",
+      "sha256": "c0ae0bac74ea097671fa6ad22157bc84ae35f6e67f7ecd6f5537bd2aa9f04582"
+    },
+    {
+      "file": "effects/GlobalSyncMonitor/frames/ByteBrawler_FX_GlobalSyncMonitor_012.png",
+      "sha256": "2bd5ce7b1ddefe3febd6806c4d8e4bae49d0983e009e7f324f7258222a80d32a"
+    },
+    {
+      "file": "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_001.png",
+      "sha256": "97405c552335bc2a62c9e5b91e4d28c4811b3e4d05e2b408e4b7af858f19d6d6"
+    },
+    {
+      "file": "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_002.png",
+      "sha256": "fb7bd9c07bd0fecd67ac94b285a1a27666288e754d7eb8b2ea56aa9bb06a811d"
+    },
+    {
+      "file": "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_003.png",
+      "sha256": "b4c1f61170d882c4a1a76ae3f536be85f1a993a13405205fe8fe28f404e6ce0a"
+    },
+    {
+      "file": "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_004.png",
+      "sha256": "e0c84e996117b34eb9daae78cc3483c48f9cde4281525f8d97f836c8733f2177"
+    },
+    {
+      "file": "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_005.png",
+      "sha256": "d92e3ed2baf7e795af31dcb4b9f3a3cda396d7dcece95546ae55305a7668f679"
+    },
+    {
+      "file": "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_006.png",
+      "sha256": "5f372474db9a85cfeffeeef44539e689e0876917461092a0c4c37af0dc608179"
+    },
+    {
+      "file": "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_007.png",
+      "sha256": "edf301f51ee510f03de8788ab00af2e2d123140c4f9483581517620611af1ffd"
+    },
+    {
+      "file": "effects/PixelDrone/frames/ByteBrawler_FX_PixelDrone_008.png",
+      "sha256": "0d9fab659815669c16dc12ebaf68c42a84b246ce573916fc3b7fb08da2eff2b2"
+    },
+    {
+      "file": "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_001.png",
+      "sha256": "c1bacef96b3b15b010a5050174bbdcaa2f53e276a9fa78a0c8b23542045ec5bc"
+    },
+    {
+      "file": "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_002.png",
+      "sha256": "ec82a17f1211db00069c77fce4492e1cefbdbea66395856907ca460561790b9f"
+    },
+    {
+      "file": "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_003.png",
+      "sha256": "2cc74f47db55b6a0ac3b4237b54603fbc8188bf5fd32a60049ea65c53c421e1b"
+    },
+    {
+      "file": "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_004.png",
+      "sha256": "c39e1195f8039d7a41835bcd186c203f10421e0018553bdb0ebdea8603c22b27"
+    },
+    {
+      "file": "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_005.png",
+      "sha256": "26d76d846cd2c424703e7f533133cb1c7da2554d6978faf2af54845cd7ce3feb"
+    },
+    {
+      "file": "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_006.png",
+      "sha256": "51162889e451bd874578e256c4480a4349e71510c8f3e95ebdfa23ad64046714"
+    }
+  ],
+  "effect_frame_count": 60
+}

@@ -1,0 +1,18 @@
+{
+  "action": "Tenderizer",
+  "folder": "14-tenderizer",
+  "frame_count": 8,
+  "description": "rapid series of heavy alternating open palm slaps to right at chest height, visible left/right hand changes and body weight; recover",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "14-tenderizer/frames/SauceBoss_Tenderizer_001.png",
+    "14-tenderizer/frames/SauceBoss_Tenderizer_002.png",
+    "14-tenderizer/frames/SauceBoss_Tenderizer_003.png",
+    "14-tenderizer/frames/SauceBoss_Tenderizer_004.png",
+    "14-tenderizer/frames/SauceBoss_Tenderizer_005.png",
+    "14-tenderizer/frames/SauceBoss_Tenderizer_006.png",
+    "14-tenderizer/frames/SauceBoss_Tenderizer_007.png",
+    "14-tenderizer/frames/SauceBoss_Tenderizer_008.png"
+  ]
+}

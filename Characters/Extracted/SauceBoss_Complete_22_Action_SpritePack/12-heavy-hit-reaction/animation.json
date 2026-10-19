@@ -1,0 +1,18 @@
+{
+  "action": "HeavyHitReaction",
+  "folder": "12-heavy-hit-reaction",
+  "frame_count": 8,
+  "description": "heavy chest blow stagger, head back, arms open, stumbling back, doubled over, recover footing",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_001.png",
+    "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_002.png",
+    "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_003.png",
+    "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_004.png",
+    "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_005.png",
+    "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_006.png",
+    "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_007.png",
+    "12-heavy-hit-reaction/frames/SauceBoss_HeavyHitReaction_008.png"
+  ]
+}

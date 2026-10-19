@@ -1,0 +1,157 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+== byte_brawler
+  5L                         strike    normal    su/ac/rc=3/2/9 dmg=24 reach hit=60..180 
+  5L2                        strike    normal    su/ac/rc=3/4/8 dmg=26 reach hit=60..180 
+  5L3                        strike    normal    su/ac/rc=6/5/11 dmg=33 reach hit=60..210 
+  5K                         strike    normal    su/ac/rc=6/5/12 dmg=37 reach hit=60..240 
+  5H                         strike    normal    su/ac/rc=9/6/14 dmg=62 reach hit=60..210 
+  2L                         strike    normal    su/ac/rc=3/4/8 dmg=22 reach hit=60..180 
+  2K                         strike    normal    su/ac/rc=6/5/11 dmg=41 reach hit=60..210 
+  2H                         strike    normal    su/ac/rc=9/6/13 dmg=56 reach hit=60..210 
+  jL                         strike    normal    su/ac/rc=3/9/8 dmg=26 reach hit=60..180 
+  jM                         strike    normal    su/ac/rc=6/9/12 dmg=39 reach hit=60..240 
+  jH                         strike    normal    su/ac/rc=9/9/13 dmg=54 reach hit=60..240 
+  jK                         strike    normal    su/ac/rc=6/9/11 dmg=33 reach hit=60..210 
+  Viral Upload               projectile super     su/ac/rc=12/6/23 dmg=216 reach hit=60..520 
+  The Trendsetter            projectile super     su/ac/rc=20/6/21 dmg=216 reach hit=60..520 
+  Global Sync                strike    finisher  su/ac/rc=38/12/9 dmg=394 reach hit=60..520 
+  Byte Kick                  strike    regular   su/ac/rc=6/5/18 dmg=75 reach hit=60..380 
+  Console Parry              parry     regular   su/ac/rc=5/2/20 dmg=0 reach hit=- (utility) fx=
+  Retro Uppercut             rising    regular   su/ac/rc=7/7/22 dmg=84 reach hit=60..440 
+  Grid Sweep                 strike    regular   su/ac/rc=8/6/24 dmg=75 reach hit=60..440 
+  Web Dash                   dash      regular   su/ac/rc=5/8/15 dmg=61 reach hit=60..440 
+  Data Stream                teleport  regular   su/ac/rc=10/7/28 dmg=54 reach hit=60..520 
+== iron_bastion
+  5L                         strike    normal    su/ac/rc=6/3/11 dmg=29 reach hit=60..280 
+  5L2                        strike    normal    su/ac/rc=6/4/8 dmg=31 reach hit=60..280 
+  5L3                        strike    normal    su/ac/rc=6/5/11 dmg=40 reach hit=60..210 
+  5K                         strike    normal    su/ac/rc=6/5/11 dmg=44 reach hit=60..240 
+  5H                         strike    normal    su/ac/rc=9/6/13 dmg=73 reach hit=60..210 
+  2L                         strike    normal    su/ac/rc=6/4/8 dmg=26 reach hit=60..280 
+  2K                         strike    normal    su/ac/rc=9/3/11 dmg=49 reach hit=60..280 
+  2H                         strike    normal    su/ac/rc=9/6/13 dmg=67 reach hit=60..210 
+  jL                         strike    normal    su/ac/rc=3/9/8 dmg=31 reach hit=60..180 
+  jM                         strike    normal    su/ac/rc=6/9/12 dmg=47 reach hit=60..280 
+  jH                         strike    normal    su/ac/rc=9/9/13 dmg=64 reach hit=60..240 
+  jK                         strike    normal    su/ac/rc=6/9/11 dmg=40 reach hit=60..240 
+  Bulletproof                buff      super     su/ac/rc=20/0/21 dmg=0 reach hit=- (utility) fx=buff
+  Vanguard Strike            dash      super     su/ac/rc=20/7/14 dmg=257 reach hit=60..520 
+  The Gold Mine              strike    finisher  su/ac/rc=29/10/20 dmg=470 reach hit=60..520 
+  Shield Charge              dash      regular   su/ac/rc=8/4/11 dmg=72 reach hit=60..320 
+  Basement Slam              strike    regular   su/ac/rc=8/4/11 dmg=89 reach hit=60..440 
+  Club Sweep                 strike    regular   su/ac/rc=8/4/11 dmg=89 reach hit=60..440 
+  Riot Uppercut              rising    regular   su/ac/rc=8/4/11 dmg=100 reach hit=60..440 
+  Iron Stand                 teleport  regular   su/ac/rc=10/7/15 dmg=64 reach hit=60..520 
+  Tactical Stomp             projectile regular   su/ac/rc=8/4/11 dmg=78 reach hit=60..520 
+== sauce_boss
+  5L                         strike    normal    su/ac/rc=4/4/8 dmg=27 reach hit=60..240 
+  5L2                        strike    normal    su/ac/rc=4/4/8 dmg=29 reach hit=60..240 
+  5L3                        strike    normal    su/ac/rc=9/5/11 dmg=38 reach hit=60..280 
+  5K                         strike    normal    su/ac/rc=9/5/11 dmg=42 reach hit=60..280 
+  5H                         strike    normal    su/ac/rc=13/6/13 dmg=69 reach hit=60..280 
+  2L                         strike    normal    su/ac/rc=4/4/8 dmg=25 reach hit=60..280 
+  2K                         strike    normal    su/ac/rc=9/5/11 dmg=46 reach hit=60..240 
+  2H                         strike    normal    su/ac/rc=13/6/13 dmg=63 reach hit=60..280 
+  jL                         strike    normal    su/ac/rc=3/9/8 dmg=29 reach hit=60..180 
+  jM                         strike    normal    su/ac/rc=6/9/12 dmg=44 reach hit=60..210 
+  jH                         strike    normal    su/ac/rc=9/9/13 dmg=61 reach hit=60..210 
+  jK                         strike    normal    su/ac/rc=6/9/11 dmg=38 reach hit=60..180 
+  The Feast                  grab      super     su/ac/rc=30/10/20 dmg=275 reach hit=60..520 
+  Heavy Market               projectile super     su/ac/rc=27/9/19 dmg=243 reach hit=60..520 
+  The Masterpiece            strike    finisher  su/ac/rc=45/16/29 dmg=445 reach hit=60..520 
+  Tenderizer                 strike    regular   su/ac/rc=14/7/19 dmg=84 reach hit=60..520 
+  Platter Slide              dash      regular   su/ac/rc=10/5/15 dmg=68 reach hit=60..380 
+  Cleaver Sweep              strike    regular   su/ac/rc=14/7/19 dmg=84 reach hit=60..520 
+  Kitchen Rise               grab      regular   su/ac/rc=14/7/19 dmg=127 reach hit=60..520 
+  Smoke Screen               teleport  regular   su/ac/rc=16/7/26 dmg=61 reach hit=60..520 
+  Order Up                   parry     regular   su/ac/rc=10/14/20 dmg=0 reach hit=- (utility) fx=
+== nocturne
+  5L                         strike    normal    su/ac/rc=5/2/8 dmg=26 reach hit=60..280 
+  5L2                        strike    normal    su/ac/rc=3/4/8 dmg=28 reach hit=60..280 
+  5L3                        strike    normal    su/ac/rc=6/5/11 dmg=36 reach hit=60..240 
+  5K                         strike    normal    su/ac/rc=6/5/12 dmg=40 reach hit=60..280 
+  5H                         strike    normal    su/ac/rc=9/6/13 dmg=66 reach hit=60..240 
+  2L                         strike    normal    su/ac/rc=5/4/8 dmg=24 reach hit=60..280 
+  2K                         strike    normal    su/ac/rc=6/5/13 dmg=44 reach hit=60..240 
+  2H                         strike    normal    su/ac/rc=9/6/13 dmg=60 reach hit=60..240 
+  jL                         strike    normal    su/ac/rc=3/9/8 dmg=28 reach hit=60..210 
+  jM                         strike    normal    su/ac/rc=6/9/12 dmg=42 reach hit=60..240 
+  jH                         strike    normal    su/ac/rc=9/9/13 dmg=58 reach hit=60..210 
+  jK                         strike    normal    su/ac/rc=6/9/11 dmg=36 reach hit=60..210 
+  Rage Subgenre              buff      super     su/ac/rc=16/0/20 dmg=0 reach hit=- (utility) fx=buff
+  Crimson Stage              projectile super     su/ac/rc=18/12/28 dmg=230 reach hit=60..520 
+  The Narcissist             strike    finisher  su/ac/rc=24/4/40 dmg=420 reach hit=60..520 
+  Fang Slash                 strike    regular   su/ac/rc=6/3/12 dmg=80 reach hit=60..380 
+  Shadow Step                teleport  regular   su/ac/rc=7/7/12 dmg=58 reach hit=60..520 
+  Vamp Kick                  divekick  regular   su/ac/rc=8/6/16 dmg=80 reach hit=60..320 
+  Goth Uppercut              rising    regular   su/ac/rc=7/5/23 dmg=90 reach hit=60..440 
+  Low Spikes                 projectile regular   su/ac/rc=14/12/18 dmg=70 reach hit=60..520 
+  Mist Displace              teleport  regular   su/ac/rc=6/7/14 dmg=58 reach hit=60..520 
+== silent_verse
+  5L                         strike    normal    su/ac/rc=5/2/8 dmg=26 reach hit=60..280 
+  5L2                        strike    normal    su/ac/rc=5/2/8 dmg=28 reach hit=60..210 
+  5L3                        strike    normal    su/ac/rc=6/5/11 dmg=36 reach hit=60..180 
+  5K                         strike    normal    su/ac/rc=6/5/15 dmg=40 reach hit=60..240 
+  5H                         strike    normal    su/ac/rc=9/6/19 dmg=66 reach hit=60..180 
+  2L                         strike    normal    su/ac/rc=5/4/8 dmg=24 reach hit=60..240 
+  2K                         strike    normal    su/ac/rc=9/3/12 dmg=44 reach hit=60..240 
+  2H                         strike    normal    su/ac/rc=9/6/19 dmg=60 reach hit=60..180 
+  jL                         strike    normal    su/ac/rc=3/9/8 dmg=28 reach hit=60..180 
+  jM                         strike    normal    su/ac/rc=6/9/12 dmg=42 reach hit=60..240 
+  jH                         strike    normal    su/ac/rc=9/9/13 dmg=58 reach hit=60..240 
+  jK                         strike    normal    su/ac/rc=6/9/11 dmg=36 reach hit=60..210 
+  The Pulitzer               strike    super     su/ac/rc=7/18/17 dmg=230 reach hit=60..520 
+  Control The Narrative      buff      super     su/ac/rc=18/0/38 dmg=0 reach hit=- (utility) fx=buff
+  The Masterpiece            strike    finisher  su/ac/rc=43/12/53 dmg=420 reach hit=60..520 
+  Poetic Jab                 strike    regular   su/ac/rc=4/4/8 dmg=80 reach hit=60..380 
+  Low Stance                 dash      regular   su/ac/rc=6/9/26 dmg=65 reach hit=60..440 
+  Acrobatic Flip             rising    regular   su/ac/rc=8/8/22 dmg=90 reach hit=60..440 
+  Zen Palm                   projectile regular   su/ac/rc=8/7/14 dmg=70 reach hit=60..520 
+  Focus Guard                parry     regular   su/ac/rc=7/2/15 dmg=0 reach hit=- (utility) fx=
+  Verse Shift                teleport  regular   su/ac/rc=10/7/25 dmg=58 reach hit=60..440 
+== tidal_captain
+  5L                         strike    normal    su/ac/rc=5/2/8 dmg=24 reach hit=60..210 
+  5L2                        strike    normal    su/ac/rc=5/2/8 dmg=26 reach hit=60..180 
+  5L3                        strike    normal    su/ac/rc=6/5/11 dmg=33 reach hit=60..210 
+  5K                         strike    normal    su/ac/rc=6/5/11 dmg=37 reach hit=60..240 
+  5H                         strike    normal    su/ac/rc=9/6/14 dmg=62 reach hit=60..210 
+  2L                         strike    normal    su/ac/rc=5/4/8 dmg=22 reach hit=60..210 
+  2K                         strike    normal    su/ac/rc=6/3/14 dmg=41 reach hit=60..180 
+  2H                         strike    normal    su/ac/rc=9/6/13 dmg=56 reach hit=60..210 
+  jL                         strike    normal    su/ac/rc=3/9/8 dmg=26 reach hit=60..180 
+  jM                         strike    normal    su/ac/rc=6/9/12 dmg=39 reach hit=60..240 
+  jH                         strike    normal    su/ac/rc=9/9/13 dmg=54 reach hit=60..240 
+  jK                         strike    normal    su/ac/rc=6/9/11 dmg=33 reach hit=60..210 
+  The Yacht Party            projectile super     su/ac/rc=20/6/21 dmg=216 reach hit=60..520 
+  Neon Aquarium              projectile super     su/ac/rc=18/6/23 dmg=216 reach hit=60..520 
+  Deep Dive                  strike    finisher  su/ac/rc=38/12/18 dmg=394 reach hit=60..520 
+  Anchor Kick                strike    regular   su/ac/rc=10/7/18 dmg=75 reach hit=60..440 
+  Slide Deck                 dash      regular   su/ac/rc=6/12/14 dmg=61 reach hit=60..520 
+  Toy Toss                   projectile regular   su/ac/rc=10/4/20 dmg=65 reach hit=60..520 
+  Rising Wave                rising    regular   su/ac/rc=7/8/22 dmg=84 reach hit=60..440 
+  Harpoon Hook               grab      regular   su/ac/rc=11/5/20 dmg=112 reach hit=60..440 
+  Bubble Warp                teleport  regular   su/ac/rc=12/7/25 dmg=54 reach hit=60..520 
+== commodious_spells
+  5L                         strike    normal    su/ac/rc=5/4/8 dmg=26 reach hit=60..240 
+  5L2                        strike    normal    su/ac/rc=5/4/8 dmg=28 reach hit=60..240 
+  5L3                        strike    normal    su/ac/rc=8/5/11 dmg=36 reach hit=60..210 
+  5K                         strike    normal    su/ac/rc=9/5/11 dmg=40 reach hit=60..280 
+  5H                         strike    normal    su/ac/rc=13/4/13 dmg=66 reach hit=60..210 
+  2L                         strike    normal    su/ac/rc=5/4/8 dmg=24 reach hit=60..240 
+  2K                         strike    normal    su/ac/rc=9/4/12 dmg=44 reach hit=60..240 
+  2H                         strike    normal    su/ac/rc=13/4/13 dmg=60 reach hit=60..240 
+  jL                         strike    normal    su/ac/rc=3/9/8 dmg=28 reach hit=60..210 
+  jM                         strike    normal    su/ac/rc=6/9/12 dmg=42 reach hit=60..240 
+  jH                         strike    normal    su/ac/rc=9/9/13 dmg=58 reach hit=60..240 
+  jK                         strike    normal    su/ac/rc=6/9/11 dmg=36 reach hit=60..210 
+  Borrowed Face Activation   buff      super     su/ac/rc=19/0/19 dmg=0 reach hit=- (utility) fx=buff
+  Dread Constellation        strike    super     su/ac/rc=46/16/30 dmg=230 reach hit=60..520 
+  House Of Many Faces        strike    finisher  su/ac/rc=87/31/56 dmg=420 reach hit=60..520 
+  Dread Lash                 strike    regular   su/ac/rc=12/6/18 dmg=80 reach hit=60..520 
+  Mirror Step                teleport  regular   su/ac/rc=9/7/15 dmg=58 reach hit=60..520 
+  Rune Palm                  projectile regular   su/ac/rc=12/6/19 dmg=70 reach hit=60..520 
+  Crossfade Lift             rising    regular   su/ac/rc=12/6/17 dmg=90 reach hit=60..520 
+  Double Take                teleport  regular   su/ac/rc=14/7/25 dmg=58 reach hit=60..520 
+  Identity Guard             parry     regular   su/ac/rc=9/14/18 dmg=0 reach hit=- (utility) fx=
+MOVES=147  NEVER_CONNECT=0

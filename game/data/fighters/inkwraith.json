@@ -1,0 +1,11656 @@
+{
+ "id": "inkwraith",
+ "name": "Inkwraith",
+ "archetype": "Living-Mural Trapper",
+ "stats": {
+  "STR": 2,
+  "SPD": 4,
+  "DEF": 3,
+  "TECH": 5
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.0191,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/idle/01.png",
+    "res://assets/fighters/inkwraith/idle/02.png",
+    "res://assets/fighters/inkwraith/idle/03.png",
+    "res://assets/fighters/inkwraith/idle/04.png",
+    "res://assets/fighters/inkwraith/idle/05.png"
+   ],
+   "ticks": [
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "loop": true,
+   "total": 132,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/walk/00.png",
+    "res://assets/fighters/inkwraith/walk/01.png",
+    "res://assets/fighters/inkwraith/idle/02.png",
+    "res://assets/fighters/inkwraith/walk/00.png",
+    "res://assets/fighters/inkwraith/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/walk/00.png",
+    "res://assets/fighters/inkwraith/idle/02.png",
+    "res://assets/fighters/inkwraith/walk/01.png",
+    "res://assets/fighters/inkwraith/walk/00.png",
+    "res://assets/fighters/inkwraith/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/inkwraith/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -102,
+      1,
+      98,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      19,
+      98,
+      146
+     ],
+     "top": [
+      6,
+      324,
+      11,
+      326
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/02.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -77,
+      2,
+      76,
+      332
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      24,
+      76,
+      27
+     ],
+     "top": [
+      5,
+      324,
+      27,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      2,
+      76,
+      332
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      24,
+      76,
+      27
+     ],
+     "top": [
+      5,
+      324,
+      27,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      2,
+      76,
+      332
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      24,
+      76,
+      27
+     ],
+     "top": [
+      5,
+      324,
+      27,
+      332
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/walk/00.png",
+    "res://assets/fighters/inkwraith/walk/01.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 12,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/punch/00.png",
+    "res://assets/fighters/inkwraith/punch/01.png",
+    "res://assets/fighters/inkwraith/punch/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_quick",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/punch/00.png",
+    "res://assets/fighters/inkwraith/punch/01.png",
+    "res://assets/fighters/inkwraith/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_normal",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/kick/01.png",
+    "res://assets/fighters/inkwraith/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "low_sweep",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "aerial_attack": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/kick/01.png",
+    "res://assets/fighters/inkwraith/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/punch/00.png",
+    "res://assets/fighters/inkwraith/punch/01.png",
+    "res://assets/fighters/inkwraith/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/punch/00.png"
+   ],
+   "ticks": [
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/crouch/00.png",
+    "res://assets/fighters/inkwraith/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/crouch/00.png",
+    "res://assets/fighters/inkwraith/idle/00.png"
+   ],
+   "ticks": [
+    8,
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/inkwraith/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -102,
+      1,
+      98,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      19,
+      98,
+      146
+     ],
+     "top": [
+      6,
+      324,
+      11,
+      326
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/inkwraith/punch/00.png",
+    "res://assets/fighters/inkwraith/punch/01.png",
+    "res://assets/fighters/inkwraith/punch/00.png",
+    "res://assets/fighters/inkwraith/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_b",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/inkwraith/punch/00.png",
+    "res://assets/fighters/inkwraith/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 8,
+   "desc": "light_c",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/kick/01.png",
+    "res://assets/fighters/inkwraith/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_b",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/kick/01.png",
+    "res://assets/fighters/inkwraith/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "crouch_light",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/kick/01.png",
+    "res://assets/fighters/inkwraith/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "crouch_heavy",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/kick/01.png",
+    "res://assets/fighters/inkwraith/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_l",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/kick/01.png",
+    "res://assets/fighters/inkwraith/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_m",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/kick/01.png",
+    "res://assets/fighters/inkwraith/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_h",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/kick/00.png",
+    "res://assets/fighters/inkwraith/kick/01.png",
+    "res://assets/fighters/inkwraith/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_k",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ]
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/walk/00.png",
+    "res://assets/fighters/inkwraith/walk/01.png",
+    "res://assets/fighters/inkwraith/idle/02.png",
+    "res://assets/fighters/inkwraith/walk/00.png",
+    "res://assets/fighters/inkwraith/idle/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": true,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/inkwraith/idle/00.png",
+    "res://assets/fighters/inkwraith/idle/01.png",
+    "res://assets/fighters/inkwraith/idle/02.png",
+    "res://assets/fighters/inkwraith/idle/03.png",
+    "res://assets/fighters/inkwraith/idle/04.png",
+    "res://assets/fighters/inkwraith/idle/05.png"
+   ],
+   "ticks": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "loop": true,
+   "total": 60,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "tag_slash": {
+   "frames": [
+    "res://assets/fighters/inkwraith/tag_slash/00.png",
+    "res://assets/fighters/inkwraith/tag_slash/01.png",
+    "res://assets/fighters/inkwraith/tag_slash/02.png",
+    "res://assets/fighters/inkwraith/tag_slash/03.png",
+    "res://assets/fighters/inkwraith/tag_slash/04.png",
+    "res://assets/fighters/inkwraith/tag_slash/05.png",
+    "res://assets/fighters/inkwraith/tag_slash/06.png",
+    "res://assets/fighters/inkwraith/tag_slash/07.png",
+    "res://assets/fighters/inkwraith/tag_slash/08.png",
+    "res://assets/fighters/inkwraith/tag_slash/09.png",
+    "res://assets/fighters/inkwraith/tag_slash/10.png",
+    "res://assets/fighters/inkwraith/tag_slash/11.png",
+    "res://assets/fighters/inkwraith/tag_slash/12.png",
+    "res://assets/fighters/inkwraith/tag_slash/13.png",
+    "res://assets/fighters/inkwraith/tag_slash/14.png",
+    "res://assets/fighters/inkwraith/tag_slash/15.png",
+    "res://assets/fighters/inkwraith/tag_slash/16.png",
+    "res://assets/fighters/inkwraith/tag_slash/17.png",
+    "res://assets/fighters/inkwraith/tag_slash/18.png",
+    "res://assets/fighters/inkwraith/tag_slash/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "tag_slash",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      -1,
+      75,
+      327
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      23,
+      75,
+      25
+     ],
+     "top": [
+      -2,
+      324,
+      12,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      -3,
+      74,
+      327
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      23,
+      74,
+      24
+     ],
+     "top": [
+      -8,
+      324,
+      6,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      -5,
+      72,
+      328
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      24,
+      72,
+      24
+     ],
+     "top": [
+      -14,
+      324,
+      0,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      -6,
+      70,
+      328
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      -20,
+      324,
+      -7,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -157,
+      -16,
+      131,
+      327
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      191,
+      131,
+      311
+     ],
+     "top": [
+      -71,
+      324,
+      -66,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -161,
+      -7,
+      145,
+      328
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      183,
+      145,
+      307
+     ],
+     "top": [
+      -59,
+      324,
+      -44,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -163,
+      7,
+      170,
+      330
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      178,
+      170,
+      300
+     ],
+     "top": [
+      -35,
+      324,
+      -20,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -164,
+      23,
+      192,
+      330
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      29,
+      192,
+      294
+     ],
+     "top": [
+      -42,
+      324,
+      0,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -163,
+      31,
+      216,
+      332
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      32,
+      216,
+      287
+     ],
+     "top": [
+      -21,
+      324,
+      22,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -164,
+      30,
+      214,
+      331
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      30,
+      214,
+      287
+     ],
+     "top": [
+      -23,
+      324,
+      19,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -163,
+      29,
+      207,
+      330
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      31,
+      207,
+      288
+     ],
+     "top": [
+      -28,
+      324,
+      13,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -164,
+      29,
+      201,
+      331
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      31,
+      201,
+      291
+     ],
+     "top": [
+      -33,
+      324,
+      9,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -164,
+      26,
+      196,
+      330
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      30,
+      196,
+      292
+     ],
+     "top": [
+      -38,
+      324,
+      4,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -163,
+      21,
+      190,
+      331
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      30,
+      190,
+      294
+     ],
+     "top": [
+      -44,
+      324,
+      -1,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -161,
+      19,
+      181,
+      334
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      29,
+      181,
+      300
+     ],
+     "top": [
+      -47,
+      324,
+      1,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -160,
+      15,
+      177,
+      335
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      28,
+      177,
+      302
+     ],
+     "top": [
+      -52,
+      324,
+      -3,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -160,
+      12,
+      171,
+      335
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      181,
+      171,
+      304
+     ],
+     "top": [
+      -57,
+      324,
+      -8,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      8,
+      165,
+      335
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      181,
+      165,
+      306
+     ],
+     "top": [
+      -63,
+      324,
+      -14,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      4,
+      158,
+      334
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      181,
+      158,
+      307
+     ],
+     "top": [
+      -68,
+      324,
+      -20,
+      334
+     ]
+    }
+   ]
+  },
+  "drip_trip": {
+   "frames": [
+    "res://assets/fighters/inkwraith/drip_trip/00.png",
+    "res://assets/fighters/inkwraith/drip_trip/01.png",
+    "res://assets/fighters/inkwraith/drip_trip/02.png",
+    "res://assets/fighters/inkwraith/drip_trip/03.png",
+    "res://assets/fighters/inkwraith/drip_trip/04.png",
+    "res://assets/fighters/inkwraith/drip_trip/05.png",
+    "res://assets/fighters/inkwraith/drip_trip/06.png",
+    "res://assets/fighters/inkwraith/drip_trip/07.png",
+    "res://assets/fighters/inkwraith/drip_trip/08.png",
+    "res://assets/fighters/inkwraith/drip_trip/09.png",
+    "res://assets/fighters/inkwraith/drip_trip/10.png",
+    "res://assets/fighters/inkwraith/drip_trip/11.png",
+    "res://assets/fighters/inkwraith/drip_trip/12.png",
+    "res://assets/fighters/inkwraith/drip_trip/13.png",
+    "res://assets/fighters/inkwraith/drip_trip/14.png",
+    "res://assets/fighters/inkwraith/drip_trip/15.png",
+    "res://assets/fighters/inkwraith/drip_trip/16.png",
+    "res://assets/fighters/inkwraith/drip_trip/17.png",
+    "res://assets/fighters/inkwraith/drip_trip/18.png",
+    "res://assets/fighters/inkwraith/drip_trip/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "drip_trip",
+   "boxes": [
+    {
+     "bbox": [
+      -77,
+      5,
+      79,
+      327
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      25,
+      79,
+      29
+     ],
+     "top": [
+      10,
+      324,
+      24,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      -1,
+      75,
+      330
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      23,
+      75,
+      26
+     ],
+     "top": [
+      0,
+      324,
+      15,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      -3,
+      74,
+      330
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      23,
+      74,
+      24
+     ],
+     "top": [
+      -6,
+      324,
+      16,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      -4,
+      71,
+      331
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      331
+     ],
+     "front": null,
+     "top": [
+      -13,
+      324,
+      9,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      -6,
+      70,
+      331
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      331
+     ],
+     "front": null,
+     "top": [
+      -19,
+      324,
+      3,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      -1,
+      74,
+      333
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      24,
+      74,
+      26
+     ],
+     "top": [
+      -3,
+      324,
+      20,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      8,
+      80,
+      331
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      25,
+      80,
+      31
+     ],
+     "top": [
+      19,
+      324,
+      41,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      18,
+      92,
+      329
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      22,
+      92,
+      310
+     ],
+     "top": [
+      42,
+      324,
+      57,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      25,
+      114,
+      326
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      25,
+      114,
+      321
+     ],
+     "top": [
+      65,
+      324,
+      69,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      25,
+      112,
+      325
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      25,
+      112,
+      320
+     ],
+     "top": [
+      62,
+      324,
+      64,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      24,
+      105,
+      326
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      24,
+      105,
+      315
+     ],
+     "top": [
+      56,
+      324,
+      59,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      23,
+      100,
+      327
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      100,
+      316
+     ],
+     "top": [
+      49,
+      324,
+      55,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      20,
+      94,
+      327
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      23,
+      94,
+      310
+     ],
+     "top": [
+      44,
+      324,
+      51,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      17,
+      90,
+      325
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      23,
+      90,
+      308
+     ],
+     "top": [
+      40,
+      324,
+      42,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      14,
+      85,
+      325
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      22,
+      85,
+      308
+     ],
+     "top": [
+      34,
+      324,
+      38,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      12,
+      84,
+      325
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      21,
+      84,
+      301
+     ],
+     "top": [
+      29,
+      324,
+      33,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      10,
+      82,
+      327
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      21,
+      82,
+      292
+     ],
+     "top": [
+      23,
+      324,
+      38,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      8,
+      80,
+      327
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      25,
+      80,
+      30
+     ],
+     "top": [
+      16,
+      324,
+      22,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      5,
+      79,
+      327
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      25,
+      79,
+      29
+     ],
+     "top": [
+      10,
+      324,
+      24,
+      327
+     ]
+    }
+   ]
+  },
+  "paste_up_pounce": {
+   "frames": [
+    "res://assets/fighters/inkwraith/paste_up_pounce/00.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/01.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/02.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/03.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/04.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/05.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/06.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/07.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/08.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/09.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/10.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/11.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/12.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/13.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/14.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/15.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/16.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/17.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/18.png",
+    "res://assets/fighters/inkwraith/paste_up_pounce/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "paste_up_pounce",
+   "boxes": [
+    {
+     "bbox": [
+      -76,
+      8,
+      81,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      25,
+      81,
+      30
+     ],
+     "top": [
+      18,
+      324,
+      22,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      5,
+      79,
+      327
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      79,
+      30
+     ],
+     "top": [
+      12,
+      324,
+      26,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      2,
+      76,
+      330
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      24,
+      76,
+      27
+     ],
+     "top": [
+      6,
+      324,
+      21,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      0,
+      75,
+      330
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      23,
+      75,
+      26
+     ],
+     "top": [
+      0,
+      324,
+      15,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      -1,
+      73,
+      331
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      24,
+      73,
+      25
+     ],
+     "top": [
+      -6,
+      324,
+      16,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      -4,
+      71,
+      331
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      331
+     ],
+     "front": null,
+     "top": [
+      -12,
+      324,
+      9,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      2,
+      76,
+      332
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      24,
+      76,
+      27
+     ],
+     "top": [
+      3,
+      324,
+      25,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      11,
+      82,
+      330
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      21,
+      82,
+      304
+     ],
+     "top": [
+      27,
+      324,
+      41,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      22,
+      98,
+      327
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      23,
+      98,
+      318
+     ],
+     "top": [
+      48,
+      324,
+      55,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      28,
+      119,
+      325
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      28,
+      119,
+      325
+     ],
+     "top": [
+      71,
+      324,
+      73,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      26,
+      117,
+      324
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      117,
+      322
+     ],
+     "top": [
+      67,
+      324,
+      67,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      25,
+      112,
+      324
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      25,
+      112,
+      318
+     ],
+     "top": [
+      63,
+      324,
+      64,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      25,
+      107,
+      326
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      25,
+      107,
+      321
+     ],
+     "top": [
+      57,
+      324,
+      62,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      23,
+      101,
+      327
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      101,
+      316
+     ],
+     "top": [
+      51,
+      324,
+      57,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      20,
+      96,
+      324
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      24,
+      96,
+      310
+     ],
+     "top": [
+      46,
+      324,
+      48,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      17,
+      91,
+      325
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      23,
+      91,
+      308
+     ],
+     "top": [
+      40,
+      324,
+      42,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      15,
+      85,
+      325
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      21,
+      85,
+      309
+     ],
+     "top": [
+      35,
+      324,
+      39,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      14,
+      84,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      22,
+      84,
+      303
+     ],
+     "top": [
+      29,
+      324,
+      34,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      11,
+      83,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      22,
+      83,
+      295
+     ],
+     "top": [
+      23,
+      324,
+      26,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      8,
+      81,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      25,
+      81,
+      30
+     ],
+     "top": [
+      18,
+      324,
+      22,
+      326
+     ]
+    }
+   ]
+  },
+  "wildstyle_rise": {
+   "frames": [
+    "res://assets/fighters/inkwraith/wildstyle_rise/00.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/01.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/02.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/03.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/04.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/05.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/06.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/07.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/08.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/09.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/10.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/11.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/12.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/13.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/14.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/15.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/16.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/17.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/18.png",
+    "res://assets/fighters/inkwraith/wildstyle_rise/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "wildstyle_rise",
+   "boxes": [
+    {
+     "bbox": [
+      -76,
+      11,
+      82,
+      325
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      21,
+      82,
+      295
+     ],
+     "top": [
+      24,
+      324,
+      27,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      8,
+      81,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      25,
+      81,
+      30
+     ],
+     "top": [
+      18,
+      324,
+      22,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      5,
+      78,
+      329
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      24,
+      78,
+      28
+     ],
+     "top": [
+      12,
+      324,
+      26,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      2,
+      76,
+      329
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      23,
+      76,
+      26
+     ],
+     "top": [
+      6,
+      324,
+      20,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      76,
+      331
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      25,
+      76,
+      28
+     ],
+     "top": [
+      1,
+      324,
+      24,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      -1,
+      74,
+      331
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      24,
+      74,
+      26
+     ],
+     "top": [
+      -5,
+      324,
+      18,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      5,
+      77,
+      332
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      25,
+      77,
+      28
+     ],
+     "top": [
+      10,
+      324,
+      31,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      14,
+      84,
+      330
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      22,
+      84,
+      307
+     ],
+     "top": [
+      33,
+      324,
+      47,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      24,
+      104,
+      326
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      24,
+      104,
+      316
+     ],
+     "top": [
+      56,
+      324,
+      61,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      26,
+      126,
+      323
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      26,
+      126,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      26,
+      124,
+      323
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      124,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      26,
+      118,
+      323
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      118,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      25,
+      113,
+      325
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      25,
+      113,
+      318
+     ],
+     "top": [
+      63,
+      324,
+      65,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      25,
+      107,
+      325
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      25,
+      107,
+      321
+     ],
+     "top": [
+      58,
+      324,
+      61,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      23,
+      102,
+      324
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      23,
+      102,
+      314
+     ],
+     "top": [
+      52,
+      324,
+      54,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      21,
+      96,
+      324
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      23,
+      96,
+      310
+     ],
+     "top": [
+      46,
+      324,
+      49,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      19,
+      92,
+      324
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      22,
+      92,
+      307
+     ],
+     "top": [
+      42,
+      324,
+      44,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      16,
+      87,
+      325
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      21,
+      87,
+      308
+     ],
+     "top": [
+      36,
+      324,
+      40,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      14,
+      84,
+      325
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      21,
+      84,
+      301
+     ],
+     "top": [
+      30,
+      324,
+      32,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      11,
+      82,
+      325
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      21,
+      82,
+      295
+     ],
+     "top": [
+      24,
+      324,
+      27,
+      325
+     ]
+    }
+   ]
+  },
+  "wallfade": {
+   "frames": [
+    "res://assets/fighters/inkwraith/wallfade/00.png",
+    "res://assets/fighters/inkwraith/wallfade/01.png",
+    "res://assets/fighters/inkwraith/wallfade/02.png",
+    "res://assets/fighters/inkwraith/wallfade/03.png",
+    "res://assets/fighters/inkwraith/wallfade/04.png",
+    "res://assets/fighters/inkwraith/wallfade/05.png",
+    "res://assets/fighters/inkwraith/wallfade/06.png",
+    "res://assets/fighters/inkwraith/wallfade/07.png",
+    "res://assets/fighters/inkwraith/wallfade/08.png",
+    "res://assets/fighters/inkwraith/wallfade/09.png",
+    "res://assets/fighters/inkwraith/wallfade/10.png",
+    "res://assets/fighters/inkwraith/wallfade/11.png",
+    "res://assets/fighters/inkwraith/wallfade/12.png",
+    "res://assets/fighters/inkwraith/wallfade/13.png",
+    "res://assets/fighters/inkwraith/wallfade/14.png",
+    "res://assets/fighters/inkwraith/wallfade/15.png",
+    "res://assets/fighters/inkwraith/wallfade/16.png",
+    "res://assets/fighters/inkwraith/wallfade/17.png",
+    "res://assets/fighters/inkwraith/wallfade/18.png",
+    "res://assets/fighters/inkwraith/wallfade/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "wallfade",
+   "boxes": [
+    {
+     "bbox": [
+      -76,
+      14,
+      84,
+      325
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      22,
+      84,
+      300
+     ],
+     "top": [
+      30,
+      324,
+      33,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      11,
+      83,
+      325
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      299
+     ],
+     "top": [
+      25,
+      324,
+      28,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      8,
+      81,
+      329
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      25,
+      81,
+      30
+     ],
+     "top": [
+      20,
+      324,
+      34,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      5,
+      79,
+      329
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      24,
+      79,
+      29
+     ],
+     "top": [
+      14,
+      324,
+      28,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      4,
+      77,
+      330
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      28
+     ],
+     "top": [
+      8,
+      324,
+      23,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      2,
+      76,
+      330
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      24,
+      76,
+      27
+     ],
+     "top": [
+      2,
+      324,
+      17,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      8,
+      79,
+      332
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      25,
+      79,
+      30
+     ],
+     "top": [
+      17,
+      324,
+      38,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      17,
+      89,
+      329
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      23,
+      89,
+      311
+     ],
+     "top": [
+      39,
+      324,
+      54,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      25,
+      112,
+      326
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      25,
+      112,
+      322
+     ],
+     "top": [
+      63,
+      324,
+      67,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -67,
+      27,
+      131,
+      321
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      297
+     ],
+     "front": [
+      72,
+      27,
+      131,
+      321
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      27,
+      129,
+      322
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      27,
+      129,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      26,
+      124,
+      323
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      124,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      27,
+      118,
+      324
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      27,
+      118,
+      323
+     ],
+     "top": [
+      69,
+      324,
+      69,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      25,
+      114,
+      325
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      25,
+      114,
+      318
+     ],
+     "top": [
+      64,
+      324,
+      65,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      24,
+      109,
+      322
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      24,
+      109,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      24,
+      103,
+      323
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      24,
+      103,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -73,
+      22,
+      98,
+      324
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      23,
+      98,
+      314
+     ],
+     "top": [
+      48,
+      324,
+      51,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      19,
+      92,
+      324
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      22,
+      92,
+      307
+     ],
+     "top": [
+      42,
+      324,
+      44,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      17,
+      87,
+      325
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      22,
+      87,
+      306
+     ],
+     "top": [
+      36,
+      324,
+      39,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      14,
+      84,
+      325
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      22,
+      84,
+      300
+     ],
+     "top": [
+      30,
+      324,
+      33,
+      325
+     ]
+    }
+   ]
+  },
+  "fresh_coat_counter": {
+   "frames": [
+    "res://assets/fighters/inkwraith/fresh_coat_counter/00.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/01.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/02.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/03.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/04.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/05.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/06.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/07.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/08.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/09.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/10.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/11.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/12.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/13.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/14.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/15.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/16.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/17.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/18.png",
+    "res://assets/fighters/inkwraith/fresh_coat_counter/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "fresh_coat_counter",
+   "boxes": [
+    {
+     "bbox": [
+      -75,
+      17,
+      89,
+      325
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      22,
+      89,
+      306
+     ],
+     "top": [
+      37,
+      324,
+      40,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      14,
+      85,
+      325
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      22,
+      85,
+      301
+     ],
+     "top": [
+      31,
+      324,
+      34,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      11,
+      82,
+      328
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      21,
+      82,
+      302
+     ],
+     "top": [
+      26,
+      324,
+      41,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      8,
+      81,
+      329
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      25,
+      81,
+      31
+     ],
+     "top": [
+      20,
+      324,
+      34,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      6,
+      79,
+      329
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      24,
+      79,
+      29
+     ],
+     "top": [
+      14,
+      324,
+      28,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      5,
+      77,
+      330
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      25,
+      77,
+      29
+     ],
+     "top": [
+      8,
+      324,
+      23,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      10,
+      81,
+      330
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      21,
+      81,
+      297
+     ],
+     "top": [
+      23,
+      324,
+      45,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      20,
+      96,
+      328
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      23,
+      96,
+      313
+     ],
+     "top": [
+      46,
+      324,
+      61,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      26,
+      117,
+      324
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      26,
+      117,
+      323
+     ],
+     "top": [
+      68,
+      324,
+      71,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      29,
+      137,
+      321
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      29,
+      137,
+      321
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      28,
+      135,
+      320
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      28,
+      135,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      26,
+      129,
+      322
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      129,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      26,
+      125,
+      323
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      125,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      26,
+      120,
+      324
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      26,
+      120,
+      323
+     ],
+     "top": [
+      71,
+      324,
+      71,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      25,
+      115,
+      322
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      25,
+      115,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      24,
+      111,
+      322
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      24,
+      111,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      24,
+      104,
+      323
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      24,
+      104,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      22,
+      99,
+      323
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      23,
+      99,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      20,
+      94,
+      323
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      23,
+      94,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      17,
+      89,
+      325
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      22,
+      89,
+      306
+     ],
+     "top": [
+      37,
+      324,
+      40,
+      325
+     ]
+    }
+   ]
+  },
+  "whole_car": {
+   "frames": [
+    "res://assets/fighters/inkwraith/whole_car/00.png",
+    "res://assets/fighters/inkwraith/whole_car/01.png",
+    "res://assets/fighters/inkwraith/whole_car/02.png",
+    "res://assets/fighters/inkwraith/whole_car/03.png",
+    "res://assets/fighters/inkwraith/whole_car/04.png",
+    "res://assets/fighters/inkwraith/whole_car/05.png",
+    "res://assets/fighters/inkwraith/whole_car/06.png",
+    "res://assets/fighters/inkwraith/whole_car/07.png",
+    "res://assets/fighters/inkwraith/whole_car/08.png",
+    "res://assets/fighters/inkwraith/whole_car/09.png",
+    "res://assets/fighters/inkwraith/whole_car/10.png",
+    "res://assets/fighters/inkwraith/whole_car/11.png",
+    "res://assets/fighters/inkwraith/whole_car/12.png",
+    "res://assets/fighters/inkwraith/whole_car/13.png",
+    "res://assets/fighters/inkwraith/whole_car/14.png",
+    "res://assets/fighters/inkwraith/whole_car/15.png",
+    "res://assets/fighters/inkwraith/whole_car/16.png",
+    "res://assets/fighters/inkwraith/whole_car/17.png",
+    "res://assets/fighters/inkwraith/whole_car/18.png",
+    "res://assets/fighters/inkwraith/whole_car/19.png",
+    "res://assets/fighters/inkwraith/whole_car/20.png",
+    "res://assets/fighters/inkwraith/whole_car/21.png",
+    "res://assets/fighters/inkwraith/whole_car/22.png",
+    "res://assets/fighters/inkwraith/whole_car/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "whole_car",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      1,
+      71,
+      328
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      4,
+      324,
+      18,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      0,
+      65,
+      328
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      4,
+      324,
+      18,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      -3,
+      58,
+      327
+     ],
+     "core": [
+      -59,
+      6,
+      58,
+      327
+     ],
+     "front": null,
+     "top": [
+      5,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -94,
+      -5,
+      51,
+      327
+     ],
+     "core": [
+      -59,
+      4,
+      51,
+      327
+     ],
+     "front": null,
+     "top": [
+      5,
+      324,
+      10,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -98,
+      -6,
+      50,
+      328
+     ],
+     "core": [
+      -59,
+      3,
+      50,
+      328
+     ],
+     "front": null,
+     "top": [
+      6,
+      324,
+      18,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -183,
+      2,
+      143,
+      334
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      172,
+      143,
+      294
+     ],
+     "top": [
+      -62,
+      324,
+      -18,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -177,
+      2,
+      148,
+      334
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      171,
+      148,
+      297
+     ],
+     "top": [
+      -65,
+      324,
+      -21,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -163,
+      3,
+      161,
+      329
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      179,
+      161,
+      302
+     ],
+     "top": [
+      -43,
+      324,
+      -29,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -149,
+      1,
+      173,
+      324
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      36,
+      173,
+      308
+     ],
+     "top": [
+      -45,
+      324,
+      -44,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      2,
+      185,
+      317
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      49,
+      185,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      1,
+      197,
+      323
+     ],
+     "core": [
+      -59,
+      81,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      59,
+      197,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      2,
+      194,
+      322
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      58,
+      194,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      2,
+      192,
+      320
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      56,
+      192,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      3,
+      189,
+      317
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      52,
+      189,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      1,
+      186,
+      317
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      49,
+      186,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      2,
+      183,
+      318
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      46,
+      183,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      2,
+      180,
+      321
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      43,
+      180,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      4,
+      173,
+      328
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      40,
+      173,
+      315
+     ],
+     "top": [
+      -43,
+      324,
+      -38,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -144,
+      5,
+      170,
+      330
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      36,
+      170,
+      314
+     ],
+     "top": [
+      -43,
+      324,
+      -23,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -147,
+      4,
+      168,
+      331
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      33,
+      168,
+      312
+     ],
+     "top": [
+      -42,
+      324,
+      -22,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -151,
+      3,
+      165,
+      331
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      33,
+      165,
+      310
+     ],
+     "top": [
+      -42,
+      324,
+      -22,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -155,
+      4,
+      162,
+      332
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      30,
+      162,
+      309
+     ],
+     "top": [
+      -69,
+      324,
+      -20,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      4,
+      158,
+      334
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      181,
+      158,
+      307
+     ],
+     "top": [
+      -68,
+      324,
+      -20,
+      334
+     ]
+    }
+   ]
+  },
+  "blackbook_riot": {
+   "frames": [
+    "res://assets/fighters/inkwraith/blackbook_riot/00.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/01.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/02.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/03.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/04.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/05.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/06.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/07.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/08.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/09.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/10.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/11.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/12.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/13.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/14.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/15.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/16.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/17.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/18.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/19.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/20.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/21.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/22.png",
+    "res://assets/fighters/inkwraith/blackbook_riot/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "blackbook_riot",
+   "boxes": [
+    {
+     "bbox": [
+      -77,
+      5,
+      79,
+      327
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      25,
+      79,
+      29
+     ],
+     "top": [
+      10,
+      324,
+      24,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      6,
+      324,
+      20,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      2,
+      77,
+      328
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      25,
+      77,
+      28
+     ],
+     "top": [
+      2,
+      324,
+      16,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      -1,
+      74,
+      330
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      24,
+      74,
+      25
+     ],
+     "top": [
+      -4,
+      324,
+      18,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      -3,
+      73,
+      330
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      23,
+      73,
+      24
+     ],
+     "top": [
+      -8,
+      324,
+      14,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      -5,
+      71,
+      331
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      331
+     ],
+     "front": null,
+     "top": [
+      -14,
+      324,
+      7,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      -6,
+      70,
+      331
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      331
+     ],
+     "front": null,
+     "top": [
+      -18,
+      324,
+      3,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      -4,
+      73,
+      333
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      23,
+      73,
+      23
+     ],
+     "top": [
+      -9,
+      324,
+      13,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      5,
+      78,
+      332
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      25,
+      78,
+      30
+     ],
+     "top": [
+      11,
+      324,
+      33,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      12,
+      83,
+      329
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      306
+     ],
+     "top": [
+      29,
+      324,
+      43,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      22,
+      97,
+      328
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      23,
+      97,
+      316
+     ],
+     "top": [
+      48,
+      324,
+      63,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      25,
+      115,
+      325
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      25,
+      115,
+      322
+     ],
+     "top": [
+      67,
+      324,
+      71,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      25,
+      112,
+      325
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      25,
+      112,
+      320
+     ],
+     "top": [
+      62,
+      324,
+      64,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      25,
+      107,
+      326
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      25,
+      107,
+      321
+     ],
+     "top": [
+      58,
+      324,
+      62,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      23,
+      102,
+      326
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      23,
+      102,
+      316
+     ],
+     "top": [
+      52,
+      324,
+      57,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      22,
+      97,
+      326
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      23,
+      97,
+      314
+     ],
+     "top": [
+      47,
+      324,
+      52,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      20,
+      93,
+      327
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      23,
+      93,
+      310
+     ],
+     "top": [
+      43,
+      324,
+      50,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      17,
+      89,
+      325
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      23,
+      89,
+      308
+     ],
+     "top": [
+      39,
+      324,
+      41,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      15,
+      85,
+      325
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      22,
+      85,
+      308
+     ],
+     "top": [
+      35,
+      324,
+      39,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      14,
+      85,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      21,
+      85,
+      303
+     ],
+     "top": [
+      30,
+      324,
+      35,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      11,
+      82,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      21,
+      82,
+      301
+     ],
+     "top": [
+      25,
+      324,
+      40,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      8,
+      82,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      25,
+      82,
+      30
+     ],
+     "top": [
+      20,
+      324,
+      23,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      8,
+      80,
+      327
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      25,
+      80,
+      30
+     ],
+     "top": [
+      16,
+      324,
+      22,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      5,
+      79,
+      327
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      25,
+      79,
+      29
+     ],
+     "top": [
+      10,
+      324,
+      24,
+      327
+     ]
+    }
+   ]
+  },
+  "last_piece": {
+   "frames": [
+    "res://assets/fighters/inkwraith/last_piece/00.png",
+    "res://assets/fighters/inkwraith/last_piece/01.png",
+    "res://assets/fighters/inkwraith/last_piece/02.png",
+    "res://assets/fighters/inkwraith/last_piece/03.png",
+    "res://assets/fighters/inkwraith/last_piece/04.png",
+    "res://assets/fighters/inkwraith/last_piece/05.png",
+    "res://assets/fighters/inkwraith/last_piece/06.png",
+    "res://assets/fighters/inkwraith/last_piece/07.png",
+    "res://assets/fighters/inkwraith/last_piece/08.png",
+    "res://assets/fighters/inkwraith/last_piece/09.png",
+    "res://assets/fighters/inkwraith/last_piece/10.png",
+    "res://assets/fighters/inkwraith/last_piece/11.png",
+    "res://assets/fighters/inkwraith/last_piece/12.png",
+    "res://assets/fighters/inkwraith/last_piece/13.png",
+    "res://assets/fighters/inkwraith/last_piece/14.png",
+    "res://assets/fighters/inkwraith/last_piece/15.png",
+    "res://assets/fighters/inkwraith/last_piece/16.png",
+    "res://assets/fighters/inkwraith/last_piece/17.png",
+    "res://assets/fighters/inkwraith/last_piece/18.png",
+    "res://assets/fighters/inkwraith/last_piece/19.png",
+    "res://assets/fighters/inkwraith/last_piece/20.png",
+    "res://assets/fighters/inkwraith/last_piece/21.png",
+    "res://assets/fighters/inkwraith/last_piece/22.png",
+    "res://assets/fighters/inkwraith/last_piece/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "last_piece",
+   "boxes": [
+    {
+     "bbox": [
+      -76,
+      8,
+      81,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      25,
+      81,
+      30
+     ],
+     "top": [
+      18,
+      324,
+      22,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      5,
+      79,
+      326
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      24,
+      79,
+      28
+     ],
+     "top": [
+      12,
+      324,
+      16,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      5,
+      78,
+      327
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      78,
+      28
+     ],
+     "top": [
+      8,
+      324,
+      22,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      2,
+      76,
+      330
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      24,
+      76,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      19,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      -1,
+      74,
+      330
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      23,
+      74,
+      25
+     ],
+     "top": [
+      -2,
+      324,
+      13,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      -2,
+      73,
+      331
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      24,
+      73,
+      25
+     ],
+     "top": [
+      -6,
+      324,
+      16,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      -4,
+      71,
+      331
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      331
+     ],
+     "front": null,
+     "top": [
+      -12,
+      324,
+      9,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      -1,
+      74,
+      332
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      23,
+      74,
+      25
+     ],
+     "top": [
+      -2,
+      324,
+      21,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      8,
+      79,
+      332
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      25,
+      79,
+      30
+     ],
+     "top": [
+      17,
+      324,
+      38,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      15,
+      85,
+      329
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      21,
+      85,
+      311
+     ],
+     "top": [
+      35,
+      324,
+      49,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      24,
+      103,
+      327
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      103,
+      317
+     ],
+     "top": [
+      55,
+      324,
+      61,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      26,
+      121,
+      323
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      26,
+      121,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      26,
+      117,
+      323
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      117,
+      321
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      26,
+      113,
+      325
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      26,
+      113,
+      318
+     ],
+     "top": [
+      64,
+      324,
+      65,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      24,
+      109,
+      325
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      24,
+      109,
+      320
+     ],
+     "top": [
+      60,
+      324,
+      62,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      24,
+      103,
+      326
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      24,
+      103,
+      314
+     ],
+     "top": [
+      55,
+      324,
+      57,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      23,
+      100,
+      327
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      100,
+      316
+     ],
+     "top": [
+      49,
+      324,
+      55,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      20,
+      96,
+      324
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      24,
+      96,
+      310
+     ],
+     "top": [
+      46,
+      324,
+      48,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      19,
+      91,
+      324
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      22,
+      91,
+      307
+     ],
+     "top": [
+      41,
+      324,
+      43,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      17,
+      87,
+      326
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      22,
+      87,
+      309
+     ],
+     "top": [
+      37,
+      324,
+      40,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      14,
+      84,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      22,
+      84,
+      303
+     ],
+     "top": [
+      32,
+      324,
+      37,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      11,
+      83,
+      325
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      298
+     ],
+     "top": [
+      26,
+      324,
+      29,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      11,
+      82,
+      327
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      21,
+      82,
+      290
+     ],
+     "top": [
+      22,
+      324,
+      26,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      8,
+      81,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      25,
+      81,
+      30
+     ],
+     "top": [
+      18,
+      324,
+      22,
+      326
+     ]
+    }
+   ]
+  },
+  "stand_block": {
+   "frames": [
+    "res://assets/fighters/inkwraith/stand_block/00.png",
+    "res://assets/fighters/inkwraith/stand_block/01.png",
+    "res://assets/fighters/inkwraith/stand_block/02.png",
+    "res://assets/fighters/inkwraith/stand_block/03.png",
+    "res://assets/fighters/inkwraith/stand_block/04.png",
+    "res://assets/fighters/inkwraith/stand_block/05.png",
+    "res://assets/fighters/inkwraith/stand_block/06.png",
+    "res://assets/fighters/inkwraith/stand_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "stand_block",
+   "boxes": [
+    {
+     "bbox": [
+      -162,
+      2,
+      162,
+      329
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      179,
+      162,
+      302
+     ],
+     "top": [
+      -43,
+      324,
+      -29,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -157,
+      1,
+      148,
+      325
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      186,
+      148,
+      305
+     ],
+     "top": [
+      -57,
+      324,
+      -54,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -153,
+      0,
+      135,
+      317
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      191,
+      135,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -151,
+      0,
+      132,
+      316
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      199,
+      132,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      132,
+      317
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      193,
+      132,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      1,
+      132,
+      316
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      193,
+      132,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -151,
+      0,
+      130,
+      315
+     ],
+     "core": [
+      -59,
+      41,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      200,
+      130,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      -1,
+      126,
+      313
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      201,
+      126,
+      305
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_block": {
+   "frames": [
+    "res://assets/fighters/inkwraith/crouch_block/00.png",
+    "res://assets/fighters/inkwraith/crouch_block/01.png",
+    "res://assets/fighters/inkwraith/crouch_block/02.png",
+    "res://assets/fighters/inkwraith/crouch_block/03.png",
+    "res://assets/fighters/inkwraith/crouch_block/04.png",
+    "res://assets/fighters/inkwraith/crouch_block/05.png",
+    "res://assets/fighters/inkwraith/crouch_block/06.png",
+    "res://assets/fighters/inkwraith/crouch_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "crouch_block",
+   "boxes": [
+    {
+     "bbox": [
+      -102,
+      1,
+      98,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      19,
+      98,
+      146
+     ],
+     "top": [
+      6,
+      324,
+      11,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      10,
+      99,
+      305
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      31,
+      99,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      18,
+      99,
+      283
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      283
+     ],
+     "front": [
+      72,
+      42,
+      99,
+      54
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      20,
+      98,
+      277
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      277
+     ],
+     "front": [
+      72,
+      46,
+      98,
+      57
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      20,
+      98,
+      280
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      280
+     ],
+     "front": [
+      72,
+      45,
+      98,
+      56
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      21,
+      98,
+      279
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      46,
+      98,
+      57
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      22,
+      97,
+      274
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      274
+     ],
+     "front": [
+      72,
+      49,
+      97,
+      59
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      24,
+      97,
+      269
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      269
+     ],
+     "front": [
+      72,
+      51,
+      97,
+      62
+     ],
+     "top": null
+    }
+   ]
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/inkwraith/elbow/00.png",
+    "res://assets/fighters/inkwraith/elbow/01.png",
+    "res://assets/fighters/inkwraith/elbow/02.png",
+    "res://assets/fighters/inkwraith/elbow/03.png",
+    "res://assets/fighters/inkwraith/elbow/04.png",
+    "res://assets/fighters/inkwraith/elbow/05.png",
+    "res://assets/fighters/inkwraith/elbow/06.png",
+    "res://assets/fighters/inkwraith/elbow/07.png",
+    "res://assets/fighters/inkwraith/elbow/08.png",
+    "res://assets/fighters/inkwraith/elbow/09.png",
+    "res://assets/fighters/inkwraith/elbow/10.png",
+    "res://assets/fighters/inkwraith/elbow/11.png",
+    "res://assets/fighters/inkwraith/elbow/12.png",
+    "res://assets/fighters/inkwraith/elbow/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "elbow",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      2,
+      70,
+      321
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      -2,
+      63,
+      315
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      315
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      -3,
+      56,
+      308
+     ],
+     "core": [
+      -59,
+      5,
+      56,
+      308
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -175,
+      12,
+      199,
+      316
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      154,
+      199,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      14,
+      186,
+      341
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      34,
+      186,
+      311
+     ],
+     "top": [
+      -49,
+      324,
+      10,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      7,
+      169,
+      359
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      359
+     ],
+     "front": [
+      72,
+      54,
+      169,
+      350
+     ],
+     "top": [
+      -72,
+      324,
+      165,
+      359
+     ]
+    },
+    {
+     "bbox": [
+      -118,
+      13,
+      179,
+      361
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      361
+     ],
+     "front": [
+      72,
+      55,
+      179,
+      350
+     ],
+     "top": [
+      -64,
+      324,
+      174,
+      361
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      14,
+      183,
+      357
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      49,
+      183,
+      340
+     ],
+     "top": [
+      -59,
+      324,
+      175,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      15,
+      187,
+      352
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      43,
+      187,
+      330
+     ],
+     "top": [
+      -51,
+      324,
+      136,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      4,
+      160,
+      349
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      39,
+      160,
+      334
+     ],
+     "top": [
+      -71,
+      324,
+      129,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -144,
+      6,
+      164,
+      343
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      35,
+      164,
+      324
+     ],
+     "top": [
+      -66,
+      324,
+      105,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -151,
+      1,
+      154,
+      338
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      188,
+      154,
+      317
+     ],
+     "top": [
+      -74,
+      324,
+      -14,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      4,
+      158,
+      334
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      181,
+      158,
+      307
+     ],
+     "top": [
+      -68,
+      324,
+      -20,
+      334
+     ]
+    }
+   ]
+  },
+  "chase": {
+   "frames": [
+    "res://assets/fighters/inkwraith/chase/00.png",
+    "res://assets/fighters/inkwraith/chase/01.png",
+    "res://assets/fighters/inkwraith/chase/02.png",
+    "res://assets/fighters/inkwraith/chase/03.png",
+    "res://assets/fighters/inkwraith/chase/04.png",
+    "res://assets/fighters/inkwraith/chase/05.png",
+    "res://assets/fighters/inkwraith/chase/06.png",
+    "res://assets/fighters/inkwraith/chase/07.png",
+    "res://assets/fighters/inkwraith/chase/08.png",
+    "res://assets/fighters/inkwraith/chase/09.png",
+    "res://assets/fighters/inkwraith/chase/10.png",
+    "res://assets/fighters/inkwraith/chase/11.png",
+    "res://assets/fighters/inkwraith/chase/12.png",
+    "res://assets/fighters/inkwraith/chase/13.png",
+    "res://assets/fighters/inkwraith/chase/14.png",
+    "res://assets/fighters/inkwraith/chase/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "chase",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      -2,
+      73,
+      328
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      23,
+      73,
+      24
+     ],
+     "top": [
+      -6,
+      324,
+      8,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -87,
+      -6,
+      68,
+      330
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      330
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      6,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -93,
+      -7,
+      64,
+      332
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      332
+     ],
+     "front": null,
+     "top": [
+      -26,
+      324,
+      -4,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      -13,
+      83,
+      335
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      4,
+      83,
+      26
+     ],
+     "top": [
+      -35,
+      324,
+      4,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      -2,
+      96,
+      330
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      3,
+      96,
+      26
+     ],
+     "top": [
+      -6,
+      324,
+      18,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -95,
+      6,
+      115,
+      323
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      6,
+      115,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      9,
+      135,
+      314
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      9,
+      135,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      9,
+      135,
+      314
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      9,
+      135,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      9,
+      129,
+      317
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      9,
+      129,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -93,
+      8,
+      125,
+      318
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      8,
+      125,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      7,
+      121,
+      322
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      7,
+      121,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      5,
+      112,
+      325
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      5,
+      112,
+      309
+     ],
+     "top": [
+      34,
+      324,
+      38,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -97,
+      6,
+      109,
+      328
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      6,
+      109,
+      303
+     ],
+     "top": [
+      25,
+      324,
+      41,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -98,
+      4,
+      102,
+      330
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      4,
+      102,
+      158
+     ],
+     "top": [
+      15,
+      324,
+      31,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -99,
+      2,
+      98,
+      331
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      3,
+      98,
+      149
+     ],
+     "top": [
+      6,
+      324,
+      23,
+      331
+     ]
+    }
+   ]
+  },
+  "crash": {
+   "frames": [
+    "res://assets/fighters/inkwraith/crash/00.png",
+    "res://assets/fighters/inkwraith/crash/01.png",
+    "res://assets/fighters/inkwraith/crash/02.png",
+    "res://assets/fighters/inkwraith/crash/03.png",
+    "res://assets/fighters/inkwraith/crash/04.png",
+    "res://assets/fighters/inkwraith/crash/05.png",
+    "res://assets/fighters/inkwraith/crash/06.png",
+    "res://assets/fighters/inkwraith/crash/07.png",
+    "res://assets/fighters/inkwraith/crash/08.png",
+    "res://assets/fighters/inkwraith/crash/09.png",
+    "res://assets/fighters/inkwraith/crash/10.png",
+    "res://assets/fighters/inkwraith/crash/11.png",
+    "res://assets/fighters/inkwraith/crash/12.png",
+    "res://assets/fighters/inkwraith/crash/13.png",
+    "res://assets/fighters/inkwraith/crash/14.png",
+    "res://assets/fighters/inkwraith/crash/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "crash",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      1,
+      70,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      3,
+      324,
+      17,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      -1,
+      38,
+      328
+     ],
+     "core": [
+      -59,
+      4,
+      38,
+      328
+     ],
+     "front": null,
+     "top": [
+      -4,
+      324,
+      2,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      -3,
+      37,
+      328
+     ],
+     "core": [
+      -59,
+      1,
+      37,
+      328
+     ],
+     "front": null,
+     "top": [
+      -5,
+      324,
+      1,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -122,
+      -4,
+      35,
+      328
+     ],
+     "core": [
+      -59,
+      -1,
+      35,
+      328
+     ],
+     "front": null,
+     "top": [
+      -5,
+      324,
+      -1,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -141,
+      -2,
+      184,
+      321
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      31,
+      184,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      -1,
+      199,
+      318
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      44,
+      199,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      -1,
+      212,
+      326
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      57,
+      212,
+      326
+     ],
+     "top": [
+      139,
+      324,
+      200,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      -2,
+      226,
+      331
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      65,
+      226,
+      331
+     ],
+     "top": [
+      127,
+      324,
+      216,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      -2,
+      223,
+      328
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      61,
+      223,
+      328
+     ],
+     "top": [
+      138,
+      324,
+      208,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -95,
+      -2,
+      219,
+      324
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      58,
+      219,
+      324
+     ],
+     "top": [
+      144,
+      324,
+      172,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -120,
+      2,
+      192,
+      326
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      43,
+      192,
+      321
+     ],
+     "top": [
+      -33,
+      324,
+      -30,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      2,
+      189,
+      327
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      41,
+      189,
+      317
+     ],
+     "top": [
+      -33,
+      324,
+      -29,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      2,
+      187,
+      328
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      38,
+      187,
+      315
+     ],
+     "top": [
+      -34,
+      324,
+      -29,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -154,
+      4,
+      163,
+      333
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      30,
+      163,
+      309
+     ],
+     "top": [
+      -68,
+      324,
+      -19,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      4,
+      158,
+      334
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      181,
+      158,
+      307
+     ],
+     "top": [
+      -68,
+      324,
+      -20,
+      334
+     ]
+    }
+   ]
+  },
+  "exchange": {
+   "frames": [
+    "res://assets/fighters/inkwraith/exchange/00.png",
+    "res://assets/fighters/inkwraith/exchange/01.png",
+    "res://assets/fighters/inkwraith/exchange/02.png",
+    "res://assets/fighters/inkwraith/exchange/03.png",
+    "res://assets/fighters/inkwraith/exchange/04.png",
+    "res://assets/fighters/inkwraith/exchange/05.png",
+    "res://assets/fighters/inkwraith/exchange/06.png",
+    "res://assets/fighters/inkwraith/exchange/07.png",
+    "res://assets/fighters/inkwraith/exchange/08.png",
+    "res://assets/fighters/inkwraith/exchange/09.png",
+    "res://assets/fighters/inkwraith/exchange/10.png",
+    "res://assets/fighters/inkwraith/exchange/11.png",
+    "res://assets/fighters/inkwraith/exchange/12.png",
+    "res://assets/fighters/inkwraith/exchange/13.png",
+    "res://assets/fighters/inkwraith/exchange/14.png",
+    "res://assets/fighters/inkwraith/exchange/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "exchange",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      -1,
+      83,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      22,
+      83,
+      32
+     ],
+     "top": [
+      -6,
+      324,
+      -6,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      -4,
+      88,
+      320
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      25,
+      88,
+      36
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      -7,
+      95,
+      315
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      28,
+      95,
+      40
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -26,
+      144,
+      309
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      35,
+      144,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      -6,
+      157,
+      324
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      30,
+      157,
+      304
+     ],
+     "top": [
+      -54,
+      324,
+      -54,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -170,
+      19,
+      173,
+      342
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      174,
+      173,
+      299
+     ],
+     "top": [
+      -36,
+      324,
+      16,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -175,
+      21,
+      188,
+      353
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      353
+     ],
+     "front": [
+      72,
+      168,
+      188,
+      290
+     ],
+     "top": [
+      9,
+      324,
+      61,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -175,
+      21,
+      188,
+      353
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      353
+     ],
+     "front": [
+      72,
+      168,
+      188,
+      290
+     ],
+     "top": [
+      9,
+      324,
+      61,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -174,
+      20,
+      185,
+      351
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      351
+     ],
+     "front": [
+      72,
+      169,
+      185,
+      292
+     ],
+     "top": [
+      -1,
+      324,
+      50,
+      351
+     ]
+    },
+    {
+     "bbox": [
+      -173,
+      19,
+      181,
+      349
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      171,
+      181,
+      294
+     ],
+     "top": [
+      -13,
+      324,
+      40,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -171,
+      19,
+      177,
+      346
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      173,
+      177,
+      297
+     ],
+     "top": [
+      -24,
+      324,
+      27,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -167,
+      19,
+      171,
+      347
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      176,
+      171,
+      303
+     ],
+     "top": [
+      -34,
+      324,
+      21,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -164,
+      19,
+      166,
+      344
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      179,
+      166,
+      304
+     ],
+     "top": [
+      -45,
+      324,
+      11,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -162,
+      11,
+      163,
+      339
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      179,
+      163,
+      306
+     ],
+     "top": [
+      -57,
+      324,
+      -5,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      4,
+      158,
+      334
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      181,
+      158,
+      307
+     ],
+     "top": [
+      -68,
+      324,
+      -20,
+      334
+     ]
+    }
+   ]
+  },
+  "reflect": {
+   "frames": [
+    "res://assets/fighters/inkwraith/reflect/00.png",
+    "res://assets/fighters/inkwraith/reflect/01.png",
+    "res://assets/fighters/inkwraith/reflect/02.png",
+    "res://assets/fighters/inkwraith/reflect/03.png",
+    "res://assets/fighters/inkwraith/reflect/04.png",
+    "res://assets/fighters/inkwraith/reflect/05.png",
+    "res://assets/fighters/inkwraith/reflect/06.png",
+    "res://assets/fighters/inkwraith/reflect/07.png",
+    "res://assets/fighters/inkwraith/reflect/08.png",
+    "res://assets/fighters/inkwraith/reflect/09.png",
+    "res://assets/fighters/inkwraith/reflect/10.png",
+    "res://assets/fighters/inkwraith/reflect/11.png",
+    "res://assets/fighters/inkwraith/reflect/12.png",
+    "res://assets/fighters/inkwraith/reflect/13.png",
+    "res://assets/fighters/inkwraith/reflect/14.png",
+    "res://assets/fighters/inkwraith/reflect/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "reflect",
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      2,
+      77,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      24,
+      77,
+      27
+     ],
+     "top": [
+      4,
+      324,
+      18,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      3,
+      76,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      21,
+      76,
+      24
+     ],
+     "top": [
+      12,
+      324,
+      16,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      4,
+      74,
+      323
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      18,
+      74,
+      19
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      6,
+      76,
+      323
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      16,
+      76,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -86,
+      7,
+      84,
+      320
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      253,
+      84,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      3,
+      76,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      20,
+      76,
+      24
+     ],
+     "top": [
+      12,
+      324,
+      16,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      -1,
+      80,
+      330
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      32,
+      80,
+      36
+     ],
+     "top": [
+      -19,
+      324,
+      3,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      -2,
+      83,
+      332
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      39,
+      83,
+      49
+     ],
+     "top": [
+      -50,
+      324,
+      -12,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      -20,
+      112,
+      328
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      46,
+      112,
+      326
+     ],
+     "top": [
+      -95,
+      324,
+      98,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -139,
+      -16,
+      120,
+      326
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      44,
+      120,
+      323
+     ],
+     "top": [
+      -88,
+      324,
+      58,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -143,
+      -14,
+      127,
+      327
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      41,
+      127,
+      320
+     ],
+     "top": [
+      -80,
+      324,
+      -66,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -147,
+      -11,
+      134,
+      327
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      38,
+      134,
+      318
+     ],
+     "top": [
+      -73,
+      324,
+      -59,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      -8,
+      140,
+      327
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      190,
+      140,
+      314
+     ],
+     "top": [
+      -66,
+      324,
+      -50,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -155,
+      -5,
+      148,
+      329
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      188,
+      148,
+      311
+     ],
+     "top": [
+      -58,
+      324,
+      -43,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      -1,
+      155,
+      329
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      183,
+      155,
+      306
+     ],
+     "top": [
+      -51,
+      324,
+      -36,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -162,
+      2,
+      162,
+      329
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      179,
+      162,
+      302
+     ],
+     "top": [
+      -43,
+      324,
+      -29,
+      329
+     ]
+    }
+   ]
+  },
+  "surge": {
+   "frames": [
+    "res://assets/fighters/inkwraith/surge/00.png",
+    "res://assets/fighters/inkwraith/surge/01.png",
+    "res://assets/fighters/inkwraith/surge/02.png",
+    "res://assets/fighters/inkwraith/surge/03.png",
+    "res://assets/fighters/inkwraith/surge/04.png",
+    "res://assets/fighters/inkwraith/surge/05.png",
+    "res://assets/fighters/inkwraith/surge/06.png",
+    "res://assets/fighters/inkwraith/surge/07.png",
+    "res://assets/fighters/inkwraith/surge/08.png",
+    "res://assets/fighters/inkwraith/surge/09.png",
+    "res://assets/fighters/inkwraith/surge/10.png",
+    "res://assets/fighters/inkwraith/surge/11.png",
+    "res://assets/fighters/inkwraith/surge/12.png",
+    "res://assets/fighters/inkwraith/surge/13.png",
+    "res://assets/fighters/inkwraith/surge/14.png",
+    "res://assets/fighters/inkwraith/surge/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": true,
+   "total": 34,
+   "desc": "surge",
+   "boxes": [
+    {
+     "bbox": [
+      -83,
+      3,
+      81,
+      342
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      26,
+      81,
+      31
+     ],
+     "top": [
+      -17,
+      324,
+      44,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      3,
+      82,
+      344
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      26,
+      82,
+      31
+     ],
+     "top": [
+      -17,
+      324,
+      45,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      3,
+      82,
+      350
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      21,
+      82,
+      32
+     ],
+     "top": [
+      -17,
+      324,
+      55,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      3,
+      82,
+      352
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      21,
+      82,
+      33
+     ],
+     "top": [
+      -17,
+      324,
+      55,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      3,
+      83,
+      354
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      354
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      33
+     ],
+     "top": [
+      -17,
+      324,
+      57,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      2,
+      83,
+      357
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      33
+     ],
+     "top": [
+      -16,
+      324,
+      59,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      3,
+      83,
+      358
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      358
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      33
+     ],
+     "top": [
+      -16,
+      324,
+      59,
+      358
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      3,
+      84,
+      359
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      359
+     ],
+     "front": [
+      72,
+      21,
+      84,
+      33
+     ],
+     "top": [
+      -16,
+      324,
+      59,
+      359
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      3,
+      84,
+      358
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      358
+     ],
+     "front": [
+      72,
+      21,
+      84,
+      33
+     ],
+     "top": [
+      -18,
+      324,
+      58,
+      358
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      3,
+      83,
+      357
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      33
+     ],
+     "top": [
+      -18,
+      324,
+      58,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      2,
+      83,
+      356
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      356
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      33
+     ],
+     "top": [
+      -18,
+      324,
+      58,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      3,
+      84,
+      352
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      21,
+      84,
+      33
+     ],
+     "top": [
+      -17,
+      324,
+      57,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      3,
+      83,
+      350
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      33
+     ],
+     "top": [
+      -17,
+      324,
+      56,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      3,
+      83,
+      348
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      32
+     ],
+     "top": [
+      -17,
+      324,
+      55,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      3,
+      82,
+      344
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      26,
+      82,
+      31
+     ],
+     "top": [
+      -17,
+      324,
+      45,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      3,
+      81,
+      342
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      26,
+      81,
+      31
+     ],
+     "top": [
+      -17,
+      324,
+      44,
+      342
+     ]
+    }
+   ]
+  }
+ },
+ "specials": [
+  {
+   "clip": "tag_slash",
+   "name": "Tag Slash",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "drip_trip",
+   "name": "Drip Trip",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "paste_up_pounce",
+   "name": "Paste-Up Pounce",
+   "command": "236K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "divekick",
+   "air_only": true,
+   "tele_at": 6
+  },
+  {
+   "clip": "wildstyle_rise",
+   "name": "Wildstyle Rise",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 8,
+   "recovery": 20,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7
+  },
+  {
+   "clip": "wallfade",
+   "name": "Wallfade",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 8,
+   "active": 0,
+   "recovery": 16,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8
+  },
+  {
+   "clip": "fresh_coat_counter",
+   "name": "Fresh-Coat Counter",
+   "command": "214M",
+   "tier": "regular",
+   "startup": 1,
+   "active": 12,
+   "recovery": 18,
+   "kind": "parry",
+   "air_only": false,
+   "tele_at": 1
+  },
+  {
+   "clip": "whole_car",
+   "name": "Whole Car",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "blackbook_riot",
+   "name": "Blackbook Riot",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "last_piece",
+   "name": "Last Piece",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 32,
+   "active": 12,
+   "recovery": 10,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 32
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 5,
+   "active": 4,
+   "recovery": 12,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 7,
+   "active": 4,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 10,
+   "active": 5,
+   "recovery": 16,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 8,
+   "active": 4,
+   "recovery": 16,
+   "level": "low",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 10,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 4,
+   "active": 6,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 8,
+   "active": 8,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5M": {
+   "clip": "elbow",
+   "startup": 5,
+   "active": 4,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  }
+ },
+ "fx": {},
+ "style": {
+  "name": "Wildstyle",
+  "cost": 500,
+  "steps": [
+   "tag_slash",
+   "wallfade",
+   "wildstyle_rise"
+  ]
+ },
+ "portrait": {
+  "x": 171,
+  "y": 90,
+  "s": 170
+ },
+ "generated": true,
+ "size_locked": true,
+ "generated_cels": true
+}

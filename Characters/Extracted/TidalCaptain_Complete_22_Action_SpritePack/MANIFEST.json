@@ -1,0 +1,1953 @@
+{
+  "character_frame_count": 172,
+  "frames": [
+    {
+      "file": "01-idle/frames/TidalCaptain_Idle_001.png",
+      "sha256": "567c98ae0139bbc7e0a540bfa2e122555a27b1f0620186404be571a47fda0182",
+      "alpha_bbox": [
+        148,
+        125,
+        356,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/TidalCaptain_Idle_002.png",
+      "sha256": "612bcc09c08683d4f441c592fe1102b1f037f1c7705c201b3cecc3feb57b09f5",
+      "alpha_bbox": [
+        150,
+        125,
+        363,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/TidalCaptain_Idle_003.png",
+      "sha256": "731a9af36e6121caee2eef2f30ba42f90e4b719524d1a156a1bb032327857bb9",
+      "alpha_bbox": [
+        152,
+        124,
+        370,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/TidalCaptain_Idle_004.png",
+      "sha256": "0545039cd6501a75ba1390ae3c0742f9bfac500e11c412b2589324615ac72938",
+      "alpha_bbox": [
+        160,
+        125,
+        372,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/TidalCaptain_Idle_005.png",
+      "sha256": "b8d2b5bea48bb1eb703bfaf2682af5cec4420fc77ea3e6070dcbf7b63ae0d55e",
+      "alpha_bbox": [
+        147,
+        123,
+        365,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/TidalCaptain_Idle_006.png",
+      "sha256": "383fbbd2a6ee819750b616ffce4f0752dce8fa141df3ac0bc676323067c7a1c9",
+      "alpha_bbox": [
+        148,
+        121,
+        366,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/TidalCaptain_Idle_007.png",
+      "sha256": "da86e1de7c67108ac7032ccbd978d452e6aa7a79d7fc86843341b9fa09178dc0",
+      "alpha_bbox": [
+        160,
+        125,
+        368,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/TidalCaptain_Idle_008.png",
+      "sha256": "4f6f25bc52d21b46675cc41546d0f2bda407ec1e4a76b8f62f99511d781ce0ca",
+      "alpha_bbox": [
+        156,
+        124,
+        372,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/TidalCaptain_WalkForward_001.png",
+      "sha256": "c3dbd281f42739b74ada6faf373201005fffdf431ad82a7152930a353ad31014",
+      "alpha_bbox": [
+        151,
+        118,
+        410,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/TidalCaptain_WalkForward_002.png",
+      "sha256": "31a9be8ef46ae5f69d5ec75182007454f34b982a269655e696fa5f662c73b95d",
+      "alpha_bbox": [
+        146,
+        118,
+        374,
+        428
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/TidalCaptain_WalkForward_003.png",
+      "sha256": "47326386bbcb375e3efa6011976e2761272aea88bf232255d28ba72ae6c99c9d",
+      "alpha_bbox": [
+        144,
+        117,
+        376,
+        431
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/TidalCaptain_WalkForward_004.png",
+      "sha256": "f173e42135c625a69a103448dc31319838ed5cc0c305390e3fbbc1823cd6f013",
+      "alpha_bbox": [
+        167,
+        122,
+        394,
+        426
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/TidalCaptain_WalkForward_005.png",
+      "sha256": "2ed27a3e8747996f70e7e731eea32a5855ee8ee5f7673007aaff2387eb6f5945",
+      "alpha_bbox": [
+        147,
+        126,
+        405,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/TidalCaptain_WalkForward_006.png",
+      "sha256": "b6c6001b74125688360a9fd790787522bdf6e560f8701dbf6a924cc99d84ff3f",
+      "alpha_bbox": [
+        136,
+        121,
+        395,
+        429
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/TidalCaptain_WalkBackward_001.png",
+      "sha256": "ea5c2dbc71ca288af316571ac0fdfa7dcb39a0b7ffa84f430820a6f6f2bc5434",
+      "alpha_bbox": [
+        186,
+        120,
+        393,
+        426
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/TidalCaptain_WalkBackward_002.png",
+      "sha256": "8b41ca89f8e1cfa67af3ccfc6d790e1cb1444ad830ed0fafdaed0488f1daf9be",
+      "alpha_bbox": [
+        169,
+        120,
+        368,
+        427
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/TidalCaptain_WalkBackward_003.png",
+      "sha256": "3b4c69e27811ef3181153717054f0fd0189affe3957d1690aadd7e9cf8bb7156",
+      "alpha_bbox": [
+        156,
+        120,
+        362,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/TidalCaptain_WalkBackward_004.png",
+      "sha256": "a4e75051c53c0de3045ce55c31d685edb4fd18352d0eac5a02148c9b07076f27",
+      "alpha_bbox": [
+        197,
+        131,
+        398,
+        427
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/TidalCaptain_WalkBackward_005.png",
+      "sha256": "665ae9014bb20bcdbf75284ff4f59724ba4208cd14055cf84de398dd221b57b3",
+      "alpha_bbox": [
+        169,
+        131,
+        386,
+        426
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/TidalCaptain_WalkBackward_006.png",
+      "sha256": "80e312f61dd9f351a57005238d20f485d9f0f368c1c9f633644162c8f8f566b6",
+      "alpha_bbox": [
+        148,
+        130,
+        348,
+        430
+      ]
+    },
+    {
+      "file": "03-crouch/frames/TidalCaptain_Crouch_001.png",
+      "sha256": "65a30c9f9e258a6a65022af616c1224153ebeda6498fae065e7a15cf0f604aa6",
+      "alpha_bbox": [
+        172,
+        144,
+        362,
+        430
+      ]
+    },
+    {
+      "file": "03-crouch/frames/TidalCaptain_Crouch_002.png",
+      "sha256": "36fb3706731934d29309e1b91378d9e3c037a49d775cbc5836adb01b693ab867",
+      "alpha_bbox": [
+        159,
+        177,
+        343,
+        431
+      ]
+    },
+    {
+      "file": "03-crouch/frames/TidalCaptain_Crouch_003.png",
+      "sha256": "7f8758f935349e81abd800e5d0a97ffae0b3f206530f4381d354b5c0e885534a",
+      "alpha_bbox": [
+        166,
+        215,
+        369,
+        431
+      ]
+    },
+    {
+      "file": "03-crouch/frames/TidalCaptain_Crouch_004.png",
+      "sha256": "3c0c08d989ace82c692edcee9d7484164d5f33e4aa71f03441425168ec015b5c",
+      "alpha_bbox": [
+        178,
+        227,
+        351,
+        422
+      ]
+    },
+    {
+      "file": "04-jump/frames/TidalCaptain_Jump_001.png",
+      "sha256": "62d219f09653ff366ab25f5b72b3d7b0a3e4a68ed3a83b71e8c02cb5372e0d5c",
+      "alpha_bbox": [
+        144,
+        223,
+        402,
+        430
+      ]
+    },
+    {
+      "file": "04-jump/frames/TidalCaptain_Jump_002.png",
+      "sha256": "c64d3d1588903007631196d246665fcc78724756057c6c4efaa8960e97be0787",
+      "alpha_bbox": [
+        132,
+        152,
+        373,
+        427
+      ]
+    },
+    {
+      "file": "04-jump/frames/TidalCaptain_Jump_003.png",
+      "sha256": "45dfbd4853c7127f5956cd9fbd74a06f4727c97827a6d6abcc090e474f0a9d06",
+      "alpha_bbox": [
+        126,
+        136,
+        361,
+        362
+      ]
+    },
+    {
+      "file": "04-jump/frames/TidalCaptain_Jump_004.png",
+      "sha256": "803e579633fc31e17de671f159e4733e83eb8bf3eab7e2022acfb5dd023c370e",
+      "alpha_bbox": [
+        162,
+        146,
+        378,
+        410
+      ]
+    },
+    {
+      "file": "04-jump/frames/TidalCaptain_Jump_005.png",
+      "sha256": "4e752111b4225702f5621c0b5c9a5070fdaeb06fa7b68dd05513d0796faf5d3a",
+      "alpha_bbox": [
+        132,
+        193,
+        383,
+        423
+      ]
+    },
+    {
+      "file": "04-jump/frames/TidalCaptain_Jump_006.png",
+      "sha256": "2b1ccca21430e64aef9974c807634c5c8d9bd7f77660249ea195a28c03e9af9e",
+      "alpha_bbox": [
+        135,
+        125,
+        352,
+        423
+      ]
+    },
+    {
+      "file": "05-dash/frames/TidalCaptain_Dash_001.png",
+      "sha256": "60546ca4fd7864e196ba92dddb7b720b84daf268d347434d23a2be3fb6536b91",
+      "alpha_bbox": [
+        125,
+        156,
+        371,
+        429
+      ]
+    },
+    {
+      "file": "05-dash/frames/TidalCaptain_Dash_002.png",
+      "sha256": "7777fd20c20cee935516975465bc6362128c940623f6f0bf71a1180ba30db8d4",
+      "alpha_bbox": [
+        123,
+        156,
+        364,
+        431
+      ]
+    },
+    {
+      "file": "05-dash/frames/TidalCaptain_Dash_003.png",
+      "sha256": "5c2b46c59db38a4d60f3cc8f46ed325da8dfc0a2201c4eaffd83ae4289bbd4ef",
+      "alpha_bbox": [
+        114,
+        157,
+        404,
+        423
+      ]
+    },
+    {
+      "file": "05-dash/frames/TidalCaptain_Dash_004.png",
+      "sha256": "ccf4ea039fb4f9e4e6390e56146a7ddb7d7c742ff623626492823790cdebf45c",
+      "alpha_bbox": [
+        142,
+        155,
+        372,
+        431
+      ]
+    },
+    {
+      "file": "05-dash/frames/TidalCaptain_Dash_005.png",
+      "sha256": "f390abd35e9bae9b2fe79716508049b91551314f122999fcc46ff77c5ef2d167",
+      "alpha_bbox": [
+        119,
+        153,
+        364,
+        423
+      ]
+    },
+    {
+      "file": "05-dash/frames/TidalCaptain_Dash_006.png",
+      "sha256": "a053043e9ff49ec054f5376660a7265bf1ac0fe8be43bcaa9695d75931966c0c",
+      "alpha_bbox": [
+        139,
+        152,
+        358,
+        428
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/TidalCaptain_LightQuick_001.png",
+      "sha256": "739acc53c762fe523fc35fe809388ed35d937e0d5226a3a8eaac09d8f06277e7",
+      "alpha_bbox": [
+        168,
+        129,
+        408,
+        430
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/TidalCaptain_LightQuick_002.png",
+      "sha256": "6fb327e34c401e696667017aa3ebd5f8888467f57c43044247288ec97b5e7247",
+      "alpha_bbox": [
+        103,
+        130,
+        378,
+        431
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/TidalCaptain_LightQuick_003.png",
+      "sha256": "2b5d3926d5da3ef3597b69f073741bd0d4a2a8ad083706b9f479b9ac695079b2",
+      "alpha_bbox": [
+        164,
+        128,
+        416,
+        431
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/TidalCaptain_LightQuick_004.png",
+      "sha256": "067488af046fc198c733efba8ff3ad9072909725d9c5843e03915673fcadbd63",
+      "alpha_bbox": [
+        127,
+        128,
+        359,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/TidalCaptain_HeavyNormal_001.png",
+      "sha256": "726403575e22bff0e7a8fa54b79305044a114adc377899dfb79864f9d248daf3",
+      "alpha_bbox": [
+        122,
+        124,
+        381,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/TidalCaptain_HeavyNormal_002.png",
+      "sha256": "68b612b81276875efd7c676a751197ca464d4b51c83c9ba79f8912cbb3fcd83a",
+      "alpha_bbox": [
+        115,
+        130,
+        387,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/TidalCaptain_HeavyNormal_003.png",
+      "sha256": "19076e48273df33cfad2f54271b6077888021228c8b6e258f783aa4a15ff44ec",
+      "alpha_bbox": [
+        106,
+        124,
+        389,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/TidalCaptain_HeavyNormal_004.png",
+      "sha256": "8367bbd42a37e01a75624ad2649c1febd70a90e548e7539c5086418711727762",
+      "alpha_bbox": [
+        95,
+        131,
+        407,
+        428
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/TidalCaptain_HeavyNormal_005.png",
+      "sha256": "3ffe42c03a47d00fe27a923233b6aaf8fcaa52f5207a214caf7c54a78b9afa82",
+      "alpha_bbox": [
+        109,
+        134,
+        411,
+        423
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/TidalCaptain_HeavyNormal_006.png",
+      "sha256": "e1a1019ee37b64650a1bde3f78cb70e6527c2f6092980cac4c7b47cedd884247",
+      "alpha_bbox": [
+        121,
+        129,
+        393,
+        423
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/TidalCaptain_HeavyNormal_007.png",
+      "sha256": "9edba0488559364b58615c0f94d4c72ed72a47612c9c35bb2878df509c13b148",
+      "alpha_bbox": [
+        135,
+        119,
+        386,
+        427
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/TidalCaptain_HeavyNormal_008.png",
+      "sha256": "0015a9f90304e739f455e83d9cfd60a29ef1c3bd92db7b7baea08deb51718b9a",
+      "alpha_bbox": [
+        135,
+        118,
+        366,
+        431
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/TidalCaptain_LowSweep_001.png",
+      "sha256": "eb462999b88f04ecd31cefd5113a61e1fe4777c44dfb21f763affe7d465dc629",
+      "alpha_bbox": [
+        155,
+        121,
+        365,
+        430
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/TidalCaptain_LowSweep_002.png",
+      "sha256": "5fd8cc6d19fc4815aeb758b066578f129f0b90ac24b4ee1ca78aec2a3ee38fa2",
+      "alpha_bbox": [
+        133,
+        168,
+        358,
+        425
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/TidalCaptain_LowSweep_003.png",
+      "sha256": "65d67107ec977d35376a3fed26d53175a40ed4cc04fdd51d4ac8dc8cd7701cae",
+      "alpha_bbox": [
+        98,
+        150,
+        399,
+        423
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/TidalCaptain_LowSweep_004.png",
+      "sha256": "febbc029b4367ff026e105ec0bddc4a6f733c31cecac430281260ff1b1f5405c",
+      "alpha_bbox": [
+        163,
+        131,
+        366,
+        427
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/TidalCaptain_LowSweep_005.png",
+      "sha256": "fc44caa72891a019517cf4be213230003e4b0753890e38eb824236c17dc4298e",
+      "alpha_bbox": [
+        160,
+        134,
+        380,
+        430
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/TidalCaptain_LowSweep_006.png",
+      "sha256": "d23b57c8041a33e9f0c778752b3c088d5d7cecb0689a0e6fe1a5b99e7d3dd401",
+      "alpha_bbox": [
+        148,
+        133,
+        373,
+        429
+      ]
+    },
+    {
+      "file": "09-teleport/frames/TidalCaptain_Teleport_001.png",
+      "sha256": "db78dc2cd32e548dae7e752b3ee30679d58de77aae9353f9810892b7c29aac69",
+      "alpha_bbox": [
+        154,
+        122,
+        371,
+        431
+      ]
+    },
+    {
+      "file": "09-teleport/frames/TidalCaptain_Teleport_002.png",
+      "sha256": "75b7303a34af4489a954fb8ee8c3f382dec03f9a52d04efdc7c0c49b9e3e9903",
+      "alpha_bbox": [
+        144,
+        132,
+        376,
+        430
+      ]
+    },
+    {
+      "file": "09-teleport/frames/TidalCaptain_Teleport_003.png",
+      "sha256": "ffd70cdf218970bfe414929effc5701d484a9b988231d904646fd5e2b324070f",
+      "alpha_bbox": [
+        126,
+        126,
+        375,
+        430
+      ]
+    },
+    {
+      "file": "09-teleport/frames/TidalCaptain_Teleport_004.png",
+      "sha256": "a359b0948c5872671df57545318cf498cc0722a4415cf3c63b34e53a1e07f342",
+      "alpha_bbox": [
+        150,
+        130,
+        380,
+        428
+      ]
+    },
+    {
+      "file": "09-teleport/frames/TidalCaptain_Teleport_005.png",
+      "sha256": "346c9eb1838e6757f8cd953b0047647ab8c89979c4df6cf40591598f5a53c664",
+      "alpha_bbox": [
+        141,
+        127,
+        374,
+        428
+      ]
+    },
+    {
+      "file": "09-teleport/frames/TidalCaptain_Teleport_006.png",
+      "sha256": "46bb9480d8136c3e345bdb8b73685fd487e24b87c32b6b611bc4ea12de2ded75",
+      "alpha_bbox": [
+        147,
+        123,
+        367,
+        430
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/TidalCaptain_CounterParry_001.png",
+      "sha256": "7523312e67a0583f6bfbe34cfe05ec53886e5c63e48ca3910e05c31e69e63dc3",
+      "alpha_bbox": [
+        161,
+        135,
+        394,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/TidalCaptain_CounterParry_002.png",
+      "sha256": "991987b37715a17954cd2180285a6e217fd253a17eb97ea593c2af48518ab9b0",
+      "alpha_bbox": [
+        138,
+        144,
+        425,
+        430
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/TidalCaptain_CounterParry_003.png",
+      "sha256": "3594e083e0d272f03c7623e85b7fb35486972e87a5c41de69820519fc0009904",
+      "alpha_bbox": [
+        136,
+        145,
+        383,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/TidalCaptain_CounterParry_004.png",
+      "sha256": "44a820b5bcf622da4e1d55711c86e229468db90ea9dec663835ee11a85fc67d3",
+      "alpha_bbox": [
+        158,
+        142,
+        404,
+        429
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/TidalCaptain_CounterParry_005.png",
+      "sha256": "81004353e6c381e04d810c4253790d8a2e0826ba00a072e2c9dbfd900c7efc19",
+      "alpha_bbox": [
+        166,
+        148,
+        387,
+        427
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/TidalCaptain_CounterParry_006.png",
+      "sha256": "bb8efdf88ce6a487349430ee5f1129d785fd9e3a4ed5c62f720de238a7f14208",
+      "alpha_bbox": [
+        149,
+        143,
+        368,
+        431
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_001.png",
+      "sha256": "03d6e6d7be7ef9d1d642beb3acdee3912383174daa751e1dde4b6321e925c496",
+      "alpha_bbox": [
+        152,
+        119,
+        383,
+        430
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_002.png",
+      "sha256": "ee5912972021e7e2eb36f841212c62cd32e1b7edf790e97abb90d753daf69c83",
+      "alpha_bbox": [
+        129,
+        124,
+        385,
+        428
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_003.png",
+      "sha256": "e29e3241b61b6d1a5ba3a1ddbf6ecbbcefbe63f7b7b8630af658766a090d00ea",
+      "alpha_bbox": [
+        141,
+        150,
+        394,
+        431
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_004.png",
+      "sha256": "a53fb9198da1369e87c8448cf25918209a097eb93692152360bb48848c3f710c",
+      "alpha_bbox": [
+        144,
+        162,
+        391,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_001.png",
+      "sha256": "53f922c37379e904ca1baff2f9dc9f5b94e648c665a37eecc38be05c1f49cb17",
+      "alpha_bbox": [
+        143,
+        123,
+        346,
+        430
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_002.png",
+      "sha256": "8c5dac0a8866cd1d14f7d6702510072533e39d0a4a825a3a8ff3d38cc92a8bc5",
+      "alpha_bbox": [
+        120,
+        132,
+        355,
+        430
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_003.png",
+      "sha256": "43daba1581a6d2a51b6ed1a0ebaf4b80026bc7dd66188950ed94082c921fe27d",
+      "alpha_bbox": [
+        79,
+        144,
+        396,
+        427
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_004.png",
+      "sha256": "61412a1ace3313655e04059e906030ec3aaaa5bd4aefc27e7fca5661415177bb",
+      "alpha_bbox": [
+        147,
+        152,
+        398,
+        420
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_005.png",
+      "sha256": "52ba84192d39f139b49f134aa9a3415313c3ac18e840a8b3d92d38663d70b30e",
+      "alpha_bbox": [
+        144,
+        156,
+        370,
+        423
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/TidalCaptain_HeavyHitReaction_006.png",
+      "sha256": "ecbe3018dc485a21649a90ffae16c1ff2edc55aa7631944dee1ead731891890c",
+      "alpha_bbox": [
+        143,
+        130,
+        353,
+        431
+      ]
+    },
+    {
+      "file": "13-knockout/frames/TidalCaptain_Knockout_001.png",
+      "sha256": "ead218a120f6eb50100927c2edb67be4ad618caa2a557c331a2555b7c4f5fc2f",
+      "alpha_bbox": [
+        136,
+        58,
+        337,
+        431
+      ]
+    },
+    {
+      "file": "13-knockout/frames/TidalCaptain_Knockout_002.png",
+      "sha256": "19616a2d18d73a3211fc92b44488dbee6d69988972ac7a6458bca19ad504d4fe",
+      "alpha_bbox": [
+        133,
+        81,
+        350,
+        430
+      ]
+    },
+    {
+      "file": "13-knockout/frames/TidalCaptain_Knockout_003.png",
+      "sha256": "10bea40afb1bee062a9ec2db6c542195d8d366258816823bb8eac28526e594c0",
+      "alpha_bbox": [
+        110,
+        97,
+        419,
+        430
+      ]
+    },
+    {
+      "file": "13-knockout/frames/TidalCaptain_Knockout_004.png",
+      "sha256": "293513f46e6e3728b13dbfaab315976a70ff2bb8314f20fdf8b362f811a6857d",
+      "alpha_bbox": [
+        98,
+        162,
+        347,
+        410
+      ]
+    },
+    {
+      "file": "13-knockout/frames/TidalCaptain_Knockout_005.png",
+      "sha256": "eec3fba50b4e7ec0da166eed07d86bde7704e90260e7080431426e3d28232f10",
+      "alpha_bbox": [
+        118,
+        277,
+        399,
+        429
+      ]
+    },
+    {
+      "file": "13-knockout/frames/TidalCaptain_Knockout_006.png",
+      "sha256": "1230bf2d7c1b4cb83d6b46dfaf063a19cfc9f44a34cd33a6b271b9111bafa6dd",
+      "alpha_bbox": [
+        92,
+        279,
+        388,
+        426
+      ]
+    },
+    {
+      "file": "13-knockout/frames/TidalCaptain_Knockout_007.png",
+      "sha256": "638325dfa0763bb144ed3f428b463f99fe07c043994a3a4a078c23860005d855",
+      "alpha_bbox": [
+        79,
+        305,
+        387,
+        428
+      ]
+    },
+    {
+      "file": "13-knockout/frames/TidalCaptain_Knockout_008.png",
+      "sha256": "2bcac36732fa6bcee987779ad711ee1d4ea46f67377932fb4f778c817878c43d",
+      "alpha_bbox": [
+        76,
+        318,
+        398,
+        430
+      ]
+    },
+    {
+      "file": "14-anchor-kick/frames/TidalCaptain_AnchorKick_001.png",
+      "sha256": "eae66231e5bdfdda0c747ba5f961f742776a94fa177a6229be9f836a8a77a2c4",
+      "alpha_bbox": [
+        138,
+        129,
+        363,
+        431
+      ]
+    },
+    {
+      "file": "14-anchor-kick/frames/TidalCaptain_AnchorKick_002.png",
+      "sha256": "e132611c7b70a1dcd490364cdda4bff577cf0a0cd6b1499f1ce804d49fe8366e",
+      "alpha_bbox": [
+        127,
+        131,
+        377,
+        428
+      ]
+    },
+    {
+      "file": "14-anchor-kick/frames/TidalCaptain_AnchorKick_003.png",
+      "sha256": "bf51e9ae3442edbb8019450cc6dc562fddfd8043614b323767e44050cab1247e",
+      "alpha_bbox": [
+        122,
+        131,
+        389,
+        427
+      ]
+    },
+    {
+      "file": "14-anchor-kick/frames/TidalCaptain_AnchorKick_004.png",
+      "sha256": "b3c24aa2e2b65c7f0465e7b9be89fdf9b5ead0719df9d38b32e7f97b362b580e",
+      "alpha_bbox": [
+        77,
+        133,
+        398,
+        426
+      ]
+    },
+    {
+      "file": "14-anchor-kick/frames/TidalCaptain_AnchorKick_005.png",
+      "sha256": "1af143288e3b8a848045c16fa0ee03b4f138453fd3283fd8fb736c30c75977e9",
+      "alpha_bbox": [
+        117,
+        142,
+        445,
+        429
+      ]
+    },
+    {
+      "file": "14-anchor-kick/frames/TidalCaptain_AnchorKick_006.png",
+      "sha256": "c6e9f4b30728f4d422233a6c9a84043351bbaaa19b112c96ab6c78396a5b24b6",
+      "alpha_bbox": [
+        130,
+        144,
+        410,
+        426
+      ]
+    },
+    {
+      "file": "14-anchor-kick/frames/TidalCaptain_AnchorKick_007.png",
+      "sha256": "9c0afde688113a2cd862e08cc3324819d74682c622aac6643c2f6492d2e7f107",
+      "alpha_bbox": [
+        113,
+        143,
+        377,
+        430
+      ]
+    },
+    {
+      "file": "14-anchor-kick/frames/TidalCaptain_AnchorKick_008.png",
+      "sha256": "e3cc0e2c2965eb55a6c2ab5c64e544855bcf88cf94702886b9c644ab465aea4a",
+      "alpha_bbox": [
+        144,
+        141,
+        376,
+        430
+      ]
+    },
+    {
+      "file": "15-slide-deck/frames/TidalCaptain_SlideDeck_001.png",
+      "sha256": "671ec70039835bdf3968af549de0a4bc63faa648f2e5c6fed26e6b4d8e0535b7",
+      "alpha_bbox": [
+        118,
+        147,
+        354,
+        431
+      ]
+    },
+    {
+      "file": "15-slide-deck/frames/TidalCaptain_SlideDeck_002.png",
+      "sha256": "2c7bde8d33e3fcf95e0eb19c8dfea1885a96f43ef85c283f14b7f720f9d66f61",
+      "alpha_bbox": [
+        111,
+        175,
+        404,
+        430
+      ]
+    },
+    {
+      "file": "15-slide-deck/frames/TidalCaptain_SlideDeck_003.png",
+      "sha256": "d670719c1f776a2856d36200dc8ff47867cb7956888ae5d6242292d719f5f4cd",
+      "alpha_bbox": [
+        75,
+        215,
+        407,
+        428
+      ]
+    },
+    {
+      "file": "15-slide-deck/frames/TidalCaptain_SlideDeck_004.png",
+      "sha256": "3ae3883dd34c3dd5744e2d2b24913e0ac57b2ba22aa3d211949164f569b3d2f2",
+      "alpha_bbox": [
+        117,
+        230,
+        464,
+        430
+      ]
+    },
+    {
+      "file": "15-slide-deck/frames/TidalCaptain_SlideDeck_005.png",
+      "sha256": "f96a238bf28c6846aa07c0041da08368d635a837dfbd3472ceeeb6fdea30e8f9",
+      "alpha_bbox": [
+        158,
+        183,
+        442,
+        430
+      ]
+    },
+    {
+      "file": "15-slide-deck/frames/TidalCaptain_SlideDeck_006.png",
+      "sha256": "09778cb31a1df61e09e26f60cb9e764ae0535661824af53e1c171cce3941ca4e",
+      "alpha_bbox": [
+        156,
+        151,
+        395,
+        430
+      ]
+    },
+    {
+      "file": "16-toy-toss/frames/TidalCaptain_ToyToss_001.png",
+      "sha256": "d98bba5b96fdffb67052854a29c6674f6f8ad7a25730768e88013b7d0a5f43ac",
+      "alpha_bbox": [
+        145,
+        128,
+        365,
+        430
+      ]
+    },
+    {
+      "file": "16-toy-toss/frames/TidalCaptain_ToyToss_002.png",
+      "sha256": "6cb1b169de45d7452b8b6078ce76c991b7b9358f7cf0d379c6a77fdb3a6018b1",
+      "alpha_bbox": [
+        139,
+        130,
+        372,
+        431
+      ]
+    },
+    {
+      "file": "16-toy-toss/frames/TidalCaptain_ToyToss_003.png",
+      "sha256": "2d8c9c9d676a14977450e43f86880592d0b8bb56d72855c899c4224694f3dd65",
+      "alpha_bbox": [
+        137,
+        127,
+        383,
+        430
+      ]
+    },
+    {
+      "file": "16-toy-toss/frames/TidalCaptain_ToyToss_004.png",
+      "sha256": "ba1fc5965b6800d701d8d634cba6f53c3291e63df2992d4ed3cfd9c3094eaf02",
+      "alpha_bbox": [
+        141,
+        131,
+        391,
+        430
+      ]
+    },
+    {
+      "file": "16-toy-toss/frames/TidalCaptain_ToyToss_005.png",
+      "sha256": "19f1d357e317fcdaab1006fb27e3fa122306c9808aa15590f9d1a188de3c9f1e",
+      "alpha_bbox": [
+        139,
+        130,
+        435,
+        430
+      ]
+    },
+    {
+      "file": "16-toy-toss/frames/TidalCaptain_ToyToss_006.png",
+      "sha256": "6c79ce6f0f9763e6262c41867469fe7544fd1b2f083357fe58f33549be4c24b4",
+      "alpha_bbox": [
+        138,
+        132,
+        415,
+        430
+      ]
+    },
+    {
+      "file": "16-toy-toss/frames/TidalCaptain_ToyToss_007.png",
+      "sha256": "037d099cda561a70c3a351b6d1fabb7fd7070e3082ed52e7d0fc1f9b24933081",
+      "alpha_bbox": [
+        145,
+        129,
+        376,
+        430
+      ]
+    },
+    {
+      "file": "16-toy-toss/frames/TidalCaptain_ToyToss_008.png",
+      "sha256": "495b58568c2e19445c216163509649d358100c74d920d2213b2cc0b5e42fd7e6",
+      "alpha_bbox": [
+        144,
+        131,
+        384,
+        430
+      ]
+    },
+    {
+      "file": "17-rising-wave/frames/TidalCaptain_RisingWave_001.png",
+      "sha256": "40f806feee622184d12898cb4d0467e9aed7e44bb6830b0046735b4a7d8617c2",
+      "alpha_bbox": [
+        158,
+        239,
+        348,
+        431
+      ]
+    },
+    {
+      "file": "17-rising-wave/frames/TidalCaptain_RisingWave_002.png",
+      "sha256": "5b79aedfadf7b97bdaee724b1f0999a4179280dbcaba3a908bf8cedb1b9ae936",
+      "alpha_bbox": [
+        151,
+        163,
+        317,
+        431
+      ]
+    },
+    {
+      "file": "17-rising-wave/frames/TidalCaptain_RisingWave_003.png",
+      "sha256": "dd28850f2ca18b831c83db67cb5143ab482f2d590dbe041538e179113e7bf321",
+      "alpha_bbox": [
+        132,
+        152,
+        361,
+        405
+      ]
+    },
+    {
+      "file": "17-rising-wave/frames/TidalCaptain_RisingWave_004.png",
+      "sha256": "4b4b2419c12d4a660737bbb343c07efdc6b88c947c05371f7c768cb5eaeba2a4",
+      "alpha_bbox": [
+        138,
+        132,
+        370,
+        341
+      ]
+    },
+    {
+      "file": "17-rising-wave/frames/TidalCaptain_RisingWave_005.png",
+      "sha256": "2e7624e1e5501bc11bd797a791af8125cdf355a6d124901a23df680174dd6c01",
+      "alpha_bbox": [
+        168,
+        128,
+        348,
+        393
+      ]
+    },
+    {
+      "file": "17-rising-wave/frames/TidalCaptain_RisingWave_006.png",
+      "sha256": "93025680c5cc90f4b7189c0a59b6a248fd7b906d08d634fe5b8554d36a541471",
+      "alpha_bbox": [
+        163,
+        143,
+        345,
+        402
+      ]
+    },
+    {
+      "file": "17-rising-wave/frames/TidalCaptain_RisingWave_007.png",
+      "sha256": "013c60a5c5309f888520e9e90cfea0344105c8a27c7dd61d869fff8b4cd9cc78",
+      "alpha_bbox": [
+        148,
+        164,
+        366,
+        405
+      ]
+    },
+    {
+      "file": "17-rising-wave/frames/TidalCaptain_RisingWave_008.png",
+      "sha256": "d7c84732571cdaafc6d4507d7888848c9ab8fb7dfd1f2024e8c5bc4fc31753db",
+      "alpha_bbox": [
+        158,
+        175,
+        363,
+        409
+      ]
+    },
+    {
+      "file": "18-bubble-warp/frames/TidalCaptain_BubbleWarp_001.png",
+      "sha256": "7aded4d66b5ec90960d547c0de471d862f49dda90b5b844504c79512383154de",
+      "alpha_bbox": [
+        128,
+        128,
+        371,
+        430
+      ]
+    },
+    {
+      "file": "18-bubble-warp/frames/TidalCaptain_BubbleWarp_002.png",
+      "sha256": "5eb8325e3df16f5d8b84bc50f9c55bb523d17280fbdc86dbe5bdd7effa0b9f42",
+      "alpha_bbox": [
+        136,
+        127,
+        418,
+        430
+      ]
+    },
+    {
+      "file": "18-bubble-warp/frames/TidalCaptain_BubbleWarp_003.png",
+      "sha256": "e2a1b02f3c1df90fce5dc97a7575d215291eae37776b3110ae97805391e26ca9",
+      "alpha_bbox": [
+        136,
+        132,
+        387,
+        378
+      ]
+    },
+    {
+      "file": "18-bubble-warp/frames/TidalCaptain_BubbleWarp_004.png",
+      "sha256": "c28d477ecd05e5a28d1138720d7387dcb9f2cc76b914339c643a2242a52a8b1a",
+      "alpha_bbox": [
+        146,
+        135,
+        392,
+        406
+      ]
+    },
+    {
+      "file": "18-bubble-warp/frames/TidalCaptain_BubbleWarp_005.png",
+      "sha256": "65250087d781a586a63830cb315ef5c917cda52d7be92944b9457b2bf177c9b3",
+      "alpha_bbox": [
+        117,
+        183,
+        397,
+        425
+      ]
+    },
+    {
+      "file": "18-bubble-warp/frames/TidalCaptain_BubbleWarp_006.png",
+      "sha256": "149bb54612a328162652715b3d36438db5c24742b37cf7fdee11df08f7f52327",
+      "alpha_bbox": [
+        153,
+        151,
+        382,
+        428
+      ]
+    },
+    {
+      "file": "18-bubble-warp/frames/TidalCaptain_BubbleWarp_007.png",
+      "sha256": "0e736001352d7cd1019e9f519f212859220480e3821380ef84cf030a5bf776d1",
+      "alpha_bbox": [
+        143,
+        129,
+        378,
+        430
+      ]
+    },
+    {
+      "file": "18-bubble-warp/frames/TidalCaptain_BubbleWarp_008.png",
+      "sha256": "9e7a45e51a552de91b83ef03a81d4c9bf96767a1b5721393a1944946807090d1",
+      "alpha_bbox": [
+        139,
+        131,
+        379,
+        430
+      ]
+    },
+    {
+      "file": "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_001.png",
+      "sha256": "1375aff58f784a1b13410501475c1d3742fc6ab53e5f7aa61c2888b99088cc99",
+      "alpha_bbox": [
+        130,
+        128,
+        358,
+        430
+      ]
+    },
+    {
+      "file": "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_002.png",
+      "sha256": "d832300091ff60ce9cdaca2522d4c8b97323e3ed5e6be7c66f47feebee6ea3bb",
+      "alpha_bbox": [
+        107,
+        137,
+        376,
+        430
+      ]
+    },
+    {
+      "file": "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_003.png",
+      "sha256": "4932dd1bfc3930ee21f0cd7eb3a0d4ab5ed6e96732debee2e142470a7285dd54",
+      "alpha_bbox": [
+        108,
+        137,
+        422,
+        430
+      ]
+    },
+    {
+      "file": "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_004.png",
+      "sha256": "0aca5b27c327282828c47f557ef1fee50e61b4be200042118419e57a8a5107d4",
+      "alpha_bbox": [
+        128,
+        137,
+        382,
+        430
+      ]
+    },
+    {
+      "file": "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_005.png",
+      "sha256": "7cd26d1db1dd983aa293f3ca5c04752efa5ee7041342cd6e55eca165327d99c4",
+      "alpha_bbox": [
+        118,
+        126,
+        379,
+        429
+      ]
+    },
+    {
+      "file": "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_006.png",
+      "sha256": "87302c5e5becf626081cf62b0795e0e12eda89635c14be7d06865c037133bbad",
+      "alpha_bbox": [
+        127,
+        136,
+        387,
+        431
+      ]
+    },
+    {
+      "file": "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_007.png",
+      "sha256": "2d3d3f588f6668da983bd0554c18e7405c6e37ce55a9f96e367dbb5277f5c98e",
+      "alpha_bbox": [
+        128,
+        130,
+        367,
+        431
+      ]
+    },
+    {
+      "file": "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_008.png",
+      "sha256": "a14637d86656b8571685c8103f8fbc7c97fb7e2b37247921117c4277f452c327",
+      "alpha_bbox": [
+        131,
+        129,
+        359,
+        431
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_001.png",
+      "sha256": "ebf3535e06bc04d59ac14abcd2f3e7bfd5d06049b4b12fcd9db1bd1283d5eb19",
+      "alpha_bbox": [
+        194,
+        125,
+        378,
+        430
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_002.png",
+      "sha256": "3237937982d0f18ac46680b14b1130eb74da500f72b43739581792e39616e2a4",
+      "alpha_bbox": [
+        166,
+        136,
+        402,
+        431
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_003.png",
+      "sha256": "24691f1474b77445e675d92999793b73173e9ec4b60f9cd52126b8e5cfc74041",
+      "alpha_bbox": [
+        143,
+        154,
+        359,
+        428
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_004.png",
+      "sha256": "64ff8a5aa4336dfd296805a48242da5c34dd546b7ecf20672bc371427ecef1f3",
+      "alpha_bbox": [
+        120,
+        125,
+        389,
+        427
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_005.png",
+      "sha256": "882571d15f5c6740707f51f07ebb6aa13c15b538c1a502155acb3dd4b2f0c851",
+      "alpha_bbox": [
+        158,
+        134,
+        419,
+        421
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_006.png",
+      "sha256": "d5a9be622a03551290a64d466b9feba3ba8f0ecccb5fd4a046fb10ddbb3bb8ef",
+      "alpha_bbox": [
+        165,
+        129,
+        424,
+        431
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_007.png",
+      "sha256": "c5a47e2499ecec100502ae5ef16edf0ad3200d62faa3cc0169775b13b3148ae9",
+      "alpha_bbox": [
+        152,
+        119,
+        339,
+        427
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_008.png",
+      "sha256": "1928d27c6e300a37a452e635288a2f3a553ea9521b872c8203c2ffcde194279f",
+      "alpha_bbox": [
+        154,
+        116,
+        334,
+        427
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_009.png",
+      "sha256": "6b6e0708d355020ef17042c2dfc3914b078b672494a767d2031d8d0a5ec547ca",
+      "alpha_bbox": [
+        186,
+        123,
+        383,
+        426
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_010.png",
+      "sha256": "adc48cc9fda43b652e4ea8c024a4ef87b915d0043a555e7ef8e147060f7e7a95",
+      "alpha_bbox": [
+        155,
+        141,
+        393,
+        427
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_011.png",
+      "sha256": "44b76368cfe3ac1754a5b9065afa317564551bf6c4360e220af05775267d6c96",
+      "alpha_bbox": [
+        135,
+        149,
+        367,
+        426
+      ]
+    },
+    {
+      "file": "20-the-yacht-party/frames/TidalCaptain_TheYachtParty_012.png",
+      "sha256": "a9b5526198d137ef7244934fe06cacbb47941b54e458275e47c0a66a39248ab4",
+      "alpha_bbox": [
+        140,
+        125,
+        338,
+        431
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_001.png",
+      "sha256": "e9d34d7435c12534398e0835936b5eb02f8df656ffefda7361a3cad3b35f6368",
+      "alpha_bbox": [
+        164,
+        126,
+        356,
+        431
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_002.png",
+      "sha256": "4bcbcc88bde701f8f1b1e41fda39a42806db044801cf4f43ac78034bfaef0cc5",
+      "alpha_bbox": [
+        162,
+        126,
+        359,
+        431
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_003.png",
+      "sha256": "a88f6aab1938460936367bb1960bfa460f96277ee98571729ae5e7d7f9323881",
+      "alpha_bbox": [
+        162,
+        126,
+        361,
+        431
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_004.png",
+      "sha256": "91d0a894b6bb8ffe3752e9b2d04477bd3fd6bdd215d54761683202d53ddf2568",
+      "alpha_bbox": [
+        162,
+        126,
+        365,
+        431
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_005.png",
+      "sha256": "defd464eb11d11235fcc88631d3381f2f953dd46fe3612bfa09aefc59e99b86d",
+      "alpha_bbox": [
+        162,
+        125,
+        362,
+        431
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_006.png",
+      "sha256": "2beebf9c05bd2c91c0179ae0fe61f6699e7f7997978e108ff0684af1601ec83a",
+      "alpha_bbox": [
+        140,
+        183,
+        438,
+        424
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_007.png",
+      "sha256": "660dc35b77bab588629c8b66541fe287309f1760b80eea4e62af26642d52c695",
+      "alpha_bbox": [
+        147,
+        199,
+        418,
+        424
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_008.png",
+      "sha256": "5a68b9296c7fc9c94e54fc693efa8b381c0307ff745556fd44f26ee9abd25880",
+      "alpha_bbox": [
+        162,
+        127,
+        378,
+        431
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_009.png",
+      "sha256": "133897957d04eec5431c71423b04f3757b4324b97bcfca2e4e0afb1c1e461d1c",
+      "alpha_bbox": [
+        163,
+        126,
+        359,
+        431
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_010.png",
+      "sha256": "97bc8be1a50f9e5cf114d0a6feb8b91190990a3ce532a89f94073e03696b79f0",
+      "alpha_bbox": [
+        163,
+        123,
+        362,
+        431
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_011.png",
+      "sha256": "a8e3cda0ea14da8e0c72906344f201f0004095c9d57fad47f65c0762dc6b5f6b",
+      "alpha_bbox": [
+        164,
+        126,
+        363,
+        430
+      ]
+    },
+    {
+      "file": "21-neon-aquarium/frames/TidalCaptain_NeonAquarium_012.png",
+      "sha256": "80f35f670b19dd89162de0209a64c16b55a56b2f42f71169807d0bf4bd226fd5",
+      "alpha_bbox": [
+        165,
+        125,
+        365,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_001.png",
+      "sha256": "8d09a14fb0e862b897ffe732fd481e4e45e569c5697b21706001a86b40eab52c",
+      "alpha_bbox": [
+        156,
+        132,
+        355,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_002.png",
+      "sha256": "6c47ee483e9c84bb5a4be80b2a77a2b8fb6186e53825ce888cf58cb428927043",
+      "alpha_bbox": [
+        159,
+        125,
+        365,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_003.png",
+      "sha256": "72897e3cec0b94dc7256bd778b24faf026319362d328ca1b5644d48bbfb865b8",
+      "alpha_bbox": [
+        151,
+        147,
+        352,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_004.png",
+      "sha256": "69b060e31ce4da3f4f928936ff3ea656625e8912db57946290a2576a4e009ef0",
+      "alpha_bbox": [
+        143,
+        151,
+        353,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_005.png",
+      "sha256": "6cd60406b5a67bce2c7b2b9102f9b1aa7d63c3e07b9e065725e15e2276dc7c63",
+      "alpha_bbox": [
+        145,
+        143,
+        396,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_006.png",
+      "sha256": "2d8cb709a51cb13a2aeb3e695ff75b5106e6643f7a5a07f746affc5727e2e211",
+      "alpha_bbox": [
+        152,
+        123,
+        363,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_007.png",
+      "sha256": "8cff0a58c35be865d4fc450ecfa6486f97d31332862a47989c5a82da1461d7f5",
+      "alpha_bbox": [
+        158,
+        120,
+        370,
+        429
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_008.png",
+      "sha256": "e5a7ad94c42e6c6a38f439087e86b20f7b9653ef082f5e2a6f121f29f091c1ed",
+      "alpha_bbox": [
+        157,
+        145,
+        366,
+        429
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_009.png",
+      "sha256": "1545b9c86ecacd21bcb0db88818eb935abfabc32887bbe264e181a82d36acf32",
+      "alpha_bbox": [
+        154,
+        144,
+        360,
+        430
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_010.png",
+      "sha256": "accb98a31fef4d3716998be495f26f201691eeae2864151f4b2b15ba88d2f5b0",
+      "alpha_bbox": [
+        153,
+        148,
+        355,
+        430
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_011.png",
+      "sha256": "cb608b01f748994c9f8b90ce38010f1ebb50b08ed922b088f9e856f9818f09d6",
+      "alpha_bbox": [
+        147,
+        143,
+        357,
+        429
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_012.png",
+      "sha256": "5f63b30225ce4207b64863da372494d773f7113f99fc0d48006fd9d86febd20e",
+      "alpha_bbox": [
+        150,
+        150,
+        355,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_013.png",
+      "sha256": "756671575594080e67cd18eb97fb2ed37312be4f6a04d6f8ffb848a536a0cb70",
+      "alpha_bbox": [
+        156,
+        167,
+        368,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_014.png",
+      "sha256": "034df3110abe686f9ce6d103a168d588451dbab06e07f1a44ea009b260c99714",
+      "alpha_bbox": [
+        164,
+        159,
+        359,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_015.png",
+      "sha256": "93fbee573b2796031a689bb9be922e807d5d30b8b854302ec921dafddf661f7d",
+      "alpha_bbox": [
+        158,
+        147,
+        355,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_016.png",
+      "sha256": "e025029154f471a92007121f5f02037746d1d00ae4978b54807bbc1b22b05774",
+      "alpha_bbox": [
+        147,
+        148,
+        348,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_017.png",
+      "sha256": "b046bfa8f086256124d76df3ae752ca47bc79ef3df481ad2dcb492329dfde160",
+      "alpha_bbox": [
+        147,
+        149,
+        348,
+        431
+      ]
+    },
+    {
+      "file": "22-deep-dive/frames/TidalCaptain_DeepDive_018.png",
+      "sha256": "bd91638cd84accfec0c77f6837b72a835cdc6ab0db06dc5ae11d1be65e28b614",
+      "alpha_bbox": [
+        149,
+        151,
+        339,
+        431
+      ]
+    }
+  ],
+  "source_edge_flags": [],
+  "effects": [
+    {
+      "file": "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_001.png",
+      "sha256": "e51b85f336a64856b6f9abd32a25d6184ca571e9fde38c8805a3fd2f49b5c22f"
+    },
+    {
+      "file": "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_002.png",
+      "sha256": "d0c24a02c5afbea0a5cc0cfe018f65b85666f44f1a5bd49a9c0dda485ee02f80"
+    },
+    {
+      "file": "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_003.png",
+      "sha256": "41e5db54f19b8726c783b5ac6658740b55694a77c657867a57692a3584c917ed"
+    },
+    {
+      "file": "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_004.png",
+      "sha256": "368e0f92263e33dbec89f6b1223e3fb0b8aa810ac3263d1be67513f6dc78e30d"
+    },
+    {
+      "file": "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_005.png",
+      "sha256": "b5387a0c6adb76ce0874cc3bce2463d816ad98e435d0cfe24aff298e8d923f32"
+    },
+    {
+      "file": "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_006.png",
+      "sha256": "d3b6593c3c4008eae56cdaf87620dc577647e54ea18f7b971dce1f045d8414b2"
+    },
+    {
+      "file": "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_007.png",
+      "sha256": "f38e30f50f56d528f39c128e4244b10ebd8b97da7b645e5b97f3ad341c8367ce"
+    },
+    {
+      "file": "effects/BubbleWarpShell/frames/TidalCaptain_FX_BubbleWarpShell_008.png",
+      "sha256": "e306e2c2f6516a61ee471c81147ad7289e066c38ff95b41104939c68e4ad7f28"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_001.png",
+      "sha256": "057a4cd45873421c213fd86921a587c9c6bfa904f0bc2b090d21ececec3418c5"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_002.png",
+      "sha256": "3e5e988483bd482c5d62b6ff00da648d5710a8ecf98ac1e306d06ef57498f6f1"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_003.png",
+      "sha256": "86b92b8229e47ce43d650da78a3aaf927b3d39a31dc90470a2a0ac92a54dea07"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_004.png",
+      "sha256": "01d659674881ce3e1aff3010cfbc550c2bdc232a0f706e7cce9144a84e04d190"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_005.png",
+      "sha256": "7534a53050b7b78b9dd678affbd3531059e527f8df426af23822ff8892bf2df7"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_006.png",
+      "sha256": "66f0a7366a161ea580631ca781af7163c6902b74fb88b887024ce836ec35f4e9"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_007.png",
+      "sha256": "b5f5e49b9d3da9d99893299787527014f029f0c6182ec5821fa49a54e42c76c1"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_008.png",
+      "sha256": "02a4d128343c311300e078b60b580de491af9249c1c2d661d37ac7afb7519797"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_009.png",
+      "sha256": "4b00dcd521f39e58eb0487fc75d73fa6b376f16ff3e0dfbc8d78bc0a4b2c80ac"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_010.png",
+      "sha256": "6a85bea5294ffd94fb91af140e7d0e2fa0534a246f2a016ac022faaf32ba2770"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_011.png",
+      "sha256": "32c04f13061ac3bae8f1a7252c8dc96739710ef54d99c36e2f642eb7412e68f5"
+    },
+    {
+      "file": "effects/DeepDiveLamp/frames/TidalCaptain_FX_DeepDiveLamp_012.png",
+      "sha256": "aa6c70f71a3356b93a405beca4347479699dc773f7098f5c4c4ba0710cedaf8c"
+    },
+    {
+      "file": "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_001.png",
+      "sha256": "3e7ad94aeb350b5fb7ace02c8ac27240adca839941559a40563eda157c38ef52"
+    },
+    {
+      "file": "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_002.png",
+      "sha256": "d27b5c5f07df9ae4e3e7d5eeecafc8c1bbf62a1f900ed9ed1044f603e69de62d"
+    },
+    {
+      "file": "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_003.png",
+      "sha256": "44d015f62d465504e8c0e6e2bd71592f3bceee8292074d987decc426e09c6b4d"
+    },
+    {
+      "file": "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_004.png",
+      "sha256": "b0af9364bb3510405bd250d304b0a6e1d4bac1067b17107f654d8d0d285941f8"
+    },
+    {
+      "file": "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_005.png",
+      "sha256": "636bbbdfa2e4bf2fb77bd9e8c38d278f30f1143d4399d47b709384051d7f5a34"
+    },
+    {
+      "file": "effects/HarpoonLine/frames/TidalCaptain_FX_HarpoonLine_006.png",
+      "sha256": "758aa4d971d63e4bde6b0a51dbf114d79f52e41faacafc4dd2fa3a1a5fb408d9"
+    },
+    {
+      "file": "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_001.png",
+      "sha256": "0c58c9720e06db4eb9e020413e24422144e139c02ea50a60c377feab26203017"
+    },
+    {
+      "file": "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_002.png",
+      "sha256": "950495f2877ef44af16fe34652c1aa21442c3f71eded1ac30e13bf74519b868f"
+    },
+    {
+      "file": "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_003.png",
+      "sha256": "c4a86c3ff20c8a2d0482cfb1fb2cb9afaf904442fe1d57544ba54a45b24d6348"
+    },
+    {
+      "file": "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_004.png",
+      "sha256": "9165e25dd96fe5ac511f66ffdd1d8a03321fd97c7d670c03c7f035dc871be06d"
+    },
+    {
+      "file": "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_005.png",
+      "sha256": "3249b17f426c34e7d126bcbf8758040d0112341a3de23be267b34bbfe957748c"
+    },
+    {
+      "file": "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_006.png",
+      "sha256": "44d02de1f40b46e4cc82276a31c5d9a19e951e0ec319bc3d17f2e7d1188f62bb"
+    },
+    {
+      "file": "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_007.png",
+      "sha256": "db6ba9b27696a7be53af64735ef6d04a01aeac444b723e2a0ec2f7ad837927f6"
+    },
+    {
+      "file": "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_008.png",
+      "sha256": "a6e0554cba85a4b6426a5c3ce5ac122b93fcfb98c9df06cabd1a2d06cfc6feb6"
+    },
+    {
+      "file": "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_001.png",
+      "sha256": "bae9376c1f806697fbf2f68adf4f4ea5ba860b4fcf5fd6f5072f1090eace9bd7"
+    },
+    {
+      "file": "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_002.png",
+      "sha256": "4e73b15c832331ab1e347aa27bfd528b0c284386e3038959ae7dcd9ab07db73e"
+    },
+    {
+      "file": "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_003.png",
+      "sha256": "0d8f109bb2ac196348d57f8d5e66aebf3847387f8a5519e0885ebeceb9f7fed2"
+    },
+    {
+      "file": "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_004.png",
+      "sha256": "1f9b1ace115b92f99fb69ba0cb526b50a5cc4ed7ee188bb79e6f58f7a41bea4b"
+    },
+    {
+      "file": "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_005.png",
+      "sha256": "81c9a5d34d6d2cbe278003740e23075e02d6c663aa133fe1fca26672fbf7a53f"
+    },
+    {
+      "file": "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_006.png",
+      "sha256": "409c4debc57cf6fe648bc36ac110949b324bed6196b648368eef8f3e71152682"
+    },
+    {
+      "file": "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_007.png",
+      "sha256": "7d0c9c80c481689e063f0dbfb5e121a0709354cbfb38758be0cee63fbc554a0e"
+    },
+    {
+      "file": "effects/PinkSubmarine/frames/TidalCaptain_FX_PinkSubmarine_008.png",
+      "sha256": "ea466fa5c2fc4fabecf1c1d253fb21abad43263ec107001d9401dc3303cc2df5"
+    },
+    {
+      "file": "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_001.png",
+      "sha256": "7db7b2de8fb0ea6453d331564b10cd972e21861f48e5f24225faf74aab2c9409"
+    },
+    {
+      "file": "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_002.png",
+      "sha256": "c9d6214b515a58155c1ea44cf283506f519a838821f82207ab58e186ac524bad"
+    },
+    {
+      "file": "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_003.png",
+      "sha256": "1728f570f446682a14300e3a825dc47ce013ae696e56d901bcf8fb8e92627633"
+    },
+    {
+      "file": "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_004.png",
+      "sha256": "dc277e23161e14148f8fac42e9a2049d21fa2b8cdf89b8a15493483f768791cd"
+    },
+    {
+      "file": "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_005.png",
+      "sha256": "2910dbd55bc3a9439d1cbc0b86ceb0fee39e6dba18f1bdc4c0a08b8075a5275e"
+    },
+    {
+      "file": "effects/RubberBoat/frames/TidalCaptain_FX_RubberBoat_006.png",
+      "sha256": "87a9d2e15dd0f34cc4fa77255339a650cc7eddaf613638e9a91306a3a6117bed"
+    },
+    {
+      "file": "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_001.png",
+      "sha256": "18aa4dc728660f06962c9b91aa49c2f2a7be1b6f903b35d217998f63c84403ec"
+    },
+    {
+      "file": "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_002.png",
+      "sha256": "98d3c2c2aa3089f04960e5daad81f0f8dab25bff91650e2a3ac8891b5a3c1a51"
+    },
+    {
+      "file": "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_003.png",
+      "sha256": "adacc8eb7be60f6a587a53607e07f49407ca2374e99ad0a43af5c706703be023"
+    },
+    {
+      "file": "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_004.png",
+      "sha256": "f98492d401d61d04ed54c1df2f269fd0635f0c37a9bc9a5ae87f3639dbd97dcb"
+    },
+    {
+      "file": "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_005.png",
+      "sha256": "9b6a1bb2edf06a37e0b80f6b753deb65919be0ac32cad94359f5120e771d81d6"
+    },
+    {
+      "file": "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_006.png",
+      "sha256": "c62f2c07ff445e5d48528c2abdb8a6d009097c5ea620954fdbd07071571b9e11"
+    },
+    {
+      "file": "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_007.png",
+      "sha256": "6aede224c6ba6525107687629102f1d427c3060790f3ed254f74737ca2c95f98"
+    },
+    {
+      "file": "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_008.png",
+      "sha256": "ad0b83a4853c54bcd2897164ba220dae679685a1fafad0eec8ca43a86d903307"
+    }
+  ],
+  "effect_frame_count": 56
+}

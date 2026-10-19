@@ -1,0 +1,25 @@
+{
+  "name": "SonicShatter",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_001.png",
+    "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_002.png",
+    "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_003.png",
+    "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_004.png",
+    "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_005.png",
+    "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_006.png",
+    "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_007.png",
+    "effects/SonicShatter/frames/TidalCaptain_FX_SonicShatter_008.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn at lava lamp during DeepDive sonic cue; hide intact lamp and release cinematic after final shard decay."
+}

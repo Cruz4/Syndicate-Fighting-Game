@@ -1,0 +1,16 @@
+{
+  "action": "LowSweep",
+  "folder": "08-low-sweep",
+  "frame_count": 6,
+  "description": "heavy low sweeping boot kick, shift weight, crouch, extended low leg, sweep follow through, recovery",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "08-low-sweep/frames/SauceBoss_LowSweep_001.png",
+    "08-low-sweep/frames/SauceBoss_LowSweep_002.png",
+    "08-low-sweep/frames/SauceBoss_LowSweep_003.png",
+    "08-low-sweep/frames/SauceBoss_LowSweep_004.png",
+    "08-low-sweep/frames/SauceBoss_LowSweep_005.png",
+    "08-low-sweep/frames/SauceBoss_LowSweep_006.png"
+  ]
+}

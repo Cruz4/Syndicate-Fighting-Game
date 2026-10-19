@@ -1,0 +1,912 @@
+{
+  "name": "Byte Brawler",
+  "identity": "Light-skinned Black male arcade hacker",
+  "appearance": "Light-brown skin, cyan-tipped black curls, giant yellow visor, blue and yellow high-collar windbreaker, loose black tech pants, pixel-screen high tops.",
+  "archetype": "Digital Trickster / Gadget Zoner",
+  "stats": {
+    "STR": 2,
+    "SPD": 4,
+    "DEF": 2,
+    "TECH": 5
+  },
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "action_groups": 22,
+  "clips": [
+    {
+      "action": "Idle",
+      "folder": "01-idle",
+      "cel_count": 8,
+      "description": "playful gamer guard, subtle alternating heel rock and relaxed finger taps on glove, breathing and jacket settling, feet planted, seamless loop",
+      "loop": true,
+      "suggested_fps": 10,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        8,
+        9,
+        8,
+        7,
+        8,
+        9,
+        8,
+        7
+      ],
+      "frames": [
+        "01-idle/frames/ByteBrawler_Idle_001.png",
+        "01-idle/frames/ByteBrawler_Idle_002.png",
+        "01-idle/frames/ByteBrawler_Idle_003.png",
+        "01-idle/frames/ByteBrawler_Idle_004.png",
+        "01-idle/frames/ByteBrawler_Idle_005.png",
+        "01-idle/frames/ByteBrawler_Idle_006.png",
+        "01-idle/frames/ByteBrawler_Idle_007.png",
+        "01-idle/frames/ByteBrawler_Idle_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "WalkForward",
+      "folder": "02-walk/forward",
+      "cel_count": 6,
+      "description": "in-place forward swagger shuffle facing right, lead foot steps then rear follows, loose guarded hands, full gait cycle",
+      "loop": true,
+      "suggested_fps": 10,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        4,
+        4,
+        5,
+        4,
+        4
+      ],
+      "frames": [
+        "02-walk/forward/frames/ByteBrawler_WalkForward_001.png",
+        "02-walk/forward/frames/ByteBrawler_WalkForward_002.png",
+        "02-walk/forward/frames/ByteBrawler_WalkForward_003.png",
+        "02-walk/forward/frames/ByteBrawler_WalkForward_004.png",
+        "02-walk/forward/frames/ByteBrawler_WalkForward_005.png",
+        "02-walk/forward/frames/ByteBrawler_WalkForward_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "WalkBackward",
+      "folder": "02-walk/backward",
+      "cel_count": 6,
+      "description": "in-place backward guarded shuffle facing right, rear foot retreats first and front follows, cautious head tilt, full loop",
+      "loop": true,
+      "suggested_fps": 10,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        4,
+        4,
+        5,
+        4,
+        4
+      ],
+      "frames": [
+        "02-walk/backward/frames/ByteBrawler_WalkBackward_001.png",
+        "02-walk/backward/frames/ByteBrawler_WalkBackward_002.png",
+        "02-walk/backward/frames/ByteBrawler_WalkBackward_003.png",
+        "02-walk/backward/frames/ByteBrawler_WalkBackward_004.png",
+        "02-walk/backward/frames/ByteBrawler_WalkBackward_005.png",
+        "02-walk/backward/frames/ByteBrawler_WalkBackward_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Crouch",
+      "folder": "03-crouch",
+      "cel_count": 4,
+      "description": "guard to compact knees-bent crouch, elbows protect visor, holds low",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "03-crouch/frames/ByteBrawler_Crouch_001.png",
+        "03-crouch/frames/ByteBrawler_Crouch_002.png",
+        "03-crouch/frames/ByteBrawler_Crouch_003.png",
+        "03-crouch/frames/ByteBrawler_Crouch_004.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Jump",
+      "folder": "04-jump",
+      "cel_count": 6,
+      "description": "crouch load, takeoff, knees tucked apex, descent, landing compression, recover; airborne vertical motion visible",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        5,
+        4,
+        7,
+        4,
+        5,
+        6
+      ],
+      "frames": [
+        "04-jump/frames/ByteBrawler_Jump_001.png",
+        "04-jump/frames/ByteBrawler_Jump_002.png",
+        "04-jump/frames/ByteBrawler_Jump_003.png",
+        "04-jump/frames/ByteBrawler_Jump_004.png",
+        "04-jump/frames/ByteBrawler_Jump_005.png",
+        "04-jump/frames/ByteBrawler_Jump_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Dash",
+      "folder": "05-dash",
+      "cel_count": 6,
+      "description": "quick upright running burst in place with forward lean and pumping arms, brake and recover; distinct from low Web Dash",
+      "loop": false,
+      "suggested_fps": 16,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "05-dash/frames/ByteBrawler_Dash_001.png",
+        "05-dash/frames/ByteBrawler_Dash_002.png",
+        "05-dash/frames/ByteBrawler_Dash_003.png",
+        "05-dash/frames/ByteBrawler_Dash_004.png",
+        "05-dash/frames/ByteBrawler_Dash_005.png",
+        "05-dash/frames/ByteBrawler_Dash_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "LightQuick",
+      "folder": "06-light-quick",
+      "cel_count": 4,
+      "description": "snappy lead fist jab to right, minimal windup, full contact and recoil",
+      "loop": false,
+      "suggested_fps": 16,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        2,
+        2,
+        7
+      ],
+      "frames": [
+        "06-light-quick/frames/ByteBrawler_LightQuick_001.png",
+        "06-light-quick/frames/ByteBrawler_LightQuick_002.png",
+        "06-light-quick/frames/ByteBrawler_LightQuick_003.png",
+        "06-light-quick/frames/ByteBrawler_LightQuick_004.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "HeavyNormal",
+      "folder": "07-heavy-normal",
+      "cel_count": 8,
+      "description": "rear fist overhand punch with hip windup, shoulder rotation, forceful contact and deliberate guard recovery",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "07-heavy-normal/frames/ByteBrawler_HeavyNormal_001.png",
+        "07-heavy-normal/frames/ByteBrawler_HeavyNormal_002.png",
+        "07-heavy-normal/frames/ByteBrawler_HeavyNormal_003.png",
+        "07-heavy-normal/frames/ByteBrawler_HeavyNormal_004.png",
+        "07-heavy-normal/frames/ByteBrawler_HeavyNormal_005.png",
+        "07-heavy-normal/frames/ByteBrawler_HeavyNormal_006.png",
+        "07-heavy-normal/frames/ByteBrawler_HeavyNormal_007.png",
+        "07-heavy-normal/frames/ByteBrawler_HeavyNormal_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "LowSweep",
+      "folder": "08-low-sweep",
+      "cel_count": 6,
+      "description": "ordinary short low shin kick, dip knee extend foot right retract and return guard; distinct from spinning Grid Sweep",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "08-low-sweep/frames/ByteBrawler_LowSweep_001.png",
+        "08-low-sweep/frames/ByteBrawler_LowSweep_002.png",
+        "08-low-sweep/frames/ByteBrawler_LowSweep_003.png",
+        "08-low-sweep/frames/ByteBrawler_LowSweep_004.png",
+        "08-low-sweep/frames/ByteBrawler_LowSweep_005.png",
+        "08-low-sweep/frames/ByteBrawler_LowSweep_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Teleport",
+      "folder": "09-teleport",
+      "cel_count": 6,
+      "description": "generic blink animation, glove taps visor, compact cyan silhouette, sparse digital traces, reforms and guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "09-teleport/frames/ByteBrawler_Teleport_001.png",
+        "09-teleport/frames/ByteBrawler_Teleport_002.png",
+        "09-teleport/frames/ByteBrawler_Teleport_003.png",
+        "09-teleport/frames/ByteBrawler_Teleport_004.png",
+        "09-teleport/frames/ByteBrawler_Teleport_005.png",
+        "09-teleport/frames/ByteBrawler_Teleport_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "CounterParry",
+      "folder": "10-counter-parry",
+      "cel_count": 6,
+      "description": "ordinary forearm deflect followed by quick elbow punish right, recover; no console prop",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "10-counter-parry/frames/ByteBrawler_CounterParry_001.png",
+        "10-counter-parry/frames/ByteBrawler_CounterParry_002.png",
+        "10-counter-parry/frames/ByteBrawler_CounterParry_003.png",
+        "10-counter-parry/frames/ByteBrawler_CounterParry_004.png",
+        "10-counter-parry/frames/ByteBrawler_CounterParry_005.png",
+        "10-counter-parry/frames/ByteBrawler_CounterParry_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "LightHitReaction",
+      "folder": "11-light-hit-reaction",
+      "cel_count": 4,
+      "description": "small chest hit recoil, visor tilts slightly, feet catch balance, regain guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "11-light-hit-reaction/frames/ByteBrawler_LightHitReaction_001.png",
+        "11-light-hit-reaction/frames/ByteBrawler_LightHitReaction_002.png",
+        "11-light-hit-reaction/frames/ByteBrawler_LightHitReaction_003.png",
+        "11-light-hit-reaction/frames/ByteBrawler_LightHitReaction_004.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "HeavyHitReaction",
+      "folder": "12-heavy-hit-reaction",
+      "cel_count": 6,
+      "description": "heavy impact bends torso backward then forward, stumbling foot catches weight, guarded recovery",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_001.png",
+        "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_002.png",
+        "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_003.png",
+        "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_004.png",
+        "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_005.png",
+        "12-heavy-hit-reaction/frames/ByteBrawler_HeavyHitReaction_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "Knockout",
+      "folder": "13-knockout",
+      "cel_count": 8,
+      "description": "knees buckle, torso tips, falls onto side, lands and settles fully prone defeated, full head and both shoes visible",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        4,
+        5,
+        5,
+        6,
+        8,
+        12,
+        30
+      ],
+      "frames": [
+        "13-knockout/frames/ByteBrawler_Knockout_001.png",
+        "13-knockout/frames/ByteBrawler_Knockout_002.png",
+        "13-knockout/frames/ByteBrawler_Knockout_003.png",
+        "13-knockout/frames/ByteBrawler_Knockout_004.png",
+        "13-knockout/frames/ByteBrawler_Knockout_005.png",
+        "13-knockout/frames/ByteBrawler_Knockout_006.png",
+        "13-knockout/frames/ByteBrawler_Knockout_007.png",
+        "13-knockout/frames/ByteBrawler_Knockout_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ]
+    },
+    {
+      "action": "ByteKick",
+      "folder": "14-byte-kick",
+      "cel_count": 8,
+      "description": "signature quick hopping kick, load knees, spring upward, front knee chambers, foot snaps right at chest level, retract, descend land and recover; tiny cyan pixels only near heel",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "14-byte-kick/frames/ByteBrawler_ByteKick_001.png",
+        "14-byte-kick/frames/ByteBrawler_ByteKick_002.png",
+        "14-byte-kick/frames/ByteBrawler_ByteKick_003.png",
+        "14-byte-kick/frames/ByteBrawler_ByteKick_004.png",
+        "14-byte-kick/frames/ByteBrawler_ByteKick_005.png",
+        "14-byte-kick/frames/ByteBrawler_ByteKick_006.png",
+        "14-byte-kick/frames/ByteBrawler_ByteKick_007.png",
+        "14-byte-kick/frames/ByteBrawler_ByteKick_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236K",
+      "gameplay_timing_proposal": {
+        "startup": 6,
+        "active": 5,
+        "recovery": 18,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "WebDash",
+      "folder": "15-web-dash",
+      "cel_count": 6,
+      "description": "signature high-projectile evasive floor slide, drops very low, one leg extends forward right while other tucked, palm near floor, friction brake, rises guard; root stationary",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "15-web-dash/frames/ByteBrawler_WebDash_001.png",
+        "15-web-dash/frames/ByteBrawler_WebDash_002.png",
+        "15-web-dash/frames/ByteBrawler_WebDash_003.png",
+        "15-web-dash/frames/ByteBrawler_WebDash_004.png",
+        "15-web-dash/frames/ByteBrawler_WebDash_005.png",
+        "15-web-dash/frames/ByteBrawler_WebDash_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "66M",
+      "gameplay_timing_proposal": {
+        "startup": 5,
+        "active": 8,
+        "recovery": 15,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "ConsoleParry",
+      "folder": "16-console-parry",
+      "cel_count": 6,
+      "description": "signature defensive mirror stance, both gloved hands hold small retro handheld console chest-high facing right as shield, precise timed outward tilt, mirrored glint, retract and guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        4,
+        2,
+        2,
+        4,
+        4,
+        8
+      ],
+      "frames": [
+        "16-console-parry/frames/ByteBrawler_ConsoleParry_001.png",
+        "16-console-parry/frames/ByteBrawler_ConsoleParry_002.png",
+        "16-console-parry/frames/ByteBrawler_ConsoleParry_003.png",
+        "16-console-parry/frames/ByteBrawler_ConsoleParry_004.png",
+        "16-console-parry/frames/ByteBrawler_ConsoleParry_005.png",
+        "16-console-parry/frames/ByteBrawler_ConsoleParry_006.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "214M",
+      "gameplay_timing_proposal": {
+        "startup": 5,
+        "active": 2,
+        "recovery": 20,
+        "verified_in_engine": false
+      },
+      "perfect_parry_window_ticks": 2
+    },
+    {
+      "action": "RetroUppercut",
+      "folder": "17-retro-uppercut",
+      "cel_count": 8,
+      "description": "signature rising rear fist uppercut, deep crouch load, hip corkscrew, fist rises right above head, small upward hop, falling recoil, land and recover",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_001.png",
+        "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_002.png",
+        "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_003.png",
+        "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_004.png",
+        "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_005.png",
+        "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_006.png",
+        "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_007.png",
+        "17-retro-uppercut/frames/ByteBrawler_RetroUppercut_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "623H",
+      "gameplay_timing_proposal": {
+        "startup": 7,
+        "active": 7,
+        "recovery": 22,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "DataStream",
+      "folder": "18-data-stream",
+      "cel_count": 8,
+      "description": "signature short forward teleport casting, hands type in air, body breaks into sparse cyan pixel bands, silhouette disappears to small traces, reassembles, guard; stay centered",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "18-data-stream/frames/ByteBrawler_DataStream_001.png",
+        "18-data-stream/frames/ByteBrawler_DataStream_002.png",
+        "18-data-stream/frames/ByteBrawler_DataStream_003.png",
+        "18-data-stream/frames/ByteBrawler_DataStream_004.png",
+        "18-data-stream/frames/ByteBrawler_DataStream_005.png",
+        "18-data-stream/frames/ByteBrawler_DataStream_006.png",
+        "18-data-stream/frames/ByteBrawler_DataStream_007.png",
+        "18-data-stream/frames/ByteBrawler_DataStream_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "22M",
+      "gameplay_timing_proposal": {
+        "startup": 8,
+        "active": 0,
+        "recovery": 28,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "GridSweep",
+      "folder": "19-grid-sweep",
+      "cel_count": 8,
+      "description": "signature spinning crouch sweep, sinks low and plants one hand, rotates hips and extends lead leg along ground right, sweeping arc, tucked recovery and guard",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "19-grid-sweep/frames/ByteBrawler_GridSweep_001.png",
+        "19-grid-sweep/frames/ByteBrawler_GridSweep_002.png",
+        "19-grid-sweep/frames/ByteBrawler_GridSweep_003.png",
+        "19-grid-sweep/frames/ByteBrawler_GridSweep_004.png",
+        "19-grid-sweep/frames/ByteBrawler_GridSweep_005.png",
+        "19-grid-sweep/frames/ByteBrawler_GridSweep_006.png",
+        "19-grid-sweep/frames/ByteBrawler_GridSweep_007.png",
+        "19-grid-sweep/frames/ByteBrawler_GridSweep_008.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "214K",
+      "gameplay_timing_proposal": {
+        "startup": 8,
+        "active": 6,
+        "recovery": 24,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "ViralUpload",
+      "folder": "20-viral-upload",
+      "cel_count": 12,
+      "description": "SUPER throw retro handheld console, reaches jacket pocket, draws compact console, primes glowing screen, winds arm back, steps and throws right, released empty hand, followthrough, pulls hand back, resets guard. Flying console and explosion separate",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_001.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_002.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_003.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_004.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_005.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_006.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_007.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_008.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_009.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_010.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_011.png",
+        "20-viral-upload/frames/ByteBrawler_ViralUpload_012.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236236L",
+      "gameplay_timing_proposal": {
+        "startup": 12,
+        "active": 6,
+        "recovery": 23,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "TheTrendsetter",
+      "folder": "21-the-trendsetter",
+      "cel_count": 12,
+      "description": "SUPER deploy flying pixel drone, taps visor, raises compact remote controller, thumbs operate controls, gestures upward launch command, points right to target flashbang drop, watches target then stows remote and recovers. Drone and flashbang separate",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8
+      ],
+      "frames": [
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_001.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_002.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_003.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_004.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_005.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_006.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_007.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_008.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_009.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_010.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_011.png",
+        "21-the-trendsetter/frames/ByteBrawler_TheTrendsetter_012.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "214214H",
+      "gameplay_timing_proposal": {
+        "startup": 20,
+        "active": 0,
+        "recovery": 21,
+        "verified_in_engine": false
+      }
+    },
+    {
+      "action": "GlobalSync",
+      "folder": "22-global-sync",
+      "cel_count": 18,
+      "description": "FINISHER hacker spell choreography, guarded start, taps visor, types virtual keys, arms open to frame imaginary screen, palms pull inward to command opponent capture, fingers clench collapsing monitor, fists compress, one finger confirms detonation, shields visor from flash, relaxed celebratory two-finger gesture and returns guard. NO monitor or opponent or giant explosion in character cels; those are separate effects",
+      "loop": false,
+      "suggested_fps": 12,
+      "simulation_hz": 60,
+      "cel_duration_ticks": [
+        6,
+        5,
+        5,
+        4,
+        4,
+        6,
+        5,
+        5,
+        4,
+        10,
+        6,
+        6,
+        5,
+        4,
+        5,
+        5,
+        6,
+        9
+      ],
+      "frames": [
+        "22-global-sync/frames/ByteBrawler_GlobalSync_001.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_002.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_003.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_004.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_005.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_006.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_007.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_008.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_009.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_010.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_011.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_012.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_013.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_014.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_015.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_016.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_017.png",
+        "22-global-sync/frames/ByteBrawler_GlobalSync_018.png"
+      ],
+      "canvas": [
+        512,
+        512
+      ],
+      "origin": [
+        256,
+        430
+      ],
+      "command": "236236H",
+      "gameplay_timing_proposal": {
+        "startup": 38,
+        "active": 12,
+        "recovery": 9,
+        "verified_in_engine": false
+      }
+    }
+  ],
+  "character_frame_count": 170,
+  "engine_implemented": false
+}

@@ -1,0 +1,40 @@
+{
+  "action": "ShadowStep",
+  "folder": "15-shadow-step",
+  "cel_count": 6,
+  "description": "special cross-through dash in place: crouch, body flattens into dark smoke streak, partial translucent silhouette, lean rush through, braking pivot, guard; visually distinct from physical dash",
+  "loop": false,
+  "suggested_fps": 16,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    2,
+    3,
+    2,
+    3,
+    3,
+    4
+  ],
+  "frames": [
+    "15-shadow-step/frames/Nocturne_ShadowStep_001.png",
+    "15-shadow-step/frames/Nocturne_ShadowStep_002.png",
+    "15-shadow-step/frames/Nocturne_ShadowStep_003.png",
+    "15-shadow-step/frames/Nocturne_ShadowStep_004.png",
+    "15-shadow-step/frames/Nocturne_ShadowStep_005.png",
+    "15-shadow-step/frames/Nocturne_ShadowStep_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236M",
+  "gameplay_timing_proposal": {
+    "startup": 5,
+    "active": 0,
+    "recovery": 12,
+    "verified_in_engine": false
+  }
+}

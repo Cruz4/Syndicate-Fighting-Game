@@ -1,0 +1,16 @@
+{
+  "action": "Dash",
+  "folder": "05-dash",
+  "frame_count": 6,
+  "description": "heavy short forward rush right, low leaning anticipation, explosive first step, planted long stride, braking weight and recover",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "05-dash/frames/SauceBoss_Dash_001.png",
+    "05-dash/frames/SauceBoss_Dash_002.png",
+    "05-dash/frames/SauceBoss_Dash_003.png",
+    "05-dash/frames/SauceBoss_Dash_004.png",
+    "05-dash/frames/SauceBoss_Dash_005.png",
+    "05-dash/frames/SauceBoss_Dash_006.png"
+  ]
+}

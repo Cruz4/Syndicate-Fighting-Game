@@ -1,0 +1,60 @@
+{
+  "move": "Borrowed Face",
+  "duration_seconds": 15,
+  "simulation_hz": 60,
+  "duration_ticks": 900,
+  "states": [
+    "original",
+    "activation",
+    "copied_opponent",
+    "reversion",
+    "original"
+  ],
+  "activation_clip": "20-borrowed-face/activation",
+  "reversion_clip": "20-borrowed-face/reversion",
+  "copied_sprite_source": "The current opponent character animation bank; reuse its existing PNGs and animation mapping.",
+  "on_activation_complete": [
+    "Cache opponent character ID for this activation.",
+    "Keep the same player/controller ownership, position, velocity, facing, current HP, current meter and team.",
+    "Switch the visual animation bank, movement profile, normals, six regular moves and two supers to the cached opponent profile.",
+    "Use the copied bank anchor and draw offset to keep the same world root and ground line; do not move the player to compensate for a different sprite pivot.",
+    "Switch move hitboxes, hurtboxes and move-stat definitions to the copied kit without replacing current HP or meter.",
+    "Set remaining copy ticks to 900 and enter copied_opponent state."
+  ],
+  "during_copy": {
+    "controllable": true,
+    "owner": "Commodious player",
+    "copied": [
+      "appearance",
+      "animation bank",
+      "movement",
+      "normals",
+      "six regular moves",
+      "two supers"
+    ],
+    "retained": [
+      "current HP",
+      "current meter",
+      "controller ownership",
+      "position",
+      "facing",
+      "team"
+    ],
+    "locked": [
+      "copied finisher",
+      "permanent character-state changes",
+      "nested Borrowed Face activation"
+    ],
+    "timer": "Decrement once per active fixed simulation tick; pause with the game. Display remaining seconds on HUD.",
+    "reuse": "Cannot activate Borrowed Face while a copy is active. After reversion, normal meter/eligibility rules apply."
+  },
+  "on_timer_zero": [
+    "Immediately restore the Commodious gameplay kit and visual animation bank.",
+    "Keep current HP, current meter, controller ownership, position, facing and team.",
+    "Restore the Commodious sprite anchor/draw offset while preserving the world root.",
+    "Play the reversion overlay/clip and clear temporary copied move state."
+  ],
+  "round_end": "Clear copied state and restore the base character for the next round.",
+  "same_character_opponent": "Allow the mirror matchup but keep nested copy activation locked.",
+  "status": "Asset and event specification supplied. Integrate and test in the game engine."
+}

@@ -1,0 +1,10571 @@
+{
+ "id": "bass_knuckle",
+ "name": "Bass Knuckle",
+ "archetype": "Mid-Range Space Controller",
+ "stats": {
+  "STR": 3,
+  "SPD": 4,
+  "DEF": 3,
+  "TECH": 3
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 0.9938,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/idle/01.png",
+    "res://assets/fighters/bass_knuckle/idle/02.png",
+    "res://assets/fighters/bass_knuckle/idle/03.png",
+    "res://assets/fighters/bass_knuckle/idle/04.png",
+    "res://assets/fighters/bass_knuckle/idle/05.png"
+   ],
+   "ticks": [
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "loop": true,
+   "total": 132,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/walk/00.png",
+    "res://assets/fighters/bass_knuckle/walk/01.png",
+    "res://assets/fighters/bass_knuckle/idle/02.png",
+    "res://assets/fighters/bass_knuckle/walk/00.png",
+    "res://assets/fighters/bass_knuckle/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/walk/00.png",
+    "res://assets/fighters/bass_knuckle/idle/02.png",
+    "res://assets/fighters/bass_knuckle/walk/01.png",
+    "res://assets/fighters/bass_knuckle/walk/00.png",
+    "res://assets/fighters/bass_knuckle/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -100,
+      0,
+      100,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      100,
+      35
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/02.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -77,
+      0,
+      75,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      2,
+      75,
+      24
+     ],
+     "top": [
+      -46,
+      324,
+      -10,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      75,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      2,
+      75,
+      24
+     ],
+     "top": [
+      -46,
+      324,
+      -10,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      75,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      2,
+      75,
+      24
+     ],
+     "top": [
+      -46,
+      324,
+      -10,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/walk/00.png",
+    "res://assets/fighters/bass_knuckle/walk/01.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 12,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/punch/00.png",
+    "res://assets/fighters/bass_knuckle/punch/01.png",
+    "res://assets/fighters/bass_knuckle/punch/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_quick",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/punch/00.png",
+    "res://assets/fighters/bass_knuckle/punch/01.png",
+    "res://assets/fighters/bass_knuckle/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_normal",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/kick/01.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "low_sweep",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "aerial_attack": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/kick/01.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/punch/00.png",
+    "res://assets/fighters/bass_knuckle/punch/01.png",
+    "res://assets/fighters/bass_knuckle/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/punch/00.png"
+   ],
+   "ticks": [
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/crouch/00.png",
+    "res://assets/fighters/bass_knuckle/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/crouch/00.png",
+    "res://assets/fighters/bass_knuckle/idle/00.png"
+   ],
+   "ticks": [
+    8,
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -100,
+      0,
+      100,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      100,
+      35
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/punch/00.png",
+    "res://assets/fighters/bass_knuckle/punch/01.png",
+    "res://assets/fighters/bass_knuckle/punch/00.png",
+    "res://assets/fighters/bass_knuckle/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_b",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/punch/00.png",
+    "res://assets/fighters/bass_knuckle/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 8,
+   "desc": "light_c",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/kick/01.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_b",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/kick/01.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "crouch_light",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/kick/01.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "crouch_heavy",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/kick/01.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_l",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/kick/01.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_m",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/kick/01.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_h",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png",
+    "res://assets/fighters/bass_knuckle/kick/01.png",
+    "res://assets/fighters/bass_knuckle/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_k",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ]
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/walk/00.png",
+    "res://assets/fighters/bass_knuckle/walk/01.png",
+    "res://assets/fighters/bass_knuckle/idle/02.png",
+    "res://assets/fighters/bass_knuckle/walk/00.png",
+    "res://assets/fighters/bass_knuckle/idle/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": true,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/idle/00.png",
+    "res://assets/fighters/bass_knuckle/idle/01.png",
+    "res://assets/fighters/bass_knuckle/idle/02.png",
+    "res://assets/fighters/bass_knuckle/idle/03.png",
+    "res://assets/fighters/bass_knuckle/idle/04.png",
+    "res://assets/fighters/bass_knuckle/idle/05.png"
+   ],
+   "ticks": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "loop": true,
+   "total": 60,
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "cord_lash": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/cord_lash/00.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/01.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/02.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/03.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/04.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/05.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/06.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/07.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/08.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/09.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/10.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/11.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/12.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/13.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/14.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/15.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/16.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/17.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/18.png",
+    "res://assets/fighters/bass_knuckle/cord_lash/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "cord_lash",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      75,
+      319
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      1,
+      75,
+      22
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -79,
+      0,
+      74,
+      319
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      1,
+      74,
+      20
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -79,
+      -1,
+      73,
+      319
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      1,
+      73,
+      15
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      -2,
+      71,
+      319
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      -14,
+      104,
+      320
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      104,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      -6,
+      117,
+      320
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      117,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      5,
+      140,
+      320
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      140,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      10,
+      161,
+      320
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      161,
+      252
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      11,
+      183,
+      320
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      11,
+      183,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      10,
+      181,
+      319
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      10,
+      181,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      10,
+      176,
+      319
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      10,
+      176,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      11,
+      171,
+      320
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      11,
+      171,
+      280
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      11,
+      165,
+      320
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      11,
+      165,
+      252
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      11,
+      160,
+      320
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      11,
+      160,
+      253
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      10,
+      153,
+      325
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      153,
+      256
+     ],
+     "top": [
+      0,
+      324,
+      7,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      10,
+      148,
+      325
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      148,
+      258
+     ],
+     "top": [
+      -3,
+      324,
+      2,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      7,
+      142,
+      325
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      11,
+      142,
+      261
+     ],
+     "top": [
+      -9,
+      324,
+      0,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      4,
+      137,
+      325
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      137,
+      261
+     ],
+     "top": [
+      -14,
+      324,
+      -4,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      131,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      131,
+      263
+     ],
+     "top": [
+      -20,
+      324,
+      -10,
+      325
+     ]
+    }
+   ]
+  },
+  "bass_sweep": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/bass_sweep/00.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/01.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/02.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/03.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/04.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/05.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/06.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/07.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/08.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/09.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/10.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/11.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/12.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/13.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/14.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/15.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/16.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/17.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/18.png",
+    "res://assets/fighters/bass_knuckle/bass_sweep/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "bass_sweep",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      79,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      79,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      0,
+      75,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      75,
+      22
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      -1,
+      74,
+      321
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      0,
+      74,
+      20
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      -1,
+      72,
+      321
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      72,
+      15
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      -1,
+      72,
+      321
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      7
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      73,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      2,
+      73,
+      19
+     ],
+     "top": [
+      -53,
+      324,
+      -15,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      2,
+      79,
+      326
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      2,
+      79,
+      28
+     ],
+     "top": [
+      -35,
+      324,
+      -2,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      5,
+      85,
+      327
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      5,
+      85,
+      33
+     ],
+     "top": [
+      -17,
+      324,
+      0,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      8,
+      91,
+      328
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      8,
+      91,
+      41
+     ],
+     "top": [
+      -1,
+      324,
+      20,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      7,
+      90,
+      326
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      90,
+      40
+     ],
+     "top": [
+      1,
+      324,
+      15,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      6,
+      89,
+      325
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      6,
+      89,
+      36
+     ],
+     "top": [
+      -1,
+      324,
+      9,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      6,
+      87,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      87,
+      35
+     ],
+     "top": [
+      -8,
+      324,
+      5,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      5,
+      86,
+      325
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      5,
+      86,
+      33
+     ],
+     "top": [
+      -11,
+      324,
+      0,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      4,
+      85,
+      323
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      4,
+      85,
+      32
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      4,
+      83,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      4,
+      83,
+      31
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      3,
+      82,
+      322
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      82,
+      29
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      3,
+      80,
+      323
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      3,
+      80,
+      29
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      2,
+      80,
+      321
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      2,
+      80,
+      28
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      79,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      79,
+      27
+     ],
+     "top": null
+    }
+   ]
+  },
+  "platform_stomp": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/platform_stomp/00.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/01.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/02.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/03.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/04.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/05.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/06.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/07.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/08.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/09.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/10.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/11.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/12.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/13.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/14.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/15.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/16.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/17.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/18.png",
+    "res://assets/fighters/bass_knuckle/platform_stomp/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "platform_stomp",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      2,
+      81,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      81,
+      28
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      79,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      79,
+      26
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      76,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      76,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      76,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      1,
+      76,
+      22
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      74,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      74,
+      19
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      72,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      14
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      75,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      2,
+      75,
+      24
+     ],
+     "top": [
+      -48,
+      324,
+      -12,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      3,
+      80,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      3,
+      80,
+      30
+     ],
+     "top": [
+      -31,
+      324,
+      6,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      6,
+      86,
+      327
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      6,
+      86,
+      34
+     ],
+     "top": [
+      -13,
+      324,
+      4,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      9,
+      91,
+      328
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      9,
+      91,
+      44
+     ],
+     "top": [
+      3,
+      324,
+      26,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      8,
+      92,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      8,
+      92,
+      43
+     ],
+     "top": [
+      6,
+      324,
+      21,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      7,
+      91,
+      326
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      91,
+      40
+     ],
+     "top": [
+      1,
+      324,
+      15,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      7,
+      90,
+      326
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      90,
+      39
+     ],
+     "top": [
+      -2,
+      324,
+      13,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      6,
+      88,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      88,
+      35
+     ],
+     "top": [
+      -6,
+      324,
+      7,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      5,
+      87,
+      324
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      87,
+      34
+     ],
+     "top": [
+      -8,
+      324,
+      -7,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      5,
+      85,
+      323
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      5,
+      85,
+      31
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      4,
+      83,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      4,
+      83,
+      31
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      4,
+      82,
+      323
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      4,
+      82,
+      29
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      3,
+      82,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      82,
+      28
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      2,
+      81,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      81,
+      28
+     ],
+     "top": null
+    }
+   ]
+  },
+  "drill_rise": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/drill_rise/00.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/01.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/02.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/03.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/04.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/05.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/06.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/07.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/08.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/09.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/10.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/11.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/12.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/13.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/14.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/15.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/16.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/17.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/18.png",
+    "res://assets/fighters/bass_knuckle/drill_rise/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "drill_rise",
+   "boxes": [
+    {
+     "bbox": [
+      -77,
+      3,
+      82,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      82,
+      29
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      2,
+      81,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      81,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      1,
+      78,
+      322
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      1,
+      78,
+      26
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      76,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      76,
+      24
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      76,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      3,
+      76,
+      26
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      74,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      74,
+      21
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      76,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      3,
+      76,
+      26
+     ],
+     "top": [
+      -44,
+      324,
+      -6,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      4,
+      82,
+      327
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      4,
+      82,
+      30
+     ],
+     "top": [
+      -25,
+      324,
+      12,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      7,
+      88,
+      327
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      7,
+      88,
+      35
+     ],
+     "top": [
+      -6,
+      324,
+      11,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      9,
+      94,
+      328
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      9,
+      94,
+      297
+     ],
+     "top": [
+      10,
+      324,
+      31,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      9,
+      95,
+      326
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      9,
+      95,
+      294
+     ],
+     "top": [
+      12,
+      324,
+      27,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      8,
+      93,
+      325
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      8,
+      93,
+      43
+     ],
+     "top": [
+      6,
+      324,
+      22,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      8,
+      92,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      8,
+      92,
+      41
+     ],
+     "top": [
+      0,
+      324,
+      17,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      7,
+      90,
+      326
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      90,
+      39
+     ],
+     "top": [
+      -1,
+      324,
+      13,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      6,
+      88,
+      324
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      6,
+      88,
+      35
+     ],
+     "top": [
+      -2,
+      324,
+      0,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      6,
+      87,
+      324
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      6,
+      87,
+      33
+     ],
+     "top": [
+      -7,
+      324,
+      -6,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      5,
+      86,
+      323
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      5,
+      86,
+      33
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      4,
+      85,
+      323
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      4,
+      85,
+      30
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      4,
+      84,
+      321
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      4,
+      84,
+      30
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      3,
+      82,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      82,
+      29
+     ],
+     "top": null
+    }
+   ]
+  },
+  "sonic_warp": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/sonic_warp/00.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/01.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/02.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/03.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/04.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/05.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/06.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/07.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/08.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/09.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/10.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/11.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/12.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/13.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/14.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/15.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/16.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/17.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/18.png",
+    "res://assets/fighters/bass_knuckle/sonic_warp/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "sonic_warp",
+   "boxes": [
+    {
+     "bbox": [
+      -77,
+      4,
+      83,
+      321
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      4,
+      83,
+      30
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      3,
+      82,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      82,
+      29
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      1,
+      80,
+      323
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      2,
+      80,
+      28
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      0,
+      79,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      1,
+      79,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      1,
+      77,
+      322
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      77,
+      26
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      76,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      76,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      2,
+      78,
+      326
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      3,
+      78,
+      28
+     ],
+     "top": [
+      -39,
+      324,
+      0,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      4,
+      84,
+      327
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      4,
+      84,
+      32
+     ],
+     "top": [
+      -19,
+      324,
+      -2,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      7,
+      89,
+      328
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      7,
+      89,
+      40
+     ],
+     "top": [
+      -1,
+      324,
+      18,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      9,
+      95,
+      327
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      9,
+      95,
+      310
+     ],
+     "top": [
+      15,
+      324,
+      37,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      9,
+      96,
+      326
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      9,
+      96,
+      297
+     ],
+     "top": [
+      16,
+      324,
+      33,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      8,
+      94,
+      326
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      8,
+      94,
+      294
+     ],
+     "top": [
+      13,
+      324,
+      27,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      9,
+      92,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      9,
+      92,
+      44
+     ],
+     "top": [
+      6,
+      324,
+      23,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      8,
+      91,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      8,
+      91,
+      41
+     ],
+     "top": [
+      0,
+      324,
+      17,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      7,
+      90,
+      324
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      7,
+      90,
+      40
+     ],
+     "top": [
+      2,
+      324,
+      4,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      7,
+      89,
+      323
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      7,
+      89,
+      35
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      5,
+      87,
+      324
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      87,
+      34
+     ],
+     "top": [
+      -6,
+      324,
+      -4,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      5,
+      85,
+      323
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      5,
+      85,
+      33
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      5,
+      85,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      5,
+      85,
+      31
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      4,
+      83,
+      321
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      4,
+      83,
+      30
+     ],
+     "top": null
+    }
+   ]
+  },
+  "vocal_shield": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/vocal_shield/00.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/01.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/02.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/03.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/04.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/05.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/06.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/07.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/08.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/09.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/10.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/11.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/12.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/13.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/14.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/15.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/16.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/17.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/18.png",
+    "res://assets/fighters/bass_knuckle/vocal_shield/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "vocal_shield",
+   "boxes": [
+    {
+     "bbox": [
+      -76,
+      4,
+      86,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      4,
+      86,
+      31
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      3,
+      84,
+      321
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      3,
+      84,
+      30
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      2,
+      81,
+      324
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      81,
+      29
+     ],
+     "top": [
+      -24,
+      324,
+      -24,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      2,
+      80,
+      323
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      3,
+      80,
+      28
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      1,
+      78,
+      322
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      78,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      77,
+      323
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      3,
+      77,
+      26
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      3,
+      79,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      3,
+      79,
+      29
+     ],
+     "top": [
+      -31,
+      324,
+      2,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      5,
+      86,
+      327
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      5,
+      86,
+      34
+     ],
+     "top": [
+      -13,
+      324,
+      3,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      8,
+      91,
+      327
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      8,
+      91,
+      42
+     ],
+     "top": [
+      1,
+      324,
+      24,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      10,
+      97,
+      327
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      10,
+      97,
+      316
+     ],
+     "top": [
+      20,
+      324,
+      43,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      10,
+      97,
+      327
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      10,
+      97,
+      313
+     ],
+     "top": [
+      19,
+      324,
+      39,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      9,
+      96,
+      326
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      9,
+      96,
+      299
+     ],
+     "top": [
+      17,
+      324,
+      33,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      8,
+      95,
+      326
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      8,
+      95,
+      296
+     ],
+     "top": [
+      15,
+      324,
+      29,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      8,
+      94,
+      326
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      8,
+      94,
+      44
+     ],
+     "top": [
+      8,
+      324,
+      24,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      8,
+      92,
+      324
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      8,
+      92,
+      41
+     ],
+     "top": [
+      8,
+      324,
+      12,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      7,
+      90,
+      324
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      7,
+      90,
+      39
+     ],
+     "top": [
+      3,
+      324,
+      5,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      6,
+      89,
+      323
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      6,
+      89,
+      35
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      5,
+      87,
+      323
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      5,
+      87,
+      34
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      5,
+      87,
+      322
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      5,
+      87,
+      33
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      4,
+      86,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      4,
+      86,
+      31
+     ],
+     "top": null
+    }
+   ]
+  },
+  "the_bronx_bounce": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/00.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/01.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/02.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/03.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/04.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/05.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/06.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/07.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/08.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/09.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/10.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/11.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/12.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/13.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/14.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/15.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/16.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/17.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/18.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/19.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/20.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/21.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/22.png",
+    "res://assets/fighters/bass_knuckle/the_bronx_bounce/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_bronx_bounce",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -82,
+      -1,
+      71,
+      321
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -87,
+      -4,
+      64,
+      321
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      -9,
+      58,
+      322
+     ],
+     "core": [
+      -59,
+      -9,
+      58,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      -12,
+      51,
+      323
+     ],
+     "core": [
+      -59,
+      -12,
+      51,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      -15,
+      45,
+      324
+     ],
+     "core": [
+      -59,
+      -15,
+      45,
+      324
+     ],
+     "front": null,
+     "top": [
+      -40,
+      324,
+      -35,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -157,
+      -11,
+      117,
+      323
+     ],
+     "core": [
+      -59,
+      -11,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      0,
+      117,
+      247
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      -4,
+      121,
+      322
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      -4,
+      121,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      2,
+      133,
+      320
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      133,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      2,
+      143,
+      318
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      25,
+      143,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      2,
+      160,
+      315
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      40,
+      160,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      3,
+      184,
+      314
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      54,
+      184,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -93,
+      3,
+      179,
+      314
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      51,
+      179,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      3,
+      172,
+      315
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      48,
+      172,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      3,
+      167,
+      315
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      45,
+      167,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      2,
+      161,
+      314
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      40,
+      161,
+      279
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      2,
+      156,
+      316
+     ],
+     "core": [
+      -59,
+      76,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      37,
+      156,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      2,
+      150,
+      316
+     ],
+     "core": [
+      -59,
+      78,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      34,
+      150,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      2,
+      144,
+      321
+     ],
+     "core": [
+      -59,
+      80,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      30,
+      144,
+      275
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      2,
+      141,
+      323
+     ],
+     "core": [
+      -59,
+      83,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      26,
+      141,
+      273
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      2,
+      139,
+      323
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      22,
+      139,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      136,
+      323
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      17,
+      136,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      134,
+      324
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      13,
+      134,
+      265
+     ],
+     "top": [
+      -15,
+      324,
+      -14,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      131,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      131,
+      263
+     ],
+     "top": [
+      -20,
+      324,
+      -10,
+      325
+     ]
+    }
+   ]
+  },
+  "munch": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/munch/00.png",
+    "res://assets/fighters/bass_knuckle/munch/01.png",
+    "res://assets/fighters/bass_knuckle/munch/02.png",
+    "res://assets/fighters/bass_knuckle/munch/03.png",
+    "res://assets/fighters/bass_knuckle/munch/04.png",
+    "res://assets/fighters/bass_knuckle/munch/05.png",
+    "res://assets/fighters/bass_knuckle/munch/06.png",
+    "res://assets/fighters/bass_knuckle/munch/07.png",
+    "res://assets/fighters/bass_knuckle/munch/08.png",
+    "res://assets/fighters/bass_knuckle/munch/09.png",
+    "res://assets/fighters/bass_knuckle/munch/10.png",
+    "res://assets/fighters/bass_knuckle/munch/11.png",
+    "res://assets/fighters/bass_knuckle/munch/12.png",
+    "res://assets/fighters/bass_knuckle/munch/13.png",
+    "res://assets/fighters/bass_knuckle/munch/14.png",
+    "res://assets/fighters/bass_knuckle/munch/15.png",
+    "res://assets/fighters/bass_knuckle/munch/16.png",
+    "res://assets/fighters/bass_knuckle/munch/17.png",
+    "res://assets/fighters/bass_knuckle/munch/18.png",
+    "res://assets/fighters/bass_knuckle/munch/19.png",
+    "res://assets/fighters/bass_knuckle/munch/20.png",
+    "res://assets/fighters/bass_knuckle/munch/21.png",
+    "res://assets/fighters/bass_knuckle/munch/22.png",
+    "res://assets/fighters/bass_knuckle/munch/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "munch",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      1,
+      79,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      79,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      77,
+      26
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      74,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      2,
+      74,
+      21
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      74,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      74,
+      18
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      -1,
+      72,
+      321
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      9
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      -1,
+      72,
+      321
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      6
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      72,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      14
+     ],
+     "top": [
+      -58,
+      324,
+      -21,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      1,
+      77,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      2,
+      77,
+      27
+     ],
+     "top": [
+      -42,
+      324,
+      -4,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      3,
+      81,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      3,
+      81,
+      30
+     ],
+     "top": [
+      -26,
+      324,
+      -12,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      6,
+      87,
+      328
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      6,
+      87,
+      34
+     ],
+     "top": [
+      -13,
+      324,
+      5,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      8,
+      91,
+      328
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      8,
+      91,
+      41
+     ],
+     "top": [
+      0,
+      324,
+      22,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      7,
+      90,
+      326
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      90,
+      40
+     ],
+     "top": [
+      1,
+      324,
+      15,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      7,
+      90,
+      327
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      7,
+      90,
+      39
+     ],
+     "top": [
+      -1,
+      324,
+      13,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      6,
+      88,
+      326
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      88,
+      35
+     ],
+     "top": [
+      -6,
+      324,
+      8,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      6,
+      87,
+      325
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      6,
+      87,
+      34
+     ],
+     "top": [
+      -8,
+      324,
+      3,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      5,
+      86,
+      325
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      5,
+      86,
+      33
+     ],
+     "top": [
+      -12,
+      324,
+      0,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      4,
+      85,
+      323
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      4,
+      85,
+      31
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      4,
+      83,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      4,
+      83,
+      31
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      4,
+      83,
+      323
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      4,
+      83,
+      30
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      3,
+      81,
+      322
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      81,
+      29
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      81,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      81,
+      28
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      2,
+      80,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      3,
+      80,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      79,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      79,
+      27
+     ],
+     "top": null
+    }
+   ]
+  },
+  "the_sound_clash": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/the_sound_clash/00.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/01.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/02.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/03.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/04.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/05.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/06.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/07.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/08.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/09.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/10.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/11.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/12.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/13.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/14.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/15.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/16.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/17.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/18.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/19.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/20.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/21.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/22.png",
+    "res://assets/fighters/bass_knuckle/the_sound_clash/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_sound_clash",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      2,
+      81,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      81,
+      28
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      1,
+      79,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      79,
+      26
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      1,
+      78,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      78,
+      26
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      76,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      76,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      74,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      74,
+      20
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      74,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      1,
+      74,
+      21
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      72,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      14
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      74,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      74,
+      18
+     ],
+     "top": [
+      -51,
+      324,
+      -16,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      2,
+      78,
+      326
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      3,
+      78,
+      29
+     ],
+     "top": [
+      -39,
+      324,
+      0,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      4,
+      82,
+      326
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      4,
+      82,
+      30
+     ],
+     "top": [
+      -22,
+      324,
+      -6,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      7,
+      87,
+      327
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      7,
+      87,
+      35
+     ],
+     "top": [
+      -9,
+      324,
+      10,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      9,
+      92,
+      329
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      9,
+      92,
+      43
+     ],
+     "top": [
+      5,
+      324,
+      28,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      8,
+      92,
+      325
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      8,
+      92,
+      43
+     ],
+     "top": [
+      6,
+      324,
+      21,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      8,
+      91,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      8,
+      91,
+      41
+     ],
+     "top": [
+      2,
+      324,
+      17,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      7,
+      90,
+      326
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      90,
+      41
+     ],
+     "top": [
+      1,
+      324,
+      13,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      6,
+      89,
+      325
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      6,
+      89,
+      35
+     ],
+     "top": [
+      -2,
+      324,
+      8,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      6,
+      87,
+      326
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      87,
+      36
+     ],
+     "top": [
+      -8,
+      324,
+      5,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      5,
+      87,
+      324
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      87,
+      34
+     ],
+     "top": [
+      -8,
+      324,
+      -7,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      5,
+      85,
+      323
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      5,
+      85,
+      32
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      5,
+      84,
+      324
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      84,
+      31
+     ],
+     "top": [
+      -16,
+      324,
+      -15,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      4,
+      83,
+      323
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      4,
+      83,
+      30
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      3,
+      83,
+      321
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      3,
+      83,
+      29
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      3,
+      81,
+      321
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      3,
+      81,
+      29
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      2,
+      81,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      2,
+      81,
+      28
+     ],
+     "top": null
+    }
+   ]
+  },
+  "stand_block": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/stand_block/00.png",
+    "res://assets/fighters/bass_knuckle/stand_block/01.png",
+    "res://assets/fighters/bass_knuckle/stand_block/02.png",
+    "res://assets/fighters/bass_knuckle/stand_block/03.png",
+    "res://assets/fighters/bass_knuckle/stand_block/04.png",
+    "res://assets/fighters/bass_knuckle/stand_block/05.png",
+    "res://assets/fighters/bass_knuckle/stand_block/06.png",
+    "res://assets/fighters/bass_knuckle/stand_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "stand_block",
+   "boxes": [
+    {
+     "bbox": [
+      -134,
+      1,
+      133,
+      320
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      133,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      1,
+      121,
+      318
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      20,
+      121,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      110,
+      313
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      29,
+      110,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      110,
+      312
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      33,
+      110,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      1,
+      109,
+      313
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      31,
+      109,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      1,
+      110,
+      312
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      32,
+      110,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      109,
+      311
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      34,
+      109,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      109,
+      310
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      36,
+      109,
+      271
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_block": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/crouch_block/00.png",
+    "res://assets/fighters/bass_knuckle/crouch_block/01.png",
+    "res://assets/fighters/bass_knuckle/crouch_block/02.png",
+    "res://assets/fighters/bass_knuckle/crouch_block/03.png",
+    "res://assets/fighters/bass_knuckle/crouch_block/04.png",
+    "res://assets/fighters/bass_knuckle/crouch_block/05.png",
+    "res://assets/fighters/bass_knuckle/crouch_block/06.png",
+    "res://assets/fighters/bass_knuckle/crouch_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "crouch_block",
+   "boxes": [
+    {
+     "bbox": [
+      -100,
+      0,
+      100,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      100,
+      35
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      13,
+      101,
+      300
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      14,
+      101,
+      46
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      26,
+      102,
+      277
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      277
+     ],
+     "front": [
+      72,
+      27,
+      102,
+      55
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      28,
+      101,
+      271
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      271
+     ],
+     "front": [
+      72,
+      31,
+      101,
+      58
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      28,
+      101,
+      274
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      274
+     ],
+     "front": [
+      72,
+      30,
+      101,
+      56
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      28,
+      101,
+      273
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      31,
+      101,
+      57
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      30,
+      101,
+      268
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      268
+     ],
+     "front": [
+      72,
+      34,
+      101,
+      60
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      30,
+      100,
+      263
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      37,
+      100,
+      61
+     ],
+     "top": null
+    }
+   ]
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/elbow/00.png",
+    "res://assets/fighters/bass_knuckle/elbow/01.png",
+    "res://assets/fighters/bass_knuckle/elbow/02.png",
+    "res://assets/fighters/bass_knuckle/elbow/03.png",
+    "res://assets/fighters/bass_knuckle/elbow/04.png",
+    "res://assets/fighters/bass_knuckle/elbow/05.png",
+    "res://assets/fighters/bass_knuckle/elbow/06.png",
+    "res://assets/fighters/bass_knuckle/elbow/07.png",
+    "res://assets/fighters/bass_knuckle/elbow/08.png",
+    "res://assets/fighters/bass_knuckle/elbow/09.png",
+    "res://assets/fighters/bass_knuckle/elbow/10.png",
+    "res://assets/fighters/bass_knuckle/elbow/11.png",
+    "res://assets/fighters/bass_knuckle/elbow/12.png",
+    "res://assets/fighters/bass_knuckle/elbow/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "elbow",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      -2,
+      70,
+      316
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      316
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -93,
+      -6,
+      62,
+      310
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      310
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      -11,
+      55,
+      306
+     ],
+     "core": [
+      -59,
+      -11,
+      55,
+      306
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -7,
+      167,
+      305
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      -7,
+      167,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      12,
+      156,
+      332
+     ],
+     "core": [
+      -59,
+      91,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      17,
+      156,
+      268
+     ],
+     "top": [
+      -9,
+      324,
+      42,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      7,
+      154,
+      353
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      353
+     ],
+     "front": [
+      72,
+      42,
+      154,
+      308
+     ],
+     "top": [
+      -36,
+      324,
+      33,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -89,
+      13,
+      159,
+      356
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      356
+     ],
+     "front": [
+      72,
+      44,
+      159,
+      307
+     ],
+     "top": [
+      -28,
+      324,
+      42,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -98,
+      14,
+      153,
+      349
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      38,
+      153,
+      297
+     ],
+     "top": [
+      -22,
+      324,
+      42,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      14,
+      158,
+      344
+     ],
+     "core": [
+      -59,
+      88,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      30,
+      158,
+      286
+     ],
+     "top": [
+      -16,
+      324,
+      49,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -109,
+      1,
+      133,
+      341
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      27,
+      133,
+      289
+     ],
+     "top": [
+      -35,
+      324,
+      25,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -116,
+      3,
+      137,
+      336
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      21,
+      137,
+      279
+     ],
+     "top": [
+      -28,
+      324,
+      30,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      127,
+      330
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      15,
+      127,
+      273
+     ],
+     "top": [
+      -33,
+      324,
+      16,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      131,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      131,
+      263
+     ],
+     "top": [
+      -20,
+      324,
+      -10,
+      325
+     ]
+    }
+   ]
+  },
+  "chase": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/chase/00.png",
+    "res://assets/fighters/bass_knuckle/chase/01.png",
+    "res://assets/fighters/bass_knuckle/chase/02.png",
+    "res://assets/fighters/bass_knuckle/chase/03.png",
+    "res://assets/fighters/bass_knuckle/chase/04.png",
+    "res://assets/fighters/bass_knuckle/chase/05.png",
+    "res://assets/fighters/bass_knuckle/chase/06.png",
+    "res://assets/fighters/bass_knuckle/chase/07.png",
+    "res://assets/fighters/bass_knuckle/chase/08.png",
+    "res://assets/fighters/bass_knuckle/chase/09.png",
+    "res://assets/fighters/bass_knuckle/chase/10.png",
+    "res://assets/fighters/bass_knuckle/chase/11.png",
+    "res://assets/fighters/bass_knuckle/chase/12.png",
+    "res://assets/fighters/bass_knuckle/chase/13.png",
+    "res://assets/fighters/bass_knuckle/chase/14.png",
+    "res://assets/fighters/bass_knuckle/chase/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "chase",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      0,
+      73,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      73,
+      17
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      -2,
+      69,
+      320
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      -3,
+      66,
+      322
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      -7,
+      87,
+      324
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      11,
+      87,
+      42
+     ],
+     "top": [
+      -45,
+      324,
+      -44,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      101,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      8,
+      101,
+      41
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      4,
+      120,
+      319
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      6,
+      120,
+      174
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      11,
+      140,
+      315
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      11,
+      140,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      11,
+      140,
+      315
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      11,
+      140,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      10,
+      134,
+      317
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      10,
+      134,
+      190
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      8,
+      130,
+      318
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      8,
+      130,
+      184
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -102,
+      6,
+      126,
+      318
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      126,
+      180
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -102,
+      4,
+      119,
+      320
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      6,
+      119,
+      175
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      4,
+      115,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      7,
+      115,
+      171
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      2,
+      109,
+      323
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      9,
+      109,
+      46
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      105,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      8,
+      105,
+      44
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crash": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/crash/00.png",
+    "res://assets/fighters/bass_knuckle/crash/01.png",
+    "res://assets/fighters/bass_knuckle/crash/02.png",
+    "res://assets/fighters/bass_knuckle/crash/03.png",
+    "res://assets/fighters/bass_knuckle/crash/04.png",
+    "res://assets/fighters/bass_knuckle/crash/05.png",
+    "res://assets/fighters/bass_knuckle/crash/06.png",
+    "res://assets/fighters/bass_knuckle/crash/07.png",
+    "res://assets/fighters/bass_knuckle/crash/08.png",
+    "res://assets/fighters/bass_knuckle/crash/09.png",
+    "res://assets/fighters/bass_knuckle/crash/10.png",
+    "res://assets/fighters/bass_knuckle/crash/11.png",
+    "res://assets/fighters/bass_knuckle/crash/12.png",
+    "res://assets/fighters/bass_knuckle/crash/13.png",
+    "res://assets/fighters/bass_knuckle/crash/14.png",
+    "res://assets/fighters/bass_knuckle/crash/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "crash",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      -1,
+      70,
+      320
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      -13,
+      31,
+      325
+     ],
+     "core": [
+      -59,
+      -13,
+      31,
+      325
+     ],
+     "front": null,
+     "top": [
+      -54,
+      324,
+      -43,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      -15,
+      24,
+      326
+     ],
+     "core": [
+      -59,
+      -15,
+      24,
+      326
+     ],
+     "front": null,
+     "top": [
+      -54,
+      324,
+      -41,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -122,
+      -17,
+      16,
+      326
+     ],
+     "core": [
+      -59,
+      -17,
+      16,
+      326
+     ],
+     "front": null,
+     "top": [
+      -54,
+      324,
+      -40,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      -1,
+      154,
+      314
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      21,
+      154,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      0,
+      174,
+      315
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      37,
+      174,
+      279
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      203,
+      318
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      51,
+      203,
+      293
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -57,
+      0,
+      224,
+      316
+     ],
+     "core": [
+      -57,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      59,
+      224,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      0,
+      216,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      55,
+      216,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      0,
+      209,
+      315
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      50,
+      209,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      0,
+      170,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      37,
+      170,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -93,
+      0,
+      163,
+      321
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      33,
+      163,
+      280
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      0,
+      157,
+      322
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      30,
+      157,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      134,
+      325
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      14,
+      134,
+      265
+     ],
+     "top": [
+      -19,
+      324,
+      -9,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      131,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      131,
+      263
+     ],
+     "top": [
+      -20,
+      324,
+      -10,
+      325
+     ]
+    }
+   ]
+  },
+  "exchange": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/exchange/00.png",
+    "res://assets/fighters/bass_knuckle/exchange/01.png",
+    "res://assets/fighters/bass_knuckle/exchange/02.png",
+    "res://assets/fighters/bass_knuckle/exchange/03.png",
+    "res://assets/fighters/bass_knuckle/exchange/04.png",
+    "res://assets/fighters/bass_knuckle/exchange/05.png",
+    "res://assets/fighters/bass_knuckle/exchange/06.png",
+    "res://assets/fighters/bass_knuckle/exchange/07.png",
+    "res://assets/fighters/bass_knuckle/exchange/08.png",
+    "res://assets/fighters/bass_knuckle/exchange/09.png",
+    "res://assets/fighters/bass_knuckle/exchange/10.png",
+    "res://assets/fighters/bass_knuckle/exchange/11.png",
+    "res://assets/fighters/bass_knuckle/exchange/12.png",
+    "res://assets/fighters/bass_knuckle/exchange/13.png",
+    "res://assets/fighters/bass_knuckle/exchange/14.png",
+    "res://assets/fighters/bass_knuckle/exchange/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "exchange",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      2,
+      84,
+      315
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      4,
+      84,
+      30
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -79,
+      4,
+      90,
+      310
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      5,
+      90,
+      34
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      1,
+      97,
+      305
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      7,
+      97,
+      41
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      -23,
+      137,
+      304
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      24,
+      137,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      -4,
+      128,
+      317
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      14,
+      128,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      145,
+      329
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      0,
+      145,
+      255
+     ],
+     "top": [
+      0,
+      324,
+      22,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -154,
+      -5,
+      158,
+      338
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      214,
+      158,
+      323
+     ],
+     "top": [
+      34,
+      324,
+      63,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -154,
+      -5,
+      158,
+      338
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      214,
+      158,
+      323
+     ],
+     "top": [
+      34,
+      324,
+      63,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      -4,
+      155,
+      336
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      218,
+      155,
+      320
+     ],
+     "top": [
+      23,
+      324,
+      54,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      -3,
+      152,
+      334
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      0,
+      152,
+      286
+     ],
+     "top": [
+      14,
+      324,
+      43,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -147,
+      -1,
+      148,
+      332
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      -1,
+      148,
+      254
+     ],
+     "top": [
+      6,
+      324,
+      33,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -140,
+      0,
+      143,
+      334
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      0,
+      143,
+      258
+     ],
+     "top": [
+      -1,
+      324,
+      43,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      3,
+      140,
+      333
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      3,
+      140,
+      260
+     ],
+     "top": [
+      -10,
+      324,
+      34,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      6,
+      135,
+      329
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      7,
+      135,
+      261
+     ],
+     "top": [
+      -16,
+      324,
+      3,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      131,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      131,
+      263
+     ],
+     "top": [
+      -20,
+      324,
+      -10,
+      325
+     ]
+    }
+   ]
+  },
+  "reflect": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/reflect/00.png",
+    "res://assets/fighters/bass_knuckle/reflect/01.png",
+    "res://assets/fighters/bass_knuckle/reflect/02.png",
+    "res://assets/fighters/bass_knuckle/reflect/03.png",
+    "res://assets/fighters/bass_knuckle/reflect/04.png",
+    "res://assets/fighters/bass_knuckle/reflect/05.png",
+    "res://assets/fighters/bass_knuckle/reflect/06.png",
+    "res://assets/fighters/bass_knuckle/reflect/07.png",
+    "res://assets/fighters/bass_knuckle/reflect/08.png",
+    "res://assets/fighters/bass_knuckle/reflect/09.png",
+    "res://assets/fighters/bass_knuckle/reflect/10.png",
+    "res://assets/fighters/bass_knuckle/reflect/11.png",
+    "res://assets/fighters/bass_knuckle/reflect/12.png",
+    "res://assets/fighters/bass_knuckle/reflect/13.png",
+    "res://assets/fighters/bass_knuckle/reflect/14.png",
+    "res://assets/fighters/bass_knuckle/reflect/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "reflect",
+   "boxes": [
+    {
+     "bbox": [
+      -78,
+      0,
+      77,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      1,
+      77,
+      25
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -81,
+      -1,
+      76,
+      320
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      76,
+      22
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      -3,
+      74,
+      320
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      -2,
+      74,
+      15
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -86,
+      -5,
+      72,
+      320
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      72,
+      10
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      -7,
+      70,
+      319
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -81,
+      -1,
+      76,
+      320
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      76,
+      22
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -79,
+      6,
+      81,
+      320
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      9,
+      81,
+      34
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      88,
+      320
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      18,
+      88,
+      47
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      -17,
+      117,
+      322
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      32,
+      117,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      -13,
+      117,
+      323
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      30,
+      117,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      -12,
+      117,
+      322
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      27,
+      117,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      -9,
+      115,
+      322
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      24,
+      115,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      -7,
+      115,
+      321
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      20,
+      115,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      -3,
+      120,
+      322
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      17,
+      120,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      127,
+      320
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      14,
+      127,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      1,
+      133,
+      320
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      133,
+      259
+     ],
+     "top": null
+    }
+   ]
+  },
+  "surge": {
+   "frames": [
+    "res://assets/fighters/bass_knuckle/surge/00.png",
+    "res://assets/fighters/bass_knuckle/surge/01.png",
+    "res://assets/fighters/bass_knuckle/surge/02.png",
+    "res://assets/fighters/bass_knuckle/surge/03.png",
+    "res://assets/fighters/bass_knuckle/surge/04.png",
+    "res://assets/fighters/bass_knuckle/surge/05.png",
+    "res://assets/fighters/bass_knuckle/surge/06.png",
+    "res://assets/fighters/bass_knuckle/surge/07.png",
+    "res://assets/fighters/bass_knuckle/surge/08.png",
+    "res://assets/fighters/bass_knuckle/surge/09.png",
+    "res://assets/fighters/bass_knuckle/surge/10.png",
+    "res://assets/fighters/bass_knuckle/surge/11.png",
+    "res://assets/fighters/bass_knuckle/surge/12.png",
+    "res://assets/fighters/bass_knuckle/surge/13.png",
+    "res://assets/fighters/bass_knuckle/surge/14.png",
+    "res://assets/fighters/bass_knuckle/surge/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": true,
+   "total": 34,
+   "desc": "surge",
+   "boxes": [
+    {
+     "bbox": [
+      -82,
+      1,
+      81,
+      334
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      2,
+      81,
+      29
+     ],
+     "top": [
+      -58,
+      324,
+      -1,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      1,
+      82,
+      336
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      2,
+      82,
+      29
+     ],
+     "top": [
+      -61,
+      324,
+      0,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      0,
+      82,
+      342
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      2,
+      82,
+      29
+     ],
+     "top": [
+      -62,
+      324,
+      0,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      1,
+      82,
+      344
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      2,
+      82,
+      29
+     ],
+     "top": [
+      -63,
+      324,
+      0,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      1,
+      83,
+      346
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      2,
+      83,
+      30
+     ],
+     "top": [
+      -63,
+      324,
+      0,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      0,
+      82,
+      350
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      1,
+      82,
+      30
+     ],
+     "top": [
+      -64,
+      324,
+      7,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      1,
+      83,
+      351
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      351
+     ],
+     "front": [
+      72,
+      2,
+      83,
+      31
+     ],
+     "top": [
+      -64,
+      324,
+      7,
+      351
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      0,
+      83,
+      352
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      2,
+      83,
+      31
+     ],
+     "top": [
+      -64,
+      324,
+      7,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      0,
+      84,
+      349
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      2,
+      84,
+      31
+     ],
+     "top": [
+      -64,
+      324,
+      7,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      1,
+      84,
+      349
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      2,
+      84,
+      31
+     ],
+     "top": [
+      -64,
+      324,
+      7,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      0,
+      83,
+      348
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      1,
+      83,
+      30
+     ],
+     "top": [
+      -64,
+      324,
+      6,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      1,
+      83,
+      345
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      2,
+      83,
+      30
+     ],
+     "top": [
+      -64,
+      324,
+      0,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      1,
+      82,
+      343
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      2,
+      82,
+      29
+     ],
+     "top": [
+      -64,
+      324,
+      -1,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      0,
+      82,
+      340
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      2,
+      82,
+      29
+     ],
+     "top": [
+      -63,
+      324,
+      -1,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      1,
+      82,
+      336
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      2,
+      82,
+      29
+     ],
+     "top": [
+      -61,
+      324,
+      0,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      1,
+      81,
+      334
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      2,
+      81,
+      29
+     ],
+     "top": [
+      -58,
+      324,
+      -1,
+      334
+     ]
+    }
+   ]
+  }
+ },
+ "specials": [
+  {
+   "clip": "cord_lash",
+   "name": "Cord Lash",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "bass_sweep",
+   "name": "Bass Sweep",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "platform_stomp",
+   "name": "Platform Stomp",
+   "command": "236H",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "drill_rise",
+   "name": "Drill Rise",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 8,
+   "recovery": 20,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7
+  },
+  {
+   "clip": "sonic_warp",
+   "name": "Sonic Warp",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 8,
+   "active": 0,
+   "recovery": 16,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8
+  },
+  {
+   "clip": "vocal_shield",
+   "name": "Vocal Shield",
+   "command": "214M",
+   "tier": "regular",
+   "startup": 1,
+   "active": 12,
+   "recovery": 18,
+   "kind": "parry",
+   "air_only": false,
+   "tele_at": 1
+  },
+  {
+   "clip": "the_bronx_bounce",
+   "name": "The Bronx Bounce",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "munch",
+   "name": "Munch",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "grab",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "the_sound_clash",
+   "name": "The Sound Clash",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 32,
+   "active": 12,
+   "recovery": 10,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 32
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 5,
+   "active": 4,
+   "recovery": 12,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 7,
+   "active": 4,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 10,
+   "active": 5,
+   "recovery": 16,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 8,
+   "active": 4,
+   "recovery": 16,
+   "level": "low",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 10,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 4,
+   "active": 6,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 8,
+   "active": 8,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5M": {
+   "clip": "elbow",
+   "startup": 5,
+   "active": 4,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  }
+ },
+ "fx": {},
+ "style": {
+  "name": "EQ Drop",
+  "cost": 500,
+  "steps": [
+   "cord_lash",
+   "bass_sweep",
+   "drill_rise"
+  ]
+ },
+ "portrait": {
+  "x": 158,
+  "y": 92,
+  "s": 148
+ },
+ "generated": true,
+ "size_locked": true,
+ "generated_cels": true
+}

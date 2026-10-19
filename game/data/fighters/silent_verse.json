@@ -1,0 +1,6482 @@
+{
+ "id": "silent_verse",
+ "name": "Silent Verse",
+ "identity": "Black male martial arts monk",
+ "archetype": "Footsies / counter-striker",
+ "appearance": "Selection-screen identity: deep brown skin, full black beard and mustache, strong masculine brow, hood-up minimalist heather-grey hoodie, wooden prayer beads on neck and wrist, white gi pants and hand tape, dark ankle wraps, bare feet.",
+ "stats": {
+  "STR": 3,
+  "SPD": 4,
+  "DEF": 3,
+  "TECH": 4
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.1054,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/silent_verse/idle/00.png",
+    "res://assets/fighters/silent_verse/idle/01.png",
+    "res://assets/fighters/silent_verse/idle/02.png",
+    "res://assets/fighters/silent_verse/idle/03.png",
+    "res://assets/fighters/silent_verse/idle/04.png",
+    "res://assets/fighters/silent_verse/idle/05.png",
+    "res://assets/fighters/silent_verse/idle/06.png",
+    "res://assets/fighters/silent_verse/idle/07.png"
+   ],
+   "ticks": [
+    9,
+    10,
+    9,
+    8,
+    9,
+    10,
+    9,
+    8
+   ],
+   "loop": true,
+   "total": 72,
+   "boxes": [
+    {
+     "bbox": [
+      -105,
+      0,
+      112,
+      322
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      7,
+      112,
+      232
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      0,
+      112,
+      319
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      7,
+      112,
+      234
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      0,
+      112,
+      319
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      7,
+      112,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      112,
+      319
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      7,
+      112,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      0,
+      112,
+      321
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      7,
+      112,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      -1,
+      112,
+      310
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      7,
+      112,
+      232
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      -1,
+      112,
+      321
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      6,
+      112,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      -9,
+      112,
+      321
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      6,
+      112,
+      231
+     ],
+     "top": null
+    }
+   ],
+   "desc": "calm rooted orthodox guard, subtle diaphragmatic breathing, slow small opening and closing lead palm, slight knee compression and hoodie hem motion, planted bare feet, seamless loop; never bouncing like a boxer"
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/silent_verse/walk_forward/00.png",
+    "res://assets/fighters/silent_verse/walk_forward/01.png",
+    "res://assets/fighters/silent_verse/walk_forward/02.png",
+    "res://assets/fighters/silent_verse/walk_forward/03.png",
+    "res://assets/fighters/silent_verse/walk_forward/04.png",
+    "res://assets/fighters/silent_verse/walk_forward/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 26,
+   "boxes": [
+    {
+     "bbox": [
+      -109,
+      0,
+      117,
+      330
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      8,
+      117,
+      313
+     ],
+     "top": [
+      34,
+      324,
+      61,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      137,
+      328
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      8,
+      137,
+      121
+     ],
+     "top": [
+      -3,
+      324,
+      15,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      126,
+      328
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      7,
+      126,
+      97
+     ],
+     "top": [
+      -7,
+      324,
+      11,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      111,
+      327
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      12,
+      111,
+      311
+     ],
+     "top": [
+      42,
+      324,
+      58,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      -1,
+      130,
+      316
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      -1,
+      130,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      -1,
+      128,
+      317
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      1,
+      128,
+      126
+     ],
+     "top": null
+    }
+   ],
+   "desc": "measured short sliding forward footwork IN PLACE: lead bare foot reaches right, weight transfers, rear foot slides in without crossing, repeat opposite half-step; guard remains disciplined, complete loop"
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/silent_verse/walk_backward/00.png",
+    "res://assets/fighters/silent_verse/walk_backward/01.png",
+    "res://assets/fighters/silent_verse/walk_backward/02.png",
+    "res://assets/fighters/silent_verse/walk_backward/03.png",
+    "res://assets/fighters/silent_verse/walk_backward/04.png",
+    "res://assets/fighters/silent_verse/walk_backward/05.png"
+   ],
+   "ticks": [
+    6,
+    4,
+    4,
+    6,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 28,
+   "boxes": [
+    {
+     "bbox": [
+      -127,
+      -1,
+      139,
+      339
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      1,
+      139,
+      330
+     ],
+     "top": [
+      27,
+      324,
+      77,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      102,
+      341
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      2,
+      102,
+      264
+     ],
+     "top": [
+      0,
+      324,
+      51,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      0,
+      92,
+      342
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      12,
+      92,
+      260
+     ],
+     "top": [
+      -6,
+      324,
+      46,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      168,
+      338
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      6,
+      168,
+      326
+     ],
+     "top": [
+      26,
+      324,
+      74,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      103,
+      333
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      86,
+      103,
+      273
+     ],
+     "top": [
+      14,
+      324,
+      54,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -154,
+      0,
+      138,
+      338
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      6,
+      138,
+      254
+     ],
+     "top": [
+      -11,
+      324,
+      37,
+      338
+     ]
+    }
+   ],
+   "desc": "precise retreating footwork IN PLACE while facing RIGHT: rear foot reaches left first, front foot follows, stable stance width, controlled heel lift, complete loop, never turn away"
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/silent_verse/crouch/00.png",
+    "res://assets/fighters/silent_verse/crouch/01.png",
+    "res://assets/fighters/silent_verse/crouch/02.png",
+    "res://assets/fighters/silent_verse/crouch/03.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    5,
+    14
+   ],
+   "loop": false,
+   "total": 27,
+   "boxes": [
+    {
+     "bbox": [
+      -156,
+      0,
+      153,
+      361
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      361
+     ],
+     "front": [
+      72,
+      7,
+      153,
+      328
+     ],
+     "top": [
+      -32,
+      324,
+      75,
+      361
+     ]
+    },
+    {
+     "bbox": [
+      -192,
+      0,
+      89,
+      318
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      8,
+      89,
+      145
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      0,
+      168,
+      271
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      5,
+      168,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      0,
+      126,
+      261
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      261
+     ],
+     "front": [
+      72,
+      4,
+      126,
+      197
+     ],
+     "top": null
+    }
+   ],
+   "desc": "ordinary guarded crouch transition: knees flex, hips lower vertically, elbows protect ribs, settles compact squat with both fists ready; not the extended Low Stance special"
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/silent_verse/jump/00.png",
+    "res://assets/fighters/silent_verse/jump/01.png",
+    "res://assets/fighters/silent_verse/jump/02.png",
+    "res://assets/fighters/silent_verse/jump/03.png",
+    "res://assets/fighters/silent_verse/jump/04.png",
+    "res://assets/fighters/silent_verse/jump/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    7,
+    4,
+    5,
+    6
+   ],
+   "loop": false,
+   "total": 31,
+   "boxes": [
+    {
+     "bbox": [
+      -112,
+      0,
+      117,
+      267
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      267
+     ],
+     "front": [
+      72,
+      15,
+      117,
+      233
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      0,
+      102,
+      337
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      66,
+      102,
+      280
+     ],
+     "top": [
+      11,
+      324,
+      56,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      -1,
+      108,
+      252
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      252
+     ],
+     "front": [
+      72,
+      53,
+      108,
+      202
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      108,
+      328
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      60,
+      108,
+      270
+     ],
+     "top": [
+      8,
+      324,
+      34,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -95,
+      0,
+      119,
+      255
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      255
+     ],
+     "front": [
+      72,
+      19,
+      119,
+      234
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      124,
+      320
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      13,
+      124,
+      248
+     ],
+     "top": null
+    }
+   ],
+   "desc": "compact jump in place in six clear stages: soft knee load, toe push and rise, tucked calm apex guard, legs extend for descent, soft toe landing with knee absorption, return guard; no flip"
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/silent_verse/dash/00.png",
+    "res://assets/fighters/silent_verse/dash/01.png",
+    "res://assets/fighters/silent_verse/dash/02.png",
+    "res://assets/fighters/silent_verse/dash/03.png",
+    "res://assets/fighters/silent_verse/dash/04.png",
+    "res://assets/fighters/silent_verse/dash/05.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    3,
+    3,
+    5
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -141,
+      0,
+      140,
+      331
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      11,
+      140,
+      264
+     ],
+     "top": [
+      13,
+      324,
+      49,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -147,
+      -1,
+      130,
+      313
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      1,
+      130,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -163,
+      0,
+      122,
+      320
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      0,
+      122,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      186,
+      313
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      0,
+      186,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      0,
+      122,
+      322
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      19,
+      122,
+      299
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      -1,
+      134,
+      329
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      13,
+      134,
+      250
+     ],
+     "top": [
+      9,
+      324,
+      40,
+      329
+     ]
+    }
+   ],
+   "desc": "short explosive karate shuffle burst IN PLACE, low ankle load, rear foot pushes, tight sliding step with torso upright and fists guarded, front foot brakes, stance resets; no smoke"
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/silent_verse/light_quick/00.png",
+    "res://assets/fighters/silent_verse/light_quick/01.png",
+    "res://assets/fighters/silent_verse/light_quick/02.png",
+    "res://assets/fighters/silent_verse/light_quick/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -143,
+      -1,
+      153,
+      341
+     ],
+     "core": [
+      -59,
+      56,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      13,
+      153,
+      254
+     ],
+     "top": [
+      -5,
+      324,
+      44,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -216,
+      0,
+      86,
+      342
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      14,
+      86,
+      28
+     ],
+     "top": [
+      -86,
+      324,
+      -30,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      0,
+      226,
+      333
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      9,
+      226,
+      332
+     ],
+     "top": [
+      51,
+      324,
+      93,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -145,
+      0,
+      154,
+      334
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      12,
+      154,
+      253
+     ],
+     "top": [
+      -3,
+      324,
+      37,
+      334
+     ]
+    }
+   ],
+   "desc": "fast short lead-hand backfist to right from high guard, minimal shoulder windup, contact with wrapped knuckles, immediate retraction; distinct from long straight Poetic Jab"
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/silent_verse/heavy_normal/00.png",
+    "res://assets/fighters/silent_verse/heavy_normal/01.png",
+    "res://assets/fighters/silent_verse/heavy_normal/02.png",
+    "res://assets/fighters/silent_verse/heavy_normal/03.png",
+    "res://assets/fighters/silent_verse/heavy_normal/04.png",
+    "res://assets/fighters/silent_verse/heavy_normal/05.png",
+    "res://assets/fighters/silent_verse/heavy_normal/06.png",
+    "res://assets/fighters/silent_verse/heavy_normal/07.png"
+   ],
+   "ticks": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    6
+   ],
+   "loop": false,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -113,
+      0,
+      131,
+      287
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      287
+     ],
+     "front": [
+      72,
+      6,
+      131,
+      120
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      0,
+      138,
+      284
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      8,
+      138,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      129,
+      278
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      278
+     ],
+     "front": [
+      72,
+      8,
+      129,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      130,
+      282
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      282
+     ],
+     "front": [
+      72,
+      8,
+      130,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      0,
+      132,
+      284
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      9,
+      132,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      132,
+      286
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      11,
+      132,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      -1,
+      127,
+      286
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      9,
+      127,
+      211
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      -1,
+      128,
+      289
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      8,
+      128,
+      203
+     ],
+     "top": null
+    }
+   ],
+   "desc": "grounded rear-hand body punch: hip winds back, rear heel pivots, elbow drives, full compact punch contact right, shoulder follows, fist retracts, heel settles, guard"
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/silent_verse/low_sweep/00.png",
+    "res://assets/fighters/silent_verse/low_sweep/01.png",
+    "res://assets/fighters/silent_verse/low_sweep/02.png",
+    "res://assets/fighters/silent_verse/low_sweep/03.png",
+    "res://assets/fighters/silent_verse/low_sweep/04.png",
+    "res://assets/fighters/silent_verse/low_sweep/05.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    3,
+    3,
+    5,
+    7
+   ],
+   "loop": false,
+   "total": 26,
+   "boxes": [
+    {
+     "bbox": [
+      -148,
+      0,
+      147,
+      339
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      8,
+      147,
+      265
+     ],
+     "top": [
+      3,
+      324,
+      54,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      117,
+      266
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      266
+     ],
+     "front": [
+      72,
+      35,
+      117,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      0,
+      172,
+      239
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      239
+     ],
+     "front": [
+      72,
+      25,
+      172,
+      96
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -145,
+      -1,
+      222,
+      237
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      237
+     ],
+     "front": [
+      72,
+      -1,
+      222,
+      79
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      -1,
+      139,
+      308
+     ],
+     "core": [
+      -49,
+      -1,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      7,
+      139,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      0,
+      147,
+      340
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      8,
+      147,
+      265
+     ],
+     "top": [
+      3,
+      324,
+      53,
+      340
+     ]
+    }
+   ],
+   "desc": "ordinary short low ankle sweep: knee drops, one hand guards chin, lead bare foot extends right low, hip rotates sweep, knee retracts, rises guard; not special Low Stance"
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/silent_verse/teleport/00.png",
+    "res://assets/fighters/silent_verse/teleport/01.png",
+    "res://assets/fighters/silent_verse/teleport/02.png",
+    "res://assets/fighters/silent_verse/teleport/03.png",
+    "res://assets/fighters/silent_verse/teleport/04.png",
+    "res://assets/fighters/silent_verse/teleport/05.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    4,
+    5,
+    4,
+    6
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -121,
+      0,
+      126,
+      324
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      11,
+      126,
+      248
+     ],
+     "top": [
+      17,
+      324,
+      24,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      0,
+      134,
+      320
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      13,
+      134,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      158,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      13,
+      158,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      -1,
+      154,
+      317
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      25,
+      154,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      0,
+      162,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      15,
+      162,
+      324
+     ],
+     "top": [
+      68,
+      324,
+      75,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      -1,
+      140,
+      327
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      13,
+      140,
+      267
+     ],
+     "top": [
+      27,
+      324,
+      42,
+      327
+     ]
+    }
+   ],
+   "desc": "generic grounded ink-brush fade: calm guard, hands meet at chest, body becomes grey brushstroke silhouette, sparse empty grey strokes, body reforms, guard. No golden letters; those are exclusive to Verse Shift"
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/silent_verse/counter_parry/00.png",
+    "res://assets/fighters/silent_verse/counter_parry/01.png",
+    "res://assets/fighters/silent_verse/counter_parry/02.png",
+    "res://assets/fighters/silent_verse/counter_parry/03.png",
+    "res://assets/fighters/silent_verse/counter_parry/04.png",
+    "res://assets/fighters/silent_verse/counter_parry/05.png"
+   ],
+   "ticks": [
+    4,
+    2,
+    3,
+    3,
+    4,
+    6
+   ],
+   "loop": false,
+   "total": 22,
+   "boxes": [
+    {
+     "bbox": [
+      -140,
+      -1,
+      148,
+      339
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      13,
+      148,
+      259
+     ],
+     "top": [
+      -2,
+      324,
+      47,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -159,
+      0,
+      161,
+      326
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      13,
+      161,
+      298
+     ],
+     "top": [
+      7,
+      324,
+      17,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -162,
+      0,
+      145,
+      313
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      14,
+      145,
+      248
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      0,
+      176,
+      338
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      18,
+      176,
+      309
+     ],
+     "top": [
+      -12,
+      324,
+      35,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      166,
+      323
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      14,
+      166,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      0,
+      149,
+      338
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      13,
+      149,
+      258
+     ],
+     "top": [
+      -2,
+      324,
+      45,
+      338
+     ]
+    }
+   ],
+   "desc": "ordinary economical parry and palm punish: lead hand checks right, wrist rotates inward, torso slips a few inches, rear palm presses forward, retracts, guard; no golden focus halo"
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/silent_verse/light_hit_reaction/00.png",
+    "res://assets/fighters/silent_verse/light_hit_reaction/01.png",
+    "res://assets/fighters/silent_verse/light_hit_reaction/02.png",
+    "res://assets/fighters/silent_verse/light_hit_reaction/03.png"
+   ],
+   "ticks": [
+    3,
+    4,
+    3,
+    5
+   ],
+   "loop": false,
+   "total": 15,
+   "boxes": [
+    {
+     "bbox": [
+      -130,
+      0,
+      135,
+      344
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      4,
+      135,
+      265
+     ],
+     "top": [
+      -14,
+      324,
+      43,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      122,
+      330
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      5,
+      122,
+      218
+     ],
+     "top": [
+      -11,
+      324,
+      25,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      143,
+      324
+     ],
+     "core": [
+      -59,
+      44,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      8,
+      143,
+      315
+     ],
+     "top": [
+      49,
+      324,
+      59,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      134,
+      343
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      3,
+      134,
+      263
+     ],
+     "top": [
+      -13,
+      324,
+      43,
+      343
+     ]
+    }
+   ],
+   "desc": "small shoulder recoil to chest hit, restrained facial flinch, slight knee correction, regains rooted guard"
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/silent_verse/heavy_hit_reaction/00.png",
+    "res://assets/fighters/silent_verse/heavy_hit_reaction/01.png",
+    "res://assets/fighters/silent_verse/heavy_hit_reaction/02.png",
+    "res://assets/fighters/silent_verse/heavy_hit_reaction/03.png",
+    "res://assets/fighters/silent_verse/heavy_hit_reaction/04.png",
+    "res://assets/fighters/silent_verse/heavy_hit_reaction/05.png"
+   ],
+   "ticks": [
+    4,
+    5,
+    5,
+    4,
+    5,
+    7
+   ],
+   "loop": false,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -128,
+      0,
+      161,
+      328
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      15,
+      161,
+      271
+     ],
+     "top": [
+      -71,
+      324,
+      -36,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      145,
+      290
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      9,
+      145,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      150,
+      278
+     ],
+     "core": [
+      -59,
+      44,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      9,
+      150,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      160,
+      329
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      14,
+      160,
+      323
+     ],
+     "top": [
+      42,
+      324,
+      70,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -143,
+      -1,
+      149,
+      328
+     ],
+     "core": [
+      -59,
+      44,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      12,
+      149,
+      259
+     ],
+     "top": [
+      16,
+      324,
+      44,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      149,
+      332
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      13,
+      149,
+      260
+     ],
+     "top": [
+      8,
+      324,
+      46,
+      332
+     ]
+    }
+   ],
+   "desc": "heavy body impact reaction: torso jolts, breath knocked out, bends at waist, rear foot catches weight, slowly straightens, guarded stagger; hoodie hood stays up"
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/silent_verse/knockout/00.png",
+    "res://assets/fighters/silent_verse/knockout/01.png",
+    "res://assets/fighters/silent_verse/knockout/02.png",
+    "res://assets/fighters/silent_verse/knockout/03.png",
+    "res://assets/fighters/silent_verse/knockout/04.png",
+    "res://assets/fighters/silent_verse/knockout/05.png",
+    "res://assets/fighters/silent_verse/knockout/06.png",
+    "res://assets/fighters/silent_verse/knockout/07.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    4,
+    4,
+    5,
+    7,
+    9,
+    30
+   ],
+   "loop": false,
+   "total": 69,
+   "boxes": [
+    {
+     "bbox": [
+      -110,
+      0,
+      127,
+      297
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      297
+     ],
+     "front": [
+      72,
+      4,
+      127,
+      190
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      -1,
+      138,
+      268
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      261
+     ],
+     "front": [
+      72,
+      9,
+      138,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      -1,
+      144,
+      195
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      195
+     ],
+     "front": [
+      72,
+      -1,
+      144,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      153,
+      147
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      147
+     ],
+     "front": [
+      72,
+      1,
+      153,
+      130
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      -1,
+      151,
+      165
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      165
+     ],
+     "front": [
+      72,
+      0,
+      151,
+      84
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -2,
+      148,
+      103
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      103
+     ],
+     "front": [
+      72,
+      7,
+      148,
+      80
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -145,
+      0,
+      156,
+      86
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      82
+     ],
+     "front": [
+      72,
+      6,
+      156,
+      59
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      -1,
+      156,
+      70
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      70
+     ],
+     "front": [
+      72,
+      11,
+      156,
+      60
+     ],
+     "top": null
+    }
+   ],
+   "desc": "guard breaks, knees buckle, reaches for floor, tips onto side, lands with entire head and both bare feet visible, cloth settles, fully prone defeated hold; no recovery"
+  },
+  "poetic_jab": {
+   "frames": [
+    "res://assets/fighters/silent_verse/poetic_jab/00.png",
+    "res://assets/fighters/silent_verse/poetic_jab/01.png",
+    "res://assets/fighters/silent_verse/poetic_jab/02.png",
+    "res://assets/fighters/silent_verse/poetic_jab/03.png"
+   ],
+   "ticks": [
+    4,
+    2,
+    2,
+    8
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -150,
+      0,
+      147,
+      338
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      18,
+      147,
+      315
+     ],
+     "top": [
+      17,
+      324,
+      67,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -194,
+      0,
+      222,
+      337
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      12,
+      222,
+      303
+     ],
+     "top": [
+      7,
+      324,
+      57,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -196,
+      -1,
+      258,
+      332
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      11,
+      258,
+      306
+     ],
+     "top": [
+      15,
+      324,
+      56,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -156,
+      -1,
+      153,
+      333
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      14,
+      153,
+      300
+     ],
+     "top": [
+      13,
+      324,
+      55,
+      333
+     ]
+    }
+   ],
+   "desc": "signature lightning-fast LONG lead straight punch to right: quiet guarded anticipation, full fast straight extension from shoulder with wrapped fist aligned, crisp contact, tight recoil. No magic or weapon"
+  },
+  "low_stance": {
+   "frames": [
+    "res://assets/fighters/silent_verse/low_stance/00.png",
+    "res://assets/fighters/silent_verse/low_stance/01.png",
+    "res://assets/fighters/silent_verse/low_stance/02.png",
+    "res://assets/fighters/silent_verse/low_stance/03.png",
+    "res://assets/fighters/silent_verse/low_stance/04.png",
+    "res://assets/fighters/silent_verse/low_stance/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    4,
+    10,
+    5,
+    7
+   ],
+   "loop": false,
+   "total": 32,
+   "boxes": [
+    {
+     "bbox": [
+      -158,
+      -1,
+      181,
+      253
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      253
+     ],
+     "front": [
+      72,
+      3,
+      181,
+      180
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -162,
+      0,
+      176,
+      212
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      212
+     ],
+     "front": [
+      72,
+      11,
+      176,
+      206
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -177,
+      -1,
+      162,
+      182
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      182
+     ],
+     "front": [
+      72,
+      11,
+      162,
+      61
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      0,
+      176,
+      269
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      269
+     ],
+     "front": [
+      72,
+      0,
+      176,
+      234
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      0,
+      173,
+      263
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      0,
+      173,
+      185
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -168,
+      0,
+      162,
+      253
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      253
+     ],
+     "front": [
+      72,
+      0,
+      162,
+      162
+     ],
+     "top": null
+    }
+   ],
+   "desc": "special high-evading martial stance: sinks into very deep long stance, rear knee bends fully, front leg stretches low toward right, open palm guards face, other hand close to ground, hips rotate preparing instant sweep, returns ready. Distinct from ordinary crouch"
+  },
+  "acrobatic_flip": {
+   "frames": [
+    "res://assets/fighters/silent_verse/acrobatic_flip/00.png",
+    "res://assets/fighters/silent_verse/acrobatic_flip/01.png",
+    "res://assets/fighters/silent_verse/acrobatic_flip/02.png",
+    "res://assets/fighters/silent_verse/acrobatic_flip/03.png",
+    "res://assets/fighters/silent_verse/acrobatic_flip/04.png",
+    "res://assets/fighters/silent_verse/acrobatic_flip/05.png",
+    "res://assets/fighters/silent_verse/acrobatic_flip/06.png",
+    "res://assets/fighters/silent_verse/acrobatic_flip/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    5,
+    7
+   ],
+   "loop": false,
+   "total": 38,
+   "boxes": [
+    {
+     "bbox": [
+      -113,
+      0,
+      108,
+      177
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      177
+     ],
+     "front": [
+      72,
+      5,
+      108,
+      172
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      0,
+      130,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      38,
+      130,
+      221
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -82,
+      -1,
+      85,
+      184
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      184
+     ],
+     "front": [
+      72,
+      36,
+      85,
+      114
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      -1,
+      132,
+      232
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      232
+     ],
+     "front": [
+      72,
+      80,
+      132,
+      131
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      -1,
+      129,
+      225
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      225
+     ],
+     "front": [
+      72,
+      -1,
+      129,
+      181
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      0,
+      113,
+      180
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      180
+     ],
+     "front": [
+      72,
+      3,
+      113,
+      144
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      0,
+      123,
+      247
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      246
+     ],
+     "front": [
+      72,
+      12,
+      123,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      -1,
+      116,
+      288
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      288
+     ],
+     "front": [
+      72,
+      6,
+      116,
+      227
+     ],
+     "top": null
+    }
+   ],
+   "desc": "special backward evasive somersault facing right: crouch load, spring backward locally without drifting root, hips rotate overhead, fully inverted tucked flip, untuck while rotating, optional rightward airborne divekick extension, land softly, guard. Entire inverted head and both bare feet fully contained"
+  },
+  "zen_palm": {
+   "frames": [
+    "res://assets/fighters/silent_verse/zen_palm/00.png",
+    "res://assets/fighters/silent_verse/zen_palm/01.png",
+    "res://assets/fighters/silent_verse/zen_palm/02.png",
+    "res://assets/fighters/silent_verse/zen_palm/03.png",
+    "res://assets/fighters/silent_verse/zen_palm/04.png",
+    "res://assets/fighters/silent_verse/zen_palm/05.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    9
+   ],
+   "loop": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -145,
+      0,
+      154,
+      326
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      154,
+      250
+     ],
+     "top": [
+      8,
+      324,
+      19,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      154,
+      319
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      6,
+      154,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -175,
+      0,
+      184,
+      321
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      8,
+      184,
+      321
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      -1,
+      212,
+      309
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      4,
+      212,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      169,
+      319
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      9,
+      169,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      0,
+      152,
+      319
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      7,
+      152,
+      234
+     ],
+     "top": null
+    }
+   ],
+   "desc": "short-range palm blast casting motion only: rooted stance, palm gathers beside ribs, elbow drives, open palm extends right, short golden ring near palm at release, controlled withdrawal, guard. No launched projectile baked into character; effect separate"
+  },
+  "verse_shift": {
+   "frames": [
+    "res://assets/fighters/silent_verse/verse_shift/00.png",
+    "res://assets/fighters/silent_verse/verse_shift/01.png",
+    "res://assets/fighters/silent_verse/verse_shift/02.png",
+    "res://assets/fighters/silent_verse/verse_shift/03.png",
+    "res://assets/fighters/silent_verse/verse_shift/04.png",
+    "res://assets/fighters/silent_verse/verse_shift/05.png",
+    "res://assets/fighters/silent_verse/verse_shift/06.png",
+    "res://assets/fighters/silent_verse/verse_shift/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    6
+   ],
+   "loop": false,
+   "total": 33,
+   "boxes": [
+    {
+     "bbox": [
+      -101,
+      0,
+      109,
+      299
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      299
+     ],
+     "front": [
+      72,
+      7,
+      109,
+      211
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      109,
+      302
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      6,
+      109,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      119,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      119,
+      277
+     ],
+     "top": [
+      25,
+      324,
+      30,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      0,
+      110,
+      305
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      11,
+      110,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      -1,
+      119,
+      318
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      119,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      110,
+      313
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      8,
+      110,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      109,
+      301
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      7,
+      109,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      -1,
+      108,
+      301
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      7,
+      108,
+      211
+     ],
+     "top": null
+    }
+   ],
+   "desc": "signature teleport: serene guard, two wrapped fingers lift to forehead, body dissolves into golden letter-like small flecks, sparse golden floating glyph mirage without body, flecks arc, body reforms, fingers lower, guard. Full letters supplied separate effect; no background"
+  },
+  "focus_guard": {
+   "frames": [
+    "res://assets/fighters/silent_verse/focus_guard/00.png",
+    "res://assets/fighters/silent_verse/focus_guard/01.png",
+    "res://assets/fighters/silent_verse/focus_guard/02.png",
+    "res://assets/fighters/silent_verse/focus_guard/03.png",
+    "res://assets/fighters/silent_verse/focus_guard/04.png",
+    "res://assets/fighters/silent_verse/focus_guard/05.png"
+   ],
+   "ticks": [
+    4,
+    3,
+    2,
+    3,
+    5,
+    7
+   ],
+   "loop": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -130,
+      -1,
+      135,
+      326
+     ],
+     "core": [
+      -59,
+      44,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      8,
+      135,
+      245
+     ],
+     "top": [
+      15,
+      324,
+      26,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      139,
+      327
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      8,
+      139,
+      265
+     ],
+     "top": [
+      12,
+      324,
+      27,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -145,
+      -1,
+      168,
+      333
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      7,
+      168,
+      333
+     ],
+     "top": [
+      -7,
+      324,
+      98,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -140,
+      0,
+      160,
+      328
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      9,
+      160,
+      319
+     ],
+     "top": [
+      5,
+      324,
+      28,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      147,
+      329
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      9,
+      147,
+      250
+     ],
+     "top": [
+      1,
+      324,
+      28,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      0,
+      140,
+      329
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      12,
+      140,
+      247
+     ],
+     "top": [
+      9,
+      324,
+      35,
+      329
+     ]
+    }
+   ],
+   "desc": "signature perfect parry meter stance: rooted guard, both wrapped palms align vertically, precise outward deflection at chest with a compact gold focus ring, torso barely moves, closed focused guard, relaxed guard; no opponent"
+  },
+  "the_pulitzer": {
+   "frames": [
+    "res://assets/fighters/silent_verse/the_pulitzer/00.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/01.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/02.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/03.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/04.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/05.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/06.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/07.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/08.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/09.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/10.png",
+    "res://assets/fighters/silent_verse/the_pulitzer/11.png"
+   ],
+   "ticks": [
+    4,
+    3,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    5,
+    4,
+    5,
+    8
+   ],
+   "loop": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -126,
+      -1,
+      131,
+      336
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      7,
+      131,
+      250
+     ],
+     "top": [
+      1,
+      324,
+      45,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -143,
+      0,
+      137,
+      315
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      5,
+      137,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -179,
+      0,
+      177,
+      319
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      4,
+      177,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -181,
+      0,
+      174,
+      316
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      5,
+      174,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      0,
+      191,
+      324
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      8,
+      191,
+      294
+     ],
+     "top": [
+      4,
+      324,
+      9,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      -1,
+      195,
+      341
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      6,
+      195,
+      334
+     ],
+     "top": [
+      -12,
+      324,
+      84,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      103,
+      340
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      135,
+      103,
+      256
+     ],
+     "top": [
+      -11,
+      324,
+      47,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -172,
+      -1,
+      161,
+      294
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      7,
+      161,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      176,
+      317
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      13,
+      176,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      -1,
+      217,
+      305
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      15,
+      217,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      0,
+      169,
+      320
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      15,
+      169,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      0,
+      149,
+      341
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      9,
+      149,
+      258
+     ],
+     "top": [
+      -13,
+      324,
+      40,
+      341
+     ]
+    }
+   ],
+   "desc": "SUPER rapid precise strike sequence right: calm guard, short entry, lead straight jab, rear straight, lead palm, rising elbow, short knee, compact body punch, double palm impact, followthrough, hands retract, guard. Each strike distinct, no opponent or weapon, no multiple duplicated arms"
+  },
+  "control_the_narrative": {
+   "frames": [
+    "res://assets/fighters/silent_verse/control_the_narrative/00.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/01.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/02.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/03.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/04.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/05.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/06.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/07.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/08.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/09.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/10.png",
+    "res://assets/fighters/silent_verse/control_the_narrative/11.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    4,
+    4,
+    7
+   ],
+   "loop": false,
+   "total": 56,
+   "boxes": [
+    {
+     "bbox": [
+      -123,
+      -1,
+      129,
+      338
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      8,
+      129,
+      248
+     ],
+     "top": [
+      -6,
+      324,
+      36,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -127,
+      -1,
+      127,
+      338
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      11,
+      127,
+      225
+     ],
+     "top": [
+      -3,
+      324,
+      40,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      133,
+      336
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      9,
+      133,
+      247
+     ],
+     "top": [
+      -5,
+      324,
+      35,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      131,
+      339
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      8,
+      131,
+      289
+     ],
+     "top": [
+      -8,
+      324,
+      36,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      129,
+      340
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      8,
+      129,
+      292
+     ],
+     "top": [
+      -17,
+      324,
+      29,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      0,
+      159,
+      340
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      8,
+      159,
+      294
+     ],
+     "top": [
+      -15,
+      324,
+      30,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -148,
+      -1,
+      170,
+      333
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      7,
+      170,
+      296
+     ],
+     "top": [
+      -19,
+      324,
+      17,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      172,
+      334
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      9,
+      172,
+      290
+     ],
+     "top": [
+      -17,
+      324,
+      19,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      152,
+      331
+     ],
+     "core": [
+      -59,
+      44,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      8,
+      152,
+      288
+     ],
+     "top": [
+      -11,
+      324,
+      22,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      145,
+      330
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      7,
+      145,
+      244
+     ],
+     "top": [
+      -5,
+      324,
+      23,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      0,
+      135,
+      333
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      8,
+      135,
+      269
+     ],
+     "top": [
+      -21,
+      324,
+      15,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      129,
+      338
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      8,
+      129,
+      257
+     ],
+     "top": [
+      -3,
+      324,
+      40,
+      338
+     ]
+    }
+   ],
+   "desc": "SUPER four-second slowing field activation character-only: rooted guard, palms gather at abdomen, hands rise slowly, palms separate, fingers open, calm exhale, palms push outward, arms settle horizontal, focus locks, one hand returns chest, rear hand returns guard, composed ready pose. Aura field separate effect, never draw opponent"
+  },
+  "the_masterpiece": {
+   "frames": [
+    "res://assets/fighters/silent_verse/the_masterpiece/00.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/01.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/02.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/03.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/04.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/05.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/06.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/07.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/08.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/09.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/10.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/11.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/12.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/13.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/14.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/15.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/16.png",
+    "res://assets/fighters/silent_verse/the_masterpiece/17.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    6,
+    6,
+    7,
+    4,
+    3,
+    3,
+    2,
+    10,
+    8,
+    6,
+    6,
+    6,
+    5,
+    5,
+    7,
+    10
+   ],
+   "loop": false,
+   "total": 108,
+   "boxes": [
+    {
+     "bbox": [
+      -118,
+      0,
+      126,
+      324
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      16,
+      126,
+      252
+     ],
+     "top": [
+      30,
+      324,
+      36,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -96,
+      0,
+      179,
+      321
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      14,
+      179,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      -1,
+      173,
+      295
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      282
+     ],
+     "front": [
+      72,
+      17,
+      173,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      0,
+      162,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      15,
+      162,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      0,
+      147,
+      322
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      15,
+      147,
+      291
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      130,
+      323
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      16,
+      130,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      142,
+      320
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      14,
+      142,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -129,
+      0,
+      143,
+      317
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      15,
+      143,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -151,
+      0,
+      182,
+      316
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      15,
+      182,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -175,
+      0,
+      176,
+      318
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      17,
+      176,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      0,
+      176,
+      318
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      16,
+      176,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -164,
+      0,
+      171,
+      316
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      15,
+      171,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      138,
+      322
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      13,
+      138,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      140,
+      326
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      12,
+      140,
+      268
+     ],
+     "top": [
+      30,
+      324,
+      40,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      141,
+      326
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      12,
+      141,
+      231
+     ],
+     "top": [
+      19,
+      324,
+      30,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      0,
+      129,
+      327
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      13,
+      129,
+      259
+     ],
+     "top": [
+      15,
+      324,
+      29,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      0,
+      126,
+      327
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      13,
+      126,
+      247
+     ],
+     "top": [
+      12,
+      324,
+      27,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      130,
+      324
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      13,
+      130,
+      253
+     ],
+     "top": [
+      19,
+      324,
+      27,
+      324
+     ]
+    }
+   ],
+   "desc": "FINISHER single devastating precise punch: serene guard, front foot sets, body sinks, fist chambers, breath held, rear heel pivots, hip initiates, shoulder drives, long straight punch extends right, ONE massive contact and brief golden knuckle spark, extended impact hold with distinct cloth followthrough, hip settles, fist slowly retracts, chest straightens, open palm lowers, closes fist, calm breathing, guard. No extra punch barrage. Comic words emitted at victim separately; no opponent or text in these cels"
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/silent_verse/light_b/00.png",
+    "res://assets/fighters/silent_verse/light_b/01.png",
+    "res://assets/fighters/silent_verse/light_b/02.png",
+    "res://assets/fighters/silent_verse/light_b/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -71,
+      0,
+      231,
+      355
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      355
+     ],
+     "front": [
+      72,
+      59,
+      231,
+      334
+     ],
+     "top": [
+      4,
+      324,
+      75,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      161,
+      354
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      354
+     ],
+     "front": [
+      72,
+      60,
+      161,
+      183
+     ],
+     "top": [
+      -78,
+      324,
+      -3,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -8,
+      0,
+      281,
+      345
+     ],
+     "core": [
+      -8,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      57,
+      281,
+      345
+     ],
+     "top": [
+      64,
+      324,
+      227,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      -1,
+      231,
+      348
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      56,
+      231,
+      328
+     ],
+     "top": [
+      6,
+      324,
+      74,
+      348
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/silent_verse/light_c/00.png",
+    "res://assets/fighters/silent_verse/light_c/01.png",
+    "res://assets/fighters/silent_verse/light_c/02.png",
+    "res://assets/fighters/silent_verse/light_c/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -221,
+      -1,
+      77,
+      333
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      0,
+      77,
+      8
+     ],
+     "top": [
+      -11,
+      324,
+      28,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -282,
+      -1,
+      9,
+      337
+     ],
+     "core": [
+      -59,
+      -1,
+      9,
+      334
+     ],
+     "front": null,
+     "top": [
+      -92,
+      324,
+      -43,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -159,
+      0,
+      187,
+      337
+     ],
+     "core": [
+      -59,
+      90,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      0,
+      187,
+      332
+     ],
+     "top": [
+      36,
+      324,
+      84,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -223,
+      0,
+      77,
+      331
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      0,
+      77,
+      11
+     ],
+     "top": [
+      -11,
+      324,
+      23,
+      331
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/silent_verse/elbow/00.png",
+    "res://assets/fighters/silent_verse/elbow/01.png",
+    "res://assets/fighters/silent_verse/elbow/02.png",
+    "res://assets/fighters/silent_verse/elbow/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -59,
+      0,
+      222,
+      389
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      389
+     ],
+     "front": [
+      72,
+      76,
+      222,
+      319
+     ],
+     "top": [
+      -40,
+      324,
+      64,
+      389
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      -1,
+      156,
+      389
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      386
+     ],
+     "front": [
+      72,
+      77,
+      156,
+      201
+     ],
+     "top": [
+      -117,
+      324,
+      2,
+      389
+     ]
+    },
+    {
+     "bbox": [
+      1,
+      -1,
+      281,
+      378
+     ],
+     "core": [
+      1,
+      -1,
+      59,
+      378
+     ],
+     "front": [
+      72,
+      71,
+      281,
+      375
+     ],
+     "top": [
+      22,
+      324,
+      197,
+      378
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      -1,
+      222,
+      382
+     ],
+     "core": [
+      -58,
+      -1,
+      59,
+      382
+     ],
+     "front": [
+      72,
+      74,
+      222,
+      316
+     ],
+     "top": [
+      -37,
+      324,
+      61,
+      382
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/silent_verse/crouch_light/00.png",
+    "res://assets/fighters/silent_verse/crouch_light/01.png",
+    "res://assets/fighters/silent_verse/crouch_light/02.png",
+    "res://assets/fighters/silent_verse/crouch_light/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -176,
+      -1,
+      139,
+      294
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      -1,
+      139,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -254,
+      0,
+      66,
+      296
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      296
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      -1,
+      215,
+      294
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      -1,
+      215,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -181,
+      -1,
+      138,
+      290
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      -1,
+      138,
+      213
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/silent_verse/air_l/00.png",
+    "res://assets/fighters/silent_verse/air_l/01.png",
+    "res://assets/fighters/silent_verse/air_l/02.png",
+    "res://assets/fighters/silent_verse/air_l/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -201,
+      -1,
+      103,
+      339
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      -1,
+      103,
+      224
+     ],
+     "top": [
+      -8,
+      324,
+      40,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -274,
+      0,
+      35,
+      342
+     ],
+     "core": [
+      -59,
+      0,
+      35,
+      341
+     ],
+     "front": null,
+     "top": [
+      -96,
+      324,
+      -35,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      -1,
+      201,
+      339
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      -1,
+      201,
+      338
+     ],
+     "top": [
+      43,
+      324,
+      96,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -203,
+      0,
+      105,
+      336
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      0,
+      105,
+      225
+     ],
+     "top": [
+      -8,
+      324,
+      35,
+      336
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/silent_verse/heavy_b/00.png",
+    "res://assets/fighters/silent_verse/heavy_b/01.png",
+    "res://assets/fighters/silent_verse/heavy_b/02.png",
+    "res://assets/fighters/silent_verse/heavy_b/03.png",
+    "res://assets/fighters/silent_verse/heavy_b/04.png",
+    "res://assets/fighters/silent_verse/heavy_b/05.png",
+    "res://assets/fighters/silent_verse/heavy_b/06.png",
+    "res://assets/fighters/silent_verse/heavy_b/07.png"
+   ],
+   "ticks": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    6
+   ],
+   "loop": false,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -182,
+      -1,
+      74,
+      281
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      281
+     ],
+     "front": [
+      72,
+      0,
+      74,
+      5
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -184,
+      -1,
+      81,
+      275
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      -1,
+      81,
+      203
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -183,
+      -1,
+      108,
+      266
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      266
+     ],
+     "front": [
+      72,
+      160,
+      108,
+      194
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -187,
+      0,
+      126,
+      274
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      274
+     ],
+     "front": [
+      72,
+      173,
+      126,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -191,
+      0,
+      127,
+      273
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      173,
+      127,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -193,
+      -1,
+      78,
+      274
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      274
+     ],
+     "front": [
+      72,
+      0,
+      78,
+      187
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -182,
+      -1,
+      70,
+      276
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      276
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -189,
+      -1,
+      68,
+      281
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      281
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/silent_verse/crouch_heavy/00.png",
+    "res://assets/fighters/silent_verse/crouch_heavy/01.png",
+    "res://assets/fighters/silent_verse/crouch_heavy/02.png",
+    "res://assets/fighters/silent_verse/crouch_heavy/03.png",
+    "res://assets/fighters/silent_verse/crouch_heavy/04.png",
+    "res://assets/fighters/silent_verse/crouch_heavy/05.png",
+    "res://assets/fighters/silent_verse/crouch_heavy/06.png",
+    "res://assets/fighters/silent_verse/crouch_heavy/07.png"
+   ],
+   "ticks": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    6
+   ],
+   "loop": false,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -85,
+      -1,
+      200,
+      258
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      258
+     ],
+     "front": [
+      72,
+      39,
+      200,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      0,
+      206,
+      260
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      260
+     ],
+     "front": [
+      72,
+      44,
+      206,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      0,
+      196,
+      257
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      257
+     ],
+     "front": [
+      72,
+      40,
+      196,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      -1,
+      195,
+      257
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      257
+     ],
+     "front": [
+      72,
+      40,
+      195,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      196,
+      260
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      260
+     ],
+     "front": [
+      72,
+      42,
+      196,
+      253
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -1,
+      201,
+      261
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      261
+     ],
+     "front": [
+      72,
+      44,
+      201,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -57,
+      0,
+      195,
+      258
+     ],
+     "core": [
+      -57,
+      0,
+      59,
+      258
+     ],
+     "front": [
+      72,
+      42,
+      195,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      196,
+      261
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      261
+     ],
+     "front": [
+      72,
+      43,
+      196,
+      228
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/silent_verse/air_m/00.png",
+    "res://assets/fighters/silent_verse/air_m/01.png",
+    "res://assets/fighters/silent_verse/air_m/02.png",
+    "res://assets/fighters/silent_verse/air_m/03.png",
+    "res://assets/fighters/silent_verse/air_m/04.png",
+    "res://assets/fighters/silent_verse/air_m/05.png",
+    "res://assets/fighters/silent_verse/air_m/06.png",
+    "res://assets/fighters/silent_verse/air_m/07.png"
+   ],
+   "ticks": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    6
+   ],
+   "loop": false,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -105,
+      0,
+      171,
+      290
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      34,
+      171,
+      218
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      0,
+      177,
+      289
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      36,
+      177,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      0,
+      169,
+      285
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      285
+     ],
+     "front": [
+      72,
+      35,
+      169,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      0,
+      168,
+      286
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      34,
+      168,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -89,
+      0,
+      166,
+      290
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      36,
+      166,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      0,
+      172,
+      291
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      37,
+      172,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      0,
+      166,
+      288
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      288
+     ],
+     "front": [
+      72,
+      35,
+      166,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      0,
+      166,
+      292
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      36,
+      166,
+      229
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/silent_verse/air_h/00.png",
+    "res://assets/fighters/silent_verse/air_h/01.png",
+    "res://assets/fighters/silent_verse/air_h/02.png",
+    "res://assets/fighters/silent_verse/air_h/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -233,
+      -1,
+      78,
+      323
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      -1,
+      78,
+      9
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -282,
+      -1,
+      8,
+      328
+     ],
+     "core": [
+      -59,
+      -1,
+      8,
+      326
+     ],
+     "front": null,
+     "top": [
+      -78,
+      324,
+      -55,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -168,
+      0,
+      200,
+      327
+     ],
+     "core": [
+      -59,
+      102,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      0,
+      200,
+      327
+     ],
+     "top": [
+      54,
+      324,
+      77,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -235,
+      0,
+      79,
+      321
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      0,
+      79,
+      11
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/silent_verse/air_k/00.png",
+    "res://assets/fighters/silent_verse/air_k/01.png",
+    "res://assets/fighters/silent_verse/air_k/02.png",
+    "res://assets/fighters/silent_verse/air_k/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -64,
+      0,
+      234,
+      339
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      93,
+      234,
+      290
+     ],
+     "top": [
+      -14,
+      324,
+      47,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      166,
+      338
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      96,
+      166,
+      201
+     ],
+     "top": [
+      -92,
+      324,
+      -29,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      2,
+      0,
+      281,
+      334
+     ],
+     "core": [
+      2,
+      0,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      66,
+      281,
+      334
+     ],
+     "top": [
+      48,
+      324,
+      211,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      -1,
+      235,
+      333
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      92,
+      235,
+      288
+     ],
+     "top": [
+      -11,
+      324,
+      40,
+      333
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/silent_verse/run/00.png",
+    "res://assets/fighters/silent_verse/run/01.png",
+    "res://assets/fighters/silent_verse/run/02.png",
+    "res://assets/fighters/silent_verse/run/03.png",
+    "res://assets/fighters/silent_verse/run/04.png",
+    "res://assets/fighters/silent_verse/run/05.png"
+   ],
+   "ticks": [
+    4,
+    3,
+    3,
+    4,
+    3,
+    3
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -109,
+      0,
+      117,
+      330
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      8,
+      117,
+      313
+     ],
+     "top": [
+      34,
+      324,
+      61,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      137,
+      328
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      8,
+      137,
+      121
+     ],
+     "top": [
+      -3,
+      324,
+      15,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      126,
+      328
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      7,
+      126,
+      97
+     ],
+     "top": [
+      -7,
+      324,
+      11,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      111,
+      327
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      12,
+      111,
+      311
+     ],
+     "top": [
+      42,
+      324,
+      58,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      -1,
+      130,
+      316
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      -1,
+      130,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      -1,
+      128,
+      317
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      1,
+      128,
+      126
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/silent_verse/charge/00.png",
+    "res://assets/fighters/silent_verse/charge/01.png",
+    "res://assets/fighters/silent_verse/charge/02.png",
+    "res://assets/fighters/silent_verse/charge/03.png",
+    "res://assets/fighters/silent_verse/charge/04.png",
+    "res://assets/fighters/silent_verse/charge/05.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -126,
+      -1,
+      128,
+      338
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      11,
+      128,
+      226
+     ],
+     "top": [
+      -2,
+      324,
+      42,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      134,
+      336
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      9,
+      134,
+      248
+     ],
+     "top": [
+      -4,
+      324,
+      36,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      132,
+      339
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      8,
+      132,
+      290
+     ],
+     "top": [
+      -7,
+      324,
+      37,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      130,
+      340
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      8,
+      130,
+      292
+     ],
+     "top": [
+      -16,
+      324,
+      30,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      160,
+      340
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      8,
+      160,
+      294
+     ],
+     "top": [
+      -14,
+      324,
+      32,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -147,
+      -1,
+      171,
+      333
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      7,
+      171,
+      296
+     ],
+     "top": [
+      -18,
+      324,
+      18,
+      333
+     ]
+    }
+   ],
+   "desc": ""
+  }
+ },
+ "specials": [
+  {
+   "clip": "poetic_jab",
+   "name": "Poetic Jab",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 4,
+   "active": 4,
+   "recovery": 8,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 4,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "low_stance",
+   "name": "Low Stance",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 9,
+   "recovery": 26,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 6,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "acrobatic_flip",
+   "name": "Acrobatic Flip",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 8,
+   "active": 8,
+   "recovery": 22,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "zen_palm",
+   "name": "Zen Palm",
+   "command": "236H",
+   "tier": "regular",
+   "startup": 8,
+   "active": 7,
+   "recovery": 14,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "verse_shift",
+   "name": "Verse Shift",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 10,
+   "active": 7,
+   "recovery": 25,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "focus_guard",
+   "name": "Focus Guard",
+   "command": "623M",
+   "tier": "regular",
+   "startup": 7,
+   "active": 2,
+   "recovery": 15,
+   "kind": "parry",
+   "air_only": false,
+   "tele_at": 7,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "the_pulitzer",
+   "name": "The Pulitzer",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 7,
+   "active": 18,
+   "recovery": 17,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 7,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "control_the_narrative",
+   "name": "Control The Narrative",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 18,
+   "active": 0,
+   "recovery": 38,
+   "kind": "buff",
+   "air_only": false,
+   "tele_at": 18,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "the_masterpiece",
+   "name": "The Masterpiece",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 43,
+   "active": 12,
+   "recovery": 53,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 43,
+   "timing_from_pack": true
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 5,
+   "active": 2,
+   "recovery": 8,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 5,
+   "active": 2,
+   "recovery": 8,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 6,
+   "active": 3,
+   "recovery": 11,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "K"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 9,
+   "active": 5,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    4
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 9,
+   "active": 6,
+   "recovery": 19,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    0,
+    2
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 5,
+   "active": 2,
+   "recovery": 8,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 9,
+   "active": 3,
+   "recovery": 12,
+   "level": "low",
+   "air": false,
+   "cels": [
+    3,
+    3
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 9,
+   "active": 6,
+   "recovery": 19,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    0,
+    2
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 5,
+   "active": 9,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 6,
+   "active": 9,
+   "recovery": 18,
+   "level": "high",
+   "air": true,
+   "cels": [
+    0,
+    2
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 9,
+   "active": 9,
+   "recovery": 13,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 9,
+   "recovery": 11,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "K"
+  }
+ },
+ "style": {
+  "name": "Verse Barrage",
+  "steps": [
+   "poetic_jab",
+   "verse_shift",
+   "acrobatic_flip"
+  ],
+  "cost": 500
+ },
+ "fx": {
+  "focus_guard_flash": {
+   "frames": [
+    "res://assets/fighters/silent_verse/fx/focus_guard_flash/00.png",
+    "res://assets/fighters/silent_verse/fx/focus_guard_flash/01.png",
+    "res://assets/fighters/silent_verse/fx/focus_guard_flash/02.png",
+    "res://assets/fighters/silent_verse/fx/focus_guard_flash/03.png"
+   ],
+   "ticks": 3
+  },
+  "masterpiece_impact_words": {
+   "frames": [
+    "res://assets/fighters/silent_verse/fx/masterpiece_impact_words/00.png",
+    "res://assets/fighters/silent_verse/fx/masterpiece_impact_words/01.png",
+    "res://assets/fighters/silent_verse/fx/masterpiece_impact_words/02.png",
+    "res://assets/fighters/silent_verse/fx/masterpiece_impact_words/03.png",
+    "res://assets/fighters/silent_verse/fx/masterpiece_impact_words/04.png",
+    "res://assets/fighters/silent_verse/fx/masterpiece_impact_words/05.png"
+   ],
+   "ticks": 3
+  },
+  "narrative_slow_aura": {
+   "frames": [
+    "res://assets/fighters/silent_verse/fx/narrative_slow_aura/00.png",
+    "res://assets/fighters/silent_verse/fx/narrative_slow_aura/01.png",
+    "res://assets/fighters/silent_verse/fx/narrative_slow_aura/02.png",
+    "res://assets/fighters/silent_verse/fx/narrative_slow_aura/03.png",
+    "res://assets/fighters/silent_verse/fx/narrative_slow_aura/04.png",
+    "res://assets/fighters/silent_verse/fx/narrative_slow_aura/05.png",
+    "res://assets/fighters/silent_verse/fx/narrative_slow_aura/06.png",
+    "res://assets/fighters/silent_verse/fx/narrative_slow_aura/07.png"
+   ],
+   "ticks": 3
+  },
+  "verse_shift_letters": {
+   "frames": [
+    "res://assets/fighters/silent_verse/fx/verse_shift_letters/00.png",
+    "res://assets/fighters/silent_verse/fx/verse_shift_letters/01.png",
+    "res://assets/fighters/silent_verse/fx/verse_shift_letters/02.png",
+    "res://assets/fighters/silent_verse/fx/verse_shift_letters/03.png",
+    "res://assets/fighters/silent_verse/fx/verse_shift_letters/04.png",
+    "res://assets/fighters/silent_verse/fx/verse_shift_letters/05.png"
+   ],
+   "ticks": 3
+  },
+  "zen_palm_blast": {
+   "frames": [
+    "res://assets/fighters/silent_verse/fx/zen_palm_blast/00.png",
+    "res://assets/fighters/silent_verse/fx/zen_palm_blast/01.png",
+    "res://assets/fighters/silent_verse/fx/zen_palm_blast/02.png",
+    "res://assets/fighters/silent_verse/fx/zen_palm_blast/03.png",
+    "res://assets/fighters/silent_verse/fx/zen_palm_blast/04.png",
+    "res://assets/fighters/silent_verse/fx/zen_palm_blast/05.png"
+   ],
+   "ticks": 3
+  }
+ }
+}

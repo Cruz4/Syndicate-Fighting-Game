@@ -1,0 +1,24 @@
+{
+  "action": "MirrorStep",
+  "folder": "15-mirror-step",
+  "frame_count": 6,
+  "description": "side-changing reflective slide: set foot, low lateral step through silver-violet afterimage, cross body, emerge and turn guard right, recover; same local root, no opponent",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    65,
+    45,
+    50,
+    50,
+    70,
+    90
+  ],
+  "frames": [
+    "15-mirror-step/frames/CommodiousSpells_MirrorStep_001.png",
+    "15-mirror-step/frames/CommodiousSpells_MirrorStep_002.png",
+    "15-mirror-step/frames/CommodiousSpells_MirrorStep_003.png",
+    "15-mirror-step/frames/CommodiousSpells_MirrorStep_004.png",
+    "15-mirror-step/frames/CommodiousSpells_MirrorStep_005.png",
+    "15-mirror-step/frames/CommodiousSpells_MirrorStep_006.png"
+  ]
+}

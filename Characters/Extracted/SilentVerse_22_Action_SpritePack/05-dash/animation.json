@@ -1,0 +1,33 @@
+{
+  "action": "Dash",
+  "folder": "05-dash",
+  "cel_count": 6,
+  "description": "short explosive karate shuffle burst IN PLACE, low ankle load, rear foot pushes, tight sliding step with torso upright and fists guarded, front foot brakes, stance resets; no smoke",
+  "loop": false,
+  "suggested_fps": 16,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    2,
+    2,
+    3,
+    3,
+    5
+  ],
+  "frames": [
+    "05-dash/frames/SilentVerse_Dash_001.png",
+    "05-dash/frames/SilentVerse_Dash_002.png",
+    "05-dash/frames/SilentVerse_Dash_003.png",
+    "05-dash/frames/SilentVerse_Dash_004.png",
+    "05-dash/frames/SilentVerse_Dash_005.png",
+    "05-dash/frames/SilentVerse_Dash_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

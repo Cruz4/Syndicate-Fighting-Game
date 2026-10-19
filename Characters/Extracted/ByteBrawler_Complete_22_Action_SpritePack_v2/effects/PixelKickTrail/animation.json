@@ -1,0 +1,23 @@
+{
+  "name": "PixelKickTrail",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_001.png",
+    "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_002.png",
+    "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_003.png",
+    "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_004.png",
+    "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_005.png",
+    "effects/PixelKickTrail/frames/ByteBrawler_FX_PixelKickTrail_006.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Attach near kicking foot during ByteKick contact; mirror with facing."
+}

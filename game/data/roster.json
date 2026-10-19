@@ -1,0 +1,282 @@
+[
+ {
+  "id": "byte_brawler",
+  "name": "Byte Brawler",
+  "archetype": "Digital Trickster / Gadget Zoner",
+  "stats": {
+   "STR": 2,
+   "SPD": 4,
+   "DEF": 2,
+   "TECH": 5
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 8
+ },
+ {
+  "id": "iron_bastion",
+  "name": "Iron Bastion",
+  "archetype": null,
+  "stats": {
+   "STR": 5,
+   "SPD": 2,
+   "DEF": 5,
+   "TECH": 1
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "sauce_boss",
+  "name": "Sauce Boss",
+  "archetype": "Heavy grappler",
+  "stats": {
+   "STR": 4,
+   "SPD": 2,
+   "DEF": 4,
+   "TECH": 3
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "nocturne",
+  "name": "Nocturne",
+  "archetype": "High-mobility rushdown",
+  "stats": {
+   "STR": 3,
+   "SPD": 5,
+   "DEF": 2,
+   "TECH": 3
+  },
+  "clips": 36,
+  "specials": 9,
+  "fx": 4
+ },
+ {
+  "id": "silent_verse",
+  "name": "Silent Verse",
+  "archetype": "Footsies / counter-striker",
+  "stats": {
+   "STR": 3,
+   "SPD": 4,
+   "DEF": 3,
+   "TECH": 4
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 5
+ },
+ {
+  "id": "tidal_captain",
+  "name": "Tidal Captain",
+  "archetype": "Playful Zoner / Trapper",
+  "stats": {
+   "STR": 2,
+   "SPD": 4,
+   "DEF": 2,
+   "TECH": 5
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 7
+ },
+ {
+  "id": "commodious_spells",
+  "name": "Commodious Spells",
+  "archetype": "Identity mage / adaptive copy fighter",
+  "stats": {
+   "STR": 3,
+   "SPD": 4,
+   "DEF": 3,
+   "TECH": 5
+  },
+  "clips": 37,
+  "specials": 9,
+  "fx": 1
+ },
+ {
+  "id": "mudjaw",
+  "name": "Mudjaw",
+  "archetype": "Dirty Fighting / Bruiser",
+  "stats": {
+   "STR": 4,
+   "SPD": 3,
+   "DEF": 2,
+   "TECH": 3
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "chrome_fang",
+  "name": "Chrome Fang",
+  "archetype": "Mid-Range Sentinel",
+  "stats": {
+   "STR": 4,
+   "SPD": 3,
+   "DEF": 3,
+   "TECH": 3
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "ampstorm",
+  "name": "Ampstorm",
+  "archetype": "Freestyle Combo / Stance",
+  "stats": {
+   "STR": 3,
+   "SPD": 3,
+   "DEF": 2,
+   "TECH": 5
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "gold_jackal",
+  "name": "Gold Jackal",
+  "archetype": "Luxury Juggernaut",
+  "stats": {
+   "STR": 5,
+   "SPD": 1,
+   "DEF": 4,
+   "TECH": 4
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "redline",
+  "name": "Redline",
+  "archetype": "High-Speed Rekka",
+  "stats": {
+   "STR": 3,
+   "SPD": 5,
+   "DEF": 2,
+   "TECH": 4
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "pink_noir",
+  "name": "Pink Noir",
+  "archetype": "Agility / Feint Master",
+  "stats": {
+   "STR": 2,
+   "SPD": 5,
+   "DEF": 2,
+   "TECH": 4
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "candy_crash",
+  "name": "Candy Crash",
+  "archetype": "Hyper-Aggressive Speedster",
+  "stats": {
+   "STR": 2,
+   "SPD": 5,
+   "DEF": 2,
+   "TECH": 4
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "bass_knuckle",
+  "name": "Bass Knuckle",
+  "archetype": "Mid-Range Space Controller",
+  "stats": {
+   "STR": 3,
+   "SPD": 4,
+   "DEF": 3,
+   "TECH": 3
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "iron_empress",
+  "name": "Iron Empress",
+  "archetype": "Heavy Impact Juggernaut",
+  "stats": {
+   "STR": 5,
+   "SPD": 2,
+   "DEF": 4,
+   "TECH": 2
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "razor_veil",
+  "name": "Razor Veil",
+  "archetype": "Aggressive Pressure / Slasher",
+  "stats": {
+   "STR": 4,
+   "SPD": 4,
+   "DEF": 2,
+   "TECH": 3
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "bass_riot",
+  "name": "Bass Riot",
+  "archetype": "Sonic Disrupter / Pressure",
+  "stats": {
+   "STR": 3,
+   "SPD": 4,
+   "DEF": 2,
+   "TECH": 4
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "algorithm",
+  "name": "Algorithm",
+  "archetype": "Predictive Machine",
+  "stats": {
+   "STR": 3,
+   "SPD": 4,
+   "DEF": 4,
+   "TECH": 5
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ },
+ {
+  "id": "inkwraith",
+  "name": "Inkwraith",
+  "archetype": "Living-Mural Trapper",
+  "stats": {
+   "STR": 2,
+   "SPD": 4,
+   "DEF": 3,
+   "TECH": 5
+  },
+  "clips": 35,
+  "specials": 9,
+  "fx": 0
+ }
+]

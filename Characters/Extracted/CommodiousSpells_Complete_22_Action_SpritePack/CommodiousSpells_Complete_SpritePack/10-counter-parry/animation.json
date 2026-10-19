@@ -1,0 +1,24 @@
+{
+  "action": "CounterParry",
+  "folder": "10-counter-parry",
+  "frame_count": 6,
+  "description": "precise mirrored open-palm parry, read incoming strike, deflect, rotate hand, quick recoil counter gesture, guard; no opponent",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    80,
+    65,
+    60,
+    70,
+    70,
+    90
+  ],
+  "frames": [
+    "10-counter-parry/frames/CommodiousSpells_CounterParry_001.png",
+    "10-counter-parry/frames/CommodiousSpells_CounterParry_002.png",
+    "10-counter-parry/frames/CommodiousSpells_CounterParry_003.png",
+    "10-counter-parry/frames/CommodiousSpells_CounterParry_004.png",
+    "10-counter-parry/frames/CommodiousSpells_CounterParry_005.png",
+    "10-counter-parry/frames/CommodiousSpells_CounterParry_006.png"
+  ]
+}

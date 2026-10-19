@@ -1,0 +1,405 @@
+{
+ "rate": 22050,
+ "fighters": {
+  "byte_brawler": {
+   "id": "byte_brawler",
+   "f0": 214,
+   "grit": 0.12,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Pixel Storm",
+   "taunt": "glitch out",
+   "lines": {
+    "hit0": "res://assets/voice/byte_brawler/hit0.wav",
+    "hit1": "res://assets/voice/byte_brawler/hit1.wav",
+    "heavy0": "res://assets/voice/byte_brawler/heavy0.wav",
+    "effort0": "res://assets/voice/byte_brawler/effort0.wav",
+    "ko_grunt": "res://assets/voice/byte_brawler/ko_grunt.wav",
+    "call0": "res://assets/voice/byte_brawler/call0.wav",
+    "call1": "res://assets/voice/byte_brawler/call1.wav",
+    "taunt0": "res://assets/voice/byte_brawler/taunt0.wav",
+    "ko0": "res://assets/voice/byte_brawler/ko0.wav"
+   }
+  },
+  "iron_bastion": {
+   "id": "iron_bastion",
+   "f0": 92,
+   "grit": 0.62,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Wrecking Rush",
+   "taunt": "hold the line",
+   "lines": {
+    "hit0": "res://assets/voice/iron_bastion/hit0.wav",
+    "hit1": "res://assets/voice/iron_bastion/hit1.wav",
+    "heavy0": "res://assets/voice/iron_bastion/heavy0.wav",
+    "effort0": "res://assets/voice/iron_bastion/effort0.wav",
+    "ko_grunt": "res://assets/voice/iron_bastion/ko_grunt.wav",
+    "call0": "res://assets/voice/iron_bastion/call0.wav",
+    "call1": "res://assets/voice/iron_bastion/call1.wav",
+    "taunt0": "res://assets/voice/iron_bastion/taunt0.wav",
+    "ko0": "res://assets/voice/iron_bastion/ko0.wav"
+   }
+  },
+  "sauce_boss": {
+   "id": "sauce_boss",
+   "f0": 128,
+   "grit": 0.38,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Chef's Special",
+   "taunt": "order up",
+   "lines": {
+    "hit0": "res://assets/voice/sauce_boss/hit0.wav",
+    "hit1": "res://assets/voice/sauce_boss/hit1.wav",
+    "heavy0": "res://assets/voice/sauce_boss/heavy0.wav",
+    "effort0": "res://assets/voice/sauce_boss/effort0.wav",
+    "ko_grunt": "res://assets/voice/sauce_boss/ko_grunt.wav",
+    "call0": "res://assets/voice/sauce_boss/call0.wav",
+    "call1": "res://assets/voice/sauce_boss/call1.wav",
+    "taunt0": "res://assets/voice/sauce_boss/taunt0.wav",
+    "ko0": "res://assets/voice/sauce_boss/ko0.wav"
+   }
+  },
+  "nocturne": {
+   "id": "nocturne",
+   "f0": 168,
+   "grit": 0.18,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Crimson Waltz",
+   "taunt": "fade with me",
+   "lines": {
+    "hit0": "res://assets/voice/nocturne/hit0.wav",
+    "hit1": "res://assets/voice/nocturne/hit1.wav",
+    "heavy0": "res://assets/voice/nocturne/heavy0.wav",
+    "effort0": "res://assets/voice/nocturne/effort0.wav",
+    "ko_grunt": "res://assets/voice/nocturne/ko_grunt.wav",
+    "call0": "res://assets/voice/nocturne/call0.wav",
+    "call1": "res://assets/voice/nocturne/call1.wav",
+    "taunt0": "res://assets/voice/nocturne/taunt0.wav",
+    "ko0": "res://assets/voice/nocturne/ko0.wav"
+   }
+  },
+  "silent_verse": {
+   "id": "silent_verse",
+   "f0": 150,
+   "grit": 0.06,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Verse Barrage",
+   "taunt": "listen",
+   "lines": {
+    "hit0": "res://assets/voice/silent_verse/hit0.wav",
+    "hit1": "res://assets/voice/silent_verse/hit1.wav",
+    "heavy0": "res://assets/voice/silent_verse/heavy0.wav",
+    "effort0": "res://assets/voice/silent_verse/effort0.wav",
+    "ko_grunt": "res://assets/voice/silent_verse/ko_grunt.wav",
+    "call0": "res://assets/voice/silent_verse/call0.wav",
+    "call1": "res://assets/voice/silent_verse/call1.wav",
+    "taunt0": "res://assets/voice/silent_verse/taunt0.wav",
+    "ko0": "res://assets/voice/silent_verse/ko0.wav"
+   }
+  },
+  "tidal_captain": {
+   "id": "tidal_captain",
+   "f0": 138,
+   "grit": 0.22,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Anchors Aweigh",
+   "taunt": "all aboard",
+   "lines": {
+    "hit0": "res://assets/voice/tidal_captain/hit0.wav",
+    "hit1": "res://assets/voice/tidal_captain/hit1.wav",
+    "heavy0": "res://assets/voice/tidal_captain/heavy0.wav",
+    "effort0": "res://assets/voice/tidal_captain/effort0.wav",
+    "ko_grunt": "res://assets/voice/tidal_captain/ko_grunt.wav",
+    "call0": "res://assets/voice/tidal_captain/call0.wav",
+    "call1": "res://assets/voice/tidal_captain/call1.wav",
+    "taunt0": "res://assets/voice/tidal_captain/taunt0.wav",
+    "ko0": "res://assets/voice/tidal_captain/ko0.wav"
+   }
+  },
+  "commodious_spells": {
+   "id": "commodious_spells",
+   "f0": 146,
+   "grit": 0.14,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Many Faces",
+   "taunt": "I already know you",
+   "lines": {
+    "hit0": "res://assets/voice/commodious_spells/hit0.wav",
+    "hit1": "res://assets/voice/commodious_spells/hit1.wav",
+    "heavy0": "res://assets/voice/commodious_spells/heavy0.wav",
+    "effort0": "res://assets/voice/commodious_spells/effort0.wav",
+    "ko_grunt": "res://assets/voice/commodious_spells/ko_grunt.wav",
+    "call0": "res://assets/voice/commodious_spells/call0.wav",
+    "call1": "res://assets/voice/commodious_spells/call1.wav",
+    "taunt0": "res://assets/voice/commodious_spells/taunt0.wav",
+    "ko0": "res://assets/voice/commodious_spells/ko0.wav"
+   }
+  },
+  "mudjaw": {
+   "id": "mudjaw",
+   "f0": 108,
+   "grit": 0.72,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Mud Slide",
+   "taunt": "get filthy",
+   "lines": {
+    "hit0": "res://assets/voice/mudjaw/hit0.wav",
+    "hit1": "res://assets/voice/mudjaw/hit1.wav",
+    "heavy0": "res://assets/voice/mudjaw/heavy0.wav",
+    "effort0": "res://assets/voice/mudjaw/effort0.wav",
+    "ko_grunt": "res://assets/voice/mudjaw/ko_grunt.wav",
+    "call0": "res://assets/voice/mudjaw/call0.wav",
+    "call1": "res://assets/voice/mudjaw/call1.wav",
+    "taunt0": "res://assets/voice/mudjaw/taunt0.wav",
+    "ko0": "res://assets/voice/mudjaw/ko0.wav"
+   }
+  },
+  "chrome_fang": {
+   "id": "chrome_fang",
+   "f0": 142,
+   "grit": 0.34,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Chrome Bite",
+   "taunt": "shine on",
+   "lines": {
+    "hit0": "res://assets/voice/chrome_fang/hit0.wav",
+    "hit1": "res://assets/voice/chrome_fang/hit1.wav",
+    "heavy0": "res://assets/voice/chrome_fang/heavy0.wav",
+    "effort0": "res://assets/voice/chrome_fang/effort0.wav",
+    "ko_grunt": "res://assets/voice/chrome_fang/ko_grunt.wav",
+    "call0": "res://assets/voice/chrome_fang/call0.wav",
+    "call1": "res://assets/voice/chrome_fang/call1.wav",
+    "taunt0": "res://assets/voice/chrome_fang/taunt0.wav",
+    "ko0": "res://assets/voice/chrome_fang/ko0.wav"
+   }
+  },
+  "ampstorm": {
+   "id": "ampstorm",
+   "f0": 178,
+   "grit": 0.26,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Amp Drop",
+   "taunt": "turn it up",
+   "lines": {
+    "hit0": "res://assets/voice/ampstorm/hit0.wav",
+    "hit1": "res://assets/voice/ampstorm/hit1.wav",
+    "heavy0": "res://assets/voice/ampstorm/heavy0.wav",
+    "effort0": "res://assets/voice/ampstorm/effort0.wav",
+    "ko_grunt": "res://assets/voice/ampstorm/ko_grunt.wav",
+    "call0": "res://assets/voice/ampstorm/call0.wav",
+    "call1": "res://assets/voice/ampstorm/call1.wav",
+    "taunt0": "res://assets/voice/ampstorm/taunt0.wav",
+    "ko0": "res://assets/voice/ampstorm/ko0.wav"
+   }
+  },
+  "gold_jackal": {
+   "id": "gold_jackal",
+   "f0": 100,
+   "grit": 0.28,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Gold Rush",
+   "taunt": "you can't afford this",
+   "lines": {
+    "hit0": "res://assets/voice/gold_jackal/hit0.wav",
+    "hit1": "res://assets/voice/gold_jackal/hit1.wav",
+    "heavy0": "res://assets/voice/gold_jackal/heavy0.wav",
+    "effort0": "res://assets/voice/gold_jackal/effort0.wav",
+    "ko_grunt": "res://assets/voice/gold_jackal/ko_grunt.wav",
+    "call0": "res://assets/voice/gold_jackal/call0.wav",
+    "call1": "res://assets/voice/gold_jackal/call1.wav",
+    "taunt0": "res://assets/voice/gold_jackal/taunt0.wav",
+    "ko0": "res://assets/voice/gold_jackal/ko0.wav"
+   }
+  },
+  "redline": {
+   "id": "redline",
+   "f0": 196,
+   "grit": 0.16,
+   "gender": "female",
+   "sapi_voice": "Microsoft Zira Desktop",
+   "call": "Redline",
+   "taunt": "keep up",
+   "lines": {
+    "hit0": "res://assets/voice/redline/hit0.wav",
+    "hit1": "res://assets/voice/redline/hit1.wav",
+    "heavy0": "res://assets/voice/redline/heavy0.wav",
+    "effort0": "res://assets/voice/redline/effort0.wav",
+    "ko_grunt": "res://assets/voice/redline/ko_grunt.wav",
+    "call0": "res://assets/voice/redline/call0.wav",
+    "call1": "res://assets/voice/redline/call1.wav",
+    "taunt0": "res://assets/voice/redline/taunt0.wav",
+    "ko0": "res://assets/voice/redline/ko0.wav"
+   }
+  },
+  "pink_noir": {
+   "id": "pink_noir",
+   "f0": 204,
+   "grit": 0.08,
+   "gender": "female",
+   "sapi_voice": "Microsoft Zira Desktop",
+   "call": "Pink Cut",
+   "taunt": "cute try",
+   "lines": {
+    "hit0": "res://assets/voice/pink_noir/hit0.wav",
+    "hit1": "res://assets/voice/pink_noir/hit1.wav",
+    "heavy0": "res://assets/voice/pink_noir/heavy0.wav",
+    "effort0": "res://assets/voice/pink_noir/effort0.wav",
+    "ko_grunt": "res://assets/voice/pink_noir/ko_grunt.wav",
+    "call0": "res://assets/voice/pink_noir/call0.wav",
+    "call1": "res://assets/voice/pink_noir/call1.wav",
+    "taunt0": "res://assets/voice/pink_noir/taunt0.wav",
+    "ko0": "res://assets/voice/pink_noir/ko0.wav"
+   }
+  },
+  "candy_crash": {
+   "id": "candy_crash",
+   "f0": 232,
+   "grit": 0.1,
+   "gender": "female",
+   "sapi_voice": "Microsoft Zira Desktop",
+   "call": "Sugar Rush",
+   "taunt": "sugar crash",
+   "lines": {
+    "hit0": "res://assets/voice/candy_crash/hit0.wav",
+    "hit1": "res://assets/voice/candy_crash/hit1.wav",
+    "heavy0": "res://assets/voice/candy_crash/heavy0.wav",
+    "effort0": "res://assets/voice/candy_crash/effort0.wav",
+    "ko_grunt": "res://assets/voice/candy_crash/ko_grunt.wav",
+    "call0": "res://assets/voice/candy_crash/call0.wav",
+    "call1": "res://assets/voice/candy_crash/call1.wav",
+    "taunt0": "res://assets/voice/candy_crash/taunt0.wav",
+    "ko0": "res://assets/voice/candy_crash/ko0.wav"
+   }
+  },
+  "bass_knuckle": {
+   "id": "bass_knuckle",
+   "f0": 118,
+   "grit": 0.44,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Bass Drop",
+   "taunt": "feel that",
+   "lines": {
+    "hit0": "res://assets/voice/bass_knuckle/hit0.wav",
+    "hit1": "res://assets/voice/bass_knuckle/hit1.wav",
+    "heavy0": "res://assets/voice/bass_knuckle/heavy0.wav",
+    "effort0": "res://assets/voice/bass_knuckle/effort0.wav",
+    "ko_grunt": "res://assets/voice/bass_knuckle/ko_grunt.wav",
+    "call0": "res://assets/voice/bass_knuckle/call0.wav",
+    "call1": "res://assets/voice/bass_knuckle/call1.wav",
+    "taunt0": "res://assets/voice/bass_knuckle/taunt0.wav",
+    "ko0": "res://assets/voice/bass_knuckle/ko0.wav"
+   }
+  },
+  "iron_empress": {
+   "id": "iron_empress",
+   "f0": 132,
+   "grit": 0.3,
+   "gender": "female",
+   "sapi_voice": "Microsoft Zira Desktop",
+   "call": "Iron Crown",
+   "taunt": "you may rise",
+   "lines": {
+    "hit0": "res://assets/voice/iron_empress/hit0.wav",
+    "hit1": "res://assets/voice/iron_empress/hit1.wav",
+    "heavy0": "res://assets/voice/iron_empress/heavy0.wav",
+    "effort0": "res://assets/voice/iron_empress/effort0.wav",
+    "ko_grunt": "res://assets/voice/iron_empress/ko_grunt.wav",
+    "call0": "res://assets/voice/iron_empress/call0.wav",
+    "call1": "res://assets/voice/iron_empress/call1.wav",
+    "taunt0": "res://assets/voice/iron_empress/taunt0.wav",
+    "ko0": "res://assets/voice/iron_empress/ko0.wav"
+   }
+  },
+  "razor_veil": {
+   "id": "razor_veil",
+   "f0": 172,
+   "grit": 0.24,
+   "gender": "female",
+   "sapi_voice": "Microsoft Zira Desktop",
+   "call": "Razor Veil",
+   "taunt": "you're open",
+   "lines": {
+    "hit0": "res://assets/voice/razor_veil/hit0.wav",
+    "hit1": "res://assets/voice/razor_veil/hit1.wav",
+    "heavy0": "res://assets/voice/razor_veil/heavy0.wav",
+    "effort0": "res://assets/voice/razor_veil/effort0.wav",
+    "ko_grunt": "res://assets/voice/razor_veil/ko_grunt.wav",
+    "call0": "res://assets/voice/razor_veil/call0.wav",
+    "call1": "res://assets/voice/razor_veil/call1.wav",
+    "taunt0": "res://assets/voice/razor_veil/taunt0.wav",
+    "ko0": "res://assets/voice/razor_veil/ko0.wav"
+   }
+  },
+  "bass_riot": {
+   "id": "bass_riot",
+   "f0": 122,
+   "grit": 0.58,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Riot Pulse",
+   "taunt": "make some noise",
+   "lines": {
+    "hit0": "res://assets/voice/bass_riot/hit0.wav",
+    "hit1": "res://assets/voice/bass_riot/hit1.wav",
+    "heavy0": "res://assets/voice/bass_riot/heavy0.wav",
+    "effort0": "res://assets/voice/bass_riot/effort0.wav",
+    "ko_grunt": "res://assets/voice/bass_riot/ko_grunt.wav",
+    "call0": "res://assets/voice/bass_riot/call0.wav",
+    "call1": "res://assets/voice/bass_riot/call1.wav",
+    "taunt0": "res://assets/voice/bass_riot/taunt0.wav",
+    "ko0": "res://assets/voice/bass_riot/ko0.wav"
+   }
+  },
+  "algorithm": {
+   "id": "algorithm",
+   "f0": 156,
+   "grit": 0.02,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Solve",
+   "taunt": "already calculated",
+   "lines": {
+    "hit0": "res://assets/voice/algorithm/hit0.wav",
+    "hit1": "res://assets/voice/algorithm/hit1.wav",
+    "heavy0": "res://assets/voice/algorithm/heavy0.wav",
+    "effort0": "res://assets/voice/algorithm/effort0.wav",
+    "ko_grunt": "res://assets/voice/algorithm/ko_grunt.wav",
+    "call0": "res://assets/voice/algorithm/call0.wav",
+    "call1": "res://assets/voice/algorithm/call1.wav",
+    "taunt0": "res://assets/voice/algorithm/taunt0.wav",
+    "ko0": "res://assets/voice/algorithm/ko0.wav"
+   }
+  },
+  "inkwraith": {
+   "id": "inkwraith",
+   "f0": 154,
+   "grit": 0.1,
+   "gender": "male",
+   "sapi_voice": "Microsoft David Desktop",
+   "call": "Ink Flood",
+   "taunt": "stay in the mural",
+   "lines": {
+    "hit0": "res://assets/voice/inkwraith/hit0.wav",
+    "hit1": "res://assets/voice/inkwraith/hit1.wav",
+    "heavy0": "res://assets/voice/inkwraith/heavy0.wav",
+    "effort0": "res://assets/voice/inkwraith/effort0.wav",
+    "ko_grunt": "res://assets/voice/inkwraith/ko_grunt.wav",
+    "call0": "res://assets/voice/inkwraith/call0.wav",
+    "call1": "res://assets/voice/inkwraith/call1.wav",
+    "taunt0": "res://assets/voice/inkwraith/taunt0.wav",
+    "ko0": "res://assets/voice/inkwraith/ko0.wav"
+   }
+  }
+ }
+}

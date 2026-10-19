@@ -1,0 +1,40 @@
+{
+  "action": "SlideDeck",
+  "folder": "15-slide-deck",
+  "cel_count": 6,
+  "description": "signature slippery low slide: drops hip, extends one boot far right along floor other knee tucked, wheel braced at torso, low travel pose, friction brake, rises; root in place engine handles travel",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    3,
+    5,
+    7,
+    4,
+    8
+  ],
+  "frames": [
+    "15-slide-deck/frames/TidalCaptain_SlideDeck_001.png",
+    "15-slide-deck/frames/TidalCaptain_SlideDeck_002.png",
+    "15-slide-deck/frames/TidalCaptain_SlideDeck_003.png",
+    "15-slide-deck/frames/TidalCaptain_SlideDeck_004.png",
+    "15-slide-deck/frames/TidalCaptain_SlideDeck_005.png",
+    "15-slide-deck/frames/TidalCaptain_SlideDeck_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236K",
+  "gameplay_timing_proposal": {
+    "startup": 6,
+    "active": 12,
+    "recovery": 14,
+    "verified_in_engine": false
+  }
+}

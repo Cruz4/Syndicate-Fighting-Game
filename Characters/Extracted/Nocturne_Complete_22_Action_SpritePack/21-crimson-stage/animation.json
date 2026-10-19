@@ -1,0 +1,52 @@
+{
+  "action": "CrimsonStage",
+  "folder": "21-crimson-stage",
+  "cel_count": 12,
+  "description": "wave SUPER character casting sequence only: guard, feet brace, both hands gather at left hip, palms cup compact red core, core brightens, shoulders twist right, double palm thrust, wave release with empty hands, extended followthrough, hands lower, recoil, guard. Do NOT include launched projectile; separate effect follows",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    6,
+    6,
+    5,
+    6,
+    7,
+    10
+  ],
+  "frames": [
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_001.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_002.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_003.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_004.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_005.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_006.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_007.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_008.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_009.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_010.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_011.png",
+    "21-crimson-stage/frames/Nocturne_CrimsonStage_012.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236236H",
+  "gameplay_timing_proposal": {
+    "startup": 18,
+    "active": 12,
+    "recovery": 28,
+    "verified_in_engine": false
+  }
+}

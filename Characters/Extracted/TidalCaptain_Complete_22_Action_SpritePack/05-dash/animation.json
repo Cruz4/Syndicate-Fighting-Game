@@ -1,0 +1,33 @@
+{
+  "action": "Dash",
+  "folder": "05-dash",
+  "cel_count": 6,
+  "description": "quick upright sailor sprint burst in place, short pumping steps and forward lean while clutching wheel, brake recover; no slide",
+  "loop": false,
+  "suggested_fps": 16,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "05-dash/frames/TidalCaptain_Dash_001.png",
+    "05-dash/frames/TidalCaptain_Dash_002.png",
+    "05-dash/frames/TidalCaptain_Dash_003.png",
+    "05-dash/frames/TidalCaptain_Dash_004.png",
+    "05-dash/frames/TidalCaptain_Dash_005.png",
+    "05-dash/frames/TidalCaptain_Dash_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

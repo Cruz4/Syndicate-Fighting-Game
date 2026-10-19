@@ -1,0 +1,44 @@
+{
+  "action": "AnchorKick",
+  "folder": "14-anchor-kick",
+  "cel_count": 8,
+  "description": "signature heavy spinning kick: wheel tucked one hand, pivots supporting boot, torso spins, sweeping rear heel extends right with strong hip rotation, full spin completes, retract and guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    9
+  ],
+  "frames": [
+    "14-anchor-kick/frames/TidalCaptain_AnchorKick_001.png",
+    "14-anchor-kick/frames/TidalCaptain_AnchorKick_002.png",
+    "14-anchor-kick/frames/TidalCaptain_AnchorKick_003.png",
+    "14-anchor-kick/frames/TidalCaptain_AnchorKick_004.png",
+    "14-anchor-kick/frames/TidalCaptain_AnchorKick_005.png",
+    "14-anchor-kick/frames/TidalCaptain_AnchorKick_006.png",
+    "14-anchor-kick/frames/TidalCaptain_AnchorKick_007.png",
+    "14-anchor-kick/frames/TidalCaptain_AnchorKick_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "214K",
+  "gameplay_timing_proposal": {
+    "startup": 10,
+    "active": 7,
+    "recovery": 18,
+    "verified_in_engine": false
+  }
+}

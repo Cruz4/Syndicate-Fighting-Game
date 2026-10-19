@@ -1,0 +1,21 @@
+{
+  "action": "HeavyMarket",
+  "folder": "21-heavy-market",
+  "frame_count": 11,
+  "description": "SUPER summon huge cheese wheel, brace, heft round yellow cheese with rind, push/roll it to right, launch release, followthrough, recover. Cheese becomes separate projectile later; show wheel near hands only and leave no neighboring-frame overlap",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_001.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_002.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_003.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_004.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_005.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_006.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_007.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_008.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_009.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_010.png",
+    "21-heavy-market/frames/SauceBoss_HeavyMarket_011.png"
+  ]
+}

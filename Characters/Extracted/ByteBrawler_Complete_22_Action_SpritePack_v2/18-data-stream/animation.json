@@ -1,0 +1,44 @@
+{
+  "action": "DataStream",
+  "folder": "18-data-stream",
+  "cel_count": 8,
+  "description": "signature short forward teleport casting, hands type in air, body breaks into sparse cyan pixel bands, silhouette disappears to small traces, reassembles, guard; stay centered",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "18-data-stream/frames/ByteBrawler_DataStream_001.png",
+    "18-data-stream/frames/ByteBrawler_DataStream_002.png",
+    "18-data-stream/frames/ByteBrawler_DataStream_003.png",
+    "18-data-stream/frames/ByteBrawler_DataStream_004.png",
+    "18-data-stream/frames/ByteBrawler_DataStream_005.png",
+    "18-data-stream/frames/ByteBrawler_DataStream_006.png",
+    "18-data-stream/frames/ByteBrawler_DataStream_007.png",
+    "18-data-stream/frames/ByteBrawler_DataStream_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "22M",
+  "gameplay_timing_proposal": {
+    "startup": 8,
+    "active": 0,
+    "recovery": 28,
+    "verified_in_engine": false
+  }
+}

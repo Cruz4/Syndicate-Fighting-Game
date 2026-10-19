@@ -1,0 +1,25 @@
+{
+  "name": "NeonOilSlick",
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    256
+  ],
+  "frames": [
+    "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_001.png",
+    "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_002.png",
+    "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_003.png",
+    "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_004.png",
+    "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_005.png",
+    "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_006.png",
+    "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_007.png",
+    "effects/NeonOilSlick/frames/TidalCaptain_FX_NeonOilSlick_008.png"
+  ],
+  "suggested_fps": 12,
+  "loop": false,
+  "layer": "separate from character",
+  "spawn_instructions": "Spawn under pour hand during NeonAquarium; persist on ground and trigger slip on opponent overlap; duration and re-trip cooldown require playtesting."
+}

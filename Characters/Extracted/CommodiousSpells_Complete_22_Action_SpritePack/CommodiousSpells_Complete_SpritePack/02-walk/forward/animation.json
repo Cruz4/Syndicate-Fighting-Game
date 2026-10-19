@@ -1,0 +1,28 @@
+{
+  "action": "WalkForward",
+  "folder": "02-walk/forward",
+  "frame_count": 8,
+  "description": "controlled forward walking cycle toward right, heel/contact/passing/opposite steps, open spellcasting hands, long locs lag then swing with each step",
+  "loop": true,
+  "suggested_fps": 10,
+  "frame_durations_ms": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "frames": [
+    "02-walk/forward/frames/CommodiousSpells_WalkForward_001.png",
+    "02-walk/forward/frames/CommodiousSpells_WalkForward_002.png",
+    "02-walk/forward/frames/CommodiousSpells_WalkForward_003.png",
+    "02-walk/forward/frames/CommodiousSpells_WalkForward_004.png",
+    "02-walk/forward/frames/CommodiousSpells_WalkForward_005.png",
+    "02-walk/forward/frames/CommodiousSpells_WalkForward_006.png",
+    "02-walk/forward/frames/CommodiousSpells_WalkForward_007.png",
+    "02-walk/forward/frames/CommodiousSpells_WalkForward_008.png"
+  ]
+}

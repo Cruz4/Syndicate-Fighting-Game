@@ -1,0 +1,33 @@
+{
+  "action": "LowSweep",
+  "folder": "08-low-sweep",
+  "cel_count": 6,
+  "description": "ordinary short low ankle sweep: knee drops, one hand guards chin, lead bare foot extends right low, hip rotates sweep, knee retracts, rises guard; not special Low Stance",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    4,
+    3,
+    3,
+    5,
+    7
+  ],
+  "frames": [
+    "08-low-sweep/frames/SilentVerse_LowSweep_001.png",
+    "08-low-sweep/frames/SilentVerse_LowSweep_002.png",
+    "08-low-sweep/frames/SilentVerse_LowSweep_003.png",
+    "08-low-sweep/frames/SilentVerse_LowSweep_004.png",
+    "08-low-sweep/frames/SilentVerse_LowSweep_005.png",
+    "08-low-sweep/frames/SilentVerse_LowSweep_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

@@ -1,0 +1,80 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+== byte_brawler
+  Viral Upload               236236L   super    ok
+  The Trendsetter            214214L   super    ok
+  Global Sync                236236H   finisher ok
+  Byte Kick                  236K      regular  ok
+  Console Parry              214M      regular  ok
+  Retro Uppercut             623H      regular  ok
+  Grid Sweep                 214K      regular  ok
+  Web Dash                   66M       regular  ok
+  Data Stream                22M       regular  ok
+  Pixel                      Y         style    ok
+== iron_bastion
+  Bulletproof                236236L   super    ok
+  Vanguard Strike            214214L   super    ok
+  The Gold Mine              236236H   finisher ok
+  Shield Charge              236L      regular  ok
+  Basement Slam              236H      regular  ok
+  Club Sweep                 214K      regular  ok
+  Riot Uppercut              623H      regular  ok
+  Iron Stand                 214L      regular  ok
+  Tactical Stomp             236K      regular  ok
+  Pixel                      Y         style    ok
+== sauce_boss
+  The Feast                  236236L   super    ok
+  Heavy Market               214214L   super    ok
+  The Masterpiece            236236H   finisher ok
+  Tenderizer                 236L      regular  ok
+  Platter Slide              236H      regular  ok
+  Cleaver Sweep              214K      regular  ok
+  Kitchen Rise               214L      regular  ok
+  Smoke Screen               236K      regular  ok
+  Order Up                   214H      regular  ok
+  Pixel                      Y         style    ok
+== nocturne
+  Rage Subgenre              236236L   super    ok
+  Crimson Stage              214214L   super    ok
+  The Narcissist             236236H   finisher ok
+  Fang Slash                 236L      regular  ok
+  Shadow Step                236M      regular  ok
+  Vamp Kick                  214K      regular  ok
+  Goth Uppercut              623H      regular  ok
+  Low Spikes                 214L      regular  ok
+  Mist Displace              22M       regular  ok
+  Pixel                      Y         style    ok
+== silent_verse
+  The Pulitzer               236236L   super    ok
+  Control The Narrative      214214L   super    ok
+  The Masterpiece            236236H   finisher ok
+  Poetic Jab                 236L      regular  ok
+  Low Stance                 214K      regular  ok
+  Acrobatic Flip             623H      regular  ok
+  Zen Palm                   236H      regular  ok
+  Focus Guard                623M      regular  ok
+  Verse Shift                22M       regular  ok
+  Pixel                      Y         style    ok
+== tidal_captain
+  The Yacht Party            236236L   super    ok
+  Neon Aquarium              214214L   super    ok
+  Deep Dive                  236236H   finisher ok
+  Anchor Kick                214K      regular  ok
+  Slide Deck                 236K      regular  ok
+  Toy Toss                   236L      regular  ok
+  Rising Wave                623H      regular  ok
+  Harpoon Hook               236H      regular  ok
+  Bubble Warp                22M       regular  ok
+  Pixel                      Y         style    ok
+== commodious_spells
+  Borrowed Face Activation   236236L   super    ok
+  Dread Constellation        214214L   super    ok
+  House Of Many Faces        236236H   finisher ok
+  Dread Lash                 236L      regular  ok
+  Mirror Step                236H      regular  ok
+  Rune Palm                  214K      regular  ok
+  Crossfade Lift             623H      regular  ok
+  Double Take                214L      regular  ok
+  Identity Guard             236K      regular  ok
+  Pixel                      Y         style    ok
+COMMANDS=70  FAILED=0

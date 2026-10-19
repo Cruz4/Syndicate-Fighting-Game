@@ -1,0 +1,52 @@
+{
+  "action": "ViralUpload",
+  "folder": "20-viral-upload",
+  "cel_count": 12,
+  "description": "SUPER throw retro handheld console, reaches jacket pocket, draws compact console, primes glowing screen, winds arm back, steps and throws right, released empty hand, followthrough, pulls hand back, resets guard. Flying console and explosion separate",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_001.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_002.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_003.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_004.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_005.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_006.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_007.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_008.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_009.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_010.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_011.png",
+    "20-viral-upload/frames/ByteBrawler_ViralUpload_012.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236236L",
+  "gameplay_timing_proposal": {
+    "startup": 12,
+    "active": 6,
+    "recovery": 23,
+    "verified_in_engine": false
+  }
+}

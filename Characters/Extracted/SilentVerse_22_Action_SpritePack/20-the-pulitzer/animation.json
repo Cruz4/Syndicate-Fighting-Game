@@ -1,0 +1,52 @@
+{
+  "action": "ThePulitzer",
+  "folder": "20-the-pulitzer",
+  "cel_count": 12,
+  "description": "SUPER rapid precise strike sequence right: calm guard, short entry, lead straight jab, rear straight, lead palm, rising elbow, short knee, compact body punch, double palm impact, followthrough, hands retract, guard. Each strike distinct, no opponent or weapon, no multiple duplicated arms",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    3,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    5,
+    4,
+    5,
+    8
+  ],
+  "frames": [
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_001.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_002.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_003.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_004.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_005.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_006.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_007.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_008.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_009.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_010.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_011.png",
+    "20-the-pulitzer/frames/SilentVerse_ThePulitzer_012.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "236236L",
+  "gameplay_timing_proposal": {
+    "startup": 7,
+    "active": 18,
+    "recovery": 17,
+    "verified_in_engine": false
+  }
+}

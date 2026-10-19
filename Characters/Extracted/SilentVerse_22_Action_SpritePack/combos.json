@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Quiet Meter",
+    "sequence": "2L > 5L > 5H xx [Poetic Jab]",
+    "starting_condition": "",
+    "timing_and_requirements": "links 3f/4f; jab cancel \u22645f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 2,
+    "name": "Low Verse Sweep",
+    "sequence": "[Low Stance] > 2L > 2H",
+    "starting_condition": "",
+    "timing_and_requirements": "evade a high attack, then confirm sweep within 4f; this is a punish route.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 3,
+    "name": "Flip-Phrase Dive",
+    "sequence": "[Acrobatic Flip] > j.H > 5L > [Zen Palm]",
+    "starting_condition": "",
+    "timing_and_requirements": "divekick follow-up 5f; landing link 4f; palm cancel \u22646f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 4,
+    "name": "Mirage Refrain",
+    "sequence": "5L > 5H xx [Verse Shift] > 2L > 5H",
+    "starting_condition": "",
+    "timing_and_requirements": "teleport exit link \u22644f; second heavy cancel \u22646f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 5,
+    "name": "Perfect Meter",
+    "sequence": "[Focus Guard] > 66 > 5H xx [Poetic Jab]",
+    "starting_condition": "perfect",
+    "timing_and_requirements": "parry window 2f; dash link 5f; jab cancel \u22645f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 6,
+    "name": "Palm-to-Page",
+    "sequence": "j.L > 2L > 5H xx [Zen Palm]",
+    "starting_condition": "",
+    "timing_and_requirements": "air link 4f; palm cancel \u22646f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 7,
+    "name": "Stillness Punish",
+    "sequence": "[Low Stance] > 5L > 5H xx [Verse Shift] > 6L",
+    "starting_condition": "",
+    "timing_and_requirements": "evade the overhead first; punish link 4f; teleport follow-up \u22645f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 8,
+    "name": "Pulitzer Line Edit",
+    "sequence": "5L > 5H xx SP-[The Pulitzer]",
+    "starting_condition": "",
+    "timing_and_requirements": "hit-confirm \u22645f; 1 super bar; super strike string is the ender.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 9,
+    "name": "Narrative Control",
+    "sequence": "2L > 5H xx SP-[Control the Narrative]",
+    "starting_condition": "",
+    "timing_and_requirements": "cancel \u22646f; buff-end route; slow effect is not extra combo damage.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 10,
+    "name": "Masterpiece in One",
+    "sequence": "j.H > 5L > 5H xx ULT-[The Masterpiece]",
+    "starting_condition": "",
+    "timing_and_requirements": "landing link 4f; confirm \u22646f; finisher meter required.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  }
+]

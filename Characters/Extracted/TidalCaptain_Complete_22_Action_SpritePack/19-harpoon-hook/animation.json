@@ -1,0 +1,44 @@
+{
+  "action": "HarpoonHook",
+  "folder": "19-harpoon-hook",
+  "cel_count": 8,
+  "description": "signature command grab cast-and-reel: wheel secured left hand, right hand reaches forward with small blunt toy hook handle, casts gesture right, arm extends, braces boots and pulls fist back strongly, recovers. No detached hook or long rope in body cels",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    6,
+    5,
+    8
+  ],
+  "frames": [
+    "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_001.png",
+    "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_002.png",
+    "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_003.png",
+    "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_004.png",
+    "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_005.png",
+    "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_006.png",
+    "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_007.png",
+    "19-harpoon-hook/frames/TidalCaptain_HarpoonHook_008.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ],
+  "command": "63214H",
+  "gameplay_timing_proposal": {
+    "startup": 11,
+    "active": 5,
+    "recovery": 20,
+    "verified_in_engine": false
+  }
+}

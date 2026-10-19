@@ -1,0 +1,18 @@
+{
+  "action": "CleaverSweep",
+  "folder": "16-cleaver-sweep",
+  "frame_count": 8,
+  "description": "punishing heavy shin-targeting boot sweep; crouch windup, leg extends across floor, impact, follow through and stand; distinct from generic low sweep",
+  "loop": false,
+  "suggested_fps": 12,
+  "frames": [
+    "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_001.png",
+    "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_002.png",
+    "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_003.png",
+    "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_004.png",
+    "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_005.png",
+    "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_006.png",
+    "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_007.png",
+    "16-cleaver-sweep/frames/SauceBoss_CleaverSweep_008.png"
+  ]
+}

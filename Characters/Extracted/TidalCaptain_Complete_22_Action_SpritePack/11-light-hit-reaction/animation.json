@@ -1,0 +1,29 @@
+{
+  "action": "LightHitReaction",
+  "folder": "11-light-hit-reaction",
+  "cel_count": 4,
+  "description": "small shoulder recoil and head flinch, hands tighten on wheel, knees catch balance, guard",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    3,
+    3,
+    3,
+    8
+  ],
+  "frames": [
+    "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_001.png",
+    "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_002.png",
+    "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_003.png",
+    "11-light-hit-reaction/frames/TidalCaptain_LightHitReaction_004.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}

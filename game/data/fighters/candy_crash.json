@@ -1,0 +1,10906 @@
+{
+ "id": "candy_crash",
+ "name": "Candy Crash",
+ "archetype": "Hyper-Aggressive Speedster",
+ "stats": {
+  "STR": 2,
+  "SPD": 5,
+  "DEF": 2,
+  "TECH": 4
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.0323,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/idle/01.png",
+    "res://assets/fighters/candy_crash/idle/02.png",
+    "res://assets/fighters/candy_crash/idle/03.png",
+    "res://assets/fighters/candy_crash/idle/04.png",
+    "res://assets/fighters/candy_crash/idle/05.png"
+   ],
+   "ticks": [
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "loop": true,
+   "total": 132,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/walk/00.png",
+    "res://assets/fighters/candy_crash/walk/01.png",
+    "res://assets/fighters/candy_crash/idle/02.png",
+    "res://assets/fighters/candy_crash/walk/00.png",
+    "res://assets/fighters/candy_crash/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/walk/00.png",
+    "res://assets/fighters/candy_crash/idle/02.png",
+    "res://assets/fighters/candy_crash/walk/01.png",
+    "res://assets/fighters/candy_crash/walk/00.png",
+    "res://assets/fighters/candy_crash/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/candy_crash/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -135,
+      1,
+      135,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      50,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      135,
+      144
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/02.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -104,
+      1,
+      103,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      1,
+      103,
+      146
+     ],
+     "top": [
+      -35,
+      324,
+      -13,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      1,
+      103,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      1,
+      103,
+      146
+     ],
+     "top": [
+      -35,
+      324,
+      -13,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      1,
+      103,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      1,
+      103,
+      146
+     ],
+     "top": [
+      -35,
+      324,
+      -13,
+      327
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/walk/00.png",
+    "res://assets/fighters/candy_crash/walk/01.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 12,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/punch/00.png",
+    "res://assets/fighters/candy_crash/punch/01.png",
+    "res://assets/fighters/candy_crash/punch/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_quick",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/punch/00.png",
+    "res://assets/fighters/candy_crash/punch/01.png",
+    "res://assets/fighters/candy_crash/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_normal",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/kick/01.png",
+    "res://assets/fighters/candy_crash/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "low_sweep",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "aerial_attack": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/kick/01.png",
+    "res://assets/fighters/candy_crash/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/punch/00.png",
+    "res://assets/fighters/candy_crash/punch/01.png",
+    "res://assets/fighters/candy_crash/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/punch/00.png"
+   ],
+   "ticks": [
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/crouch/00.png",
+    "res://assets/fighters/candy_crash/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/crouch/00.png",
+    "res://assets/fighters/candy_crash/idle/00.png"
+   ],
+   "ticks": [
+    8,
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/candy_crash/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -135,
+      1,
+      135,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      50,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      135,
+      144
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/candy_crash/punch/00.png",
+    "res://assets/fighters/candy_crash/punch/01.png",
+    "res://assets/fighters/candy_crash/punch/00.png",
+    "res://assets/fighters/candy_crash/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_b",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/candy_crash/punch/00.png",
+    "res://assets/fighters/candy_crash/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 8,
+   "desc": "light_c",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/kick/01.png",
+    "res://assets/fighters/candy_crash/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_b",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/kick/01.png",
+    "res://assets/fighters/candy_crash/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "crouch_light",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/kick/01.png",
+    "res://assets/fighters/candy_crash/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "crouch_heavy",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/kick/01.png",
+    "res://assets/fighters/candy_crash/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_l",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/kick/01.png",
+    "res://assets/fighters/candy_crash/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_m",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/kick/01.png",
+    "res://assets/fighters/candy_crash/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_h",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/kick/00.png",
+    "res://assets/fighters/candy_crash/kick/01.png",
+    "res://assets/fighters/candy_crash/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_k",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ]
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/walk/00.png",
+    "res://assets/fighters/candy_crash/walk/01.png",
+    "res://assets/fighters/candy_crash/idle/02.png",
+    "res://assets/fighters/candy_crash/walk/00.png",
+    "res://assets/fighters/candy_crash/idle/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": true,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/candy_crash/idle/00.png",
+    "res://assets/fighters/candy_crash/idle/01.png",
+    "res://assets/fighters/candy_crash/idle/02.png",
+    "res://assets/fighters/candy_crash/idle/03.png",
+    "res://assets/fighters/candy_crash/idle/04.png",
+    "res://assets/fighters/candy_crash/idle/05.png"
+   ],
+   "ticks": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "loop": true,
+   "total": 60,
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "skate_slap": {
+   "frames": [
+    "res://assets/fighters/candy_crash/skate_slap/00.png",
+    "res://assets/fighters/candy_crash/skate_slap/01.png",
+    "res://assets/fighters/candy_crash/skate_slap/02.png",
+    "res://assets/fighters/candy_crash/skate_slap/03.png",
+    "res://assets/fighters/candy_crash/skate_slap/04.png",
+    "res://assets/fighters/candy_crash/skate_slap/05.png",
+    "res://assets/fighters/candy_crash/skate_slap/06.png",
+    "res://assets/fighters/candy_crash/skate_slap/07.png",
+    "res://assets/fighters/candy_crash/skate_slap/08.png",
+    "res://assets/fighters/candy_crash/skate_slap/09.png",
+    "res://assets/fighters/candy_crash/skate_slap/10.png",
+    "res://assets/fighters/candy_crash/skate_slap/11.png",
+    "res://assets/fighters/candy_crash/skate_slap/12.png",
+    "res://assets/fighters/candy_crash/skate_slap/13.png",
+    "res://assets/fighters/candy_crash/skate_slap/14.png",
+    "res://assets/fighters/candy_crash/skate_slap/15.png",
+    "res://assets/fighters/candy_crash/skate_slap/16.png",
+    "res://assets/fighters/candy_crash/skate_slap/17.png",
+    "res://assets/fighters/candy_crash/skate_slap/18.png",
+    "res://assets/fighters/candy_crash/skate_slap/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "skate_slap",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      -1,
+      102,
+      321
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      0,
+      102,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      -2,
+      98,
+      320
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      -1,
+      98,
+      144
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      -3,
+      94,
+      321
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      0,
+      94,
+      145
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      -4,
+      91,
+      320
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      91,
+      146
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      -13,
+      122,
+      314
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      10,
+      122,
+      214
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      -6,
+      125,
+      318
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      10,
+      125,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      6,
+      134,
+      325
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      9,
+      134,
+      296
+     ],
+     "top": [
+      -117,
+      324,
+      -100,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -109,
+      8,
+      142,
+      331
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      8,
+      142,
+      294
+     ],
+     "top": [
+      -105,
+      324,
+      -76,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      7,
+      158,
+      338
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      7,
+      158,
+      300
+     ],
+     "top": [
+      -90,
+      324,
+      -41,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      7,
+      156,
+      337
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      7,
+      156,
+      300
+     ],
+     "top": [
+      -90,
+      324,
+      -45,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      7,
+      152,
+      335
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      7,
+      152,
+      301
+     ],
+     "top": [
+      -94,
+      324,
+      -51,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      9,
+      147,
+      335
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      9,
+      147,
+      302
+     ],
+     "top": [
+      -99,
+      324,
+      -65,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      9,
+      144,
+      333
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      9,
+      144,
+      295
+     ],
+     "top": [
+      -102,
+      324,
+      -72,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -110,
+      8,
+      141,
+      331
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      8,
+      141,
+      292
+     ],
+     "top": [
+      -107,
+      324,
+      -78,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      8,
+      135,
+      334
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      8,
+      135,
+      297
+     ],
+     "top": [
+      -109,
+      324,
+      -77,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -116,
+      8,
+      134,
+      332
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      8,
+      134,
+      298
+     ],
+     "top": [
+      -113,
+      324,
+      -84,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -120,
+      7,
+      132,
+      331
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      10,
+      132,
+      300
+     ],
+     "top": [
+      -117,
+      324,
+      -90,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      4,
+      130,
+      330
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      9,
+      130,
+      298
+     ],
+     "top": [
+      -120,
+      324,
+      -96,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      1,
+      128,
+      328
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      9,
+      128,
+      299
+     ],
+     "top": [
+      -124,
+      324,
+      -102,
+      328
+     ]
+    }
+   ]
+  },
+  "grind_slide": {
+   "frames": [
+    "res://assets/fighters/candy_crash/grind_slide/00.png",
+    "res://assets/fighters/candy_crash/grind_slide/01.png",
+    "res://assets/fighters/candy_crash/grind_slide/02.png",
+    "res://assets/fighters/candy_crash/grind_slide/03.png",
+    "res://assets/fighters/candy_crash/grind_slide/04.png",
+    "res://assets/fighters/candy_crash/grind_slide/05.png",
+    "res://assets/fighters/candy_crash/grind_slide/06.png",
+    "res://assets/fighters/candy_crash/grind_slide/07.png",
+    "res://assets/fighters/candy_crash/grind_slide/08.png",
+    "res://assets/fighters/candy_crash/grind_slide/09.png",
+    "res://assets/fighters/candy_crash/grind_slide/10.png",
+    "res://assets/fighters/candy_crash/grind_slide/11.png",
+    "res://assets/fighters/candy_crash/grind_slide/12.png",
+    "res://assets/fighters/candy_crash/grind_slide/13.png",
+    "res://assets/fighters/candy_crash/grind_slide/14.png",
+    "res://assets/fighters/candy_crash/grind_slide/15.png",
+    "res://assets/fighters/candy_crash/grind_slide/16.png",
+    "res://assets/fighters/candy_crash/grind_slide/17.png",
+    "res://assets/fighters/candy_crash/grind_slide/18.png",
+    "res://assets/fighters/candy_crash/grind_slide/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "grind_slide",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      2,
+      108,
+      322
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      108,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      -1,
+      101,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      101,
+      145
+     ],
+     "top": [
+      -38,
+      324,
+      -25,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      -2,
+      98,
+      323
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      -1,
+      98,
+      146
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      -2,
+      96,
+      324
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      96,
+      147
+     ],
+     "top": [
+      -38,
+      324,
+      -38,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      -4,
+      91,
+      323
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      0,
+      91,
+      147
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      0,
+      99,
+      327
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      1,
+      99,
+      147
+     ],
+     "top": [
+      -43,
+      324,
+      -20,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      2,
+      111,
+      327
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      2,
+      111,
+      145
+     ],
+     "top": [
+      -21,
+      324,
+      -3,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      4,
+      123,
+      328
+     ],
+     "core": [
+      -59,
+      10,
+      50,
+      328
+     ],
+     "front": [
+      72,
+      4,
+      123,
+      142
+     ],
+     "top": [
+      0,
+      324,
+      16,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -97,
+      7,
+      137,
+      329
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      7,
+      137,
+      140
+     ],
+     "top": [
+      17,
+      324,
+      37,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      136,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      136,
+      139
+     ],
+     "top": [
+      19,
+      324,
+      33,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      134,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      5,
+      134,
+      139
+     ],
+     "top": [
+      13,
+      324,
+      27,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      130,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      56,
+      326
+     ],
+     "front": [
+      72,
+      5,
+      130,
+      141
+     ],
+     "top": [
+      8,
+      324,
+      23,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      4,
+      126,
+      326
+     ],
+     "core": [
+      -59,
+      10,
+      52,
+      326
+     ],
+     "front": [
+      72,
+      4,
+      126,
+      141
+     ],
+     "top": [
+      3,
+      324,
+      17,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      4,
+      125,
+      325
+     ],
+     "core": [
+      -59,
+      9,
+      49,
+      325
+     ],
+     "front": [
+      72,
+      4,
+      125,
+      141
+     ],
+     "top": [
+      -1,
+      324,
+      0,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      3,
+      121,
+      324
+     ],
+     "core": [
+      -59,
+      7,
+      46,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      121,
+      141
+     ],
+     "top": [
+      -5,
+      324,
+      -4,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      3,
+      118,
+      324
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      118,
+      141
+     ],
+     "top": [
+      -11,
+      324,
+      -10,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      3,
+      115,
+      324
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      115,
+      143
+     ],
+     "top": [
+      -16,
+      324,
+      -2,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      112,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      112,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      108,
+      322
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      108,
+      142
+     ],
+     "top": null
+    }
+   ]
+  },
+  "flip_trick": {
+   "frames": [
+    "res://assets/fighters/candy_crash/flip_trick/00.png",
+    "res://assets/fighters/candy_crash/flip_trick/01.png",
+    "res://assets/fighters/candy_crash/flip_trick/02.png",
+    "res://assets/fighters/candy_crash/flip_trick/03.png",
+    "res://assets/fighters/candy_crash/flip_trick/04.png",
+    "res://assets/fighters/candy_crash/flip_trick/05.png",
+    "res://assets/fighters/candy_crash/flip_trick/06.png",
+    "res://assets/fighters/candy_crash/flip_trick/07.png",
+    "res://assets/fighters/candy_crash/flip_trick/08.png",
+    "res://assets/fighters/candy_crash/flip_trick/09.png",
+    "res://assets/fighters/candy_crash/flip_trick/10.png",
+    "res://assets/fighters/candy_crash/flip_trick/11.png",
+    "res://assets/fighters/candy_crash/flip_trick/12.png",
+    "res://assets/fighters/candy_crash/flip_trick/13.png",
+    "res://assets/fighters/candy_crash/flip_trick/14.png",
+    "res://assets/fighters/candy_crash/flip_trick/15.png",
+    "res://assets/fighters/candy_crash/flip_trick/16.png",
+    "res://assets/fighters/candy_crash/flip_trick/17.png",
+    "res://assets/fighters/candy_crash/flip_trick/18.png",
+    "res://assets/fighters/candy_crash/flip_trick/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "flip_trick",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      2,
+      113,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      109,
+      322
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      1,
+      109,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      1,
+      105,
+      324
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      145
+     ],
+     "top": [
+      -32,
+      324,
+      -19,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      -1,
+      101,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      101,
+      145
+     ],
+     "top": [
+      -38,
+      324,
+      -25,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      99,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      99,
+      146
+     ],
+     "top": [
+      -44,
+      324,
+      -32,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      -2,
+      96,
+      324
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      96,
+      147
+     ],
+     "top": [
+      -39,
+      324,
+      -38,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      1,
+      102,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      1,
+      102,
+      146
+     ],
+     "top": [
+      -37,
+      324,
+      -15,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      3,
+      115,
+      328
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      3,
+      115,
+      144
+     ],
+     "top": [
+      -14,
+      324,
+      7,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      5,
+      128,
+      328
+     ],
+     "core": [
+      -59,
+      11,
+      55,
+      328
+     ],
+     "front": [
+      72,
+      5,
+      128,
+      141
+     ],
+     "top": [
+      3,
+      324,
+      22,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -97,
+      7,
+      140,
+      328
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      7,
+      140,
+      232
+     ],
+     "top": [
+      18,
+      324,
+      43,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      6,
+      139,
+      326
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      139,
+      138
+     ],
+     "top": [
+      24,
+      324,
+      39,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      6,
+      137,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      137,
+      139
+     ],
+     "top": [
+      19,
+      324,
+      34,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      135,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      135,
+      140
+     ],
+     "top": [
+      14,
+      324,
+      29,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      131,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      57,
+      326
+     ],
+     "front": [
+      72,
+      5,
+      131,
+      141
+     ],
+     "top": [
+      10,
+      324,
+      24,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      4,
+      129,
+      324
+     ],
+     "core": [
+      -59,
+      10,
+      53,
+      324
+     ],
+     "front": [
+      72,
+      4,
+      129,
+      140
+     ],
+     "top": [
+      5,
+      324,
+      6,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      3,
+      124,
+      324
+     ],
+     "core": [
+      -59,
+      9,
+      49,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      124,
+      140
+     ],
+     "top": [
+      0,
+      324,
+      1,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      4,
+      121,
+      323
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      4,
+      121,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      4,
+      119,
+      324
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      4,
+      119,
+      142
+     ],
+     "top": [
+      -10,
+      324,
+      -9,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      3,
+      116,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      116,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      113,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      142
+     ],
+     "top": null
+    }
+   ]
+  },
+  "neon_rise": {
+   "frames": [
+    "res://assets/fighters/candy_crash/neon_rise/00.png",
+    "res://assets/fighters/candy_crash/neon_rise/01.png",
+    "res://assets/fighters/candy_crash/neon_rise/02.png",
+    "res://assets/fighters/candy_crash/neon_rise/03.png",
+    "res://assets/fighters/candy_crash/neon_rise/04.png",
+    "res://assets/fighters/candy_crash/neon_rise/05.png",
+    "res://assets/fighters/candy_crash/neon_rise/06.png",
+    "res://assets/fighters/candy_crash/neon_rise/07.png",
+    "res://assets/fighters/candy_crash/neon_rise/08.png",
+    "res://assets/fighters/candy_crash/neon_rise/09.png",
+    "res://assets/fighters/candy_crash/neon_rise/10.png",
+    "res://assets/fighters/candy_crash/neon_rise/11.png",
+    "res://assets/fighters/candy_crash/neon_rise/12.png",
+    "res://assets/fighters/candy_crash/neon_rise/13.png",
+    "res://assets/fighters/candy_crash/neon_rise/14.png",
+    "res://assets/fighters/candy_crash/neon_rise/15.png",
+    "res://assets/fighters/candy_crash/neon_rise/16.png",
+    "res://assets/fighters/candy_crash/neon_rise/17.png",
+    "res://assets/fighters/candy_crash/neon_rise/18.png",
+    "res://assets/fighters/candy_crash/neon_rise/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "neon_rise",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      3,
+      116,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      116,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      113,
+      321
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      1,
+      108,
+      324
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      108,
+      144
+     ],
+     "top": [
+      -25,
+      324,
+      -24,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      105,
+      323
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      0,
+      105,
+      144
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      1,
+      103,
+      325
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      2,
+      103,
+      146
+     ],
+     "top": [
+      -36,
+      324,
+      -23,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      100,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      100,
+      146
+     ],
+     "top": [
+      -42,
+      324,
+      -29,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      2,
+      106,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      2,
+      106,
+      146
+     ],
+     "top": [
+      -30,
+      324,
+      -9,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      3,
+      118,
+      328
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      3,
+      118,
+      143
+     ],
+     "top": [
+      -8,
+      324,
+      13,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      131,
+      327
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      6,
+      131,
+      141
+     ],
+     "top": [
+      8,
+      324,
+      28,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      7,
+      144,
+      327
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      7,
+      144,
+      240
+     ],
+     "top": [
+      33,
+      324,
+      50,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      7,
+      144,
+      326
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      144,
+      238
+     ],
+     "top": [
+      32,
+      324,
+      35,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      141,
+      326
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      141,
+      228
+     ],
+     "top": [
+      26,
+      324,
+      40,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -98,
+      6,
+      138,
+      327
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      6,
+      138,
+      139
+     ],
+     "top": [
+      20,
+      324,
+      36,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      6,
+      135,
+      327
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      6,
+      135,
+      140
+     ],
+     "top": [
+      15,
+      324,
+      29,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      132,
+      324
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      132,
+      139
+     ],
+     "top": [
+      11,
+      324,
+      12,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      4,
+      129,
+      324
+     ],
+     "core": [
+      -59,
+      10,
+      53,
+      324
+     ],
+     "front": [
+      72,
+      4,
+      129,
+      140
+     ],
+     "top": [
+      6,
+      324,
+      7,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      4,
+      125,
+      324
+     ],
+     "core": [
+      -59,
+      10,
+      50,
+      324
+     ],
+     "front": [
+      72,
+      4,
+      125,
+      140
+     ],
+     "top": [
+      1,
+      324,
+      2,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      3,
+      123,
+      323
+     ],
+     "core": [
+      -59,
+      8,
+      46,
+      323
+     ],
+     "front": [
+      72,
+      3,
+      123,
+      140
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      3,
+      119,
+      322
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      119,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      3,
+      116,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      116,
+      141
+     ],
+     "top": null
+    }
+   ]
+  },
+  "glitch_warp": {
+   "frames": [
+    "res://assets/fighters/candy_crash/glitch_warp/00.png",
+    "res://assets/fighters/candy_crash/glitch_warp/01.png",
+    "res://assets/fighters/candy_crash/glitch_warp/02.png",
+    "res://assets/fighters/candy_crash/glitch_warp/03.png",
+    "res://assets/fighters/candy_crash/glitch_warp/04.png",
+    "res://assets/fighters/candy_crash/glitch_warp/05.png",
+    "res://assets/fighters/candy_crash/glitch_warp/06.png",
+    "res://assets/fighters/candy_crash/glitch_warp/07.png",
+    "res://assets/fighters/candy_crash/glitch_warp/08.png",
+    "res://assets/fighters/candy_crash/glitch_warp/09.png",
+    "res://assets/fighters/candy_crash/glitch_warp/10.png",
+    "res://assets/fighters/candy_crash/glitch_warp/11.png",
+    "res://assets/fighters/candy_crash/glitch_warp/12.png",
+    "res://assets/fighters/candy_crash/glitch_warp/13.png",
+    "res://assets/fighters/candy_crash/glitch_warp/14.png",
+    "res://assets/fighters/candy_crash/glitch_warp/15.png",
+    "res://assets/fighters/candy_crash/glitch_warp/16.png",
+    "res://assets/fighters/candy_crash/glitch_warp/17.png",
+    "res://assets/fighters/candy_crash/glitch_warp/18.png",
+    "res://assets/fighters/candy_crash/glitch_warp/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "glitch_warp",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      3,
+      119,
+      322
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      119,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      117,
+      322
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      117,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      2,
+      113,
+      324
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      143
+     ],
+     "top": [
+      -19,
+      324,
+      -6,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      1,
+      109,
+      324
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      109,
+      144
+     ],
+     "top": [
+      -23,
+      324,
+      -12,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      2,
+      107,
+      324
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      2,
+      107,
+      145
+     ],
+     "top": [
+      -29,
+      324,
+      -17,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      1,
+      103,
+      324
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      103,
+      146
+     ],
+     "top": [
+      -36,
+      324,
+      -23,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      3,
+      110,
+      328
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      3,
+      110,
+      145
+     ],
+     "top": [
+      -23,
+      324,
+      -1,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      4,
+      122,
+      327
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      4,
+      122,
+      143
+     ],
+     "top": [
+      -6,
+      324,
+      19,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      6,
+      135,
+      328
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      6,
+      135,
+      140
+     ],
+     "top": [
+      18,
+      324,
+      35,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      7,
+      147,
+      327
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      7,
+      147,
+      312
+     ],
+     "top": [
+      39,
+      324,
+      56,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      7,
+      147,
+      325
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      7,
+      147,
+      301
+     ],
+     "top": [
+      37,
+      324,
+      40,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      7,
+      144,
+      325
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      7,
+      144,
+      238
+     ],
+     "top": [
+      32,
+      324,
+      35,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      7,
+      141,
+      327
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      7,
+      141,
+      229
+     ],
+     "top": [
+      26,
+      324,
+      41,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      138,
+      327
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      6,
+      138,
+      139
+     ],
+     "top": [
+      21,
+      324,
+      36,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      5,
+      136,
+      324
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      136,
+      138
+     ],
+     "top": [
+      17,
+      324,
+      19,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      5,
+      133,
+      324
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      133,
+      139
+     ],
+     "top": [
+      13,
+      324,
+      14,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      130,
+      324
+     ],
+     "core": [
+      -59,
+      11,
+      55,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      130,
+      139
+     ],
+     "top": [
+      7,
+      324,
+      8,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      4,
+      126,
+      324
+     ],
+     "core": [
+      -59,
+      9,
+      50,
+      324
+     ],
+     "front": [
+      72,
+      4,
+      126,
+      140
+     ],
+     "top": [
+      2,
+      324,
+      3,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      4,
+      123,
+      322
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      4,
+      123,
+      140
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      3,
+      119,
+      322
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      119,
+      141
+     ],
+     "top": null
+    }
+   ]
+  },
+  "spray_blind": {
+   "frames": [
+    "res://assets/fighters/candy_crash/spray_blind/00.png",
+    "res://assets/fighters/candy_crash/spray_blind/01.png",
+    "res://assets/fighters/candy_crash/spray_blind/02.png",
+    "res://assets/fighters/candy_crash/spray_blind/03.png",
+    "res://assets/fighters/candy_crash/spray_blind/04.png",
+    "res://assets/fighters/candy_crash/spray_blind/05.png",
+    "res://assets/fighters/candy_crash/spray_blind/06.png",
+    "res://assets/fighters/candy_crash/spray_blind/07.png",
+    "res://assets/fighters/candy_crash/spray_blind/08.png",
+    "res://assets/fighters/candy_crash/spray_blind/09.png",
+    "res://assets/fighters/candy_crash/spray_blind/10.png",
+    "res://assets/fighters/candy_crash/spray_blind/11.png",
+    "res://assets/fighters/candy_crash/spray_blind/12.png",
+    "res://assets/fighters/candy_crash/spray_blind/13.png",
+    "res://assets/fighters/candy_crash/spray_blind/14.png",
+    "res://assets/fighters/candy_crash/spray_blind/15.png",
+    "res://assets/fighters/candy_crash/spray_blind/16.png",
+    "res://assets/fighters/candy_crash/spray_blind/17.png",
+    "res://assets/fighters/candy_crash/spray_blind/18.png",
+    "res://assets/fighters/candy_crash/spray_blind/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "spray_blind",
+   "boxes": [
+    {
+     "bbox": [
+      -105,
+      4,
+      124,
+      322
+     ],
+     "core": [
+      -59,
+      9,
+      47,
+      322
+     ],
+     "front": [
+      72,
+      4,
+      124,
+      140
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      3,
+      120,
+      322
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      120,
+      140
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      2,
+      116,
+      325
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      2,
+      116,
+      143
+     ],
+     "top": [
+      -13,
+      324,
+      0,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      2,
+      113,
+      324
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      143
+     ],
+     "top": [
+      -18,
+      324,
+      -5,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      110,
+      324
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      2,
+      110,
+      144
+     ],
+     "top": [
+      -23,
+      324,
+      -11,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      107,
+      324
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      2,
+      107,
+      145
+     ],
+     "top": [
+      -29,
+      324,
+      -17,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      3,
+      113,
+      328
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      3,
+      113,
+      145
+     ],
+     "top": [
+      -20,
+      324,
+      5,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      5,
+      126,
+      328
+     ],
+     "core": [
+      -59,
+      10,
+      53,
+      328
+     ],
+     "front": [
+      72,
+      5,
+      126,
+      142
+     ],
+     "top": [
+      4,
+      324,
+      20,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      7,
+      138,
+      328
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      7,
+      138,
+      139
+     ],
+     "top": [
+      21,
+      324,
+      41,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      8,
+      150,
+      327
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      8,
+      150,
+      312
+     ],
+     "top": [
+      45,
+      324,
+      61,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      8,
+      150,
+      325
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      8,
+      150,
+      311
+     ],
+     "top": [
+      44,
+      324,
+      45,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      7,
+      147,
+      325
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      7,
+      147,
+      305
+     ],
+     "top": [
+      39,
+      324,
+      41,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      6,
+      145,
+      325
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      6,
+      145,
+      239
+     ],
+     "top": [
+      35,
+      324,
+      37,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      7,
+      142,
+      326
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      7,
+      142,
+      232
+     ],
+     "top": [
+      28,
+      324,
+      42,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      139,
+      325
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      6,
+      139,
+      138
+     ],
+     "top": [
+      23,
+      324,
+      24,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      5,
+      136,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      5,
+      136,
+      138
+     ],
+     "top": [
+      18,
+      324,
+      20,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      133,
+      324
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      133,
+      139
+     ],
+     "top": [
+      13,
+      324,
+      14,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      5,
+      130,
+      324
+     ],
+     "core": [
+      -59,
+      11,
+      55,
+      324
+     ],
+     "front": [
+      72,
+      5,
+      130,
+      139
+     ],
+     "top": [
+      8,
+      324,
+      9,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      5,
+      128,
+      323
+     ],
+     "core": [
+      -59,
+      10,
+      51,
+      323
+     ],
+     "front": [
+      72,
+      5,
+      128,
+      140
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      4,
+      124,
+      322
+     ],
+     "core": [
+      -59,
+      9,
+      47,
+      322
+     ],
+     "front": [
+      72,
+      4,
+      124,
+      140
+     ],
+     "top": null
+    }
+   ]
+  },
+  "gucci_gang": {
+   "frames": [
+    "res://assets/fighters/candy_crash/gucci_gang/00.png",
+    "res://assets/fighters/candy_crash/gucci_gang/01.png",
+    "res://assets/fighters/candy_crash/gucci_gang/02.png",
+    "res://assets/fighters/candy_crash/gucci_gang/03.png",
+    "res://assets/fighters/candy_crash/gucci_gang/04.png",
+    "res://assets/fighters/candy_crash/gucci_gang/05.png",
+    "res://assets/fighters/candy_crash/gucci_gang/06.png",
+    "res://assets/fighters/candy_crash/gucci_gang/07.png",
+    "res://assets/fighters/candy_crash/gucci_gang/08.png",
+    "res://assets/fighters/candy_crash/gucci_gang/09.png",
+    "res://assets/fighters/candy_crash/gucci_gang/10.png",
+    "res://assets/fighters/candy_crash/gucci_gang/11.png",
+    "res://assets/fighters/candy_crash/gucci_gang/12.png",
+    "res://assets/fighters/candy_crash/gucci_gang/13.png",
+    "res://assets/fighters/candy_crash/gucci_gang/14.png",
+    "res://assets/fighters/candy_crash/gucci_gang/15.png",
+    "res://assets/fighters/candy_crash/gucci_gang/16.png",
+    "res://assets/fighters/candy_crash/gucci_gang/17.png",
+    "res://assets/fighters/candy_crash/gucci_gang/18.png",
+    "res://assets/fighters/candy_crash/gucci_gang/19.png",
+    "res://assets/fighters/candy_crash/gucci_gang/20.png",
+    "res://assets/fighters/candy_crash/gucci_gang/21.png",
+    "res://assets/fighters/candy_crash/gucci_gang/22.png",
+    "res://assets/fighters/candy_crash/gucci_gang/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "gucci_gang",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      -2,
+      100,
+      322
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      -2,
+      100,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      -6,
+      96,
+      323
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      -5,
+      96,
+      138
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      -11,
+      89,
+      322
+     ],
+     "core": [
+      -59,
+      -11,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      19,
+      89,
+      135
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      -14,
+      84,
+      324
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      57,
+      84,
+      132
+     ],
+     "top": [
+      -30,
+      324,
+      -30,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      -17,
+      80,
+      324
+     ],
+     "core": [
+      -59,
+      -17,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      83,
+      80,
+      128
+     ],
+     "top": [
+      -30,
+      324,
+      -30,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      -15,
+      94,
+      336
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      -15,
+      94,
+      196
+     ],
+     "top": [
+      -120,
+      324,
+      -82,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      -9,
+      101,
+      332
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      -9,
+      101,
+      286
+     ],
+     "top": [
+      -123,
+      324,
+      -96,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      2,
+      130,
+      324
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      8,
+      130,
+      295
+     ],
+     "top": [
+      -120,
+      324,
+      -111,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      4,
+      157,
+      313
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      25,
+      157,
+      299
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      8,
+      183,
+      310
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      42,
+      183,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      11,
+      208,
+      310
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      59,
+      208,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      11,
+      203,
+      310
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      55,
+      203,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      10,
+      197,
+      311
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      52,
+      197,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      9,
+      190,
+      311
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      48,
+      190,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      7,
+      184,
+      309
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      43,
+      184,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      7,
+      178,
+      310
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      39,
+      178,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      7,
+      172,
+      310
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      35,
+      172,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      5,
+      161,
+      315
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      30,
+      161,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      5,
+      154,
+      318
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      25,
+      154,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      4,
+      147,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      21,
+      147,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      2,
+      141,
+      323
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      16,
+      141,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      1,
+      134,
+      326
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      13,
+      134,
+      300
+     ],
+     "top": [
+      -123,
+      324,
+      -106,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      1,
+      128,
+      328
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      9,
+      128,
+      299
+     ],
+     "top": [
+      -124,
+      324,
+      -102,
+      328
+     ]
+    }
+   ]
+  },
+  "the_hype_train": {
+   "frames": [
+    "res://assets/fighters/candy_crash/the_hype_train/00.png",
+    "res://assets/fighters/candy_crash/the_hype_train/01.png",
+    "res://assets/fighters/candy_crash/the_hype_train/02.png",
+    "res://assets/fighters/candy_crash/the_hype_train/03.png",
+    "res://assets/fighters/candy_crash/the_hype_train/04.png",
+    "res://assets/fighters/candy_crash/the_hype_train/05.png",
+    "res://assets/fighters/candy_crash/the_hype_train/06.png",
+    "res://assets/fighters/candy_crash/the_hype_train/07.png",
+    "res://assets/fighters/candy_crash/the_hype_train/08.png",
+    "res://assets/fighters/candy_crash/the_hype_train/09.png",
+    "res://assets/fighters/candy_crash/the_hype_train/10.png",
+    "res://assets/fighters/candy_crash/the_hype_train/11.png",
+    "res://assets/fighters/candy_crash/the_hype_train/12.png",
+    "res://assets/fighters/candy_crash/the_hype_train/13.png",
+    "res://assets/fighters/candy_crash/the_hype_train/14.png",
+    "res://assets/fighters/candy_crash/the_hype_train/15.png",
+    "res://assets/fighters/candy_crash/the_hype_train/16.png",
+    "res://assets/fighters/candy_crash/the_hype_train/17.png",
+    "res://assets/fighters/candy_crash/the_hype_train/18.png",
+    "res://assets/fighters/candy_crash/the_hype_train/19.png",
+    "res://assets/fighters/candy_crash/the_hype_train/20.png",
+    "res://assets/fighters/candy_crash/the_hype_train/21.png",
+    "res://assets/fighters/candy_crash/the_hype_train/22.png",
+    "res://assets/fighters/candy_crash/the_hype_train/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_hype_train",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      2,
+      108,
+      322
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      108,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      106,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      106,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      104,
+      322
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      104,
+      144
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      -1,
+      100,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      100,
+      146
+     ],
+     "top": [
+      -29,
+      324,
+      -29,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      -2,
+      97,
+      323
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      0,
+      97,
+      146
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      -3,
+      93,
+      324
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      93,
+      147
+     ],
+     "top": [
+      -39,
+      324,
+      -39,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      -4,
+      91,
+      323
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      0,
+      91,
+      147
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      -2,
+      94,
+      327
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      0,
+      94,
+      147
+     ],
+     "top": [
+      -48,
+      324,
+      -27,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      2,
+      107,
+      327
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      2,
+      107,
+      146
+     ],
+     "top": [
+      -28,
+      324,
+      -7,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      3,
+      116,
+      327
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      3,
+      116,
+      143
+     ],
+     "top": [
+      -11,
+      324,
+      3,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      4,
+      128,
+      328
+     ],
+     "core": [
+      -59,
+      10,
+      55,
+      328
+     ],
+     "front": [
+      72,
+      4,
+      128,
+      142
+     ],
+     "top": [
+      6,
+      324,
+      21,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      6,
+      138,
+      328
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      6,
+      138,
+      140
+     ],
+     "top": [
+      19,
+      324,
+      39,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      136,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      136,
+      139
+     ],
+     "top": [
+      19,
+      324,
+      33,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      135,
+      326
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      135,
+      140
+     ],
+     "top": [
+      15,
+      324,
+      29,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      131,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      5,
+      131,
+      140
+     ],
+     "top": [
+      11,
+      324,
+      25,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      129,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      55,
+      326
+     ],
+     "front": [
+      72,
+      5,
+      129,
+      140
+     ],
+     "top": [
+      7,
+      324,
+      21,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      126,
+      327
+     ],
+     "core": [
+      -59,
+      11,
+      52,
+      327
+     ],
+     "front": [
+      72,
+      5,
+      126,
+      141
+     ],
+     "top": [
+      2,
+      324,
+      17,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      4,
+      124,
+      325
+     ],
+     "core": [
+      -59,
+      9,
+      48,
+      325
+     ],
+     "front": [
+      72,
+      4,
+      124,
+      141
+     ],
+     "top": [
+      -2,
+      324,
+      -1,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      3,
+      121,
+      323
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      3,
+      121,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      4,
+      120,
+      324
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      4,
+      120,
+      142
+     ],
+     "top": [
+      -9,
+      324,
+      -8,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      3,
+      116,
+      324
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      116,
+      142
+     ],
+     "top": [
+      -14,
+      324,
+      -13,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      114,
+      321
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      114,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      3,
+      112,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      112,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      108,
+      322
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      108,
+      142
+     ],
+     "top": null
+    }
+   ]
+  },
+  "the_viral_drop": {
+   "frames": [
+    "res://assets/fighters/candy_crash/the_viral_drop/00.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/01.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/02.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/03.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/04.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/05.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/06.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/07.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/08.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/09.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/10.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/11.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/12.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/13.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/14.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/15.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/16.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/17.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/18.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/19.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/20.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/21.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/22.png",
+    "res://assets/fighters/candy_crash/the_viral_drop/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_viral_drop",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      2,
+      113,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      109,
+      321
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      109,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      108,
+      321
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      2,
+      108,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      1,
+      104,
+      324
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      104,
+      145
+     ],
+     "top": [
+      -34,
+      324,
+      -21,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      -1,
+      101,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      101,
+      145
+     ],
+     "top": [
+      -28,
+      324,
+      -27,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      -1,
+      98,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      98,
+      147
+     ],
+     "top": [
+      -44,
+      324,
+      -32,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      -2,
+      94,
+      324
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      94,
+      147
+     ],
+     "top": [
+      -48,
+      324,
+      -38,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      -1,
+      100,
+      327
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      0,
+      100,
+      147
+     ],
+     "top": [
+      -41,
+      324,
+      -19,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      2,
+      110,
+      328
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      2,
+      110,
+      145
+     ],
+     "top": [
+      -23,
+      324,
+      -1,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      4,
+      119,
+      327
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      4,
+      119,
+      143
+     ],
+     "top": [
+      -6,
+      324,
+      9,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      5,
+      131,
+      328
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      5,
+      131,
+      141
+     ],
+     "top": [
+      8,
+      324,
+      28,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      7,
+      141,
+      328
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      7,
+      141,
+      233
+     ],
+     "top": [
+      24,
+      324,
+      45,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      139,
+      326
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      6,
+      139,
+      138
+     ],
+     "top": [
+      25,
+      324,
+      39,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      6,
+      138,
+      327
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      6,
+      138,
+      139
+     ],
+     "top": [
+      21,
+      324,
+      36,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      5,
+      135,
+      327
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      5,
+      135,
+      140
+     ],
+     "top": [
+      17,
+      324,
+      32,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      132,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      5,
+      132,
+      140
+     ],
+     "top": [
+      13,
+      324,
+      25,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      130,
+      326
+     ],
+     "core": [
+      -59,
+      12,
+      56,
+      326
+     ],
+     "front": [
+      72,
+      5,
+      130,
+      141
+     ],
+     "top": [
+      8,
+      324,
+      23,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      4,
+      129,
+      324
+     ],
+     "core": [
+      -59,
+      10,
+      53,
+      324
+     ],
+     "front": [
+      72,
+      4,
+      129,
+      140
+     ],
+     "top": [
+      5,
+      324,
+      6,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      3,
+      124,
+      324
+     ],
+     "core": [
+      -59,
+      9,
+      49,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      124,
+      140
+     ],
+     "top": [
+      0,
+      324,
+      1,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      4,
+      123,
+      324
+     ],
+     "core": [
+      -59,
+      9,
+      46,
+      324
+     ],
+     "front": [
+      72,
+      4,
+      123,
+      141
+     ],
+     "top": [
+      -4,
+      324,
+      -2,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      3,
+      120,
+      324
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      120,
+      141
+     ],
+     "top": [
+      -7,
+      324,
+      -6,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      117,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      117,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      3,
+      115,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      115,
+      142
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      2,
+      113,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      142
+     ],
+     "top": null
+    }
+   ]
+  },
+  "stand_block": {
+   "frames": [
+    "res://assets/fighters/candy_crash/stand_block/00.png",
+    "res://assets/fighters/candy_crash/stand_block/01.png",
+    "res://assets/fighters/candy_crash/stand_block/02.png",
+    "res://assets/fighters/candy_crash/stand_block/03.png",
+    "res://assets/fighters/candy_crash/stand_block/04.png",
+    "res://assets/fighters/candy_crash/stand_block/05.png",
+    "res://assets/fighters/candy_crash/stand_block/06.png",
+    "res://assets/fighters/candy_crash/stand_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "stand_block",
+   "boxes": [
+    {
+     "bbox": [
+      -132,
+      2,
+      132,
+      323
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      9,
+      132,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      3,
+      131,
+      315
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      20,
+      131,
+      214
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      4,
+      129,
+      306
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      28,
+      129,
+      218
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      5,
+      129,
+      306
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      33,
+      129,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      4,
+      128,
+      306
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      32,
+      128,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      5,
+      128,
+      305
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      33,
+      128,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      4,
+      128,
+      305
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      35,
+      128,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      5,
+      128,
+      305
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      36,
+      128,
+      220
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_block": {
+   "frames": [
+    "res://assets/fighters/candy_crash/crouch_block/00.png",
+    "res://assets/fighters/candy_crash/crouch_block/01.png",
+    "res://assets/fighters/candy_crash/crouch_block/02.png",
+    "res://assets/fighters/candy_crash/crouch_block/03.png",
+    "res://assets/fighters/candy_crash/crouch_block/04.png",
+    "res://assets/fighters/candy_crash/crouch_block/05.png",
+    "res://assets/fighters/candy_crash/crouch_block/06.png",
+    "res://assets/fighters/candy_crash/crouch_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "crouch_block",
+   "boxes": [
+    {
+     "bbox": [
+      -135,
+      1,
+      135,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      50,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      135,
+      144
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      12,
+      133,
+      299
+     ],
+     "core": [
+      -59,
+      12,
+      50,
+      299
+     ],
+     "front": [
+      72,
+      15,
+      133,
+      145
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      17,
+      131,
+      276
+     ],
+     "core": [
+      -59,
+      20,
+      51,
+      276
+     ],
+     "front": [
+      72,
+      26,
+      131,
+      145
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      18,
+      130,
+      269
+     ],
+     "core": [
+      -59,
+      23,
+      50,
+      269
+     ],
+     "front": [
+      72,
+      32,
+      130,
+      145
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      18,
+      130,
+      274
+     ],
+     "core": [
+      -59,
+      22,
+      50,
+      274
+     ],
+     "front": [
+      72,
+      30,
+      130,
+      146
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      19,
+      130,
+      272
+     ],
+     "core": [
+      -59,
+      23,
+      50,
+      272
+     ],
+     "front": [
+      72,
+      32,
+      130,
+      146
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      20,
+      130,
+      267
+     ],
+     "core": [
+      -59,
+      24,
+      50,
+      267
+     ],
+     "front": [
+      72,
+      35,
+      130,
+      146
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      21,
+      129,
+      262
+     ],
+     "core": [
+      -59,
+      26,
+      49,
+      262
+     ],
+     "front": [
+      72,
+      37,
+      129,
+      146
+     ],
+     "top": null
+    }
+   ]
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/candy_crash/elbow/00.png",
+    "res://assets/fighters/candy_crash/elbow/01.png",
+    "res://assets/fighters/candy_crash/elbow/02.png",
+    "res://assets/fighters/candy_crash/elbow/03.png",
+    "res://assets/fighters/candy_crash/elbow/04.png",
+    "res://assets/fighters/candy_crash/elbow/05.png",
+    "res://assets/fighters/candy_crash/elbow/06.png",
+    "res://assets/fighters/candy_crash/elbow/07.png",
+    "res://assets/fighters/candy_crash/elbow/08.png",
+    "res://assets/fighters/candy_crash/elbow/09.png",
+    "res://assets/fighters/candy_crash/elbow/10.png",
+    "res://assets/fighters/candy_crash/elbow/11.png",
+    "res://assets/fighters/candy_crash/elbow/12.png",
+    "res://assets/fighters/candy_crash/elbow/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "elbow",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      -4,
+      102,
+      315
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      -4,
+      102,
+      136
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      -9,
+      92,
+      310
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      11,
+      92,
+      131
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -129,
+      -13,
+      89,
+      305
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      16,
+      89,
+      123
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      -12,
+      141,
+      324
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      -12,
+      141,
+      284
+     ],
+     "top": [
+      -85,
+      324,
+      -72,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      13,
+      152,
+      336
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      16,
+      152,
+      307
+     ],
+     "top": [
+      -112,
+      324,
+      -67,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      12,
+      175,
+      347
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      45,
+      175,
+      337
+     ],
+     "top": [
+      -132,
+      324,
+      81,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      16,
+      179,
+      348
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      46,
+      179,
+      340
+     ],
+     "top": [
+      -125,
+      324,
+      91,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -121,
+      16,
+      173,
+      346
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      39,
+      173,
+      332
+     ],
+     "top": [
+      -121,
+      324,
+      96,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -115,
+      16,
+      168,
+      344
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      30,
+      168,
+      324
+     ],
+     "top": [
+      -115,
+      324,
+      84,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      4,
+      149,
+      338
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      26,
+      149,
+      323
+     ],
+     "top": [
+      -132,
+      324,
+      62,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      5,
+      144,
+      336
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      20,
+      144,
+      313
+     ],
+     "top": [
+      -126,
+      324,
+      38,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      0,
+      133,
+      330
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      15,
+      133,
+      301
+     ],
+     "top": [
+      -130,
+      324,
+      -107,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      1,
+      128,
+      328
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      9,
+      128,
+      299
+     ],
+     "top": [
+      -124,
+      324,
+      -102,
+      328
+     ]
+    }
+   ]
+  },
+  "chase": {
+   "frames": [
+    "res://assets/fighters/candy_crash/chase/00.png",
+    "res://assets/fighters/candy_crash/chase/01.png",
+    "res://assets/fighters/candy_crash/chase/02.png",
+    "res://assets/fighters/candy_crash/chase/03.png",
+    "res://assets/fighters/candy_crash/chase/04.png",
+    "res://assets/fighters/candy_crash/chase/05.png",
+    "res://assets/fighters/candy_crash/chase/06.png",
+    "res://assets/fighters/candy_crash/chase/07.png",
+    "res://assets/fighters/candy_crash/chase/08.png",
+    "res://assets/fighters/candy_crash/chase/09.png",
+    "res://assets/fighters/candy_crash/chase/10.png",
+    "res://assets/fighters/candy_crash/chase/11.png",
+    "res://assets/fighters/candy_crash/chase/12.png",
+    "res://assets/fighters/candy_crash/chase/13.png",
+    "res://assets/fighters/candy_crash/chase/14.png",
+    "res://assets/fighters/candy_crash/chase/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "chase",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      -1,
+      98,
+      321
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      0,
+      98,
+      144
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      -4,
+      91,
+      322
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      -1,
+      91,
+      145
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      -5,
+      83,
+      324
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      1,
+      83,
+      146
+     ],
+     "top": [
+      -61,
+      324,
+      -50,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -110,
+      -10,
+      87,
+      329
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      12,
+      87,
+      40
+     ],
+     "top": [
+      -43,
+      324,
+      -21,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      102,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      9,
+      102,
+      176
+     ],
+     "top": [
+      -2,
+      324,
+      -1,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      122,
+      316
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      6,
+      122,
+      184
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      10,
+      144,
+      309
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      10,
+      144,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      10,
+      144,
+      309
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      10,
+      144,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -99,
+      11,
+      137,
+      311
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      11,
+      137,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      9,
+      132,
+      313
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      9,
+      132,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      7,
+      128,
+      314
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      7,
+      128,
+      292
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      4,
+      120,
+      318
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      6,
+      120,
+      185
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      5,
+      115,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      7,
+      115,
+      185
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      3,
+      110,
+      323
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      8,
+      110,
+      186
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      324
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      9,
+      105,
+      180
+     ],
+     "top": [
+      -3,
+      324,
+      8,
+      324
+     ]
+    }
+   ]
+  },
+  "crash": {
+   "frames": [
+    "res://assets/fighters/candy_crash/crash/00.png",
+    "res://assets/fighters/candy_crash/crash/01.png",
+    "res://assets/fighters/candy_crash/crash/02.png",
+    "res://assets/fighters/candy_crash/crash/03.png",
+    "res://assets/fighters/candy_crash/crash/04.png",
+    "res://assets/fighters/candy_crash/crash/05.png",
+    "res://assets/fighters/candy_crash/crash/06.png",
+    "res://assets/fighters/candy_crash/crash/07.png",
+    "res://assets/fighters/candy_crash/crash/08.png",
+    "res://assets/fighters/candy_crash/crash/09.png",
+    "res://assets/fighters/candy_crash/crash/10.png",
+    "res://assets/fighters/candy_crash/crash/11.png",
+    "res://assets/fighters/candy_crash/crash/12.png",
+    "res://assets/fighters/candy_crash/crash/13.png",
+    "res://assets/fighters/candy_crash/crash/14.png",
+    "res://assets/fighters/candy_crash/crash/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "crash",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      -2,
+      99,
+      322
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      -2,
+      99,
+      141
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      -16,
+      66,
+      326
+     ],
+     "core": [
+      -59,
+      -16,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -42,
+      324,
+      -29,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -145,
+      -18,
+      61,
+      327
+     ],
+     "core": [
+      -59,
+      -18,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -43,
+      324,
+      -29,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -151,
+      -20,
+      55,
+      327
+     ],
+     "core": [
+      -59,
+      -20,
+      55,
+      327
+     ],
+     "front": null,
+     "top": [
+      -43,
+      324,
+      -30,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      0,
+      168,
+      309
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      21,
+      168,
+      298
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      4,
+      198,
+      310
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      39,
+      198,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      8,
+      228,
+      314
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      55,
+      228,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      10,
+      250,
+      315
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      66,
+      250,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      9,
+      243,
+      313
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      60,
+      243,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      7,
+      236,
+      311
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      55,
+      236,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      5,
+      190,
+      316
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      38,
+      190,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      4,
+      185,
+      315
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      35,
+      185,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      3,
+      177,
+      314
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      30,
+      177,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      1,
+      135,
+      326
+     ],
+     "core": [
+      -59,
+      56,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      13,
+      135,
+      300
+     ],
+     "top": [
+      -122,
+      324,
+      -105,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      1,
+      128,
+      328
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      9,
+      128,
+      299
+     ],
+     "top": [
+      -124,
+      324,
+      -102,
+      328
+     ]
+    }
+   ]
+  },
+  "exchange": {
+   "frames": [
+    "res://assets/fighters/candy_crash/exchange/00.png",
+    "res://assets/fighters/candy_crash/exchange/01.png",
+    "res://assets/fighters/candy_crash/exchange/02.png",
+    "res://assets/fighters/candy_crash/exchange/03.png",
+    "res://assets/fighters/candy_crash/exchange/04.png",
+    "res://assets/fighters/candy_crash/exchange/05.png",
+    "res://assets/fighters/candy_crash/exchange/06.png",
+    "res://assets/fighters/candy_crash/exchange/07.png",
+    "res://assets/fighters/candy_crash/exchange/08.png",
+    "res://assets/fighters/candy_crash/exchange/09.png",
+    "res://assets/fighters/candy_crash/exchange/10.png",
+    "res://assets/fighters/candy_crash/exchange/11.png",
+    "res://assets/fighters/candy_crash/exchange/12.png",
+    "res://assets/fighters/candy_crash/exchange/13.png",
+    "res://assets/fighters/candy_crash/exchange/14.png",
+    "res://assets/fighters/candy_crash/exchange/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "exchange",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -102,
+      1,
+      108,
+      316
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      3,
+      108,
+      146
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      -4,
+      109,
+      310
+     ],
+     "core": [
+      -59,
+      -1,
+      51,
+      310
+     ],
+     "front": [
+      72,
+      6,
+      109,
+      148
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      -10,
+      111,
+      305
+     ],
+     "core": [
+      -59,
+      -6,
+      57,
+      305
+     ],
+     "front": [
+      72,
+      9,
+      111,
+      151
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -173,
+      -18,
+      157,
+      300
+     ],
+     "core": [
+      -59,
+      -15,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      27,
+      157,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      -4,
+      139,
+      313
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      14,
+      139,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      -3,
+      120,
+      346
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      -3,
+      120,
+      296
+     ],
+     "top": [
+      -98,
+      324,
+      -50,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      -12,
+      125,
+      370
+     ],
+     "core": [
+      -59,
+      -11,
+      59,
+      370
+     ],
+     "front": [
+      72,
+      -10,
+      125,
+      311
+     ],
+     "top": [
+      -48,
+      324,
+      3,
+      370
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      -12,
+      125,
+      370
+     ],
+     "core": [
+      -59,
+      -11,
+      59,
+      370
+     ],
+     "front": [
+      72,
+      -10,
+      125,
+      311
+     ],
+     "top": [
+      -48,
+      324,
+      3,
+      370
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      -11,
+      123,
+      366
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      366
+     ],
+     "front": [
+      72,
+      -11,
+      123,
+      311
+     ],
+     "top": [
+      -60,
+      324,
+      -13,
+      366
+     ]
+    },
+    {
+     "bbox": [
+      -122,
+      -9,
+      121,
+      361
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      361
+     ],
+     "front": [
+      72,
+      -9,
+      121,
+      311
+     ],
+     "top": [
+      -73,
+      324,
+      -27,
+      361
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      -6,
+      121,
+      354
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      -6,
+      121,
+      303
+     ],
+     "top": [
+      -85,
+      324,
+      -39,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      -3,
+      118,
+      350
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      -3,
+      118,
+      301
+     ],
+     "top": [
+      -94,
+      324,
+      -49,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -111,
+      1,
+      117,
+      344
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      1,
+      117,
+      302
+     ],
+     "top": [
+      -107,
+      324,
+      -60,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -118,
+      5,
+      120,
+      336
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      5,
+      120,
+      300
+     ],
+     "top": [
+      -117,
+      324,
+      -75,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      1,
+      128,
+      328
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      9,
+      128,
+      299
+     ],
+     "top": [
+      -124,
+      324,
+      -102,
+      328
+     ]
+    }
+   ]
+  },
+  "reflect": {
+   "frames": [
+    "res://assets/fighters/candy_crash/reflect/00.png",
+    "res://assets/fighters/candy_crash/reflect/01.png",
+    "res://assets/fighters/candy_crash/reflect/02.png",
+    "res://assets/fighters/candy_crash/reflect/03.png",
+    "res://assets/fighters/candy_crash/reflect/04.png",
+    "res://assets/fighters/candy_crash/reflect/05.png",
+    "res://assets/fighters/candy_crash/reflect/06.png",
+    "res://assets/fighters/candy_crash/reflect/07.png",
+    "res://assets/fighters/candy_crash/reflect/08.png",
+    "res://assets/fighters/candy_crash/reflect/09.png",
+    "res://assets/fighters/candy_crash/reflect/10.png",
+    "res://assets/fighters/candy_crash/reflect/11.png",
+    "res://assets/fighters/candy_crash/reflect/12.png",
+    "res://assets/fighters/candy_crash/reflect/13.png",
+    "res://assets/fighters/candy_crash/reflect/14.png",
+    "res://assets/fighters/candy_crash/reflect/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "reflect",
+   "boxes": [
+    {
+     "bbox": [
+      -106,
+      1,
+      105,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      1,
+      105,
+      143
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      -2,
+      107,
+      321
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      -2,
+      107,
+      139
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      -5,
+      109,
+      320
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      -5,
+      109,
+      136
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      -7,
+      109,
+      320
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      -7,
+      109,
+      133
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      -10,
+      111,
+      318
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      -10,
+      111,
+      129
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      -3,
+      107,
+      321
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      -3,
+      107,
+      139
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      0,
+      100,
+      321
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      9,
+      100,
+      153
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      -7,
+      98,
+      321
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      19,
+      98,
+      167
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      -10,
+      136,
+      320
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      34,
+      136,
+      233
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -9,
+      136,
+      318
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      30,
+      136,
+      232
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -162,
+      -8,
+      135,
+      317
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      26,
+      135,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      -6,
+      135,
+      316
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      24,
+      135,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      -5,
+      134,
+      314
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      20,
+      134,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      -2,
+      134,
+      318
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      17,
+      134,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      133,
+      321
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      14,
+      133,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      2,
+      132,
+      323
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      9,
+      132,
+      295
+     ],
+     "top": null
+    }
+   ]
+  },
+  "surge": {
+   "frames": [
+    "res://assets/fighters/candy_crash/surge/00.png",
+    "res://assets/fighters/candy_crash/surge/01.png",
+    "res://assets/fighters/candy_crash/surge/02.png",
+    "res://assets/fighters/candy_crash/surge/03.png",
+    "res://assets/fighters/candy_crash/surge/04.png",
+    "res://assets/fighters/candy_crash/surge/05.png",
+    "res://assets/fighters/candy_crash/surge/06.png",
+    "res://assets/fighters/candy_crash/surge/07.png",
+    "res://assets/fighters/candy_crash/surge/08.png",
+    "res://assets/fighters/candy_crash/surge/09.png",
+    "res://assets/fighters/candy_crash/surge/10.png",
+    "res://assets/fighters/candy_crash/surge/11.png",
+    "res://assets/fighters/candy_crash/surge/12.png",
+    "res://assets/fighters/candy_crash/surge/13.png",
+    "res://assets/fighters/candy_crash/surge/14.png",
+    "res://assets/fighters/candy_crash/surge/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": true,
+   "total": 34,
+   "desc": "surge",
+   "boxes": [
+    {
+     "bbox": [
+      -112,
+      2,
+      111,
+      336
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      2,
+      111,
+      150
+     ],
+     "top": [
+      -50,
+      324,
+      -4,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      2,
+      112,
+      338
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      2,
+      112,
+      151
+     ],
+     "top": [
+      -50,
+      324,
+      -2,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      2,
+      111,
+      343
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      2,
+      111,
+      154
+     ],
+     "top": [
+      -53,
+      324,
+      1,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      2,
+      112,
+      345
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      2,
+      112,
+      155
+     ],
+     "top": [
+      -53,
+      324,
+      2,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      2,
+      113,
+      347
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      156
+     ],
+     "top": [
+      -53,
+      324,
+      2,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      1,
+      112,
+      352
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      1,
+      112,
+      157
+     ],
+     "top": [
+      -54,
+      324,
+      2,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      2,
+      113,
+      354
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      354
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      158
+     ],
+     "top": [
+      -54,
+      324,
+      2,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      2,
+      113,
+      354
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      354
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      158
+     ],
+     "top": [
+      -54,
+      324,
+      2,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -115,
+      2,
+      114,
+      352
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      2,
+      114,
+      157
+     ],
+     "top": [
+      -54,
+      324,
+      2,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -115,
+      2,
+      114,
+      352
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      2,
+      114,
+      157
+     ],
+     "top": [
+      -54,
+      324,
+      2,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -115,
+      1,
+      114,
+      349
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      1,
+      114,
+      156
+     ],
+     "top": [
+      -54,
+      324,
+      2,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      2,
+      114,
+      346
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      2,
+      114,
+      155
+     ],
+     "top": [
+      -53,
+      324,
+      3,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      2,
+      113,
+      344
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      154
+     ],
+     "top": [
+      -53,
+      324,
+      3,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      2,
+      113,
+      342
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      2,
+      113,
+      153
+     ],
+     "top": [
+      -53,
+      324,
+      0,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      2,
+      112,
+      338
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      2,
+      112,
+      151
+     ],
+     "top": [
+      -50,
+      324,
+      -2,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      2,
+      111,
+      336
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      2,
+      111,
+      150
+     ],
+     "top": [
+      -50,
+      324,
+      -4,
+      336
+     ]
+    }
+   ]
+  }
+ },
+ "specials": [
+  {
+   "clip": "skate_slap",
+   "name": "Skate Slap",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "grind_slide",
+   "name": "Grind Slide",
+   "command": "66M",
+   "tier": "regular",
+   "startup": 5,
+   "active": 10,
+   "recovery": 14,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 5
+  },
+  {
+   "clip": "flip_trick",
+   "name": "Flip Trick",
+   "command": "236K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "divekick",
+   "air_only": true,
+   "tele_at": 6
+  },
+  {
+   "clip": "neon_rise",
+   "name": "Neon Rise",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 8,
+   "recovery": 20,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7
+  },
+  {
+   "clip": "glitch_warp",
+   "name": "Glitch Warp",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 8,
+   "active": 0,
+   "recovery": 16,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8
+  },
+  {
+   "clip": "spray_blind",
+   "name": "Spray Blind",
+   "command": "214L",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "gucci_gang",
+   "name": "Gucci Gang",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "the_hype_train",
+   "name": "The Hype Train",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 5,
+   "active": 10,
+   "recovery": 14,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 5
+  },
+  {
+   "clip": "the_viral_drop",
+   "name": "The Viral Drop",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 32,
+   "active": 12,
+   "recovery": 10,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 32
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 5,
+   "active": 4,
+   "recovery": 12,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 7,
+   "active": 4,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 10,
+   "active": 5,
+   "recovery": 16,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 8,
+   "active": 4,
+   "recovery": 16,
+   "level": "low",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 10,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 4,
+   "active": 6,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 8,
+   "active": 8,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5M": {
+   "clip": "elbow",
+   "startup": 5,
+   "active": 4,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  }
+ },
+ "fx": {},
+ "style": {
+  "name": "Hype Cycle",
+  "cost": 500,
+  "steps": [
+   "skate_slap",
+   "grind_slide",
+   "neon_rise"
+  ]
+ },
+ "portrait": {
+  "x": 138,
+  "y": 101,
+  "s": 168
+ },
+ "generated": true,
+ "size_locked": true,
+ "generated_cels": true
+}

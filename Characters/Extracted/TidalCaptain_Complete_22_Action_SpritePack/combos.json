@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Deckhand Low Tide",
+    "sequence": "2L > 5L > 5H xx [Slide Deck]",
+    "starting_condition": "",
+    "timing_and_requirements": "links 4f/5f; slide cancel \u22647f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 2,
+    "name": "Rubber Boat Bounce",
+    "sequence": "[Toy Toss] > 66 > 5H > [Anchor Kick]",
+    "starting_condition": "",
+    "timing_and_requirements": "boat bounce confirm \u22648f; dash link \u22646f; kick cancel \u22647f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 3,
+    "name": "Wavebreaker",
+    "sequence": "j.H > 5L > 5H xx [Rising Wave]",
+    "starting_condition": "",
+    "timing_and_requirements": "landing link 5f; anti-air follow-up \u22646f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 4,
+    "name": "Bubble Pop Cross",
+    "sequence": "[Bubble Warp] > 6L > 5H xx [Anchor Kick]",
+    "starting_condition": "",
+    "timing_and_requirements": "exit link 4f; kick cancel \u22647f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 5,
+    "name": "Harpoon Reel-In",
+    "sequence": "[Harpoon Hook] > 5L > 5H xx [Slide Deck]",
+    "starting_condition": "",
+    "timing_and_requirements": "pull-in must connect; link 5f; slide cancel \u22647f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 6,
+    "name": "Slippery Harbor",
+    "sequence": "66 > 2L > 2H xx [Slide Deck] > 5L",
+    "starting_condition": "",
+    "timing_and_requirements": "sweep confirm \u22645f; slide link \u22647f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 7,
+    "name": "Anchor from Above",
+    "sequence": "j.L > j.H > 5L xx [Harpoon Hook]",
+    "starting_condition": "",
+    "timing_and_requirements": "air link 4f; hook cancel \u22646f after landing.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 8,
+    "name": "Yacht Party Wake",
+    "sequence": "5L > 5H xx SP-[The Yacht Party]",
+    "starting_condition": "",
+    "timing_and_requirements": "confirm \u22646f; 1 super bar; submarine becomes a screen-control setup.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 9,
+    "name": "Neon Slick Spill",
+    "sequence": "2L > 5H xx SP-[Neon Aquarium]",
+    "starting_condition": "",
+    "timing_and_requirements": "cancel \u22646f; setup ender; follow-up requires a fresh slip/confirm, not assumed guaranteed.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 10,
+    "name": "Deep Dive Descent",
+    "sequence": "[Toy Toss] (bounce confirm) > 5H xx ULT-[Deep Dive]",
+    "starting_condition": "",
+    "timing_and_requirements": "bounce link \u22647f; finisher meter and cinematic lock required.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  }
+]

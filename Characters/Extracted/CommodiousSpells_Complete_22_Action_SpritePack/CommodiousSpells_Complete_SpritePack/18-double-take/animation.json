@@ -1,0 +1,28 @@
+{
+  "action": "DoubleTake",
+  "folder": "18-double-take",
+  "frame_count": 8,
+  "description": "cast mirrored silhouette a short distance to right, reach toward it, dissolve into violet shards, empty mirrored silhouette, reform from it, step out and reset; same local root, only ONE actual body each cel, reflection is transparent abstract silhouette",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    80,
+    90,
+    65,
+    55,
+    65,
+    75,
+    90,
+    110
+  ],
+  "frames": [
+    "18-double-take/frames/CommodiousSpells_DoubleTake_001.png",
+    "18-double-take/frames/CommodiousSpells_DoubleTake_002.png",
+    "18-double-take/frames/CommodiousSpells_DoubleTake_003.png",
+    "18-double-take/frames/CommodiousSpells_DoubleTake_004.png",
+    "18-double-take/frames/CommodiousSpells_DoubleTake_005.png",
+    "18-double-take/frames/CommodiousSpells_DoubleTake_006.png",
+    "18-double-take/frames/CommodiousSpells_DoubleTake_007.png",
+    "18-double-take/frames/CommodiousSpells_DoubleTake_008.png"
+  ]
+}

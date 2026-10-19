@@ -1,0 +1,24 @@
+{
+  "action": "BorrowedFaceReversion",
+  "folder": "20-borrowed-face/reversion",
+  "frame_count": 6,
+  "description": "return from opponent-copy super: start with blank violet mirrored humanoid silhouette, shards peel away, Commodious facial identity and locs reappear, coat returns, locs settle, confident guard; do not depict any specific opponent",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    80,
+    80,
+    80,
+    90,
+    100,
+    120
+  ],
+  "frames": [
+    "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_001.png",
+    "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_002.png",
+    "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_003.png",
+    "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_004.png",
+    "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_005.png",
+    "20-borrowed-face/reversion/frames/CommodiousSpells_BorrowedFaceReversion_006.png"
+  ]
+}

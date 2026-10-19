@@ -1,0 +1,148 @@
+﻿Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+== byte_brawler
+  5L                         strike    normal    su/ac/rc=3/2/9 dmg=26 reach hit=60..180 
+  5H                         strike    normal    su/ac/rc=12/3/14 dmg=63 reach hit=60..180 
+  2L                         strike    normal    su/ac/rc=6/6/11 dmg=22 reach hit=60..180 
+  5K                         strike    normal    su/ac/rc=6/6/11 dmg=35 reach hit=60..180 
+  jL                         strike    normal    su/ac/rc=3/2/9 dmg=28 reach hit=60..180 
+  jH                         strike    normal    su/ac/rc=12/3/14 dmg=54 reach hit=60..180 
+  jK                         strike    normal    su/ac/rc=3/2/9 dmg=33 reach hit=60..180 
+  2H                         strike    normal    su/ac/rc=12/3/14 dmg=58 reach hit=60..180 
+  2K                         strike    normal    su/ac/rc=6/6/11 dmg=39 reach hit=60..180 
+  Viral Upload               projectile super     su/ac/rc=12/6/23 dmg=216 reach hit=60..520 
+  The Trendsetter            projectile super     su/ac/rc=20/0/21 dmg=216 reach hit=60..520 
+  Global Sync                strike    finisher  su/ac/rc=38/12/9 dmg=394 reach hit=60..150 
+  Byte Kick                  strike    regular   su/ac/rc=6/5/18 dmg=75 reach hit=60..180 
+  Console Parry              parry     regular   su/ac/rc=5/2/20 dmg=0 reach hit=- (utility) fx=
+  Retro Uppercut             rising    regular   su/ac/rc=7/7/22 dmg=84 reach hit=60..180 
+  Grid Sweep                 strike    regular   su/ac/rc=8/6/24 dmg=75 reach hit=60..180 
+  Web Dash                   dash      regular   su/ac/rc=5/8/15 dmg=61 reach hit=60..280 
+  Data Stream                teleport  regular   su/ac/rc=8/0/28 dmg=0 reach hit=- (utility) fx=teleport
+== iron_bastion
+  5L                         strike    normal    su/ac/rc=9/3/11 dmg=31 reach hit=60..240 
+  5H                         strike    normal    su/ac/rc=9/6/8 dmg=76 reach hit=60..210 
+  2L                         strike    normal    su/ac/rc=9/3/11 dmg=26 reach hit=60..240 
+  5K                         strike    normal    su/ac/rc=9/3/11 dmg=42 reach hit=60..240 
+  jL                         strike    normal    su/ac/rc=9/3/11 dmg=33 reach hit=60..240 
+  jH                         strike    normal    su/ac/rc=9/6/8 dmg=64 reach hit=60..210 
+  jK                         strike    normal    su/ac/rc=9/3/11 dmg=40 reach hit=60..240 
+  2H                         strike    normal    su/ac/rc=9/6/8 dmg=69 reach hit=60..210 
+  2K                         strike    normal    su/ac/rc=9/3/11 dmg=47 reach hit=60..240 
+  Bulletproof                buff      super     su/ac/rc=20/0/21 dmg=0 reach hit=- (utility) fx=buff
+  Vanguard Strike            dash      super     su/ac/rc=20/7/14 dmg=257 reach hit=60..280 
+  The Gold Mine              strike    finisher  su/ac/rc=29/10/20 dmg=470 reach hit=60..180 
+  Shield Charge              dash      regular   su/ac/rc=8/4/11 dmg=72 reach hit=60..210 
+  Basement Slam              strike    regular   su/ac/rc=8/4/11 dmg=89 reach hit=60..180 
+  Club Sweep                 strike    regular   su/ac/rc=8/4/11 dmg=89 reach hit=60..240 
+  Riot Uppercut              rising    regular   su/ac/rc=8/4/11 dmg=100 reach hit=60..150 
+  Tactical Stomp             projectile regular   su/ac/rc=8/4/11 dmg=78 reach hit=60..520 
+  Iron Stand                 teleport  regular   su/ac/rc=8/0/15 dmg=0 reach hit=- (utility) fx=teleport
+== sauce_boss
+  5L                         strike    normal    su/ac/rc=4/8/4 dmg=28 reach hit=60..240 
+  5H                         strike    normal    su/ac/rc=20/10/10 dmg=68 reach hit=60..240 
+  2L                         strike    normal    su/ac/rc=15/10/5 dmg=24 reach hit=60..210 
+  5K                         strike    normal    su/ac/rc=15/10/5 dmg=38 reach hit=60..210 
+  jL                         strike    normal    su/ac/rc=4/8/4 dmg=30 reach hit=60..240 
+  jH                         strike    normal    su/ac/rc=20/10/10 dmg=0 reach hit=-   <<<< NEVER CONNECTS
+  jK                         strike    normal    su/ac/rc=4/8/4 dmg=36 reach hit=60..240 
+  2H                         strike    normal    su/ac/rc=20/10/10 dmg=62 reach hit=60..240 
+  2K                         strike    normal    su/ac/rc=15/10/5 dmg=42 reach hit=60..210 
+  The Feast                  grab      super     su/ac/rc=30/10/20 dmg=260 reach hit=60..210 
+  Heavy Market               projectile super     su/ac/rc=27/9/19 dmg=230 reach hit=60..520 
+  The Masterpiece            strike    finisher  su/ac/rc=45/16/29 dmg=420 reach hit=60..210 
+  Tenderizer                 strike    regular   su/ac/rc=14/7/19 dmg=80 reach hit=60..180 
+  Platter Slide              dash      regular   su/ac/rc=10/5/15 dmg=65 reach hit=60..210 
+  Cleaver Sweep              strike    regular   su/ac/rc=14/7/19 dmg=80 reach hit=60..210 
+  Kitchen Rise               grab      regular   su/ac/rc=14/7/19 dmg=120 reach hit=60..210 
+  Order Up                   parry     regular   su/ac/rc=10/0/20 dmg=0 reach hit=- (utility) fx=
+  Smoke Screen               teleport  regular   su/ac/rc=14/0/26 dmg=0 reach hit=- (utility) fx=teleport
+== nocturne
+  5L                         strike    normal    su/ac/rc=5/2/6 dmg=28 reach hit=60..280 
+  5H                         strike    normal    su/ac/rc=9/12/7 dmg=68 reach hit=60..180 
+  2L                         strike    normal    su/ac/rc=5/2/6 dmg=24 reach hit=60..280 
+  5K                         strike    normal    su/ac/rc=9/12/7 dmg=38 reach hit=60..180 
+  jL                         strike    normal    su/ac/rc=0/3/18 dmg=30 reach hit=60..210 
+  jH                         strike    normal    su/ac/rc=0/3/18 dmg=58 reach hit=60..210 
+  jK                         strike    normal    su/ac/rc=0/3/18 dmg=36 reach hit=60..210 
+  2H                         strike    normal    su/ac/rc=9/12/7 dmg=62 reach hit=60..180 
+  2K                         strike    normal    su/ac/rc=5/2/6 dmg=42 reach hit=60..280 
+  The Narcissist             strike    finisher  su/ac/rc=24/4/40 dmg=420 reach hit=60..240 
+  Rage Subgenre              buff      super     su/ac/rc=16/0/20 dmg=0 reach hit=- (utility) fx=buff
+  Crimson Stage              projectile super     su/ac/rc=18/12/28 dmg=230 reach hit=60..520 
+  Fang Slash                 strike    regular   su/ac/rc=6/3/12 dmg=80 reach hit=60..240 
+  Shadow Step                teleport  regular   su/ac/rc=5/0/12 dmg=0 reach hit=- (utility) fx=teleport
+  Vamp Kick                  divekick  regular   su/ac/rc=8/6/16 dmg=80 reach hit=60..240 
+  Goth Uppercut              rising    regular   su/ac/rc=7/5/23 dmg=90 reach hit=60..150 
+  Low Spikes                 projectile regular   su/ac/rc=14/12/18 dmg=70 reach hit=60..520 
+  Mist Displace              teleport  regular   su/ac/rc=4/0/14 dmg=0 reach hit=- (utility) fx=teleport
+== silent_verse
+  5L                         strike    normal    su/ac/rc=5/2/6 dmg=28 reach hit=60..210 
+  5H                         strike    normal    su/ac/rc=10/10/10 dmg=68 reach hit=60..150 
+  2L                         strike    normal    su/ac/rc=11/3/12 dmg=24 reach hit=60..210 
+  5K                         strike    normal    su/ac/rc=11/3/12 dmg=38 reach hit=60..210 
+  jL                         strike    normal    su/ac/rc=5/2/6 dmg=30 reach hit=60..210 
+  jH                         strike    normal    su/ac/rc=10/10/10 dmg=58 reach hit=60..150 
+  jK                         strike    normal    su/ac/rc=5/2/6 dmg=36 reach hit=60..210 
+  2H                         strike    normal    su/ac/rc=10/10/10 dmg=62 reach hit=60..150 
+  2K                         strike    normal    su/ac/rc=11/3/12 dmg=42 reach hit=60..210 
+  The Pulitzer               strike    super     su/ac/rc=7/18/17 dmg=230 reach hit=60..210 
+  Control The Narrative      buff      super     su/ac/rc=18/0/38 dmg=0 reach hit=- (utility) fx=buff
+  The Masterpiece            strike    finisher  su/ac/rc=43/12/53 dmg=420 reach hit=60..180 
+  Poetic Jab                 strike    regular   su/ac/rc=4/4/8 dmg=80 reach hit=60..240 
+  Low Stance                 dash      regular   su/ac/rc=6/0/26 dmg=0 reach hit=-   <<<< NEVER CONNECTS
+  Acrobatic Flip             rising    regular   su/ac/rc=8/8/22 dmg=90 reach hit=60..150 
+  Zen Palm                   projectile regular   su/ac/rc=8/7/14 dmg=70 reach hit=60..520 
+  Focus Guard                parry     regular   su/ac/rc=7/2/15 dmg=0 reach hit=- (utility) fx=
+  Verse Shift                teleport  regular   su/ac/rc=8/0/25 dmg=0 reach hit=- (utility) fx=teleport
+== tidal_captain
+  5L                         strike    normal    su/ac/rc=5/2/7 dmg=26 reach hit=60..180 
+  5H                         strike    normal    su/ac/rc=9/6/14 dmg=63 reach hit=60..180 
+  2L                         strike    normal    su/ac/rc=6/3/14 dmg=22 reach hit=60..180 
+  5K                         strike    normal    su/ac/rc=6/3/14 dmg=35 reach hit=60..180 
+  jL                         strike    normal    su/ac/rc=5/2/7 dmg=28 reach hit=60..180 
+  jH                         strike    normal    su/ac/rc=9/6/14 dmg=54 reach hit=60..180 
+  jK                         strike    normal    su/ac/rc=5/2/7 dmg=33 reach hit=60..180 
+  2H                         strike    normal    su/ac/rc=9/6/14 dmg=58 reach hit=60..180 
+  2K                         strike    normal    su/ac/rc=6/3/14 dmg=39 reach hit=60..180 
+  The Yacht Party            projectile super     su/ac/rc=20/0/21 dmg=216 reach hit=60..520 
+  Neon Aquarium              projectile super     su/ac/rc=18/0/23 dmg=216 reach hit=60..520 
+  Deep Dive                  strike    finisher  su/ac/rc=38/12/18 dmg=394 reach hit=60..150 
+  Harpoon Hook               grab      regular   su/ac/rc=11/5/20 dmg=112 reach hit=60..210 
+  Anchor Kick                strike    regular   su/ac/rc=10/7/18 dmg=75 reach hit=60..210 
+  Slide Deck                 dash      regular   su/ac/rc=6/12/14 dmg=61 reach hit=60..320 
+  Toy Toss                   projectile regular   su/ac/rc=10/4/20 dmg=65 reach hit=60..520 
+  Rising Wave                rising    regular   su/ac/rc=7/8/22 dmg=84 reach hit=60..150 
+  Bubble Warp                teleport  regular   su/ac/rc=10/0/25 dmg=0 reach hit=- (utility) fx=teleport
+== commodious_spells
+  5L                         strike    normal    su/ac/rc=5/4/4 dmg=28 reach hit=60..210 
+  5H                         strike    normal    su/ac/rc=15/4/13 dmg=68 reach hit=60..180 
+  2L                         strike    normal    su/ac/rc=5/4/4 dmg=24 reach hit=60..210 
+  5K                         strike    normal    su/ac/rc=15/4/13 dmg=38 reach hit=60..180 
+  jL                         strike    normal    su/ac/rc=19/9/6 dmg=0 reach hit=-   <<<< NEVER CONNECTS
+  jH                         strike    normal    su/ac/rc=19/9/6 dmg=0 reach hit=-   <<<< NEVER CONNECTS
+  jK                         strike    normal    su/ac/rc=19/9/6 dmg=0 reach hit=-   <<<< NEVER CONNECTS
+  2H                         strike    normal    su/ac/rc=15/4/13 dmg=62 reach hit=60..180 
+  2K                         strike    normal    su/ac/rc=5/4/4 dmg=42 reach hit=60..210 
+  Borrowed Face Activation   buff      super     su/ac/rc=19/0/19 dmg=0 reach hit=- (utility) fx=buff
+  Dread Constellation        strike    super     su/ac/rc=46/16/30 dmg=230 reach hit=60..210 
+  House Of Many Faces        strike    finisher  su/ac/rc=87/31/56 dmg=420 reach hit=60..280 
+  Dread Lash                 strike    regular   su/ac/rc=12/6/18 dmg=80 reach hit=60..240 
+  Mirror Step                teleport  regular   su/ac/rc=7/0/15 dmg=0 reach hit=- (utility) fx=teleport
+  Rune Palm                  projectile regular   su/ac/rc=12/6/19 dmg=70 reach hit=60..520 
+  Crossfade Lift             rising    regular   su/ac/rc=12/6/17 dmg=90 reach hit=60..180 
+  Identity Guard             parry     regular   su/ac/rc=9/0/18 dmg=0 reach hit=- (utility) fx=
+  Double Take                teleport  regular   su/ac/rc=12/0/25 dmg=0 reach hit=- (utility) fx=teleport
+MOVES=126  NEVER_CONNECT=5
+Godot_v4.7.2-stable_win64_console.exe : WARNING: 7572 ObjectDB instances were leaked at exit (run with `--verbose` for 
+details).
+At C:\Users\jcruz\AppData\Local\Temp\ps-script-29c189ce-1526-43b6-8e27-18927783a59e.ps1:109 char:107
++ ... t).Trim(); (& $g --headless --path game --script res://tests/move_aud ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: 7572 O...` for details).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 4 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+

@@ -1,0 +1,20 @@
+{
+  "action": "Crouch",
+  "folder": "03-crouch",
+  "frame_count": 4,
+  "description": "lower into compact guarded crouch, hands framing face, locs coil above floor, hold then prepare to rise",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    83,
+    83,
+    83,
+    83
+  ],
+  "frames": [
+    "03-crouch/frames/CommodiousSpells_Crouch_001.png",
+    "03-crouch/frames/CommodiousSpells_Crouch_002.png",
+    "03-crouch/frames/CommodiousSpells_Crouch_003.png",
+    "03-crouch/frames/CommodiousSpells_Crouch_004.png"
+  ]
+}

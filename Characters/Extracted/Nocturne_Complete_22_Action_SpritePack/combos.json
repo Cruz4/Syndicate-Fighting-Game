@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Crimson Opening",
+    "sequence": "j.H > 5L > 5H xx [Fang Slash]",
+    "timing_and_requirements": "landing link 4f; slash cancel \u22646f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 2,
+    "name": "Bat-Through Crossup",
+    "sequence": "66 > 6L xx [Shadow Step] > 5L > 5H",
+    "timing_and_requirements": "pass-through side switch; exit link \u22644f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 3,
+    "name": "Gothic Launch",
+    "sequence": "2H xx [Goth Uppercut] > j.H > [Vamp Kick]",
+    "timing_and_requirements": "jump-cancel \u22643f; divekick follow-up \u22645f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 4,
+    "name": "Nightfall Trap",
+    "sequence": "2L > 5H xx [Low Spikes] > 66 > 2L",
+    "timing_and_requirements": "trap pop-up link 6f; dash follow-up before crystal recovery.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 5,
+    "name": "Mist Reversal",
+    "sequence": "[Mist Displace] > j.L > j.H > 5L",
+    "timing_and_requirements": "teleport entry must hit; air link 4f; landing link 5f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 6,
+    "name": "Raven Rush",
+    "sequence": "j.H > 2L > 5H xx [Shadow Step] > 6H",
+    "timing_and_requirements": "cross-up exit link \u22644f; heavy confirm \u22645f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 7,
+    "name": "Fang-and-Flight",
+    "sequence": "5L > 5L > 5H xx [Goth Uppercut] > j.H",
+    "timing_and_requirements": "light links 3f; launch cancel \u22647f.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 8,
+    "name": "Rage Crescendo",
+    "sequence": "j.H > 5L > 5H xx SP-[Rage Subgenre]",
+    "timing_and_requirements": "confirm \u22646f; buff-end route, leech/speed effect begins after the string.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 9,
+    "name": "Crimson Stage Dive",
+    "sequence": "[Goth Uppercut] > j.H > SP-[Crimson Stage]",
+    "timing_and_requirements": "juggle link \u22644f; super cancel \u22645f; 1 bar.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  },
+  {
+    "id": 10,
+    "name": "Narcissist's Finale",
+    "sequence": "2L > 5H xx ULT-[The Narcissist]",
+    "timing_and_requirements": "confirm \u22646f; finisher meter and cinematic lock required.",
+    "simulation_hz": 60,
+    "verified_in_engine": false
+  }
+]

@@ -1,0 +1,1769 @@
+{
+  "character_frame_count": 164,
+  "frames": [
+    {
+      "file": "01-idle/frames/SilentVerse_Idle_001.png",
+      "sha256": "20860a0f3c30469ae2390c9e5f95c74ab1bb6b782b0280bc4834e0d42b31edbf",
+      "alpha_bbox": [
+        159,
+        122,
+        357,
+        415
+      ]
+    },
+    {
+      "file": "01-idle/frames/SilentVerse_Idle_002.png",
+      "sha256": "922fb23386d218e095fb1b7ce2d0c570ac41ed40e3bebd5bb013f1b5b39fa44b",
+      "alpha_bbox": [
+        124,
+        124,
+        358,
+        427
+      ]
+    },
+    {
+      "file": "01-idle/frames/SilentVerse_Idle_003.png",
+      "sha256": "c491f8de7b9be4d7cbbe4ccf9eeda7e2071ce2f9fabda17e7a9b98fd85d3386a",
+      "alpha_bbox": [
+        126,
+        124,
+        358,
+        428
+      ]
+    },
+    {
+      "file": "01-idle/frames/SilentVerse_Idle_004.png",
+      "sha256": "1ba40664c1ad5d81f96877c6753737d685ab42caa258d5e5aa901a7a949ca886",
+      "alpha_bbox": [
+        124,
+        125,
+        376,
+        430
+      ]
+    },
+    {
+      "file": "01-idle/frames/SilentVerse_Idle_005.png",
+      "sha256": "505a6b694b23cc367b0507e0ef6543c0f9f536393118881cdc392a84c534fb16",
+      "alpha_bbox": [
+        159,
+        130,
+        357,
+        422
+      ]
+    },
+    {
+      "file": "01-idle/frames/SilentVerse_Idle_006.png",
+      "sha256": "15de3e05f4e8fc725c50eb2eaf1a5ee3d371e84cc5f92563b275a56c2875ed25",
+      "alpha_bbox": [
+        125,
+        140,
+        357,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/SilentVerse_Idle_007.png",
+      "sha256": "e31983cb8d05dee1647670f186f63650e6d6202daf50c5e77258a9d81efad571",
+      "alpha_bbox": [
+        119,
+        130,
+        358,
+        431
+      ]
+    },
+    {
+      "file": "01-idle/frames/SilentVerse_Idle_008.png",
+      "sha256": "247e5a7fc98393876c463cda6f50ca15b5181bc9ceca58dde927fa69174e60e9",
+      "alpha_bbox": [
+        125,
+        130,
+        376,
+        431
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/SilentVerse_WalkForward_001.png",
+      "sha256": "09cd64876946b2eb4cbebeb0ad22e446b2f63798cc632716337c7a67258b4713",
+      "alpha_bbox": [
+        166,
+        131,
+        372,
+        431
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/SilentVerse_WalkForward_002.png",
+      "sha256": "fa869aa6ae121e49064ef7401cabc8c8bd60dc4d0b03ad83199db33f6909d6bd",
+      "alpha_bbox": [
+        151,
+        131,
+        391,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/SilentVerse_WalkForward_003.png",
+      "sha256": "c17bced02821422b0690d134fea2c7bc281b9642c5d521f327e73fac9d1d994d",
+      "alpha_bbox": [
+        129,
+        131,
+        380,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/SilentVerse_WalkForward_004.png",
+      "sha256": "f90bf99481546d52295f57b9809737870b94dfda768079239779b05e246b6057",
+      "alpha_bbox": [
+        173,
+        133,
+        368,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/SilentVerse_WalkForward_005.png",
+      "sha256": "898dd3d9c3d2d4ccd00ec9fc72eda8212c9c30eec251a1d320348d81752f19f7",
+      "alpha_bbox": [
+        145,
+        133,
+        385,
+        421
+      ]
+    },
+    {
+      "file": "02-walk/forward/frames/SilentVerse_WalkForward_006.png",
+      "sha256": "8af7172a9a2a13fef932d740d23fc8c81ff10f665d73a00f1af76f4b2daf8cb9",
+      "alpha_bbox": [
+        127,
+        135,
+        383,
+        424
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/SilentVerse_WalkBackward_001.png",
+      "sha256": "df9bebfc7224b9510b512a71dba5829c9ec1bdc22a4f95c25fe6ba085ab79c2e",
+      "alpha_bbox": [
+        146,
+        120,
+        389,
+        429
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/SilentVerse_WalkBackward_002.png",
+      "sha256": "2f873c0f5987f05cac1268f96afdb3ef066108f92d89b1a9e6a3675a1ca1a8dd",
+      "alpha_bbox": [
+        158,
+        120,
+        355,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/SilentVerse_WalkBackward_003.png",
+      "sha256": "7ac809bbced620c9f04ce9dc094c4481f5fb1bfbe10bb9c3041db70f75da6771",
+      "alpha_bbox": [
+        189,
+        118,
+        346,
+        430
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/SilentVerse_WalkBackward_004.png",
+      "sha256": "2bc6f6c1469599f91b4e19e02cf1c3a2f56d152b74c35ffbea0212e0a33634b0",
+      "alpha_bbox": [
+        158,
+        123,
+        415,
+        431
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/SilentVerse_WalkBackward_005.png",
+      "sha256": "9e31f2f720739c83773fdfac5b1e205ec66fdce3d677b4f1eec7fe84f1a47837",
+      "alpha_bbox": [
+        166,
+        123,
+        356,
+        427
+      ]
+    },
+    {
+      "file": "02-walk/backward/frames/SilentVerse_WalkBackward_006.png",
+      "sha256": "e4d39704083e0fa9e1c9c4da36ee636866f6577f5f897ac3ef35af3d528f5cae",
+      "alpha_bbox": [
+        121,
+        123,
+        387,
+        431
+      ]
+    },
+    {
+      "file": "03-crouch/frames/SilentVerse_Crouch_001.png",
+      "sha256": "49a76a8f2b66335f610a545350d8d9f5668ad66d2f5d1a04bf4c47d77bb31e6c",
+      "alpha_bbox": [
+        151,
+        102,
+        433,
+        431
+      ]
+    },
+    {
+      "file": "03-crouch/frames/SilentVerse_Crouch_002.png",
+      "sha256": "63b9e25fbc91e8218ff00717b74fbd87bfe5b766799850cc2b4eea35d476dbb9",
+      "alpha_bbox": [
+        102,
+        142,
+        358,
+        431
+      ]
+    },
+    {
+      "file": "03-crouch/frames/SilentVerse_Crouch_003.png",
+      "sha256": "129efbd161ec20e9b912897e9f0d5c59f05a2edc08de7a119a31c62048d4a2c0",
+      "alpha_bbox": [
+        173,
+        182,
+        411,
+        431
+      ]
+    },
+    {
+      "file": "03-crouch/frames/SilentVerse_Crouch_004.png",
+      "sha256": "47264486323ad123c78d2919f5fad90bee29868be9f378429ac2eb5dc30cd74b",
+      "alpha_bbox": [
+        132,
+        191,
+        355,
+        430
+      ]
+    },
+    {
+      "file": "04-jump/frames/SilentVerse_Jump_001.png",
+      "sha256": "03b662654584668b1d7b97f60737ab9a4baa60523ef662544cd81d2bd2123b80",
+      "alpha_bbox": [
+        144,
+        184,
+        354,
+        427
+      ]
+    },
+    {
+      "file": "04-jump/frames/SilentVerse_Jump_002.png",
+      "sha256": "dbbd8d53cbca4b03fa54ac382901ce1f1f557b697d32988bbf6de8248bcba06f",
+      "alpha_bbox": [
+        167,
+        122,
+        341,
+        428
+      ]
+    },
+    {
+      "file": "04-jump/frames/SilentVerse_Jump_003.png",
+      "sha256": "140770b98660515f7057b442697c1c098e2d1c9189fc1e697110ea80c3111eef",
+      "alpha_bbox": [
+        189,
+        117,
+        348,
+        348
+      ]
+    },
+    {
+      "file": "04-jump/frames/SilentVerse_Jump_004.png",
+      "sha256": "65fd8d0d9f387ebc0687a3103c1226d89be0c7e8a25a27199d49abbe1daf0451",
+      "alpha_bbox": [
+        191,
+        123,
+        349,
+        422
+      ]
+    },
+    {
+      "file": "04-jump/frames/SilentVerse_Jump_005.png",
+      "sha256": "c709e7812b88bb143fd928df95d08ea69aa9f282c0c2592e5528bfc7c39ad869",
+      "alpha_bbox": [
+        164,
+        198,
+        360,
+        431
+      ]
+    },
+    {
+      "file": "04-jump/frames/SilentVerse_Jump_006.png",
+      "sha256": "4269df39e489fb0c702bd3bcd9769c8c34445864d3bbb3ff11f5313fd9b339b6",
+      "alpha_bbox": [
+        146,
+        139,
+        367,
+        430
+      ]
+    },
+    {
+      "file": "05-dash/frames/SilentVerse_Dash_001.png",
+      "sha256": "aa12852d7f775cbe21b7edb6615cfaeda7dcf66adbd86535bdc5b45082089181",
+      "alpha_bbox": [
+        135,
+        129,
+        392,
+        431
+      ]
+    },
+    {
+      "file": "05-dash/frames/SilentVerse_Dash_002.png",
+      "sha256": "e49ae1e199dbc91fa38df4fb0d1a060240358ffc8240c745097c2c78ba3ad41f",
+      "alpha_bbox": [
+        130,
+        143,
+        382,
+        429
+      ]
+    },
+    {
+      "file": "05-dash/frames/SilentVerse_Dash_003.png",
+      "sha256": "688684351c4201db4efef0f0361805c55509b3e7e4b7afc69c1da06f3af14b8f",
+      "alpha_bbox": [
+        114,
+        139,
+        376,
+        430
+      ]
+    },
+    {
+      "file": "05-dash/frames/SilentVerse_Dash_004.png",
+      "sha256": "c5dc200448cc9f842f667d398521ee74a33e170a2d71adeee857d13d3bce642c",
+      "alpha_bbox": [
+        132,
+        137,
+        433,
+        423
+      ]
+    },
+    {
+      "file": "05-dash/frames/SilentVerse_Dash_005.png",
+      "sha256": "6ec13810bdf23c58a90e8f042e3b22767166f6189abfc8867e1080713edd3d54",
+      "alpha_bbox": [
+        161,
+        133,
+        375,
+        427
+      ]
+    },
+    {
+      "file": "05-dash/frames/SilentVerse_Dash_006.png",
+      "sha256": "caf217e9fa6d94382986a9b5098b53829afd965bf6c698f5f7a4ca533a928a53",
+      "alpha_bbox": [
+        153,
+        130,
+        386,
+        431
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/SilentVerse_LightQuick_001.png",
+      "sha256": "f9d6b50b8f3f3db4666718b8393a651f88abb0970749605f66878d677c775e82",
+      "alpha_bbox": [
+        151,
+        120,
+        423,
+        431
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/SilentVerse_LightQuick_002.png",
+      "sha256": "61b2fdbd711fe5dd340306a03aefc55cb0b6cb8f19862de741e2c6a2dc74e4cb",
+      "alpha_bbox": [
+        54,
+        119,
+        329,
+        431
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/SilentVerse_LightQuick_003.png",
+      "sha256": "ae24ea9615ec9f4ddb2600832b533da1dd0b8b0b56ba10e5f699073e21c0e760",
+      "alpha_bbox": [
+        144,
+        125,
+        425,
+        428
+      ]
+    },
+    {
+      "file": "06-light-quick/frames/SilentVerse_LightQuick_004.png",
+      "sha256": "cac6a6cc91f157fe5dca656577c7c694cecf2cd4f7cb97bc1d38c185aa8896a8",
+      "alpha_bbox": [
+        53,
+        126,
+        328,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/SilentVerse_HeavyNormal_001.png",
+      "sha256": "1a34faaba2a813dd347fc12e1d6816709e392e7a8682f8c18a239f23950b5c27",
+      "alpha_bbox": [
+        143,
+        169,
+        366,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/SilentVerse_HeavyNormal_002.png",
+      "sha256": "52c5cb77dce46ee38219156de10b26d2add7cdcb723db129b6b92b033c104fa2",
+      "alpha_bbox": [
+        143,
+        169,
+        373,
+        428
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/SilentVerse_HeavyNormal_003.png",
+      "sha256": "6078906a59a78820ccca53e7feb917594b9cd3444cb435461482cbe4b0d56094",
+      "alpha_bbox": [
+        146,
+        177,
+        367,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/SilentVerse_HeavyNormal_004.png",
+      "sha256": "520aea6e7044df3e6b5b00c34fc0462c1117e53f1c269d351c50f843e735d9c2",
+      "alpha_bbox": [
+        142,
+        173,
+        369,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/SilentVerse_HeavyNormal_005.png",
+      "sha256": "daaa0c0ddff3740ca5b0ed8af682ffb4a387f3cdd714c36aef4e0b893f13b155",
+      "alpha_bbox": [
+        143,
+        172,
+        372,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/SilentVerse_HeavyNormal_006.png",
+      "sha256": "ca124bc6be8af2dccd13d3777b0b3ae076dac0c727706c63512f87ea70b3b1b2",
+      "alpha_bbox": [
+        142,
+        170,
+        374,
+        430
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/SilentVerse_HeavyNormal_007.png",
+      "sha256": "94a8e8272b6554520aeb816348387ee0a2902b7b95f265c965352c437dbbc414",
+      "alpha_bbox": [
+        153,
+        170,
+        370,
+        431
+      ]
+    },
+    {
+      "file": "07-heavy-normal/frames/SilentVerse_HeavyNormal_008.png",
+      "sha256": "cfa5248f9f9cb5b02a35c24e7c8921106e0765ed643ba63a47e3a40b2a71400c",
+      "alpha_bbox": [
+        149,
+        167,
+        373,
+        431
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/SilentVerse_LowSweep_001.png",
+      "sha256": "57af5e2f5da511cfebb259abc980c2e7c7290a0221ccb75ae40ee561295b87b1",
+      "alpha_bbox": [
+        123,
+        123,
+        391,
+        431
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/SilentVerse_LowSweep_002.png",
+      "sha256": "1b0fb3a3b701ac62da525232d290821f9e05c326d639ca1e77b53f9394147457",
+      "alpha_bbox": [
+        154,
+        187,
+        360,
+        429
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/SilentVerse_LowSweep_003.png",
+      "sha256": "763339919c7fd3c295ea05b773cc18a15ff039ba3574f9f6acb75a3bbc2fb236",
+      "alpha_bbox": [
+        108,
+        208,
+        406,
+        426
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/SilentVerse_LowSweep_004.png",
+      "sha256": "7c347ef775d4b523c411fffd6e1d2708b0934a02093a5d42c8849964b073daa1",
+      "alpha_bbox": [
+        113,
+        195,
+        448,
+        413
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/SilentVerse_LowSweep_005.png",
+      "sha256": "6ce25d416feb482b89b7adc9f0f6dc0ccc1cf97fef110125c9344cb5e4bbd539",
+      "alpha_bbox": [
+        195,
+        141,
+        368,
+        423
+      ]
+    },
+    {
+      "file": "08-low-sweep/frames/SilentVerse_LowSweep_006.png",
+      "sha256": "76ec5c487cb4cc44fbc670312ddda2a12e74649014d1c9b6f1d42c4c7222224f",
+      "alpha_bbox": [
+        103,
+        122,
+        373,
+        431
+      ]
+    },
+    {
+      "file": "09-teleport/frames/SilentVerse_Teleport_001.png",
+      "sha256": "ea82a79b713056e98419692718ca32b063712ed9bf19f92de0736f6bcff4dc91",
+      "alpha_bbox": [
+        130,
+        135,
+        356,
+        430
+      ]
+    },
+    {
+      "file": "09-teleport/frames/SilentVerse_Teleport_002.png",
+      "sha256": "6b571bab11c2b3d415d597b1fff437dc6f959d543dd4401b3c171f4abfbd8b0c",
+      "alpha_bbox": [
+        138,
+        139,
+        363,
+        430
+      ]
+    },
+    {
+      "file": "09-teleport/frames/SilentVerse_Teleport_003.png",
+      "sha256": "464b034a4b992ee18a1774f72d81135753bbd878c64750003af139de3b8f36ed",
+      "alpha_bbox": [
+        125,
+        137,
+        385,
+        429
+      ]
+    },
+    {
+      "file": "09-teleport/frames/SilentVerse_Teleport_004.png",
+      "sha256": "1ab56ca75dd1c6ac6a8fd4e0a8690a9bd4f80b4592c3acb8703e3aef82957479",
+      "alpha_bbox": [
+        133,
+        136,
+        382,
+        426
+      ]
+    },
+    {
+      "file": "09-teleport/frames/SilentVerse_Teleport_005.png",
+      "sha256": "905927bb7bb25a6e46cc22a8c7ec432615a9ab22b11bb42c9064e47c2c3ba59f",
+      "alpha_bbox": [
+        118,
+        135,
+        388,
+        430
+      ]
+    },
+    {
+      "file": "09-teleport/frames/SilentVerse_Teleport_006.png",
+      "sha256": "a4e74b619c71387720d36c46d800b7011f7b3d06f7226d12581548b174cba62b",
+      "alpha_bbox": [
+        136,
+        133,
+        369,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/SilentVerse_CounterParry_001.png",
+      "sha256": "d37e585a83e415c366a6ef245e08dc2abbfe046094d42b3229bb02efbedb7225",
+      "alpha_bbox": [
+        126,
+        120,
+        388,
+        430
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/SilentVerse_CounterParry_002.png",
+      "sha256": "2e6472c23dca89c03d24c5cbba67fdd77e9bf5a5fcd86fb1b33b092ffb9d407a",
+      "alpha_bbox": [
+        110,
+        134,
+        402,
+        430
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/SilentVerse_CounterParry_003.png",
+      "sha256": "55ee8e9688f976f559f177f842b16f755a1bb5bec1ffbb0f400c78e0e7bcc6a5",
+      "alpha_bbox": [
+        107,
+        145,
+        388,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/SilentVerse_CounterParry_004.png",
+      "sha256": "82f3f452a91110af8afd8d983c9ea274c29ddcc9c82bf5e3dbbcd310f55e3fb9",
+      "alpha_bbox": [
+        111,
+        123,
+        415,
+        431
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/SilentVerse_CounterParry_005.png",
+      "sha256": "9e9595cde7abbf5847e77f5ece803d9aa9b7c3c4974cf768f822f3691fe999f3",
+      "alpha_bbox": [
+        116,
+        132,
+        406,
+        427
+      ]
+    },
+    {
+      "file": "10-counter-parry/frames/SilentVerse_CounterParry_006.png",
+      "sha256": "868ebdcd5585627c95e0e23f51c909c8f1cb5df49ebf43ffee787ff1b21e6a56",
+      "alpha_bbox": [
+        125,
+        123,
+        390,
+        430
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/SilentVerse_LightHitReaction_001.png",
+      "sha256": "fa53eab91ab18d18ab5d5124d541b0fc1bf8da4b77fa67479b9681b8dea0cb42",
+      "alpha_bbox": [
+        138,
+        116,
+        380,
+        431
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/SilentVerse_LightHitReaction_002.png",
+      "sha256": "4f93965287820a985762fe061efd1db35fdcfc8d0a106a28a482992112f3f472",
+      "alpha_bbox": [
+        145,
+        129,
+        370,
+        430
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/SilentVerse_LightHitReaction_003.png",
+      "sha256": "d5ad514f0cc56693791b4207710d21b26cfe644d86c65c119bf5c509d855e3e5",
+      "alpha_bbox": [
+        138,
+        135,
+        392,
+        430
+      ]
+    },
+    {
+      "file": "11-light-hit-reaction/frames/SilentVerse_LightHitReaction_004.png",
+      "sha256": "406784afd2a07dccee2487b0b0fef49b22c14f4be646d12c7de365870b7d42c4",
+      "alpha_bbox": [
+        144,
+        117,
+        386,
+        430
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_001.png",
+      "sha256": "afbc2e74bf6a91bc880e17bfa615a78837435ee551c483dfdd19856a479840aa",
+      "alpha_bbox": [
+        128,
+        132,
+        392,
+        431
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_002.png",
+      "sha256": "460faaf121ee1d105d3246f7744a0be68b1af8e1ae528f0de5fb851e1c731221",
+      "alpha_bbox": [
+        125,
+        165,
+        379,
+        429
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_003.png",
+      "sha256": "37f1807b34597b086b2526dffbe6137a0f68c854b66c72049710e17758048fb8",
+      "alpha_bbox": [
+        123,
+        176,
+        385,
+        429
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_004.png",
+      "sha256": "a08b2d6cbe12b01fbacdeb251e3869b1ca229e82a32351336518721dd97afd09",
+      "alpha_bbox": [
+        128,
+        131,
+        396,
+        430
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_005.png",
+      "sha256": "ec8e285c76803b2f5e07fc9cc8a6ddb30044d0b059dd8300a48316f35b8d8ac3",
+      "alpha_bbox": [
+        121,
+        130,
+        387,
+        430
+      ]
+    },
+    {
+      "file": "12-heavy-hit-reaction/frames/SilentVerse_HeavyHitReaction_006.png",
+      "sha256": "384b26a2b48d10726a664aadaba924f39f76712fc2c2ec44f30f64b15c6242e7",
+      "alpha_bbox": [
+        121,
+        128,
+        388,
+        430
+      ]
+    },
+    {
+      "file": "13-knockout/frames/SilentVerse_Knockout_001.png",
+      "sha256": "a03854097ff73e0fd3364bc8c0a952418ceb648646d8123890c9ae99b5f7e21e",
+      "alpha_bbox": [
+        150,
+        160,
+        367,
+        431
+      ]
+    },
+    {
+      "file": "13-knockout/frames/SilentVerse_Knockout_002.png",
+      "sha256": "a62f749a815490d5e4cd2f506cc13b2358c0fb9ae64615a59b8c8d705880395b",
+      "alpha_bbox": [
+        149,
+        186,
+        376,
+        431
+      ]
+    },
+    {
+      "file": "13-knockout/frames/SilentVerse_Knockout_003.png",
+      "sha256": "1b9a571f22eac7b1e93410790f0cae7368c91bb5ffb09a630653e6853038f93c",
+      "alpha_bbox": [
+        138,
+        249,
+        383,
+        429
+      ]
+    },
+    {
+      "file": "13-knockout/frames/SilentVerse_Knockout_004.png",
+      "sha256": "3b10f3e9c2b7b317787508d0341865b04ec34c354b8a5541927ac96e5b668f2b",
+      "alpha_bbox": [
+        126,
+        296,
+        390,
+        431
+      ]
+    },
+    {
+      "file": "13-knockout/frames/SilentVerse_Knockout_005.png",
+      "sha256": "e75b697e953d5ab74adc8e02aa46eb866515d67df1c9647310243d4b4f88ae2b",
+      "alpha_bbox": [
+        123,
+        278,
+        389,
+        431
+      ]
+    },
+    {
+      "file": "13-knockout/frames/SilentVerse_Knockout_006.png",
+      "sha256": "a2b900c28a0307f94012d4f3891c5241fcda298243f67df4f1c541fed08b7c1a",
+      "alpha_bbox": [
+        122,
+        333,
+        386,
+        430
+      ]
+    },
+    {
+      "file": "13-knockout/frames/SilentVerse_Knockout_007.png",
+      "sha256": "8e3a98b1681494fbafde541742f34debf74367933c5c748a7ba7b13308d1918e",
+      "alpha_bbox": [
+        118,
+        348,
+        393,
+        428
+      ]
+    },
+    {
+      "file": "13-knockout/frames/SilentVerse_Knockout_008.png",
+      "sha256": "d5524a557a01ed079cfe3ca201f83db67e915cdce57465ff6e81efd2b7213850",
+      "alpha_bbox": [
+        119,
+        363,
+        394,
+        430
+      ]
+    },
+    {
+      "file": "14-poetic-jab/frames/SilentVerse_PoeticJab_001.png",
+      "sha256": "d62cb94613909305f3f1435ecc04e5c699c6bb43c2505d2e8b87292116e3a759",
+      "alpha_bbox": [
+        97,
+        122,
+        367,
+        429
+      ]
+    },
+    {
+      "file": "14-poetic-jab/frames/SilentVerse_PoeticJab_002.png",
+      "sha256": "8afb7d8a924d78ce89e7f14841736fb1eef7e37853cf73210fbae8b9cc02eb53",
+      "alpha_bbox": [
+        59,
+        123,
+        437,
+        430
+      ]
+    },
+    {
+      "file": "14-poetic-jab/frames/SilentVerse_PoeticJab_003.png",
+      "sha256": "16c9458a553f6d64b837460e973643596ae953351785e83d0fa12353b191c5a2",
+      "alpha_bbox": [
+        58,
+        127,
+        472,
+        430
+      ]
+    },
+    {
+      "file": "14-poetic-jab/frames/SilentVerse_PoeticJab_004.png",
+      "sha256": "6ff3a3c2dc45bf41773f6b220d8482ea9383dc4c4e49aef34a00370203ce4e75",
+      "alpha_bbox": [
+        96,
+        127,
+        378,
+        431
+      ]
+    },
+    {
+      "file": "15-low-stance/frames/SilentVerse_LowStance_001.png",
+      "sha256": "f7dbe4e96e8b928a759f8c85b74c41657f4cef2e37e96745695716fe999ee7b2",
+      "alpha_bbox": [
+        112,
+        188,
+        421,
+        419
+      ]
+    },
+    {
+      "file": "15-low-stance/frames/SilentVerse_LowStance_002.png",
+      "sha256": "eacaf1849345cf1bb547f5dbd25de2ff361d6e7fd6c8889d23fea1d5b897926b",
+      "alpha_bbox": [
+        108,
+        237,
+        416,
+        430
+      ]
+    },
+    {
+      "file": "15-low-stance/frames/SilentVerse_LowStance_003.png",
+      "sha256": "098c55340cacc59ac35d1d320af4e5dd97a76b4351d50a3bc1d18ca725a1d4d8",
+      "alpha_bbox": [
+        93,
+        264,
+        404,
+        431
+      ]
+    },
+    {
+      "file": "15-low-stance/frames/SilentVerse_LowStance_004.png",
+      "sha256": "9c101c37d322bc3a8b7a376cb9d76080a7c8688eef0e881ac613ca616b69606e",
+      "alpha_bbox": [
+        112,
+        185,
+        416,
+        431
+      ]
+    },
+    {
+      "file": "15-low-stance/frames/SilentVerse_LowStance_005.png",
+      "sha256": "6ef8e085ae544aca3f39c9713636e34c9755d09b14cb2918d63219dce0f8dd8c",
+      "alpha_bbox": [
+        102,
+        192,
+        413,
+        431
+      ]
+    },
+    {
+      "file": "15-low-stance/frames/SilentVerse_LowStance_006.png",
+      "sha256": "11be88bfd648e265d9b5c1b7ad52efd11d56d35327a45924e1453ee9302dd49f",
+      "alpha_bbox": [
+        103,
+        201,
+        404,
+        431
+      ]
+    },
+    {
+      "file": "16-acrobatic-flip/frames/SilentVerse_AcrobaticFlip_001.png",
+      "sha256": "fcaddd81531ae0375c4ffb2c6a70854775c64a796344d31297c4a482d9565135",
+      "alpha_bbox": [
+        144,
+        267,
+        346,
+        429
+      ]
+    },
+    {
+      "file": "16-acrobatic-flip/frames/SilentVerse_AcrobaticFlip_002.png",
+      "sha256": "0db0ea15e405778b4a320195ed48f616a55523987e56a063d7004ec4fdeca1ad",
+      "alpha_bbox": [
+        149,
+        136,
+        367,
+        430
+      ]
+    },
+    {
+      "file": "16-acrobatic-flip/frames/SilentVerse_AcrobaticFlip_003.png",
+      "sha256": "2f991261a4399fdee06a90ea18c7bdf59919378e89e9d04876534482eacf3bf4",
+      "alpha_bbox": [
+        174,
+        143,
+        327,
+        312
+      ]
+    },
+    {
+      "file": "16-acrobatic-flip/frames/SilentVerse_AcrobaticFlip_004.png",
+      "sha256": "535c4f415d076202fce5c98241b96685a128ab3468745b4899de296394e7b068",
+      "alpha_bbox": [
+        145,
+        146,
+        371,
+        359
+      ]
+    },
+    {
+      "file": "16-acrobatic-flip/frames/SilentVerse_AcrobaticFlip_005.png",
+      "sha256": "20cfc9a5d109b1c2693584ed0fe689eb66871525395e541e0017a37cc69d830f",
+      "alpha_bbox": [
+        146,
+        157,
+        369,
+        363
+      ]
+    },
+    {
+      "file": "16-acrobatic-flip/frames/SilentVerse_AcrobaticFlip_006.png",
+      "sha256": "b3dcf4caceb11df6f6ebdcb59c83acec6c89bd7ce0aa7852a34aada479af3c05",
+      "alpha_bbox": [
+        157,
+        251,
+        355,
+        417
+      ]
+    },
+    {
+      "file": "16-acrobatic-flip/frames/SilentVerse_AcrobaticFlip_007.png",
+      "sha256": "41c15eb544be03f4a6e50c9c6be024c109e6b228c6894ba7a22cb0ddb040feed",
+      "alpha_bbox": [
+        143,
+        192,
+        365,
+        417
+      ]
+    },
+    {
+      "file": "16-acrobatic-flip/frames/SilentVerse_AcrobaticFlip_008.png",
+      "sha256": "4f02f160eab2c563fd265f7212cac61b1b5cd87695e9cd8c91f875956b0121f6",
+      "alpha_bbox": [
+        141,
+        156,
+        359,
+        419
+      ]
+    },
+    {
+      "file": "17-zen-palm/frames/SilentVerse_ZenPalm_001.png",
+      "sha256": "9457dc477277fad368f709cc6a488e603720ec0200cc9a956955fb8be975d615",
+      "alpha_bbox": [
+        108,
+        133,
+        381,
+        429
+      ]
+    },
+    {
+      "file": "17-zen-palm/frames/SilentVerse_ZenPalm_002.png",
+      "sha256": "1ae2e1ddfb3f03d57b510039253b1ecbc4c05179d4af4170475ec23abd9aa853",
+      "alpha_bbox": [
+        108,
+        139,
+        381,
+        430
+      ]
+    },
+    {
+      "file": "17-zen-palm/frames/SilentVerse_ZenPalm_003.png",
+      "sha256": "d2db983d0eae0220cfc399f36df7be6ac8ead4c0004b11e424207f2978c2f555",
+      "alpha_bbox": [
+        78,
+        136,
+        407,
+        430
+      ]
+    },
+    {
+      "file": "17-zen-palm/frames/SilentVerse_ZenPalm_004.png",
+      "sha256": "490756349d83a93abb3c7176f842a1fec367a166bdbefb4ea3839abf094e4f16",
+      "alpha_bbox": [
+        106,
+        145,
+        432,
+        427
+      ]
+    },
+    {
+      "file": "17-zen-palm/frames/SilentVerse_ZenPalm_005.png",
+      "sha256": "bac38d05907df9b18ffb435e2cc0d2872c029c20aa9b02c012680d67132300c5",
+      "alpha_bbox": [
+        92,
+        140,
+        388,
+        430
+      ]
+    },
+    {
+      "file": "17-zen-palm/frames/SilentVerse_ZenPalm_006.png",
+      "sha256": "05c9b1854c3a1a9f4abde09b3b5237513146f61a76d9d3e56368a0d101a77378",
+      "alpha_bbox": [
+        105,
+        140,
+        372,
+        430
+      ]
+    },
+    {
+      "file": "18-verse-shift/frames/SilentVerse_VerseShift_001.png",
+      "sha256": "42c3a36b8e88fd5996cb4f4f3963bddbd2bb0f981204724f10bb75557d119b92",
+      "alpha_bbox": [
+        154,
+        158,
+        346,
+        430
+      ]
+    },
+    {
+      "file": "18-verse-shift/frames/SilentVerse_VerseShift_002.png",
+      "sha256": "d57c006dca887ddad08d5ea37454174b6ae683698b554525c371d0dcdf6304bb",
+      "alpha_bbox": [
+        153,
+        155,
+        347,
+        431
+      ]
+    },
+    {
+      "file": "18-verse-shift/frames/SilentVerse_VerseShift_003.png",
+      "sha256": "d67f7b9bd92815b1cbda644fb509ccd560db7b40ffdb322b63477784b7ce1613",
+      "alpha_bbox": [
+        154,
+        132,
+        357,
+        431
+      ]
+    },
+    {
+      "file": "18-verse-shift/frames/SilentVerse_VerseShift_004.png",
+      "sha256": "b519d73615564146bd387d263cadb6aba52fd0c41f5d1b1c9607ed9f8c0ebfaf",
+      "alpha_bbox": [
+        173,
+        139,
+        348,
+        421
+      ]
+    },
+    {
+      "file": "18-verse-shift/frames/SilentVerse_VerseShift_005.png",
+      "sha256": "e5d3e632f2b55fa9438de81dbdd38e39f41b1c548b6f432359f38ad9102c5c17",
+      "alpha_bbox": [
+        154,
+        139,
+        357,
+        431
+      ]
+    },
+    {
+      "file": "18-verse-shift/frames/SilentVerse_VerseShift_006.png",
+      "sha256": "5c98a3a4a04ab3da2a3eaf676d2814910d3da4a0927eb5fbe261a72c1bf45e32",
+      "alpha_bbox": [
+        153,
+        142,
+        350,
+        431
+      ]
+    },
+    {
+      "file": "18-verse-shift/frames/SilentVerse_VerseShift_007.png",
+      "sha256": "4a6866fa63f30ae759b7eb6a18dcad30f007d8b25c0f3897e7f8f2e8ab919f6f",
+      "alpha_bbox": [
+        154,
+        156,
+        346,
+        430
+      ]
+    },
+    {
+      "file": "18-verse-shift/frames/SilentVerse_VerseShift_008.png",
+      "sha256": "bb2c56f83b4d20174a7bb6955b8a29360c57ec3e8a23bc5d5c50af90d7ed82e8",
+      "alpha_bbox": [
+        154,
+        156,
+        345,
+        431
+      ]
+    },
+    {
+      "file": "19-focus-guard/frames/SilentVerse_FocusGuard_001.png",
+      "sha256": "d5abef79ecf7c4f514475ebbc69d1a3edf63ea2d3350f3ce56bc984c9322cad3",
+      "alpha_bbox": [
+        133,
+        132,
+        375,
+        429
+      ]
+    },
+    {
+      "file": "19-focus-guard/frames/SilentVerse_FocusGuard_002.png",
+      "sha256": "99fd0f2254b97a1ed0fa01898472287bce5d800cf46eb86ddfb16d2525b079f5",
+      "alpha_bbox": [
+        130,
+        133,
+        378,
+        430
+      ]
+    },
+    {
+      "file": "19-focus-guard/frames/SilentVerse_FocusGuard_003.png",
+      "sha256": "a75f0f21df6d01bf771f0b1e4415b1c49b47c7d442398a8fb3ffe2afa10e5bc0",
+      "alpha_bbox": [
+        118,
+        124,
+        407,
+        431
+      ]
+    },
+    {
+      "file": "19-focus-guard/frames/SilentVerse_FocusGuard_004.png",
+      "sha256": "3c7d537ddb714b814f056a03e2496946ed5b65bf09a36f8dbaa61aad7dc66350",
+      "alpha_bbox": [
+        123,
+        130,
+        398,
+        430
+      ]
+    },
+    {
+      "file": "19-focus-guard/frames/SilentVerse_FocusGuard_005.png",
+      "sha256": "d8824a211d9b05e1249c366900fe36ff992c19faad3e57a56d5b45b437f33507",
+      "alpha_bbox": [
+        127,
+        128,
+        384,
+        428
+      ]
+    },
+    {
+      "file": "19-focus-guard/frames/SilentVerse_FocusGuard_006.png",
+      "sha256": "939e01b310031e5d20f94afa0d5123001be5a79f75230405b5aeb46744d018f9",
+      "alpha_bbox": [
+        127,
+        132,
+        378,
+        431
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_001.png",
+      "sha256": "5dd058d2cfd5d3565591dc39f5addc41ef89c694dc33bb32b4f1b7bf62ec3c17",
+      "alpha_bbox": [
+        141,
+        125,
+        375,
+        431
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_002.png",
+      "sha256": "5d595f912b4f56e226c8023956b1fbcc3191effef7045696c310dd5ac468bdbb",
+      "alpha_bbox": [
+        123,
+        141,
+        379,
+        429
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_003.png",
+      "sha256": "50a2b45114bb62ca878cdf3e1076e3593f705725b10fe959ce4cd19d7e5d47ff",
+      "alpha_bbox": [
+        91,
+        138,
+        415,
+        429
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_004.png",
+      "sha256": "7f7102766a2de5b79cff266a9530eb0fdf3628a2e5ce0936c833384b6412d6b3",
+      "alpha_bbox": [
+        89,
+        141,
+        412,
+        429
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_005.png",
+      "sha256": "fa33a2ad2264368c62894e86d0549a73ceebdc3e9c76c1901c664cd7789088d1",
+      "alpha_bbox": [
+        112,
+        134,
+        426,
+        429
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_006.png",
+      "sha256": "a0807e33dbd239af65505ef9dbc89b8e8d211fc6840bec77d0bd4c3478b205b0",
+      "alpha_bbox": [
+        147,
+        119,
+        430,
+        431
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_007.png",
+      "sha256": "f9230dbdb5b3138928be6e27620003d1fae30b40e7ddae01c25733b861edc110",
+      "alpha_bbox": [
+        179,
+        120,
+        345,
+        431
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_008.png",
+      "sha256": "2c55b1ee768f9efe4afdc43b9c204a3881d205eee6a56883552ee8320629ad0f",
+      "alpha_bbox": [
+        93,
+        162,
+        396,
+        430
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_009.png",
+      "sha256": "5353af6dc7bec5833cc235cd70832a8a313ab3c8913ca473f9da3df6b5bef108",
+      "alpha_bbox": [
+        111,
+        139,
+        410,
+        427
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_010.png",
+      "sha256": "d1392b7ec5bc19c69e22796e3d572177a099863a9269d16e83e6a0a97611174e",
+      "alpha_bbox": [
+        94,
+        150,
+        445,
+        429
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_011.png",
+      "sha256": "136a134e63da5ddb9fa6386a3e2e91bf71f232a750b716aa49588961d6cb59af",
+      "alpha_bbox": [
+        119,
+        138,
+        400,
+        430
+      ]
+    },
+    {
+      "file": "20-the-pulitzer/frames/SilentVerse_ThePulitzer_012.png",
+      "sha256": "02e6a09101441f4668206da5ee782db5f9c6841233fe84268781afbc10d905e2",
+      "alpha_bbox": [
+        115,
+        119,
+        381,
+        431
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_001.png",
+      "sha256": "3cbd3625934d6a15643a037c8277f842cf695099c113469ba9c2c8aec20ce115",
+      "alpha_bbox": [
+        135,
+        123,
+        366,
+        431
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_002.png",
+      "sha256": "d4443007a4e8b25f013f2bf0c9c5dfbe672b32f22dc906bcf032bc335c03db51",
+      "alpha_bbox": [
+        133,
+        122,
+        364,
+        431
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_003.png",
+      "sha256": "36723afb1acee6fb30cac288420f6f61cd8273bc7a17c193716a6b8217056ddb",
+      "alpha_bbox": [
+        133,
+        125,
+        370,
+        431
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_004.png",
+      "sha256": "d6735f01e9c45fa46ba871e82020282cd9c4d9a034cec5a067defc991508ee60",
+      "alpha_bbox": [
+        135,
+        122,
+        369,
+        430
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_005.png",
+      "sha256": "5d47fc10c19a525d9a305e2649252789cdfdc45df78e0a783acd7ba4a7907c0a",
+      "alpha_bbox": [
+        129,
+        119,
+        366,
+        430
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_006.png",
+      "sha256": "630e3a219bb488270d64a94b6058db32063de0119bba5a8651859dfeebd46723",
+      "alpha_bbox": [
+        127,
+        120,
+        393,
+        431
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_007.png",
+      "sha256": "2a16e1600c0e9463ba15268893d854141316a13a766f3639889f2b1b27fb1cba",
+      "alpha_bbox": [
+        113,
+        125,
+        402,
+        430
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_008.png",
+      "sha256": "fa4811d67094bc6eb9769d438062f16af2dc77d8f1bad207a6196f70140534bd",
+      "alpha_bbox": [
+        123,
+        126,
+        405,
+        430
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_009.png",
+      "sha256": "b3e871e3b827247dc0a8b290d69257caa313a2daa54b452021f7e3e4eacccf55",
+      "alpha_bbox": [
+        121,
+        128,
+        386,
+        430
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_010.png",
+      "sha256": "3894fc11a4618e70764f4bbe76595e86899f64f6052a1df1a0c82141ad362fdf",
+      "alpha_bbox": [
+        127,
+        129,
+        380,
+        429
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_011.png",
+      "sha256": "41cda6bc756f9153ab24a14328a098bdb63da863d5bf4b51eb00a432ea85f56c",
+      "alpha_bbox": [
+        123,
+        126,
+        371,
+        430
+      ]
+    },
+    {
+      "file": "21-control-the-narrative/frames/SilentVerse_ControlTheNarrative_012.png",
+      "sha256": "b58c90d0f12037a5d3cb1e4fba570938b5a88a3bf72e046eba8138ef06372f19",
+      "alpha_bbox": [
+        134,
+        123,
+        365,
+        431
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_001.png",
+      "sha256": "f6f0a1bc94e12b800b001473c1e1665b7a0b0f3a7cd7e0dce6ddabd6f0290370",
+      "alpha_bbox": [
+        133,
+        133,
+        356,
+        429
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_002.png",
+      "sha256": "1b0184297e3590102fda63332d6e422c174ce9b37ebd8cd6f2d3fffc11d9536f",
+      "alpha_bbox": [
+        154,
+        134,
+        405,
+        428
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_003.png",
+      "sha256": "0e2e973edd2b86899f70dc4971d3fb9c2284191442c68026c6a2e09cab6f1355",
+      "alpha_bbox": [
+        156,
+        161,
+        400,
+        431
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_004.png",
+      "sha256": "26c2f4779b2a68ddbb185f20e92c7c9722afd192cb4398f16addda086d515005",
+      "alpha_bbox": [
+        165,
+        135,
+        391,
+        429
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_005.png",
+      "sha256": "de30452fd0cdd9ca10af9934fb1c9ae43087cac92f388a8358476c99de932a21",
+      "alpha_bbox": [
+        138,
+        136,
+        377,
+        429
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_006.png",
+      "sha256": "ead4f30a928c458ae42fb4a678fba0126206a0e27780742a274e431c8ce49c62",
+      "alpha_bbox": [
+        136,
+        134,
+        362,
+        430
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_007.png",
+      "sha256": "0e72574ca29d1456cdf393e4464a70dc76f8509c4fe5cff792aeb5d875688e74",
+      "alpha_bbox": [
+        131,
+        137,
+        374,
+        429
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_008.png",
+      "sha256": "a4c87347f254e9fa7438666b63e3d65a9117fd0b92ae03135a8466fda404c419",
+      "alpha_bbox": [
+        127,
+        140,
+        376,
+        430
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_009.png",
+      "sha256": "79908369aa718130b576e4b3d6f38af76d8a64bfcc883e48bf15b7b2111f902d",
+      "alpha_bbox": [
+        107,
+        141,
+        412,
+        429
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_010.png",
+      "sha256": "6a6c294833661408434675fc9a36e1cdfdad752ac375fc221be7c0a7095e7b92",
+      "alpha_bbox": [
+        85,
+        140,
+        406,
+        431
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_011.png",
+      "sha256": "5bf1c15b12820b9804a2f17230df712b1f904a7cfea40269a49f9a9aa34740fe",
+      "alpha_bbox": [
+        92,
+        141,
+        408,
+        430
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_012.png",
+      "sha256": "da982f6a8f4674bd77127e1c6b4c69ca332f6e9cb2c302f7c7ac807b55ace6a3",
+      "alpha_bbox": [
+        97,
+        140,
+        402,
+        428
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_013.png",
+      "sha256": "509b7894767d7a8262a51735b5aa8b80e7842d56237843995cfc0c73c96b04ba",
+      "alpha_bbox": [
+        134,
+        138,
+        372,
+        432
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_014.png",
+      "sha256": "17775ac2270e421faae9e15a6d0ce036442d9a43d0d1292bd85216b48883c686",
+      "alpha_bbox": [
+        140,
+        134,
+        375,
+        432
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_015.png",
+      "sha256": "98853d3d347185886cd1a79f9f3157e1db154e9e329bf8d77fcbd7adb82cdeca",
+      "alpha_bbox": [
+        144,
+        134,
+        377,
+        432
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_016.png",
+      "sha256": "7330fd9df461f6ee964d3d9674e7a82384cf8a6bc2693698bc9d5b32cde0b9c4",
+      "alpha_bbox": [
+        132,
+        134,
+        366,
+        431
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_017.png",
+      "sha256": "ac3c1ca308a02e4d08f6add219d90988d637d3833f1b6127c6f73e5fe4fb9486",
+      "alpha_bbox": [
+        139,
+        134,
+        364,
+        431
+      ]
+    },
+    {
+      "file": "22-the-masterpiece/frames/SilentVerse_TheMasterpiece_018.png",
+      "sha256": "f4f9abd10c35ea1cc12a8e55d38c790ec9c46c1d36f800111ff14a1ea1c621f3",
+      "alpha_bbox": [
+        134,
+        134,
+        369,
+        431
+      ]
+    }
+  ],
+  "source_edge_flags": [],
+  "effects": [
+    {
+      "file": "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_001.png",
+      "sha256": "e436d18541aa4a2990bfb00814f0a5fb21546814d110ced535235edf1061e8a9"
+    },
+    {
+      "file": "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_002.png",
+      "sha256": "0dc51453ca88efeea240aded89acc43da3ea458935aa758abf51cf0161a884ec"
+    },
+    {
+      "file": "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_003.png",
+      "sha256": "8aae3bd0f6dec8a149b36e63f61399f3bd6d9c5bbc2ca8aadd451ef9a3c85808"
+    },
+    {
+      "file": "effects/FocusGuardFlash/frames/SilentVerse_FX_FocusGuardFlash_004.png",
+      "sha256": "91c024e3262e46030e6b7843f9e33e75792446a60d7f91d9a4a82581d29eb7d6"
+    },
+    {
+      "file": "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_001.png",
+      "sha256": "0b800b346e8663283b945576b02952635c0754d7b2a9a5b96934a2bafdbc12c4"
+    },
+    {
+      "file": "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_002.png",
+      "sha256": "6fd718aa34477d1664a65d0c4e38215e1bf1ec15f9b174546ac9493bd67e4bab"
+    },
+    {
+      "file": "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_003.png",
+      "sha256": "554a9cfbda37557563b5ab30c4e77a138f6b2c3b992a0ec6a4d0285d1386bf0e"
+    },
+    {
+      "file": "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_004.png",
+      "sha256": "becc90c17880052fd3ed7d8dc917a3b0947a7f28c71731fef79d25ea0a685bf4"
+    },
+    {
+      "file": "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_005.png",
+      "sha256": "e3b20f0818fc90c39cb69825467787315d9c2137b9ebcbdebc1934918da53d7c"
+    },
+    {
+      "file": "effects/MasterpieceImpactWords/frames/SilentVerse_FX_MasterpieceImpactWords_006.png",
+      "sha256": "abb7c67772caa6490abafa670a9f439b52d5a4bc9d1a3ee7bd732c7123d63877"
+    },
+    {
+      "file": "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_001.png",
+      "sha256": "e0df67189bc2ef93a597ce1be3033223e0fb0d88be2948763f49492d4c998bf9"
+    },
+    {
+      "file": "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_002.png",
+      "sha256": "b48967a0a212c583ef0040660ebfa1894db5cd1d9b729596d270e1adeaedf230"
+    },
+    {
+      "file": "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_003.png",
+      "sha256": "f6b81f59a68e003714e6450142fcfcf48125434aa1315e92eefbbe809a2f9b36"
+    },
+    {
+      "file": "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_004.png",
+      "sha256": "2b5b8f2fc05dd4bdf426d727f05f9309245962d677d041d8fe5937b3e9de9502"
+    },
+    {
+      "file": "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_005.png",
+      "sha256": "b88de94f2d5536db2b5a1a736a54233a0e9daf8c9696889273b0530a910c0f5b"
+    },
+    {
+      "file": "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_006.png",
+      "sha256": "141954cf6c3cc9cde742f0cc2c059576d7c2c8728a9cba64ae6c084caa2b4b1a"
+    },
+    {
+      "file": "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_007.png",
+      "sha256": "c0649175da4aa656828b24273dcdf0d7385d099504380b6c0bca44f4476c9cec"
+    },
+    {
+      "file": "effects/NarrativeSlowAura/frames/SilentVerse_FX_NarrativeSlowAura_008.png",
+      "sha256": "c1e86a9c2293bd0735dc3b44c121e699ece317d16f9871516fa8bc99fb4cb36f"
+    },
+    {
+      "file": "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_001.png",
+      "sha256": "784943b3a58590ae0431f6ac869e46e1dd309425a539d5331d6325992870d0e5"
+    },
+    {
+      "file": "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_002.png",
+      "sha256": "75a9e570e35180a88d54301f48fcaa7c588991160fe4230e2adb535256142b6d"
+    },
+    {
+      "file": "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_003.png",
+      "sha256": "670d2bd9ed88779289790781baaa100f4ef5e535bb7ae9b19017e1308cf4ada3"
+    },
+    {
+      "file": "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_004.png",
+      "sha256": "7a4c2ddb897f60e666a879939f833e916e83c4abea91054c353ccddedd50481e"
+    },
+    {
+      "file": "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_005.png",
+      "sha256": "049320cacaa6ac678a461c2bff10d21eb35522064535e62d33be327d7c663129"
+    },
+    {
+      "file": "effects/VerseShiftLetters/frames/SilentVerse_FX_VerseShiftLetters_006.png",
+      "sha256": "c0a268d2fda365ce32100f3c81b5ba67ef501fe47917db2fd661e2e47cb409df"
+    },
+    {
+      "file": "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_001.png",
+      "sha256": "21755280625ff7eca309da73c24ec7ba311380b7169951c2c30f8f5e1c35675b"
+    },
+    {
+      "file": "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_002.png",
+      "sha256": "d4ae4d2865609e7bcaad44d483c639e5771b6455fbe10bcb9da4dae5117771cd"
+    },
+    {
+      "file": "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_003.png",
+      "sha256": "a2acf4ff55f1f758a70252d86bddf5f0aa0ed5f4196ca6edb8dce5fcead14d89"
+    },
+    {
+      "file": "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_004.png",
+      "sha256": "7fb7cfe4f1c6699c832584f3d832274e18dd23ac316e14f42d781259c39f56f8"
+    },
+    {
+      "file": "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_005.png",
+      "sha256": "4655f7c87aca230659f56caf8b959d8fb063b429f9faf9511d15559ce7ca24c1"
+    },
+    {
+      "file": "effects/ZenPalmBlast/frames/SilentVerse_FX_ZenPalmBlast_006.png",
+      "sha256": "78e39487f3ac39a170b107b9bd15e56643ab18d71f700fd4eedf71630e0b8a40"
+    }
+  ],
+  "effect_frame_count": 30
+}

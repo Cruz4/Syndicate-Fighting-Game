@@ -1,0 +1,28 @@
+{
+  "action": "Knockout",
+  "folder": "13-knockout",
+  "frame_count": 8,
+  "description": "stagger, knees buckle, fall onto side, impact floor, settle fully prone motionless; long locs settle around head, glasses stay on; no recovery",
+  "loop": false,
+  "suggested_fps": 12,
+  "frame_durations_ms": [
+    100,
+    80,
+    70,
+    60,
+    90,
+    120,
+    160,
+    500
+  ],
+  "frames": [
+    "13-knockout/frames/CommodiousSpells_Knockout_001.png",
+    "13-knockout/frames/CommodiousSpells_Knockout_002.png",
+    "13-knockout/frames/CommodiousSpells_Knockout_003.png",
+    "13-knockout/frames/CommodiousSpells_Knockout_004.png",
+    "13-knockout/frames/CommodiousSpells_Knockout_005.png",
+    "13-knockout/frames/CommodiousSpells_Knockout_006.png",
+    "13-knockout/frames/CommodiousSpells_Knockout_007.png",
+    "13-knockout/frames/CommodiousSpells_Knockout_008.png"
+  ]
+}

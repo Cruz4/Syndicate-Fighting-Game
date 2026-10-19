@@ -1,0 +1,33 @@
+{
+  "action": "Jump",
+  "folder": "04-jump",
+  "cel_count": 6,
+  "description": "compact jump in place in six clear stages: soft knee load, toe push and rise, tucked calm apex guard, legs extend for descent, soft toe landing with knee absorption, return guard; no flip",
+  "loop": false,
+  "suggested_fps": 12,
+  "simulation_hz": 60,
+  "cel_duration_ticks": [
+    5,
+    4,
+    7,
+    4,
+    5,
+    6
+  ],
+  "frames": [
+    "04-jump/frames/SilentVerse_Jump_001.png",
+    "04-jump/frames/SilentVerse_Jump_002.png",
+    "04-jump/frames/SilentVerse_Jump_003.png",
+    "04-jump/frames/SilentVerse_Jump_004.png",
+    "04-jump/frames/SilentVerse_Jump_005.png",
+    "04-jump/frames/SilentVerse_Jump_006.png"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "origin": [
+    256,
+    430
+  ]
+}
