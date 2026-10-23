@@ -5,7 +5,7 @@ Planning package for an **isometric social studio MMO** (Coke Music / Habbo-styl
 - **[Studio 4000](https://github.com/Cruz4/Studio-4000)** — native Windows DAW (record, mix, export, live collab)
 - **[AKAsheet](https://github.com/Cruz4/BAR-4-BAR-CURSOR-5-29-2026)** — Next.js social workstation ([akasheet.com](https://akasheet.com))
 
-This folder lives in **Syndicate-Fighting-Game** as documentation only. It does **not** modify upstream product repos.
+This folder lives in **Syndicate-Fighting-Game** for now. **Split** into **`Cruz4/Studio-World`** without touching Studio-4000 or AKAsheet: [docs/SPLIT-REPO.md](./docs/SPLIT-REPO.md). Upstream product repos stay unchanged.
 
 ## Docs
 

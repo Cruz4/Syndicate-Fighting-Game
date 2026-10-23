@@ -10,11 +10,11 @@
 
 ## Why `studio-world/` lives inside Syndicate-Fighting-Game today
 
-Convenience for this cloud agent (one checkout). **Recommended for you:**
+Convenience for this cloud agent (one checkout). **Canonical home (after split):**
 
-1. Create a new repo, e.g. **`Cruz4/Studio-World`**.
-2. Move only `studio-world/` (or promote it to repo root).
-3. Keep **Syndicate-Fighting-Game** for the fighter only.
+1. **`Cruz4/Studio-World`** — create with [SPLIT-REPO.md](./SPLIT-REPO.md) (does not overwrite other repos).
+2. Promote `studio-world/` contents to that repo **root**.
+3. Keep **Syndicate-Fighting-Game** for the fighter; delete `studio-world/` there only when you want a lean checkout.
 
 That way you open the **fighter repo** in Cursor for combat work, and **Studio-World** for the MMO — no cross-noise in PRs or Godot projects (`game/` vs `studio-world/client/`).
 
