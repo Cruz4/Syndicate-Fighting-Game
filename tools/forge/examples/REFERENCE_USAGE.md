@@ -1,0 +1,1 @@
+These are approved Inkwraith regression references. Use them only for the Inkwraith example or style evaluation. Each new player character needs its own approved identity and proportion-preserving pose anchors. Do not paste Inkwraith onto another fighter. The 242px compact airborne silhouette is an Inkwraith measurement, not a universal character height.

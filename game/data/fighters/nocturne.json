@@ -1,0 +1,12929 @@
+{
+ "id": "nocturne",
+ "name": "Nocturne",
+ "identity": "Black male vampire",
+ "archetype": "High-mobility rushdown",
+ "appearance": "Deep-brown skin, long black locs, crimson eyes, masculine face, tattered crimson velvet cape, sleeveless black gothic vest, shredded black denim, spiked high boots.",
+ "stats": {
+  "STR": 3,
+  "SPD": 5,
+  "DEF": 2,
+  "TECH": 3
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.2167,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/nocturne/idle/00.png",
+    "res://assets/fighters/nocturne/idle/01.png",
+    "res://assets/fighters/nocturne/idle/02.png",
+    "res://assets/fighters/nocturne/idle/03.png",
+    "res://assets/fighters/nocturne/idle/04.png",
+    "res://assets/fighters/nocturne/idle/05.png",
+    "res://assets/fighters/nocturne/idle/06.png",
+    "res://assets/fighters/nocturne/idle/07.png"
+   ],
+   "ticks": [
+    7,
+    8,
+    7,
+    6,
+    7,
+    8,
+    7,
+    6
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 56,
+   "boxes": [
+    {
+     "bbox": [
+      -149,
+      -13,
+      188,
+      276
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      0,
+      188,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -12,
+      165,
+      277
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      277
+     ],
+     "front": [
+      73,
+      1,
+      165,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      -13,
+      164,
+      257
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      0,
+      164,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -163,
+      -12,
+      160,
+      240
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      240
+     ],
+     "front": [
+      73,
+      3,
+      160,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      -10,
+      178,
+      279
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      279
+     ],
+     "front": [
+      73,
+      1,
+      178,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      -12,
+      175,
+      260
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      2,
+      175,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      -13,
+      164,
+      260
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      2,
+      164,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      -12,
+      161,
+      262
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      2,
+      161,
+      257
+     ],
+     "top": null
+    }
+   ],
+   "desc": "predatory low angled guard, chest subtle breathing, claw fingers flex, weight rocks gently without foot sliding, long locs and cape slowly undulate, seamless loop",
+   "studio": {
+    "params": {},
+    "speed": 0.6417129487814521
+   }
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/nocturne/walk_forward/00.png",
+    "res://assets/fighters/nocturne/walk_forward/01.png",
+    "res://assets/fighters/nocturne/walk_forward/02.png",
+    "res://assets/fighters/nocturne/walk_forward/03.png",
+    "res://assets/fighters/nocturne/walk_forward/04.png",
+    "res://assets/fighters/nocturne/walk_forward/05.png",
+    "res://assets/fighters/nocturne/walk_forward/06.png",
+    "res://assets/fighters/nocturne/walk_forward/07.png"
+   ],
+   "ticks": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 28,
+   "boxes": [
+    {
+     "bbox": [
+      -147,
+      -9,
+      160,
+      268
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      268
+     ],
+     "front": [
+      73,
+      -6,
+      160,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      -10,
+      141,
+      262
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      -10,
+      141,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      -13,
+      149,
+      274
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      274
+     ],
+     "front": [
+      73,
+      80,
+      149,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -12,
+      139,
+      255
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      -12,
+      139,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -6,
+      166,
+      261
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      261
+     ],
+     "front": [
+      73,
+      -3,
+      166,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      -9,
+      152,
+      255
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      79,
+      152,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      -7,
+      143,
+      260
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      -7,
+      143,
+      245
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      -13,
+      148,
+      255
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      -8,
+      148,
+      239
+     ],
+     "top": null
+    }
+   ],
+   "desc": "stealthy catlike forward prowl in place, toe contact, low knee bend, passing foot, opposite contact, shoulders roll, cape trails, complete seamless walk cycle",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/nocturne/walk_backward/00.png",
+    "res://assets/fighters/nocturne/walk_backward/01.png",
+    "res://assets/fighters/nocturne/walk_backward/02.png",
+    "res://assets/fighters/nocturne/walk_backward/03.png",
+    "res://assets/fighters/nocturne/walk_backward/04.png",
+    "res://assets/fighters/nocturne/walk_backward/05.png",
+    "res://assets/fighters/nocturne/walk_backward/06.png",
+    "res://assets/fighters/nocturne/walk_backward/07.png"
+   ],
+   "ticks": [
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -142,
+      -13,
+      154,
+      261
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      261
+     ],
+     "front": [
+      73,
+      -2,
+      154,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      -12,
+      152,
+      262
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      -2,
+      152,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -9,
+      142,
+      265
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      265
+     ],
+     "front": [
+      73,
+      0,
+      142,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      -8,
+      128,
+      264
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -2,
+      128,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -10,
+      133,
+      254
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      254
+     ],
+     "front": [
+      73,
+      8,
+      133,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      -10,
+      150,
+      255
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      -2,
+      150,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      -10,
+      149,
+      254
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      254
+     ],
+     "front": [
+      73,
+      -4,
+      149,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      -13,
+      152,
+      259
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      259
+     ],
+     "front": [
+      73,
+      -3,
+      152,
+      250
+     ],
+     "top": null
+    }
+   ],
+   "desc": "guarded backward gliding retreat walk in place while facing RIGHT, rear foot reaches left then weight transfer, front foot follows, cape sways forward, complete seamless cycle",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/nocturne/crouch/00.png"
+   ],
+   "ticks": [
+    12
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 12,
+   "boxes": [
+    {
+     "bbox": [
+      -135,
+      -12,
+      141,
+      173
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      173
+     ],
+     "front": [
+      73,
+      -10,
+      141,
+      161
+     ],
+     "top": null
+    }
+   ],
+   "desc": "standing prowl guard lowers into deep narrow vampire crouch, one claw guards face, other near floor, cape folds compactly, hold",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/nocturne/jump/00.png",
+    "res://assets/fighters/nocturne/jump/01.png",
+    "res://assets/fighters/nocturne/jump/02.png",
+    "res://assets/fighters/nocturne/jump/03.png",
+    "res://assets/fighters/nocturne/jump/04.png",
+    "res://assets/fighters/nocturne/jump/05.png",
+    "res://assets/fighters/nocturne/jump/06.png",
+    "res://assets/fighters/nocturne/jump/07.png"
+   ],
+   "ticks": [
+    4,
+    3,
+    4,
+    6,
+    4,
+    3,
+    3,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 32,
+   "boxes": [
+    {
+     "bbox": [
+      -154,
+      -12,
+      97,
+      169
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      169
+     ],
+     "front": [
+      73,
+      -7,
+      97,
+      149
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -10,
+      137,
+      226
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      226
+     ],
+     "front": [
+      73,
+      60,
+      137,
+      222
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      29,
+      122,
+      271
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      271
+     ],
+     "front": [
+      73,
+      62,
+      122,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      10,
+      154,
+      276
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      268
+     ],
+     "front": [
+      73,
+      79,
+      154,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      17,
+      155,
+      294
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      294
+     ],
+     "front": [
+      73,
+      94,
+      155,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      10,
+      143,
+      254
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      254
+     ],
+     "front": [
+      73,
+      81,
+      143,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      9,
+      127,
+      219
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      219
+     ],
+     "front": [
+      73,
+      27,
+      127,
+      193
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      7,
+      130,
+      285
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      285
+     ],
+     "front": [
+      73,
+      19,
+      130,
+      264
+     ],
+     "top": null
+    }
+   ],
+   "desc": "coiled crouch, spring from toes, rise knees tucked, apex cape spread compactly like wings, descend, soft toe landing, knee absorption, guard",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/nocturne/dash/00.png",
+    "res://assets/fighters/nocturne/dash/01.png",
+    "res://assets/fighters/nocturne/dash/02.png",
+    "res://assets/fighters/nocturne/dash/03.png",
+    "res://assets/fighters/nocturne/dash/04.png",
+    "res://assets/fighters/nocturne/dash/05.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    2,
+    3,
+    4
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -154,
+      -13,
+      161,
+      203
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      203
+     ],
+     "front": [
+      73,
+      -13,
+      161,
+      193
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      -2,
+      113,
+      212
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      212
+     ],
+     "front": [
+      73,
+      85,
+      113,
+      198
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -198,
+      -8,
+      161,
+      223
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      223
+     ],
+     "front": [
+      73,
+      -7,
+      161,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -8,
+      177,
+      227
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      0,
+      177,
+      216
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      -9,
+      122,
+      231
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      231
+     ],
+     "front": [
+      73,
+      57,
+      122,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      -13,
+      139,
+      240
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      240
+     ],
+     "front": [
+      73,
+      3,
+      139,
+      225
+     ],
+     "top": null
+    }
+   ],
+   "desc": "very fast low forward burst, compressed anticipation, explosive toe push, low long stride with cape trailing LEFT, brake, settle guard; animate in place root fixed",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/nocturne/light_quick/00.png",
+    "res://assets/fighters/nocturne/light_quick/01.png",
+    "res://assets/fighters/nocturne/light_quick/02.png",
+    "res://assets/fighters/nocturne/light_quick/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -191,
+      -13,
+      177,
+      239
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      239
+     ],
+     "front": [
+      73,
+      0,
+      177,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -211,
+      -13,
+      197,
+      233
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      233
+     ],
+     "front": [
+      73,
+      -3,
+      197,
+      206
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -191,
+      -12,
+      245,
+      234
+     ],
+     "core": [
+      -59,
+      41,
+      59,
+      234
+     ],
+     "front": [
+      73,
+      -1,
+      245,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -205,
+      -13,
+      158,
+      233
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      233
+     ],
+     "front": [
+      73,
+      0,
+      158,
+      211
+     ],
+     "top": null
+    }
+   ],
+   "desc": "quick precise claw jab to right, ready, narrow thrust, contact, retract; no long red trail, distinct from Fang Slash",
+   "studio": {
+    "params": {},
+    "speed": 0.33915108186191795
+   }
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/nocturne/heavy_normal/00.png",
+    "res://assets/fighters/nocturne/heavy_normal/01.png",
+    "res://assets/fighters/nocturne/heavy_normal/02.png",
+    "res://assets/fighters/nocturne/heavy_normal/03.png",
+    "res://assets/fighters/nocturne/heavy_normal/04.png",
+    "res://assets/fighters/nocturne/heavy_normal/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    7
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 28,
+   "boxes": [
+    {
+     "bbox": [
+      -158,
+      -12,
+      146,
+      278
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      278
+     ],
+     "front": [
+      73,
+      0,
+      146,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      -10,
+      135,
+      277
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      277
+     ],
+     "front": [
+      73,
+      -1,
+      135,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -211,
+      -13,
+      164,
+      267
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      267
+     ],
+     "front": [
+      73,
+      2,
+      164,
+      208
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -13,
+      153,
+      284
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      284
+     ],
+     "front": [
+      73,
+      8,
+      153,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      -13,
+      154,
+      281
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      281
+     ],
+     "front": [
+      73,
+      8,
+      154,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      -13,
+      149,
+      281
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      281
+     ],
+     "front": [
+      73,
+      9,
+      149,
+      256
+     ],
+     "top": null
+    }
+   ],
+   "desc": "torso windup, twisting horizontal backhand claw, extended contact, follow through, recoil and return, cape swings opposite body",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "aerial_attack": {
+   "frames": [
+    "res://assets/fighters/nocturne/aerial_attack/00.png",
+    "res://assets/fighters/nocturne/aerial_attack/01.png",
+    "res://assets/fighters/nocturne/aerial_attack/02.png",
+    "res://assets/fighters/nocturne/aerial_attack/03.png",
+    "res://assets/fighters/nocturne/aerial_attack/04.png",
+    "res://assets/fighters/nocturne/aerial_attack/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 21,
+   "boxes": [
+    {
+     "bbox": [
+      -155,
+      -13,
+      169,
+      289
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      289
+     ],
+     "front": [
+      73,
+      105,
+      169,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      29,
+      100,
+      270
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      270
+     ],
+     "front": [
+      73,
+      126,
+      100,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -214,
+      34,
+      154,
+      256
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      256
+     ],
+     "front": [
+      73,
+      130,
+      154,
+      188
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      87,
+      141,
+      306
+     ],
+     "core": [
+      -59,
+      87,
+      59,
+      306
+     ],
+     "front": [
+      73,
+      97,
+      141,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      25,
+      147,
+      316
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      316
+     ],
+     "front": [
+      73,
+      83,
+      147,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      14,
+      103,
+      270
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      270
+     ],
+     "front": [
+      73,
+      46,
+      103,
+      245
+     ],
+     "top": null
+    }
+   ],
+   "desc": "airborne twisting horizontal boot strike to right, coil, knee leads, side kick impact, leg retract, turn into falling guard; separate from downward Vamp Kick",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/nocturne/teleport/00.png",
+    "res://assets/fighters/nocturne/teleport/01.png",
+    "res://assets/fighters/nocturne/teleport/02.png",
+    "res://assets/fighters/nocturne/teleport/03.png",
+    "res://assets/fighters/nocturne/teleport/04.png",
+    "res://assets/fighters/nocturne/teleport/05.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -142,
+      -12,
+      154,
+      262
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      6,
+      154,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      -10,
+      120,
+      262
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      3,
+      120,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      -10,
+      127,
+      264
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      4,
+      127,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      -3,
+      166,
+      257
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      4,
+      166,
+      214
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      -12,
+      150,
+      255
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      10,
+      150,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      -13,
+      122,
+      254
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      254
+     ],
+     "front": [
+      73,
+      2,
+      122,
+      242
+     ],
+     "top": null
+    }
+   ],
+   "desc": "generic grounded shadow dissolve: guard, wrap cape, shadow silhouette, sparse empty shadow mist, body reforms, guard, no bats",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/nocturne/counter_parry/00.png",
+    "res://assets/fighters/nocturne/counter_parry/01.png",
+    "res://assets/fighters/nocturne/counter_parry/02.png",
+    "res://assets/fighters/nocturne/counter_parry/03.png",
+    "res://assets/fighters/nocturne/counter_parry/04.png",
+    "res://assets/fighters/nocturne/counter_parry/05.png"
+   ],
+   "ticks": [
+    4,
+    2,
+    3,
+    3,
+    4,
+    6
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 22,
+   "boxes": [
+    {
+     "bbox": [
+      -149,
+      -13,
+      170,
+      264
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -6,
+      170,
+      245
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      -13,
+      153,
+      264
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -7,
+      153,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -12,
+      142,
+      246
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      246
+     ],
+     "front": [
+      73,
+      -7,
+      142,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      -13,
+      193,
+      212
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      212
+     ],
+     "front": [
+      73,
+      -3,
+      193,
+      203
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      -13,
+      149,
+      255
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      3,
+      149,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      -13,
+      147,
+      248
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      248
+     ],
+     "front": [
+      73,
+      -4,
+      147,
+      208
+     ],
+     "top": null
+    }
+   ],
+   "desc": "vampire elegant open claw deflection right, blade-like forearm turn, wrist redirects unseen strike, head slips aside, short elbow punish, guard; no drawn opponent",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/nocturne/light_hit_reaction/00.png",
+    "res://assets/fighters/nocturne/light_hit_reaction/01.png",
+    "res://assets/fighters/nocturne/light_hit_reaction/02.png",
+    "res://assets/fighters/nocturne/light_hit_reaction/03.png"
+   ],
+   "ticks": [
+    3,
+    4,
+    3,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 15,
+   "boxes": [
+    {
+     "bbox": [
+      -176,
+      -13,
+      163,
+      257
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      -8,
+      163,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -199,
+      -13,
+      121,
+      245
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      245
+     ],
+     "front": [
+      73,
+      -9,
+      121,
+      180
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -173,
+      -13,
+      184,
+      240
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      239
+     ],
+     "front": [
+      73,
+      0,
+      184,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      -12,
+      171,
+      231
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      231
+     ],
+     "front": [
+      73,
+      -1,
+      171,
+      219
+     ],
+     "top": null
+    }
+   ],
+   "desc": "small shoulder recoil from chest hit, face flinch, balance correction and low guard",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/nocturne/heavy_hit_reaction/00.png",
+    "res://assets/fighters/nocturne/heavy_hit_reaction/01.png",
+    "res://assets/fighters/nocturne/heavy_hit_reaction/02.png",
+    "res://assets/fighters/nocturne/heavy_hit_reaction/03.png",
+    "res://assets/fighters/nocturne/heavy_hit_reaction/04.png",
+    "res://assets/fighters/nocturne/heavy_hit_reaction/05.png"
+   ],
+   "ticks": [
+    4,
+    5,
+    4,
+    4,
+    5,
+    7
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 29,
+   "boxes": [
+    {
+     "bbox": [
+      -147,
+      -13,
+      147,
+      270
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      267
+     ],
+     "front": [
+      73,
+      -7,
+      147,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      -13,
+      173,
+      300
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      300
+     ],
+     "front": [
+      73,
+      -7,
+      173,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      -12,
+      152,
+      288
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      288
+     ],
+     "front": [
+      73,
+      -6,
+      152,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -13,
+      171,
+      253
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      253
+     ],
+     "front": [
+      73,
+      -3,
+      171,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -13,
+      138,
+      271
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      271
+     ],
+     "front": [
+      73,
+      -3,
+      138,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      -13,
+      137,
+      260
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      -2,
+      137,
+      250
+     ],
+     "top": null
+    }
+   ],
+   "desc": "violent upper-body recoil, locs whip backward, cape twists, knees buckle, catch balance, staggered guard; feet stay on baseline",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/nocturne/knockout/00.png",
+    "res://assets/fighters/nocturne/knockout/01.png",
+    "res://assets/fighters/nocturne/knockout/02.png",
+    "res://assets/fighters/nocturne/knockout/03.png",
+    "res://assets/fighters/nocturne/knockout/04.png",
+    "res://assets/fighters/nocturne/knockout/05.png",
+    "res://assets/fighters/nocturne/knockout/06.png",
+    "res://assets/fighters/nocturne/knockout/07.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    6,
+    8,
+    30
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 66,
+   "boxes": [
+    {
+     "bbox": [
+      -138,
+      -8,
+      138,
+      292
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      292
+     ],
+     "front": [
+      73,
+      9,
+      138,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      -12,
+      148,
+      261
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      261
+     ],
+     "front": [
+      73,
+      68,
+      148,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -13,
+      144,
+      211
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      211
+     ],
+     "front": [
+      73,
+      1,
+      144,
+      192
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      -3,
+      142,
+      169
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      169
+     ],
+     "front": [
+      73,
+      -3,
+      142,
+      155
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      -7,
+      150,
+      133
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      132
+     ],
+     "front": [
+      73,
+      -7,
+      150,
+      120
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      -7,
+      160,
+      105
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      104
+     ],
+     "front": [
+      73,
+      -6,
+      160,
+      96
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -9,
+      158,
+      85
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      71
+     ],
+     "front": [
+      73,
+      -9,
+      158,
+      65
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      -12,
+      156,
+      65
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      62
+     ],
+     "front": [
+      73,
+      -12,
+      156,
+      55
+     ],
+     "top": null
+    }
+   ],
+   "desc": "chest recoils, knees buckle, body tips left, one hand reaches floor, falls sideways, lands fully prone, cape settles, motionless defeated; whole horizontal body fully fits",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "fang_slash": {
+   "frames": [
+    "res://assets/fighters/nocturne/fang_slash/00.png",
+    "res://assets/fighters/nocturne/fang_slash/01.png",
+    "res://assets/fighters/nocturne/fang_slash/02.png",
+    "res://assets/fighters/nocturne/fang_slash/03.png",
+    "res://assets/fighters/nocturne/fang_slash/04.png",
+    "res://assets/fighters/nocturne/fang_slash/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 21,
+   "boxes": [
+    {
+     "bbox": [
+      -175,
+      -10,
+      139,
+      259
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      259
+     ],
+     "front": [
+      73,
+      -2,
+      139,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      -12,
+      120,
+      264
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -2,
+      120,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -195,
+      -13,
+      201,
+      250
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      250
+     ],
+     "front": [
+      73,
+      -4,
+      201,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -173,
+      -10,
+      181,
+      259
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      259
+     ],
+     "front": [
+      73,
+      -3,
+      181,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      -13,
+      172,
+      257
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      -6,
+      172,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -186,
+      -12,
+      138,
+      255
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      -6,
+      138,
+      236
+     ],
+     "top": null
+    }
+   ],
+   "desc": "special: broad aggressive forward claw swipe, shoulder coil, elbow lead, full hand extension with three short crimson claw trails, followthrough, retract, guard; trails stay near hand",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "shadow_step": {
+   "frames": [
+    "res://assets/fighters/nocturne/shadow_step/00.png",
+    "res://assets/fighters/nocturne/shadow_step/01.png",
+    "res://assets/fighters/nocturne/shadow_step/02.png",
+    "res://assets/fighters/nocturne/shadow_step/03.png",
+    "res://assets/fighters/nocturne/shadow_step/04.png",
+    "res://assets/fighters/nocturne/shadow_step/05.png"
+   ],
+   "ticks": [
+    2,
+    3,
+    2,
+    3,
+    3,
+    4
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 17,
+   "boxes": [
+    {
+     "bbox": [
+      -154,
+      -12,
+      173,
+      186
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      186
+     ],
+     "front": [
+      73,
+      -12,
+      173,
+      183
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      -9,
+      163,
+      172
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      172
+     ],
+     "front": [
+      73,
+      -1,
+      163,
+      158
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      -12,
+      160,
+      204
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      204
+     ],
+     "front": [
+      73,
+      35,
+      160,
+      201
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -8,
+      181,
+      219
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      219
+     ],
+     "front": [
+      73,
+      -8,
+      181,
+      211
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      -13,
+      171,
+      228
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      228
+     ],
+     "front": [
+      73,
+      -2,
+      171,
+      226
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      -12,
+      148,
+      232
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      232
+     ],
+     "front": [
+      73,
+      -4,
+      148,
+      220
+     ],
+     "top": null
+    }
+   ],
+   "desc": "special cross-through dash in place: crouch, body flattens into dark smoke streak, partial translucent silhouette, lean rush through, braking pivot, guard; visually distinct from physical dash",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "vamp_kick": {
+   "frames": [
+    "res://assets/fighters/nocturne/vamp_kick/00.png",
+    "res://assets/fighters/nocturne/vamp_kick/01.png",
+    "res://assets/fighters/nocturne/vamp_kick/02.png",
+    "res://assets/fighters/nocturne/vamp_kick/03.png",
+    "res://assets/fighters/nocturne/vamp_kick/04.png",
+    "res://assets/fighters/nocturne/vamp_kick/05.png",
+    "res://assets/fighters/nocturne/vamp_kick/06.png",
+    "res://assets/fighters/nocturne/vamp_kick/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -102,
+      48,
+      111,
+      315
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      315
+     ],
+     "front": [
+      73,
+      111,
+      111,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      99,
+      102,
+      302
+     ],
+     "core": [
+      -59,
+      99,
+      59,
+      302
+     ],
+     "front": [
+      73,
+      124,
+      102,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      42,
+      176,
+      350
+     ],
+     "core": [
+      -59,
+      94,
+      59,
+      346
+     ],
+     "front": [
+      73,
+      42,
+      176,
+      278
+     ],
+     "top": [
+      -115,
+      324,
+      -36,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -118,
+      -13,
+      113,
+      311
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      310
+     ],
+     "front": [
+      73,
+      -13,
+      113,
+      234
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      70,
+      126,
+      335
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      324
+     ],
+     "front": [
+      73,
+      70,
+      126,
+      259
+     ],
+     "top": [
+      -110,
+      324,
+      -59,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      73,
+      132,
+      276
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      80,
+      132,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      69,
+      114,
+      313
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      313
+     ],
+     "front": [
+      73,
+      97,
+      114,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      71,
+      103,
+      324
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      324
+     ],
+     "front": [
+      73,
+      83,
+      103,
+      273
+     ],
+     "top": [
+      -6,
+      324,
+      1,
+      324
+     ]
+    }
+   ],
+   "desc": "air-only special downward divekick: airborne high knee coil, leg chambers, steep DOWN-RIGHT extended boot, descending impact, low landing, cape whiplash, spring recovery, guard. Keep root x fixed and clear ground baseline",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "goth_uppercut": {
+   "frames": [
+    "res://assets/fighters/nocturne/goth_uppercut/00.png",
+    "res://assets/fighters/nocturne/goth_uppercut/01.png",
+    "res://assets/fighters/nocturne/goth_uppercut/02.png",
+    "res://assets/fighters/nocturne/goth_uppercut/03.png",
+    "res://assets/fighters/nocturne/goth_uppercut/04.png",
+    "res://assets/fighters/nocturne/goth_uppercut/05.png",
+    "res://assets/fighters/nocturne/goth_uppercut/06.png",
+    "res://assets/fighters/nocturne/goth_uppercut/07.png"
+   ],
+   "ticks": [
+    3,
+    4,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 35,
+   "boxes": [
+    {
+     "bbox": [
+      -115,
+      -8,
+      131,
+      164
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      164
+     ],
+     "front": [
+      73,
+      -8,
+      131,
+      148
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      -1,
+      105,
+      205
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      187
+     ],
+     "front": [
+      73,
+      1,
+      105,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      -12,
+      100,
+      321
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      321
+     ],
+     "front": [
+      73,
+      128,
+      100,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      -12,
+      65,
+      321
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      13,
+      133,
+      307
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      307
+     ],
+     "front": [
+      73,
+      88,
+      133,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      47,
+      110,
+      271
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      271
+     ],
+     "front": [
+      73,
+      86,
+      110,
+      208
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      12,
+      103,
+      208
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      208
+     ],
+     "front": [
+      73,
+      62,
+      103,
+      167
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      12,
+      102,
+      272
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      272
+     ],
+     "front": [
+      73,
+      21,
+      102,
+      226
+     ],
+     "top": null
+    }
+   ],
+   "desc": "deep crouch windup, claw fist rises, launching rising uppercut surrounded by tight violet-black energy, airborne full extension, apex twist, descend, landing, guard",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "mist_displace": {
+   "frames": [
+    "res://assets/fighters/nocturne/mist_displace/00.png",
+    "res://assets/fighters/nocturne/mist_displace/01.png",
+    "res://assets/fighters/nocturne/mist_displace/02.png",
+    "res://assets/fighters/nocturne/mist_displace/03.png",
+    "res://assets/fighters/nocturne/mist_displace/04.png",
+    "res://assets/fighters/nocturne/mist_displace/05.png",
+    "res://assets/fighters/nocturne/mist_displace/06.png",
+    "res://assets/fighters/nocturne/mist_displace/07.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -108,
+      6,
+      107,
+      227
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      23,
+      107,
+      206
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      -3,
+      131,
+      225
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      225
+     ],
+     "front": [
+      73,
+      15,
+      131,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      2,
+      100,
+      211
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      211
+     ],
+     "front": [
+      73,
+      35,
+      100,
+      169
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      -13,
+      108,
+      234
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      234
+     ],
+     "front": [
+      73,
+      40,
+      108,
+      198
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      12,
+      115,
+      259
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      259
+     ],
+     "front": [
+      73,
+      17,
+      115,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      9,
+      86,
+      262
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      127,
+      86,
+      221
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      0,
+      110,
+      250
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      250
+     ],
+     "front": [
+      73,
+      97,
+      110,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      1,
+      97,
+      256
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      256
+     ],
+     "front": [
+      73,
+      97,
+      97,
+      216
+     ],
+     "top": null
+    }
+   ],
+   "desc": "aerial bat teleport: airborne tuck, cape wraps, body dissolves into six compact bats, bats wheel into tight spiral, empty bat swarm, torso reforms, legs reform, airborne guard. Same identity and scale",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "low_spikes": {
+   "frames": [
+    "res://assets/fighters/nocturne/low_spikes/00.png",
+    "res://assets/fighters/nocturne/low_spikes/01.png",
+    "res://assets/fighters/nocturne/low_spikes/02.png",
+    "res://assets/fighters/nocturne/low_spikes/03.png",
+    "res://assets/fighters/nocturne/low_spikes/04.png",
+    "res://assets/fighters/nocturne/low_spikes/05.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    4,
+    12,
+    8,
+    10
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 44,
+   "boxes": [
+    {
+     "bbox": [
+      -158,
+      -8,
+      138,
+      300
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      300
+     ],
+     "front": [
+      73,
+      4,
+      138,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -175,
+      -8,
+      184,
+      248
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      248
+     ],
+     "front": [
+      73,
+      -6,
+      184,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -175,
+      -13,
+      154,
+      260
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      253
+     ],
+     "front": [
+      73,
+      -13,
+      154,
+      199
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      -13,
+      244,
+      299
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      299
+     ],
+     "front": [
+      73,
+      4,
+      244,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      -13,
+      165,
+      295
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      295
+     ],
+     "front": [
+      73,
+      4,
+      165,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      -13,
+      124,
+      295
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      295
+     ],
+     "front": [
+      73,
+      3,
+      124,
+      267
+     ],
+     "top": null
+    }
+   ],
+   "desc": "ground crystal summoning character-only gesture: guard, crouch with open hand, claw strikes floor, palm rises directing crystals right, hand withdraws, guard; do NOT draw crystals into character cels, separate effect follows",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "rage_subgenre": {
+   "frames": [
+    "res://assets/fighters/nocturne/rage_subgenre/00.png",
+    "res://assets/fighters/nocturne/rage_subgenre/01.png",
+    "res://assets/fighters/nocturne/rage_subgenre/02.png",
+    "res://assets/fighters/nocturne/rage_subgenre/03.png",
+    "res://assets/fighters/nocturne/rage_subgenre/04.png",
+    "res://assets/fighters/nocturne/rage_subgenre/05.png",
+    "res://assets/fighters/nocturne/rage_subgenre/06.png",
+    "res://assets/fighters/nocturne/rage_subgenre/07.png",
+    "res://assets/fighters/nocturne/rage_subgenre/08.png",
+    "res://assets/fighters/nocturne/rage_subgenre/09.png",
+    "res://assets/fighters/nocturne/rage_subgenre/10.png",
+    "res://assets/fighters/nocturne/rage_subgenre/11.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 36,
+   "boxes": [
+    {
+     "bbox": [
+      -143,
+      -12,
+      128,
+      243
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      240
+     ],
+     "front": [
+      73,
+      -2,
+      128,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      -12,
+      124,
+      245
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      243
+     ],
+     "front": [
+      73,
+      1,
+      124,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      -13,
+      122,
+      279
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      279
+     ],
+     "front": [
+      73,
+      0,
+      122,
+      200
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -176,
+      -13,
+      159,
+      277
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      277
+     ],
+     "front": [
+      73,
+      -1,
+      159,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      -12,
+      148,
+      264
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      2,
+      148,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      -12,
+      154,
+      270
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      270
+     ],
+     "front": [
+      73,
+      2,
+      154,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      -12,
+      166,
+      270
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      270
+     ],
+     "front": [
+      73,
+      0,
+      166,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      -10,
+      148,
+      227
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      0,
+      148,
+      203
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -13,
+      158,
+      238
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      238
+     ],
+     "front": [
+      73,
+      -10,
+      158,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      -4,
+      152,
+      264
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      14,
+      152,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      -3,
+      154,
+      261
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      261
+     ],
+     "front": [
+      73,
+      13,
+      154,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      -10,
+      136,
+      279
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      279
+     ],
+     "front": [
+      73,
+      0,
+      136,
+      214
+     ],
+     "top": null
+    }
+   ],
+   "desc": "speed and lifesteal SUPER activation: coiled guard, fists clench, head lifts fangs bared, arms open, red eyes flare, tight crimson aura gathers, cape flares, locs rise, claws glow, crouches into accelerated stance, aura stabilizes, buff-ready pose. Not a projectile or combo attack",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "crimson_stage": {
+   "frames": [
+    "res://assets/fighters/nocturne/crimson_stage/00.png",
+    "res://assets/fighters/nocturne/crimson_stage/01.png",
+    "res://assets/fighters/nocturne/crimson_stage/02.png",
+    "res://assets/fighters/nocturne/crimson_stage/03.png",
+    "res://assets/fighters/nocturne/crimson_stage/04.png",
+    "res://assets/fighters/nocturne/crimson_stage/05.png",
+    "res://assets/fighters/nocturne/crimson_stage/06.png",
+    "res://assets/fighters/nocturne/crimson_stage/07.png",
+    "res://assets/fighters/nocturne/crimson_stage/08.png",
+    "res://assets/fighters/nocturne/crimson_stage/09.png",
+    "res://assets/fighters/nocturne/crimson_stage/10.png",
+    "res://assets/fighters/nocturne/crimson_stage/11.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    6,
+    6,
+    5,
+    6,
+    7,
+    10
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 58,
+   "boxes": [
+    {
+     "bbox": [
+      -154,
+      -13,
+      128,
+      282
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      282
+     ],
+     "front": [
+      73,
+      -1,
+      128,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -12,
+      165,
+      262
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      -1,
+      165,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      -10,
+      169,
+      273
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      -2,
+      169,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      -13,
+      152,
+      267
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      267
+     ],
+     "front": [
+      73,
+      -4,
+      152,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -12,
+      160,
+      264
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -2,
+      160,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -12,
+      158,
+      276
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      -2,
+      158,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -195,
+      -12,
+      189,
+      264
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -2,
+      189,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -189,
+      -10,
+      169,
+      264
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -1,
+      169,
+      233
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -171,
+      -12,
+      240,
+      248
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      248
+     ],
+     "front": [
+      73,
+      1,
+      240,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      -10,
+      193,
+      265
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      2,
+      193,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      -10,
+      136,
+      259
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      259
+     ],
+     "front": [
+      73,
+      2,
+      136,
+      245
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      -13,
+      139,
+      276
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      2,
+      139,
+      256
+     ],
+     "top": null
+    }
+   ],
+   "desc": "wave SUPER character casting sequence only: guard, feet brace, both hands gather at left hip, palms cup compact red core, core brightens, shoulders twist right, double palm thrust, wave release with empty hands, extended followthrough, hands lower, recoil, guard. Do NOT include launched projectile; separate effect follows",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "the_narcissist": {
+   "frames": [
+    "res://assets/fighters/nocturne/the_narcissist/00.png",
+    "res://assets/fighters/nocturne/the_narcissist/01.png",
+    "res://assets/fighters/nocturne/the_narcissist/02.png",
+    "res://assets/fighters/nocturne/the_narcissist/03.png",
+    "res://assets/fighters/nocturne/the_narcissist/04.png",
+    "res://assets/fighters/nocturne/the_narcissist/05.png",
+    "res://assets/fighters/nocturne/the_narcissist/06.png",
+    "res://assets/fighters/nocturne/the_narcissist/07.png",
+    "res://assets/fighters/nocturne/the_narcissist/08.png",
+    "res://assets/fighters/nocturne/the_narcissist/09.png",
+    "res://assets/fighters/nocturne/the_narcissist/10.png",
+    "res://assets/fighters/nocturne/the_narcissist/11.png",
+    "res://assets/fighters/nocturne/the_narcissist/12.png",
+    "res://assets/fighters/nocturne/the_narcissist/13.png",
+    "res://assets/fighters/nocturne/the_narcissist/14.png",
+    "res://assets/fighters/nocturne/the_narcissist/15.png",
+    "res://assets/fighters/nocturne/the_narcissist/16.png",
+    "res://assets/fighters/nocturne/the_narcissist/17.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6,
+    6,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    6,
+    6,
+    8,
+    12
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 97,
+   "boxes": [
+    {
+     "bbox": [
+      -110,
+      -4,
+      126,
+      226
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      226
+     ],
+     "front": [
+      73,
+      -2,
+      126,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      -4,
+      176,
+      238
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      238
+     ],
+     "front": [
+      73,
+      0,
+      176,
+      226
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      -6,
+      90,
+      238
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      238
+     ],
+     "front": [
+      73,
+      0,
+      90,
+      15
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -6,
+      114,
+      248
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      248
+     ],
+     "front": [
+      73,
+      32,
+      114,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      -13,
+      137,
+      260
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      -2,
+      137,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      -10,
+      88,
+      312
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      296
+     ],
+     "front": [
+      73,
+      -2,
+      88,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      -2,
+      200,
+      244
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      244
+     ],
+     "front": [
+      73,
+      7,
+      200,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      1,
+      219,
+      244
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      243
+     ],
+     "front": [
+      73,
+      6,
+      219,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      -7,
+      220,
+      249
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      249
+     ],
+     "front": [
+      73,
+      0,
+      220,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -10,
+      146,
+      244
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      244
+     ],
+     "front": [
+      73,
+      -1,
+      146,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      -8,
+      114,
+      243
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      243
+     ],
+     "front": [
+      73,
+      -1,
+      114,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      -13,
+      113,
+      289
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      237
+     ],
+     "front": [
+      73,
+      -2,
+      113,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      -2,
+      186,
+      255
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      6,
+      186,
+      253
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      -6,
+      193,
+      192
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      191
+     ],
+     "front": [
+      73,
+      -3,
+      193,
+      192
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      -12,
+      152,
+      270
+     ],
+     "core": [
+      -45,
+      -12,
+      59,
+      265
+     ],
+     "front": [
+      73,
+      -3,
+      152,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -81,
+      -12,
+      132,
+      267
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      267
+     ],
+     "front": [
+      73,
+      -3,
+      132,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -96,
+      -12,
+      111,
+      262
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      -2,
+      111,
+      166
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      -12,
+      109,
+      240
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      240
+     ],
+     "front": [
+      73,
+      -2,
+      109,
+      193
+     ],
+     "top": null
+    }
+   ],
+   "desc": "FINISHER character-only performance in temporal order: prowls, forward grab of unseen victim, pulls empty hand back, sweeping cape gesture, opens arms summoning cathedral, raises claw, points conducting vinyl storm, conducts left then right, turns wrist, snaps fingers, arms raised, cape spins, crouch finish, straightens, victorious head tilt, cape settles, lowers claws, guard. No opponent, cathedr",
+   "studio": {
+    "params": {},
+    "speed": 0.6783021637238359
+   }
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/nocturne/light_b/00.png",
+    "res://assets/fighters/nocturne/light_b/01.png",
+    "res://assets/fighters/nocturne/light_b/02.png",
+    "res://assets/fighters/nocturne/light_b/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -173,
+      0,
+      274,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      302
+     ],
+     "front": [
+      73,
+      54,
+      274,
+      320
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -197,
+      0,
+      287,
+      316
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      316
+     ],
+     "front": [
+      73,
+      59,
+      287,
+      313
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -172,
+      -1,
+      310,
+      315
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      290
+     ],
+     "front": [
+      73,
+      60,
+      310,
+      315
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -193,
+      0,
+      259,
+      311
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      306
+     ],
+     "front": [
+      221,
+      68,
+      407,
+      322
+     ],
+     "top": null,
+     "authored": true
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 0.33915108186191795
+   }
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/nocturne/light_c/00.png",
+    "res://assets/fighters/nocturne/light_c/01.png",
+    "res://assets/fighters/nocturne/light_c/02.png",
+    "res://assets/fighters/nocturne/light_c/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -203,
+      -14,
+      164,
+      227
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      34,
+      164,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -225,
+      -14,
+      194,
+      225
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      225
+     ],
+     "front": [
+      73,
+      45,
+      194,
+      192
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -199,
+      -14,
+      225,
+      226
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      226
+     ],
+     "front": [
+      73,
+      -14,
+      225,
+      211
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -210,
+      -14,
+      135,
+      227
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      35,
+      135,
+      192
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/nocturne/elbow/00.png",
+    "res://assets/fighters/nocturne/elbow/01.png",
+    "res://assets/fighters/nocturne/elbow/02.png",
+    "res://assets/fighters/nocturne/elbow/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -144,
+      -13,
+      212,
+      288
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      288
+     ],
+     "front": [
+      73,
+      46,
+      212,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -163,
+      -14,
+      215,
+      284
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      284
+     ],
+     "front": [
+      73,
+      52,
+      215,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      -14,
+      256,
+      289
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      283
+     ],
+     "front": [
+      73,
+      52,
+      256,
+      289
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      -13,
+      203,
+      279
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      279
+     ],
+     "front": [
+      73,
+      48,
+      203,
+      268
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/nocturne/crouch_light/00.png",
+    "res://assets/fighters/nocturne/crouch_light/01.png",
+    "res://assets/fighters/nocturne/crouch_light/02.png",
+    "res://assets/fighters/nocturne/crouch_light/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -193,
+      -13,
+      195,
+      197
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      197
+     ],
+     "front": [
+      73,
+      -13,
+      195,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -211,
+      -13,
+      222,
+      195
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      195
+     ],
+     "front": [
+      73,
+      -13,
+      222,
+      177
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -191,
+      -13,
+      244,
+      195
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      194
+     ],
+     "front": [
+      73,
+      -13,
+      244,
+      194
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -203,
+      -14,
+      172,
+      193
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      193
+     ],
+     "front": [
+      73,
+      -14,
+      172,
+      180
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/nocturne/air_l/00.png",
+    "res://assets/fighters/nocturne/air_l/01.png",
+    "res://assets/fighters/nocturne/air_l/02.png",
+    "res://assets/fighters/nocturne/air_l/03.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    2,
+    6
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 13,
+   "boxes": [
+    {
+     "bbox": [
+      -191,
+      -14,
+      184,
+      229
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      229
+     ],
+     "front": [
+      73,
+      -14,
+      184,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -211,
+      -14,
+      212,
+      227
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      -14,
+      212,
+      204
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -186,
+      -13,
+      242,
+      227
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      -13,
+      242,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -197,
+      -14,
+      160,
+      228
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      228
+     ],
+     "front": [
+      73,
+      -14,
+      160,
+      211
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/nocturne/heavy_b/00.png",
+    "res://assets/fighters/nocturne/heavy_b/01.png",
+    "res://assets/fighters/nocturne/heavy_b/02.png",
+    "res://assets/fighters/nocturne/heavy_b/03.png",
+    "res://assets/fighters/nocturne/heavy_b/04.png",
+    "res://assets/fighters/nocturne/heavy_b/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    7
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 28,
+   "boxes": [
+    {
+     "bbox": [
+      -217,
+      -14,
+      100,
+      281
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      281
+     ],
+     "front": [
+      73,
+      -14,
+      100,
+      132
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -206,
+      -14,
+      80,
+      276
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      -14,
+      80,
+      132
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -256,
+      -15,
+      150,
+      266
+     ],
+     "core": [
+      -59,
+      -15,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      107,
+      150,
+      165
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -186,
+      -18,
+      144,
+      270
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      270
+     ],
+     "front": [
+      73,
+      -18,
+      144,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -189,
+      -17,
+      131,
+      261
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      261
+     ],
+     "front": [
+      73,
+      -17,
+      131,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -192,
+      -15,
+      119,
+      257
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      37,
+      119,
+      225
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/nocturne/crouch_heavy/00.png",
+    "res://assets/fighters/nocturne/crouch_heavy/01.png",
+    "res://assets/fighters/nocturne/crouch_heavy/02.png",
+    "res://assets/fighters/nocturne/crouch_heavy/03.png",
+    "res://assets/fighters/nocturne/crouch_heavy/04.png",
+    "res://assets/fighters/nocturne/crouch_heavy/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    7
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 28,
+   "boxes": [
+    {
+     "bbox": [
+      -99,
+      -13,
+      239,
+      246
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      246
+     ],
+     "front": [
+      73,
+      37,
+      239,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      -13,
+      225,
+      246
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      246
+     ],
+     "front": [
+      73,
+      35,
+      225,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -163,
+      -13,
+      223,
+      234
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      234
+     ],
+     "front": [
+      73,
+      31,
+      223,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      -13,
+      223,
+      246
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      246
+     ],
+     "front": [
+      73,
+      37,
+      223,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      -12,
+      219,
+      254
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      250
+     ],
+     "front": [
+      73,
+      41,
+      219,
+      253
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      -14,
+      219,
+      250
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      250
+     ],
+     "front": [
+      73,
+      38,
+      219,
+      245
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/nocturne/air_m/00.png",
+    "res://assets/fighters/nocturne/air_m/01.png",
+    "res://assets/fighters/nocturne/air_m/02.png",
+    "res://assets/fighters/nocturne/air_m/03.png",
+    "res://assets/fighters/nocturne/air_m/04.png",
+    "res://assets/fighters/nocturne/air_m/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    7
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 28,
+   "boxes": [
+    {
+     "bbox": [
+      -97,
+      -14,
+      233,
+      276
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      30,
+      233,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      -13,
+      225,
+      277
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      277
+     ],
+     "front": [
+      73,
+      27,
+      225,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      -14,
+      231,
+      262
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      25,
+      231,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      -15,
+      233,
+      278
+     ],
+     "core": [
+      -59,
+      -15,
+      59,
+      278
+     ],
+     "front": [
+      73,
+      32,
+      233,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      -13,
+      233,
+      282
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      35,
+      233,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      -13,
+      237,
+      282
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      272
+     ],
+     "front": [
+      73,
+      35,
+      237,
+      282
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/nocturne/air_h/00.png",
+    "res://assets/fighters/nocturne/air_h/01.png",
+    "res://assets/fighters/nocturne/air_h/02.png",
+    "res://assets/fighters/nocturne/air_h/03.png",
+    "res://assets/fighters/nocturne/air_h/04.png",
+    "res://assets/fighters/nocturne/air_h/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 21,
+   "boxes": [
+    {
+     "bbox": [
+      -119,
+      -14,
+      211,
+      242
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      18,
+      211,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      -13,
+      144,
+      217
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      217
+     ],
+     "front": [
+      73,
+      48,
+      144,
+      178
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -208,
+      -13,
+      181,
+      194
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      193
+     ],
+     "front": [
+      73,
+      9,
+      181,
+      88
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      -12,
+      155,
+      211
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      211
+     ],
+     "front": [
+      73,
+      -12,
+      155,
+      175
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      -14,
+      170,
+      268
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      268
+     ],
+     "front": [
+      73,
+      21,
+      170,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      -14,
+      133,
+      219
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      219
+     ],
+     "front": [
+      73,
+      -14,
+      133,
+      181
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/nocturne/air_k/00.png",
+    "res://assets/fighters/nocturne/air_k/01.png",
+    "res://assets/fighters/nocturne/air_k/02.png",
+    "res://assets/fighters/nocturne/air_k/03.png",
+    "res://assets/fighters/nocturne/air_k/04.png",
+    "res://assets/fighters/nocturne/air_k/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 21,
+   "boxes": [
+    {
+     "bbox": [
+      -131,
+      -14,
+      201,
+      276
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      91,
+      201,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      -12,
+      130,
+      181
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      177
+     ],
+     "front": [
+      73,
+      -12,
+      130,
+      181
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -173,
+      -13,
+      188,
+      210
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      206
+     ],
+     "front": [
+      73,
+      57,
+      188,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      -12,
+      177,
+      189
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      187
+     ],
+     "front": [
+      73,
+      10,
+      177,
+      189
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      -15,
+      164,
+      195
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      195
+     ],
+     "front": [
+      73,
+      -15,
+      164,
+      165
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      -13,
+      131,
+      225
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      225
+     ],
+     "front": [
+      73,
+      53,
+      131,
+      206
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/nocturne/low_sweep/00.png",
+    "res://assets/fighters/nocturne/low_sweep/01.png",
+    "res://assets/fighters/nocturne/low_sweep/02.png",
+    "res://assets/fighters/nocturne/low_sweep/03.png",
+    "res://assets/fighters/nocturne/low_sweep/04.png",
+    "res://assets/fighters/nocturne/low_sweep/05.png"
+   ],
+   "ticks": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    7
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 28,
+   "boxes": [
+    {
+     "bbox": [
+      -188,
+      -14,
+      158,
+      217
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      217
+     ],
+     "front": [
+      73,
+      -14,
+      158,
+      191
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -170,
+      -14,
+      149,
+      217
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      217
+     ],
+     "front": [
+      73,
+      -14,
+      149,
+      194
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -243,
+      -15,
+      194,
+      206
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      206
+     ],
+     "front": [
+      73,
+      -15,
+      194,
+      148
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      -14,
+      184,
+      215
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      215
+     ],
+     "front": [
+      73,
+      -14,
+      184,
+      200
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      -13,
+      186,
+      210
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      210
+     ],
+     "front": [
+      73,
+      -13,
+      186,
+      204
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -171,
+      -13,
+      180,
+      211
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      211
+     ],
+     "front": [
+      73,
+      -13,
+      180,
+      195
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/nocturne/run/00.png",
+    "res://assets/fighters/nocturne/run/01.png",
+    "res://assets/fighters/nocturne/run/02.png",
+    "res://assets/fighters/nocturne/run/03.png",
+    "res://assets/fighters/nocturne/run/04.png",
+    "res://assets/fighters/nocturne/run/05.png",
+    "res://assets/fighters/nocturne/run/06.png",
+    "res://assets/fighters/nocturne/run/07.png"
+   ],
+   "ticks": [
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -154,
+      -14,
+      153,
+      264
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -10,
+      153,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -13,
+      133,
+      260
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      -13,
+      133,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      -14,
+      142,
+      273
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      79,
+      142,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      -14,
+      132,
+      253
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      253
+     ],
+     "front": [
+      73,
+      -14,
+      132,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      -13,
+      159,
+      254
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      254
+     ],
+     "front": [
+      73,
+      -10,
+      159,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      -13,
+      144,
+      251
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      251
+     ],
+     "front": [
+      73,
+      76,
+      144,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      -12,
+      136,
+      255
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      -12,
+      136,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      -13,
+      141,
+      255
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      -8,
+      141,
+      238
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/nocturne/charge/00.png",
+    "res://assets/fighters/nocturne/charge/01.png",
+    "res://assets/fighters/nocturne/charge/02.png",
+    "res://assets/fighters/nocturne/charge/03.png",
+    "res://assets/fighters/nocturne/charge/04.png",
+    "res://assets/fighters/nocturne/charge/05.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -138,
+      -13,
+      111,
+      244
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      244
+     ],
+     "front": [
+      73,
+      0,
+      111,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -13,
+      111,
+      279
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      279
+     ],
+     "front": [
+      73,
+      0,
+      111,
+      170
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -186,
+      -14,
+      149,
+      276
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      -2,
+      149,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      -13,
+      138,
+      262
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      1,
+      138,
+      243
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -14,
+      146,
+      267
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      267
+     ],
+     "front": [
+      73,
+      0,
+      146,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      -12,
+      159,
+      270
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      270
+     ],
+     "front": [
+      73,
+      0,
+      159,
+      216
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "jump_forward": {
+   "frames": [
+    "res://assets/fighters/nocturne/jump_forward/00.png",
+    "res://assets/fighters/nocturne/jump_forward/01.png",
+    "res://assets/fighters/nocturne/jump_forward/02.png",
+    "res://assets/fighters/nocturne/jump_forward/03.png",
+    "res://assets/fighters/nocturne/jump_forward/04.png",
+    "res://assets/fighters/nocturne/jump_forward/05.png",
+    "res://assets/fighters/nocturne/jump_forward/06.png",
+    "res://assets/fighters/nocturne/jump_forward/07.png",
+    "res://assets/fighters/nocturne/jump_forward/08.png",
+    "res://assets/fighters/nocturne/jump_forward/09.png",
+    "res://assets/fighters/nocturne/jump_forward/10.png",
+    "res://assets/fighters/nocturne/jump_forward/11.png",
+    "res://assets/fighters/nocturne/jump_forward/12.png",
+    "res://assets/fighters/nocturne/jump_forward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -147,
+      12,
+      152,
+      264
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      12,
+      152,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      38,
+      148,
+      292
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      292
+     ],
+     "front": [
+      73,
+      38,
+      148,
+      273
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      60,
+      149,
+      319
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      316
+     ],
+     "front": [
+      73,
+      91,
+      149,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      77,
+      137,
+      304
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      292
+     ],
+     "front": [
+      73,
+      126,
+      137,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -99,
+      54,
+      99,
+      352
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      352
+     ],
+     "front": [
+      73,
+      110,
+      99,
+      223
+     ],
+     "top": [
+      -24,
+      324,
+      36,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -121,
+      103,
+      169,
+      290
+     ],
+     "core": [
+      -59,
+      103,
+      59,
+      283
+     ],
+     "front": [
+      73,
+      149,
+      169,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      40,
+      107,
+      315
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      315
+     ],
+     "front": [
+      73,
+      40,
+      107,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      54,
+      144,
+      281
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      281
+     ],
+     "front": [
+      73,
+      122,
+      144,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      70,
+      154,
+      322
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      322
+     ],
+     "front": [
+      73,
+      70,
+      154,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      51,
+      167,
+      313
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      313
+     ],
+     "front": [
+      73,
+      76,
+      167,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      25,
+      166,
+      293
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      293
+     ],
+     "front": [
+      73,
+      60,
+      166,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      -6,
+      163,
+      257
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      35,
+      163,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -15,
+      125,
+      172
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      172
+     ],
+     "front": [
+      73,
+      1,
+      125,
+      158
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      -14,
+      155,
+      244
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      244
+     ],
+     "front": [
+      73,
+      -3,
+      155,
+      228
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Forward jump: lean, front flip at the apex, braking landing",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "jump_backward": {
+   "frames": [
+    "res://assets/fighters/nocturne/jump_backward/00.png",
+    "res://assets/fighters/nocturne/jump_backward/01.png",
+    "res://assets/fighters/nocturne/jump_backward/02.png",
+    "res://assets/fighters/nocturne/jump_backward/03.png",
+    "res://assets/fighters/nocturne/jump_backward/04.png",
+    "res://assets/fighters/nocturne/jump_backward/05.png",
+    "res://assets/fighters/nocturne/jump_backward/06.png",
+    "res://assets/fighters/nocturne/jump_backward/07.png",
+    "res://assets/fighters/nocturne/jump_backward/08.png",
+    "res://assets/fighters/nocturne/jump_backward/09.png",
+    "res://assets/fighters/nocturne/jump_backward/10.png",
+    "res://assets/fighters/nocturne/jump_backward/11.png",
+    "res://assets/fighters/nocturne/jump_backward/12.png",
+    "res://assets/fighters/nocturne/jump_backward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -155,
+      12,
+      156,
+      273
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      37,
+      156,
+      262
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -163,
+      37,
+      161,
+      307
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      307
+     ],
+     "front": [
+      73,
+      87,
+      161,
+      296
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      63,
+      159,
+      343
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      343
+     ],
+     "front": [
+      73,
+      132,
+      159,
+      305
+     ],
+     "top": [
+      -46,
+      324,
+      65,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      77,
+      120,
+      357
+     ],
+     "core": [
+      -59,
+      86,
+      59,
+      357
+     ],
+     "front": [
+      73,
+      215,
+      120,
+      289
+     ],
+     "top": [
+      -51,
+      324,
+      69,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -111,
+      49,
+      93,
+      315
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      315
+     ],
+     "front": [
+      73,
+      55,
+      93,
+      159
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      98,
+      137,
+      289
+     ],
+     "core": [
+      -59,
+      98,
+      59,
+      289
+     ],
+     "front": [
+      73,
+      187,
+      137,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      57,
+      76,
+      346
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      346
+     ],
+     "front": [
+      73,
+      133,
+      76,
+      204
+     ],
+     "top": [
+      -73,
+      324,
+      -8,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -180,
+      55,
+      119,
+      265
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      265
+     ],
+     "front": [
+      73,
+      122,
+      119,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -164,
+      70,
+      156,
+      332
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      332
+     ],
+     "front": [
+      73,
+      108,
+      156,
+      321
+     ],
+     "top": [
+      -20,
+      324,
+      63,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -155,
+      51,
+      147,
+      300
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      300
+     ],
+     "front": [
+      73,
+      51,
+      147,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      24,
+      148,
+      278
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      278
+     ],
+     "front": [
+      73,
+      24,
+      148,
+      262
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      -6,
+      153,
+      244
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      244
+     ],
+     "front": [
+      73,
+      -6,
+      153,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      -19,
+      135,
+      163
+     ],
+     "core": [
+      -59,
+      -15,
+      59,
+      163
+     ],
+     "front": [
+      73,
+      -19,
+      135,
+      144
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      -15,
+      153,
+      239
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      239
+     ],
+     "front": [
+      73,
+      -13,
+      153,
+      221
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Back jump: legs forward, backflip at the apex, settling landing",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_hit_light": {
+   "frames": [
+    "res://assets/fighters/nocturne/air_hit_light/00.png",
+    "res://assets/fighters/nocturne/air_hit_light/01.png",
+    "res://assets/fighters/nocturne/air_hit_light/02.png",
+    "res://assets/fighters/nocturne/air_hit_light/03.png",
+    "res://assets/fighters/nocturne/air_hit_light/04.png",
+    "res://assets/fighters/nocturne/air_hit_light/05.png",
+    "res://assets/fighters/nocturne/air_hit_light/06.png",
+    "res://assets/fighters/nocturne/air_hit_light/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -146,
+      38,
+      122,
+      216
+     ],
+     "core": [
+      -59,
+      41,
+      59,
+      216
+     ],
+     "front": [
+      73,
+      38,
+      122,
+      203
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      48,
+      154,
+      233
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      75,
+      154,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      57,
+      135,
+      261
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      261
+     ],
+     "front": [
+      73,
+      57,
+      135,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      53,
+      160,
+      319
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      302
+     ],
+     "front": [
+      73,
+      110,
+      160,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      45,
+      152,
+      305
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      305
+     ],
+     "front": [
+      73,
+      121,
+      152,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      42,
+      143,
+      278
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      278
+     ],
+     "front": [
+      73,
+      108,
+      143,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      37,
+      142,
+      242
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      60,
+      142,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      40,
+      120,
+      302
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      302
+     ],
+     "front": [
+      73,
+      40,
+      120,
+      279
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Airborne light pop. Drawn hit pose, not a spun sprite",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_hit_heavy": {
+   "frames": [
+    "res://assets/fighters/nocturne/air_hit_heavy/00.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/01.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/02.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/03.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/04.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/05.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/06.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/07.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/08.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/09.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/10.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/11.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/12.png",
+    "res://assets/fighters/nocturne/air_hit_heavy/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -148,
+      45,
+      127,
+      219
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      219
+     ],
+     "front": [
+      73,
+      45,
+      127,
+      208
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      54,
+      156,
+      237
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      223
+     ],
+     "front": [
+      73,
+      75,
+      156,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      64,
+      155,
+      248
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      223
+     ],
+     "front": [
+      73,
+      77,
+      155,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -164,
+      69,
+      131,
+      262
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      71,
+      131,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      64,
+      120,
+      271
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      271
+     ],
+     "front": [
+      73,
+      82,
+      120,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      60,
+      155,
+      289
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      289
+     ],
+     "front": [
+      73,
+      118,
+      155,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      55,
+      154,
+      272
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      272
+     ],
+     "front": [
+      73,
+      107,
+      154,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      62,
+      155,
+      296
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      296
+     ],
+     "front": [
+      73,
+      119,
+      155,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      65,
+      153,
+      301
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      301
+     ],
+     "front": [
+      73,
+      133,
+      153,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      65,
+      141,
+      274
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      274
+     ],
+     "front": [
+      73,
+      103,
+      141,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      59,
+      137,
+      274
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      274
+     ],
+     "front": [
+      73,
+      92,
+      137,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      47,
+      131,
+      237
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      237
+     ],
+     "front": [
+      73,
+      47,
+      131,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      46,
+      136,
+      238
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      238
+     ],
+     "front": [
+      73,
+      53,
+      136,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      48,
+      122,
+      299
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      299
+     ],
+     "front": [
+      73,
+      48,
+      122,
+      278
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Launched crumple. Drawn fold, not a rotating board",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_tumble": {
+   "frames": [
+    "res://assets/fighters/nocturne/air_tumble/00.png",
+    "res://assets/fighters/nocturne/air_tumble/01.png",
+    "res://assets/fighters/nocturne/air_tumble/02.png",
+    "res://assets/fighters/nocturne/air_tumble/03.png",
+    "res://assets/fighters/nocturne/air_tumble/04.png",
+    "res://assets/fighters/nocturne/air_tumble/05.png",
+    "res://assets/fighters/nocturne/air_tumble/06.png",
+    "res://assets/fighters/nocturne/air_tumble/07.png",
+    "res://assets/fighters/nocturne/air_tumble/08.png",
+    "res://assets/fighters/nocturne/air_tumble/09.png",
+    "res://assets/fighters/nocturne/air_tumble/10.png",
+    "res://assets/fighters/nocturne/air_tumble/11.png",
+    "res://assets/fighters/nocturne/air_tumble/12.png",
+    "res://assets/fighters/nocturne/air_tumble/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -144,
+      51,
+      122,
+      220
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      220
+     ],
+     "front": [
+      73,
+      51,
+      122,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      59,
+      154,
+      239
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      225
+     ],
+     "front": [
+      73,
+      81,
+      154,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      66,
+      144,
+      232
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      231
+     ],
+     "front": [
+      73,
+      94,
+      144,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      64,
+      113,
+      267
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      267
+     ],
+     "front": [
+      73,
+      87,
+      113,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      52,
+      114,
+      270
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      270
+     ],
+     "front": [
+      73,
+      94,
+      114,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      52,
+      152,
+      255
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      52,
+      152,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      62,
+      155,
+      267
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      267
+     ],
+     "front": [
+      73,
+      111,
+      155,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      69,
+      158,
+      293
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      293
+     ],
+     "front": [
+      73,
+      131,
+      158,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      64,
+      153,
+      298
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      298
+     ],
+     "front": [
+      73,
+      125,
+      153,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      57,
+      141,
+      273
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      100,
+      141,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      52,
+      149,
+      265
+     ],
+     "core": [
+      -59,
+      52,
+      59,
+      265
+     ],
+     "front": [
+      73,
+      119,
+      149,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      59,
+      142,
+      243
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      243
+     ],
+     "front": [
+      73,
+      102,
+      142,
+      226
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      55,
+      139,
+      237
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      237
+     ],
+     "front": [
+      73,
+      75,
+      139,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      54,
+      125,
+      299
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      299
+     ],
+     "front": [
+      73,
+      54,
+      125,
+      281
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Looping ragdoll. New crumpled pose each cel",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "thrown": {
+   "frames": [
+    "res://assets/fighters/nocturne/thrown/00.png",
+    "res://assets/fighters/nocturne/thrown/01.png",
+    "res://assets/fighters/nocturne/thrown/02.png",
+    "res://assets/fighters/nocturne/thrown/03.png",
+    "res://assets/fighters/nocturne/thrown/04.png",
+    "res://assets/fighters/nocturne/thrown/05.png",
+    "res://assets/fighters/nocturne/thrown/06.png",
+    "res://assets/fighters/nocturne/thrown/07.png",
+    "res://assets/fighters/nocturne/thrown/08.png",
+    "res://assets/fighters/nocturne/thrown/09.png",
+    "res://assets/fighters/nocturne/thrown/10.png",
+    "res://assets/fighters/nocturne/thrown/11.png",
+    "res://assets/fighters/nocturne/thrown/12.png",
+    "res://assets/fighters/nocturne/thrown/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -148,
+      42,
+      127,
+      216
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      216
+     ],
+     "front": [
+      73,
+      42,
+      127,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      52,
+      156,
+      234
+     ],
+     "core": [
+      -59,
+      52,
+      59,
+      221
+     ],
+     "front": [
+      73,
+      73,
+      156,
+      216
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      62,
+      155,
+      242
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      221
+     ],
+     "front": [
+      73,
+      79,
+      155,
+      216
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -163,
+      68,
+      125,
+      264
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      81,
+      125,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      63,
+      113,
+      274
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      274
+     ],
+     "front": [
+      73,
+      96,
+      113,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      55,
+      152,
+      261
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      261
+     ],
+     "front": [
+      73,
+      55,
+      152,
+      245
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      62,
+      153,
+      264
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      109,
+      153,
+      245
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      66,
+      155,
+      289
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      289
+     ],
+     "front": [
+      73,
+      128,
+      155,
+      273
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      62,
+      152,
+      294
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      294
+     ],
+     "front": [
+      73,
+      125,
+      152,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      54,
+      141,
+      273
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      91,
+      141,
+      248
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      48,
+      147,
+      267
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      267
+     ],
+     "front": [
+      73,
+      102,
+      147,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      43,
+      139,
+      233
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      233
+     ],
+     "front": [
+      73,
+      65,
+      139,
+      216
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      45,
+      136,
+      228
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      228
+     ],
+     "front": [
+      73,
+      51,
+      136,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      42,
+      126,
+      296
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      296
+     ],
+     "front": [
+      73,
+      42,
+      126,
+      278
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Thrown tumble. Drawn victim poses",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "thrown_up": {
+   "frames": [
+    "res://assets/fighters/nocturne/thrown_up/00.png",
+    "res://assets/fighters/nocturne/thrown_up/01.png",
+    "res://assets/fighters/nocturne/thrown_up/02.png",
+    "res://assets/fighters/nocturne/thrown_up/03.png",
+    "res://assets/fighters/nocturne/thrown_up/04.png",
+    "res://assets/fighters/nocturne/thrown_up/05.png",
+    "res://assets/fighters/nocturne/thrown_up/06.png",
+    "res://assets/fighters/nocturne/thrown_up/07.png",
+    "res://assets/fighters/nocturne/thrown_up/08.png",
+    "res://assets/fighters/nocturne/thrown_up/09.png",
+    "res://assets/fighters/nocturne/thrown_up/10.png",
+    "res://assets/fighters/nocturne/thrown_up/11.png",
+    "res://assets/fighters/nocturne/thrown_up/12.png",
+    "res://assets/fighters/nocturne/thrown_up/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -131,
+      41,
+      103,
+      242
+     ],
+     "core": [
+      -59,
+      41,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      53,
+      103,
+      226
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      53,
+      116,
+      345
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      345
+     ],
+     "front": [
+      73,
+      161,
+      116,
+      332
+     ],
+     "top": [
+      -6,
+      324,
+      96,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -147,
+      66,
+      115,
+      347
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      347
+     ],
+     "front": [
+      73,
+      167,
+      115,
+      337
+     ],
+     "top": [
+      -2,
+      324,
+      99,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      71,
+      116,
+      323
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      323
+     ],
+     "front": [
+      73,
+      99,
+      116,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      74,
+      130,
+      293
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      293
+     ],
+     "front": [
+      73,
+      85,
+      130,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      71,
+      167,
+      337
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      318
+     ],
+     "front": [
+      73,
+      113,
+      167,
+      266
+     ],
+     "top": [
+      -116,
+      324,
+      -64,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      65,
+      163,
+      313
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      292
+     ],
+     "front": [
+      73,
+      119,
+      163,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      60,
+      156,
+      300
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      300
+     ],
+     "front": [
+      73,
+      127,
+      156,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      54,
+      156,
+      301
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      301
+     ],
+     "front": [
+      73,
+      113,
+      156,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      52,
+      150,
+      276
+     ],
+     "core": [
+      -59,
+      52,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      55,
+      150,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      47,
+      149,
+      289
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      289
+     ],
+     "front": [
+      73,
+      122,
+      149,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      46,
+      137,
+      265
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      265
+     ],
+     "front": [
+      73,
+      59,
+      137,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      43,
+      135,
+      255
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      47,
+      135,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      46,
+      120,
+      330
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      330
+     ],
+     "front": [
+      73,
+      47,
+      120,
+      307
+     ],
+     "top": [
+      1,
+      324,
+      30,
+      330
+     ]
+    }
+   ],
+   "desc": "Straight-up launch. Feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "grabbed": {
+   "frames": [
+    "res://assets/fighters/nocturne/grabbed/00.png",
+    "res://assets/fighters/nocturne/grabbed/01.png",
+    "res://assets/fighters/nocturne/grabbed/02.png",
+    "res://assets/fighters/nocturne/grabbed/03.png",
+    "res://assets/fighters/nocturne/grabbed/04.png",
+    "res://assets/fighters/nocturne/grabbed/05.png",
+    "res://assets/fighters/nocturne/grabbed/06.png",
+    "res://assets/fighters/nocturne/grabbed/07.png",
+    "res://assets/fighters/nocturne/grabbed/08.png",
+    "res://assets/fighters/nocturne/grabbed/09.png",
+    "res://assets/fighters/nocturne/grabbed/10.png",
+    "res://assets/fighters/nocturne/grabbed/11.png",
+    "res://assets/fighters/nocturne/grabbed/12.png",
+    "res://assets/fighters/nocturne/grabbed/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -154,
+      -6,
+      152,
+      242
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      -6,
+      152,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      1,
+      152,
+      242
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      1,
+      152,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      13,
+      136,
+      237
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      237
+     ],
+     "front": [
+      73,
+      13,
+      136,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      26,
+      137,
+      239
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      239
+     ],
+     "front": [
+      73,
+      26,
+      137,
+      221
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      38,
+      139,
+      242
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      38,
+      139,
+      226
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      45,
+      144,
+      260
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      59,
+      144,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      49,
+      144,
+      267
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      267
+     ],
+     "front": [
+      73,
+      74,
+      144,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      52,
+      144,
+      262
+     ],
+     "core": [
+      -59,
+      52,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      71,
+      144,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      48,
+      144,
+      249
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      249
+     ],
+     "front": [
+      73,
+      48,
+      144,
+      245
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      43,
+      139,
+      255
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      43,
+      139,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      38,
+      137,
+      253
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      253
+     ],
+     "front": [
+      73,
+      38,
+      137,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      35,
+      139,
+      255
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      42,
+      139,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      36,
+      148,
+      255
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      46,
+      148,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      32,
+      147,
+      251
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      251
+     ],
+     "front": [
+      73,
+      32,
+      147,
+      243
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Held in a grab. Lifted, struggling, feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "select": {
+   "frames": [
+    "res://assets/fighters/nocturne/select/00.png",
+    "res://assets/fighters/nocturne/select/01.png",
+    "res://assets/fighters/nocturne/select/02.png",
+    "res://assets/fighters/nocturne/select/03.png",
+    "res://assets/fighters/nocturne/select/04.png",
+    "res://assets/fighters/nocturne/select/05.png"
+   ],
+   "ticks": [
+    3,
+    7,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 22,
+   "boxes": [
+    {
+     "bbox": [
+      -146,
+      -15,
+      159,
+      242
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      -10,
+      159,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -15,
+      147,
+      226
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      226
+     ],
+     "front": [
+      73,
+      -10,
+      147,
+      222
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -15,
+      147,
+      226
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      226
+     ],
+     "front": [
+      73,
+      -10,
+      147,
+      222
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      -17,
+      136,
+      227
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      -9,
+      136,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      -17,
+      136,
+      227
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      -9,
+      136,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      -15,
+      133,
+      229
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      229
+     ],
+     "front": [
+      73,
+      -10,
+      133,
+      214
+     ],
+     "top": null
+    }
+   ],
+   "desc": "select",
+   "studio": {
+    "params": {},
+    "speed": 0.25
+   }
+  },
+  "intro": {
+   "frames": [
+    "res://assets/fighters/nocturne/intro/00.png",
+    "res://assets/fighters/nocturne/intro/01.png",
+    "res://assets/fighters/nocturne/intro/02.png",
+    "res://assets/fighters/nocturne/intro/03.png",
+    "res://assets/fighters/nocturne/intro/04.png",
+    "res://assets/fighters/nocturne/intro/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -159,
+      -13,
+      114,
+      242
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      -2,
+      114,
+      232
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -177,
+      -23,
+      96,
+      278
+     ],
+     "core": [
+      -59,
+      -21,
+      59,
+      276
+     ],
+     "front": [
+      73,
+      0,
+      96,
+      176
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -4,
+      155,
+      261
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      261
+     ],
+     "front": [
+      73,
+      -1,
+      155,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      -7,
+      161,
+      217
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      217
+     ],
+     "front": [
+      73,
+      -3,
+      161,
+      194
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      -1,
+      160,
+      255
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      4,
+      160,
+      248
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -14,
+      131,
+      278
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      278
+     ],
+     "front": [
+      73,
+      -2,
+      131,
+      170
+     ],
+     "top": null
+    }
+   ],
+   "desc": "intro",
+   "studio": {
+    "params": {},
+    "speed": 0.25
+   }
+  },
+  "air_parry": {
+   "frames": [
+    "res://assets/fighters/nocturne/air_parry/00.png",
+    "res://assets/fighters/nocturne/air_parry/01.png",
+    "res://assets/fighters/nocturne/air_parry/02.png",
+    "res://assets/fighters/nocturne/air_parry/03.png",
+    "res://assets/fighters/nocturne/air_parry/04.png",
+    "res://assets/fighters/nocturne/air_parry/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    5
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -160,
+      -13,
+      160,
+      264
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -6,
+      160,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -21,
+      153,
+      257
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      -21,
+      153,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -21,
+      114,
+      248
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      248
+     ],
+     "front": [
+      73,
+      1,
+      114,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      -29,
+      170,
+      226
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      226
+     ],
+     "front": [
+      73,
+      17,
+      170,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      -21,
+      135,
+      257
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      12,
+      135,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      -14,
+      141,
+      246
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      246
+     ],
+     "front": [
+      73,
+      -6,
+      141,
+      206
+     ],
+     "top": null
+    }
+   ],
+   "desc": "air_parry",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "uppercut": {
+   "frames": [
+    "res://assets/fighters/nocturne/uppercut/00.png",
+    "res://assets/fighters/nocturne/uppercut/01.png",
+    "res://assets/fighters/nocturne/uppercut/02.png",
+    "res://assets/fighters/nocturne/uppercut/03.png",
+    "res://assets/fighters/nocturne/uppercut/04.png",
+    "res://assets/fighters/nocturne/uppercut/05.png",
+    "res://assets/fighters/nocturne/uppercut/06.png",
+    "res://assets/fighters/nocturne/uppercut/07.png",
+    "res://assets/fighters/nocturne/uppercut/08.png",
+    "res://assets/fighters/nocturne/uppercut/09.png",
+    "res://assets/fighters/nocturne/uppercut/10.png",
+    "res://assets/fighters/nocturne/uppercut/11.png",
+    "res://assets/fighters/nocturne/uppercut/12.png",
+    "res://assets/fighters/nocturne/uppercut/13.png",
+    "res://assets/fighters/nocturne/uppercut/14.png",
+    "res://assets/fighters/nocturne/uppercut/15.png",
+    "res://assets/fighters/nocturne/uppercut/16.png",
+    "res://assets/fighters/nocturne/uppercut/17.png",
+    "res://assets/fighters/nocturne/uppercut/18.png",
+    "res://assets/fighters/nocturne/uppercut/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -136,
+      -18,
+      111,
+      155
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      155
+     ],
+     "front": [
+      73,
+      -18,
+      111,
+      122
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      -21,
+      107,
+      153
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      153
+     ],
+     "front": [
+      73,
+      -21,
+      107,
+      118
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      -20,
+      90,
+      181
+     ],
+     "core": [
+      -59,
+      -20,
+      59,
+      177
+     ],
+     "front": [
+      73,
+      20,
+      90,
+      178
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      -24,
+      88,
+      175
+     ],
+     "core": [
+      -59,
+      -24,
+      59,
+      170
+     ],
+     "front": [
+      73,
+      20,
+      88,
+      173
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -27,
+      88,
+      169
+     ],
+     "core": [
+      -59,
+      -27,
+      59,
+      164
+     ],
+     "front": [
+      73,
+      15,
+      88,
+      167
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      -31,
+      88,
+      163
+     ],
+     "core": [
+      -59,
+      -31,
+      59,
+      153
+     ],
+     "front": [
+      73,
+      15,
+      88,
+      161
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      -18,
+      60,
+      302
+     ],
+     "core": [
+      -59,
+      -18,
+      59,
+      302
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      -14,
+      53,
+      323
+     ],
+     "core": [
+      -59,
+      -14,
+      53,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      -10,
+      52,
+      343
+     ],
+     "core": [
+      -59,
+      -10,
+      52,
+      343
+     ],
+     "front": null,
+     "top": [
+      -17,
+      324,
+      18,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      -3,
+      53,
+      361
+     ],
+     "core": [
+      -59,
+      -3,
+      53,
+      361
+     ],
+     "front": null,
+     "top": [
+      -36,
+      324,
+      10,
+      361
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      -1,
+      128,
+      319
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      319
+     ],
+     "front": [
+      73,
+      99,
+      128,
+      201
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      -3,
+      127,
+      315
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      315
+     ],
+     "front": [
+      73,
+      94,
+      127,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      -6,
+      127,
+      311
+     ],
+     "core": [
+      -59,
+      -6,
+      59,
+      311
+     ],
+     "front": [
+      73,
+      91,
+      127,
+      192
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      -7,
+      127,
+      307
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      307
+     ],
+     "front": [
+      73,
+      87,
+      127,
+      188
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      -12,
+      107,
+      199
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      199
+     ],
+     "front": [
+      73,
+      2,
+      107,
+      163
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      -10,
+      107,
+      197
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      197
+     ],
+     "front": [
+      73,
+      0,
+      107,
+      160
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      -12,
+      104,
+      193
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      193
+     ],
+     "front": [
+      73,
+      3,
+      104,
+      152
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      -13,
+      103,
+      189
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      189
+     ],
+     "front": [
+      73,
+      -2,
+      103,
+      150
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      -13,
+      109,
+      249
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      249
+     ],
+     "front": [
+      73,
+      -1,
+      109,
+      206
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      -14,
+      104,
+      245
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      245
+     ],
+     "front": [
+      73,
+      -4,
+      104,
+      203
+     ],
+     "top": null
+    }
+   ],
+   "desc": "uppercut",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "stand_block": {
+   "frames": [
+    "res://assets/fighters/nocturne/stand_block/00.png",
+    "res://assets/fighters/nocturne/stand_block/01.png",
+    "res://assets/fighters/nocturne/stand_block/02.png",
+    "res://assets/fighters/nocturne/stand_block/03.png",
+    "res://assets/fighters/nocturne/stand_block/04.png",
+    "res://assets/fighters/nocturne/stand_block/05.png",
+    "res://assets/fighters/nocturne/stand_block/06.png",
+    "res://assets/fighters/nocturne/stand_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 32,
+   "boxes": [
+    {
+     "bbox": [
+      -160,
+      -13,
+      160,
+      264
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -6,
+      160,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      -13,
+      142,
+      262
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      262
+     ],
+     "front": [
+      73,
+      3,
+      142,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      -14,
+      137,
+      260
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      10,
+      137,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -170,
+      -14,
+      109,
+      240
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      240
+     ],
+     "front": [
+      73,
+      10,
+      109,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      -14,
+      171,
+      214
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      214
+     ],
+     "front": [
+      73,
+      15,
+      171,
+      203
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      -14,
+      126,
+      250
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      250
+     ],
+     "front": [
+      73,
+      23,
+      126,
+      221
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -13,
+      126,
+      249
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      249
+     ],
+     "front": [
+      73,
+      25,
+      126,
+      222
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -13,
+      133,
+      242
+     ],
+     "core": [
+      -59,
+      38,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      21,
+      133,
+      203
+     ],
+     "top": null
+    }
+   ],
+   "desc": "stand_block",
+   "studio": {
+    "params": {},
+    "speed": 0.6783021637238359
+   }
+  },
+  "crouch_block": {
+   "frames": [
+    "res://assets/fighters/nocturne/crouch_block/00.png",
+    "res://assets/fighters/nocturne/crouch_block/01.png",
+    "res://assets/fighters/nocturne/crouch_block/02.png",
+    "res://assets/fighters/nocturne/crouch_block/03.png",
+    "res://assets/fighters/nocturne/crouch_block/04.png",
+    "res://assets/fighters/nocturne/crouch_block/05.png",
+    "res://assets/fighters/nocturne/crouch_block/06.png",
+    "res://assets/fighters/nocturne/crouch_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 32,
+   "boxes": [
+    {
+     "bbox": [
+      -156,
+      -15,
+      138,
+      260
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      259
+     ],
+     "front": [
+      73,
+      -1,
+      138,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -163,
+      -9,
+      133,
+      242
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      8,
+      133,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      -7,
+      109,
+      187
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      187
+     ],
+     "front": [
+      73,
+      18,
+      109,
+      166
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      -4,
+      108,
+      183
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      183
+     ],
+     "front": [
+      73,
+      20,
+      108,
+      164
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      0,
+      128,
+      169
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      169
+     ],
+     "front": [
+      73,
+      15,
+      128,
+      165
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      0,
+      128,
+      169
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      169
+     ],
+     "front": [
+      73,
+      17,
+      128,
+      165
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      1,
+      127,
+      150
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      150
+     ],
+     "front": [
+      73,
+      14,
+      127,
+      139
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      1,
+      126,
+      148
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      148
+     ],
+     "front": [
+      73,
+      15,
+      126,
+      138
+     ],
+     "top": null
+    }
+   ],
+   "desc": "crouch_block",
+   "studio": {
+    "params": {},
+    "speed": 0.33915108186191795
+   }
+  },
+  "parry_stun": {
+   "frames": [
+    "res://assets/fighters/nocturne/parry_stun/00.png",
+    "res://assets/fighters/nocturne/parry_stun/01.png",
+    "res://assets/fighters/nocturne/parry_stun/02.png",
+    "res://assets/fighters/nocturne/parry_stun/03.png",
+    "res://assets/fighters/nocturne/parry_stun/04.png",
+    "res://assets/fighters/nocturne/parry_stun/05.png",
+    "res://assets/fighters/nocturne/parry_stun/06.png",
+    "res://assets/fighters/nocturne/parry_stun/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    2,
+    3,
+    3,
+    2,
+    4
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 26,
+   "boxes": [
+    {
+     "bbox": [
+      -146,
+      -14,
+      176,
+      242
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      6,
+      176,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      -19,
+      205,
+      228
+     ],
+     "core": [
+      -59,
+      -19,
+      59,
+      225
+     ],
+     "front": [
+      73,
+      23,
+      205,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -99,
+      -20,
+      195,
+      233
+     ],
+     "core": [
+      -59,
+      -20,
+      59,
+      228
+     ],
+     "front": [
+      73,
+      26,
+      195,
+      233
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      -3,
+      225,
+      223
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      214
+     ],
+     "front": [
+      73,
+      13,
+      225,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      -1,
+      186,
+      225
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      225
+     ],
+     "front": [
+      73,
+      -1,
+      186,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      -8,
+      165,
+      227
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      -8,
+      165,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      -8,
+      156,
+      227
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      -8,
+      156,
+      217
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      -15,
+      158,
+      231
+     ],
+     "core": [
+      -59,
+      -15,
+      59,
+      231
+     ],
+     "front": [
+      73,
+      -4,
+      158,
+      227
+     ],
+     "top": null
+    }
+   ],
+   "desc": "parry_stun",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "chase": {
+   "frames": [
+    "res://assets/fighters/nocturne/chase/00.png",
+    "res://assets/fighters/nocturne/chase/01.png",
+    "res://assets/fighters/nocturne/chase/02.png",
+    "res://assets/fighters/nocturne/chase/03.png",
+    "res://assets/fighters/nocturne/chase/04.png",
+    "res://assets/fighters/nocturne/chase/05.png",
+    "res://assets/fighters/nocturne/chase/06.png",
+    "res://assets/fighters/nocturne/chase/07.png",
+    "res://assets/fighters/nocturne/chase/08.png",
+    "res://assets/fighters/nocturne/chase/09.png",
+    "res://assets/fighters/nocturne/chase/10.png",
+    "res://assets/fighters/nocturne/chase/11.png",
+    "res://assets/fighters/nocturne/chase/12.png",
+    "res://assets/fighters/nocturne/chase/13.png",
+    "res://assets/fighters/nocturne/chase/14.png",
+    "res://assets/fighters/nocturne/chase/15.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 34,
+   "boxes": [
+    {
+     "bbox": [
+      -191,
+      -17,
+      125,
+      199
+     ],
+     "core": [
+      -59,
+      -17,
+      59,
+      199
+     ],
+     "front": [
+      73,
+      2,
+      125,
+      183
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -193,
+      -18,
+      116,
+      200
+     ],
+     "core": [
+      -59,
+      -18,
+      59,
+      200
+     ],
+     "front": [
+      73,
+      3,
+      116,
+      186
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -192,
+      -26,
+      60,
+      200
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      200
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -194,
+      -30,
+      51,
+      203
+     ],
+     "core": [
+      -59,
+      18,
+      51,
+      203
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -197,
+      -37,
+      43,
+      203
+     ],
+     "core": [
+      -59,
+      14,
+      43,
+      203
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -237,
+      -23,
+      115,
+      217
+     ],
+     "core": [
+      -59,
+      -17,
+      59,
+      217
+     ],
+     "front": [
+      73,
+      -9,
+      115,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -229,
+      -12,
+      149,
+      214
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      214
+     ],
+     "front": [
+      73,
+      -10,
+      149,
+      200
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -220,
+      -7,
+      184,
+      212
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      212
+     ],
+     "front": [
+      73,
+      -7,
+      184,
+      201
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      -4,
+      197,
+      220
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      220
+     ],
+     "front": [
+      73,
+      -4,
+      197,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      -4,
+      189,
+      220
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      220
+     ],
+     "front": [
+      73,
+      -4,
+      189,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -170,
+      -4,
+      181,
+      221
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      221
+     ],
+     "front": [
+      73,
+      -4,
+      181,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      4,
+      119,
+      226
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      226
+     ],
+     "front": [
+      73,
+      53,
+      119,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      -1,
+      111,
+      225
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      225
+     ],
+     "front": [
+      73,
+      55,
+      111,
+      199
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      -4,
+      103,
+      227
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      60,
+      103,
+      197
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      -9,
+      108,
+      239
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      239
+     ],
+     "front": [
+      73,
+      2,
+      108,
+      177
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -175,
+      -14,
+      103,
+      239
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      239
+     ],
+     "front": [
+      73,
+      2,
+      103,
+      176
+     ],
+     "top": null
+    }
+   ],
+   "desc": "chase",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "crash": {
+   "frames": [
+    "res://assets/fighters/nocturne/crash/00.png",
+    "res://assets/fighters/nocturne/crash/01.png",
+    "res://assets/fighters/nocturne/crash/02.png",
+    "res://assets/fighters/nocturne/crash/03.png",
+    "res://assets/fighters/nocturne/crash/04.png",
+    "res://assets/fighters/nocturne/crash/05.png",
+    "res://assets/fighters/nocturne/crash/06.png",
+    "res://assets/fighters/nocturne/crash/07.png",
+    "res://assets/fighters/nocturne/crash/08.png",
+    "res://assets/fighters/nocturne/crash/09.png",
+    "res://assets/fighters/nocturne/crash/10.png",
+    "res://assets/fighters/nocturne/crash/11.png",
+    "res://assets/fighters/nocturne/crash/12.png",
+    "res://assets/fighters/nocturne/crash/13.png",
+    "res://assets/fighters/nocturne/crash/14.png",
+    "res://assets/fighters/nocturne/crash/15.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 34,
+   "boxes": [
+    {
+     "bbox": [
+      -154,
+      -17,
+      150,
+      273
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      -4,
+      150,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      -17,
+      143,
+      273
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      -9,
+      143,
+      233
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      -17,
+      126,
+      273
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      -13,
+      126,
+      234
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -18,
+      119,
+      273
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      273
+     ],
+     "front": [
+      73,
+      -18,
+      119,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      -20,
+      110,
+      271
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      271
+     ],
+     "front": [
+      73,
+      -20,
+      110,
+      216
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -205,
+      -15,
+      166,
+      266
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      266
+     ],
+     "front": [
+      73,
+      -4,
+      166,
+      203
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -198,
+      -14,
+      184,
+      265
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      265
+     ],
+     "front": [
+      73,
+      10,
+      184,
+      215
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -188,
+      -14,
+      201,
+      264
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      24,
+      201,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      -10,
+      203,
+      285
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      285
+     ],
+     "front": [
+      73,
+      36,
+      203,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      -10,
+      195,
+      285
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      285
+     ],
+     "front": [
+      73,
+      32,
+      195,
+      279
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      -13,
+      188,
+      284
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      284
+     ],
+     "front": [
+      73,
+      26,
+      188,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      -13,
+      188,
+      284
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      284
+     ],
+     "front": [
+      73,
+      23,
+      188,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      -13,
+      183,
+      282
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      282
+     ],
+     "front": [
+      73,
+      19,
+      183,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -14,
+      180,
+      282
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      282
+     ],
+     "front": [
+      73,
+      14,
+      180,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      -14,
+      172,
+      279
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      279
+     ],
+     "front": [
+      73,
+      9,
+      172,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -15,
+      166,
+      278
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      278
+     ],
+     "front": [
+      73,
+      6,
+      166,
+      261
+     ],
+     "top": null
+    }
+   ],
+   "desc": "crash",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "throw": {
+   "frames": [
+    "res://assets/fighters/nocturne/throw/00.png",
+    "res://assets/fighters/nocturne/throw/01.png",
+    "res://assets/fighters/nocturne/throw/02.png",
+    "res://assets/fighters/nocturne/throw/03.png",
+    "res://assets/fighters/nocturne/throw/04.png",
+    "res://assets/fighters/nocturne/throw/05.png",
+    "res://assets/fighters/nocturne/throw/06.png",
+    "res://assets/fighters/nocturne/throw/07.png",
+    "res://assets/fighters/nocturne/throw/08.png",
+    "res://assets/fighters/nocturne/throw/09.png",
+    "res://assets/fighters/nocturne/throw/10.png",
+    "res://assets/fighters/nocturne/throw/11.png",
+    "res://assets/fighters/nocturne/throw/12.png",
+    "res://assets/fighters/nocturne/throw/13.png",
+    "res://assets/fighters/nocturne/throw/14.png",
+    "res://assets/fighters/nocturne/throw/15.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 34,
+   "boxes": [
+    {
+     "bbox": [
+      -154,
+      -6,
+      152,
+      242
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      -6,
+      152,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      -10,
+      144,
+      242
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      242
+     ],
+     "front": [
+      73,
+      -10,
+      144,
+      222
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      18,
+      124,
+      237
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      237
+     ],
+     "front": [
+      73,
+      18,
+      124,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      17,
+      119,
+      236
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      236
+     ],
+     "front": [
+      73,
+      49,
+      119,
+      211
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      12,
+      113,
+      236
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      236
+     ],
+     "front": [
+      73,
+      46,
+      113,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      45,
+      139,
+      259
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      259
+     ],
+     "front": [
+      73,
+      55,
+      139,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      46,
+      160,
+      265
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      265
+     ],
+     "front": [
+      73,
+      68,
+      160,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      47,
+      181,
+      271
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      265
+     ],
+     "front": [
+      73,
+      80,
+      181,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      49,
+      182,
+      259
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      69,
+      182,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      49,
+      176,
+      257
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      66,
+      176,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      49,
+      171,
+      255
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      253
+     ],
+     "front": [
+      73,
+      63,
+      171,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      45,
+      159,
+      256
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      256
+     ],
+     "front": [
+      73,
+      51,
+      159,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      45,
+      154,
+      256
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      256
+     ],
+     "front": [
+      73,
+      48,
+      154,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      45,
+      148,
+      255
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      46,
+      148,
+      245
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      32,
+      153,
+      251
+     ],
+     "core": [
+      -59,
+      41,
+      59,
+      251
+     ],
+     "front": [
+      73,
+      35,
+      153,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      32,
+      147,
+      251
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      251
+     ],
+     "front": [
+      73,
+      32,
+      147,
+      243
+     ],
+     "top": null
+    }
+   ],
+   "desc": "throw",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "exchange": {
+   "frames": [
+    "res://assets/fighters/nocturne/exchange/00.png",
+    "res://assets/fighters/nocturne/exchange/01.png",
+    "res://assets/fighters/nocturne/exchange/02.png",
+    "res://assets/fighters/nocturne/exchange/03.png",
+    "res://assets/fighters/nocturne/exchange/04.png",
+    "res://assets/fighters/nocturne/exchange/05.png",
+    "res://assets/fighters/nocturne/exchange/06.png",
+    "res://assets/fighters/nocturne/exchange/07.png",
+    "res://assets/fighters/nocturne/exchange/08.png",
+    "res://assets/fighters/nocturne/exchange/09.png",
+    "res://assets/fighters/nocturne/exchange/10.png",
+    "res://assets/fighters/nocturne/exchange/11.png",
+    "res://assets/fighters/nocturne/exchange/12.png",
+    "res://assets/fighters/nocturne/exchange/13.png",
+    "res://assets/fighters/nocturne/exchange/14.png",
+    "res://assets/fighters/nocturne/exchange/15.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 34,
+   "boxes": [
+    {
+     "bbox": [
+      -175,
+      -13,
+      153,
+      184
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      184
+     ],
+     "front": [
+      73,
+      -13,
+      153,
+      166
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -177,
+      -18,
+      160,
+      182
+     ],
+     "core": [
+      -59,
+      -15,
+      59,
+      182
+     ],
+     "front": [
+      73,
+      -9,
+      160,
+      166
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -186,
+      -26,
+      148,
+      160
+     ],
+     "core": [
+      -59,
+      -17,
+      59,
+      160
+     ],
+     "front": [
+      73,
+      8,
+      148,
+      148
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -191,
+      -34,
+      150,
+      156
+     ],
+     "core": [
+      -59,
+      -19,
+      59,
+      156
+     ],
+     "front": [
+      73,
+      9,
+      150,
+      148
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -193,
+      -42,
+      154,
+      158
+     ],
+     "core": [
+      -59,
+      -20,
+      59,
+      158
+     ],
+     "front": [
+      73,
+      4,
+      154,
+      149
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -186,
+      -24,
+      143,
+      198
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      198
+     ],
+     "front": [
+      73,
+      37,
+      143,
+      188
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -170,
+      1,
+      133,
+      217
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      217
+     ],
+     "front": [
+      73,
+      34,
+      133,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -170,
+      17,
+      133,
+      242
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      236
+     ],
+     "front": [
+      73,
+      41,
+      133,
+      194
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      -45,
+      132,
+      261
+     ],
+     "core": [
+      -59,
+      -32,
+      59,
+      253
+     ],
+     "front": [
+      73,
+      -45,
+      132,
+      216
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      -41,
+      131,
+      254
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      238
+     ],
+     "front": [
+      73,
+      -41,
+      131,
+      214
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      -36,
+      130,
+      246
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      228
+     ],
+     "front": [
+      73,
+      -36,
+      130,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -163,
+      -15,
+      136,
+      236
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      236
+     ],
+     "front": [
+      73,
+      -15,
+      136,
+      225
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      -13,
+      139,
+      233
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      233
+     ],
+     "front": [
+      73,
+      -13,
+      139,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      -9,
+      144,
+      232
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      232
+     ],
+     "front": [
+      73,
+      -9,
+      144,
+      221
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -10,
+      124,
+      232
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      232
+     ],
+     "front": [
+      73,
+      -10,
+      124,
+      206
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -170,
+      -15,
+      128,
+      229
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      229
+     ],
+     "front": [
+      73,
+      -7,
+      128,
+      193
+     ],
+     "top": null
+    }
+   ],
+   "desc": "exchange",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "reflect": {
+   "frames": [
+    "res://assets/fighters/nocturne/reflect/00.png",
+    "res://assets/fighters/nocturne/reflect/01.png",
+    "res://assets/fighters/nocturne/reflect/02.png",
+    "res://assets/fighters/nocturne/reflect/03.png",
+    "res://assets/fighters/nocturne/reflect/04.png",
+    "res://assets/fighters/nocturne/reflect/05.png",
+    "res://assets/fighters/nocturne/reflect/06.png",
+    "res://assets/fighters/nocturne/reflect/07.png",
+    "res://assets/fighters/nocturne/reflect/08.png",
+    "res://assets/fighters/nocturne/reflect/09.png",
+    "res://assets/fighters/nocturne/reflect/10.png",
+    "res://assets/fighters/nocturne/reflect/11.png",
+    "res://assets/fighters/nocturne/reflect/12.png",
+    "res://assets/fighters/nocturne/reflect/13.png",
+    "res://assets/fighters/nocturne/reflect/14.png",
+    "res://assets/fighters/nocturne/reflect/15.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 34,
+   "boxes": [
+    {
+     "bbox": [
+      -160,
+      -13,
+      160,
+      264
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      264
+     ],
+     "front": [
+      73,
+      -6,
+      160,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      -12,
+      167,
+      261
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      261
+     ],
+     "front": [
+      73,
+      -12,
+      167,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      -18,
+      147,
+      259
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      259
+     ],
+     "front": [
+      73,
+      -18,
+      147,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -21,
+      153,
+      257
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      -21,
+      153,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      -26,
+      160,
+      255
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      255
+     ],
+     "front": [
+      73,
+      -26,
+      160,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      -13,
+      139,
+      244
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      244
+     ],
+     "front": [
+      73,
+      -13,
+      139,
+      222
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -21,
+      114,
+      248
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      248
+     ],
+     "front": [
+      73,
+      1,
+      114,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -173,
+      -32,
+      114,
+      256
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      249
+     ],
+     "front": [
+      73,
+      13,
+      114,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      -30,
+      167,
+      227
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      227
+     ],
+     "front": [
+      73,
+      19,
+      167,
+      211
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      -29,
+      170,
+      226
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      226
+     ],
+     "front": [
+      73,
+      17,
+      170,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      -26,
+      173,
+      223
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      223
+     ],
+     "front": [
+      73,
+      13,
+      173,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      -24,
+      133,
+      260
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      15,
+      133,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      -21,
+      135,
+      257
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      12,
+      135,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -19,
+      135,
+      257
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      10,
+      135,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      -15,
+      141,
+      248
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      248
+     ],
+     "front": [
+      73,
+      0,
+      141,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      -14,
+      141,
+      246
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      246
+     ],
+     "front": [
+      73,
+      -6,
+      141,
+      206
+     ],
+     "top": null
+    }
+   ],
+   "desc": "reflect",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "surge": {
+   "frames": [
+    "res://assets/fighters/nocturne/surge/00.png",
+    "res://assets/fighters/nocturne/surge/01.png",
+    "res://assets/fighters/nocturne/surge/02.png",
+    "res://assets/fighters/nocturne/surge/03.png",
+    "res://assets/fighters/nocturne/surge/04.png",
+    "res://assets/fighters/nocturne/surge/05.png",
+    "res://assets/fighters/nocturne/surge/06.png",
+    "res://assets/fighters/nocturne/surge/07.png",
+    "res://assets/fighters/nocturne/surge/08.png",
+    "res://assets/fighters/nocturne/surge/09.png",
+    "res://assets/fighters/nocturne/surge/10.png",
+    "res://assets/fighters/nocturne/surge/11.png",
+    "res://assets/fighters/nocturne/surge/12.png",
+    "res://assets/fighters/nocturne/surge/13.png",
+    "res://assets/fighters/nocturne/surge/14.png",
+    "res://assets/fighters/nocturne/surge/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 34,
+   "boxes": [
+    {
+     "bbox": [
+      -146,
+      -12,
+      118,
+      257
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      257
+     ],
+     "front": [
+      73,
+      1,
+      118,
+      253
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      -10,
+      119,
+      260
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      260
+     ],
+     "front": [
+      73,
+      2,
+      119,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -180,
+      -10,
+      120,
+      300
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      300
+     ],
+     "front": [
+      73,
+      2,
+      120,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -181,
+      -10,
+      121,
+      301
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      301
+     ],
+     "front": [
+      73,
+      1,
+      121,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -182,
+      -9,
+      122,
+      304
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      304
+     ],
+     "front": [
+      73,
+      3,
+      122,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -204,
+      -12,
+      165,
+      301
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      301
+     ],
+     "front": [
+      73,
+      0,
+      165,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -205,
+      -10,
+      165,
+      302
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      302
+     ],
+     "front": [
+      73,
+      2,
+      165,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -205,
+      -10,
+      165,
+      302
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      302
+     ],
+     "front": [
+      73,
+      2,
+      165,
+      228
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -173,
+      -12,
+      153,
+      287
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      287
+     ],
+     "front": [
+      73,
+      3,
+      153,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -173,
+      -12,
+      153,
+      287
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      287
+     ],
+     "front": [
+      73,
+      3,
+      153,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      -12,
+      153,
+      285
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      285
+     ],
+     "front": [
+      73,
+      3,
+      153,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -183,
+      -10,
+      159,
+      290
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      290
+     ],
+     "front": [
+      73,
+      3,
+      159,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -182,
+      -10,
+      159,
+      288
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      288
+     ],
+     "front": [
+      73,
+      2,
+      159,
+      234
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -181,
+      -13,
+      156,
+      285
+     ],
+     "core": [
+      -59,
+      -13,
+      59,
+      285
+     ],
+     "front": [
+      73,
+      1,
+      156,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -177,
+      -12,
+      169,
+      285
+     ],
+     "core": [
+      -59,
+      -12,
+      59,
+      285
+     ],
+     "front": [
+      73,
+      1,
+      169,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -176,
+      -10,
+      166,
+      284
+     ],
+     "core": [
+      -59,
+      -10,
+      59,
+      284
+     ],
+     "front": [
+      73,
+      2,
+      166,
+      236
+     ],
+     "top": null
+    }
+   ],
+   "desc": "surge",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  }
+ },
+ "specials": [
+  {
+   "clip": "fang_slash",
+   "name": "Fang Slash",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 6,
+   "active": 3,
+   "recovery": 12,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "shadow_step",
+   "name": "Shadow Step",
+   "command": "236M",
+   "tier": "regular",
+   "startup": 7,
+   "active": 7,
+   "recovery": 12,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 5,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "vamp_kick",
+   "name": "Vamp Kick",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 8,
+   "active": 6,
+   "recovery": 16,
+   "kind": "divekick",
+   "air_only": true,
+   "tele_at": 8,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "goth_uppercut",
+   "name": "Goth Uppercut",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 5,
+   "recovery": 23,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "mist_displace",
+   "name": "Mist Displace",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 6,
+   "active": 7,
+   "recovery": 14,
+   "kind": "teleport",
+   "air_only": true,
+   "tele_at": 4,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "low_spikes",
+   "name": "Low Spikes",
+   "command": "214L",
+   "tier": "regular",
+   "startup": 14,
+   "active": 12,
+   "recovery": 18,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 14,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "rage_subgenre",
+   "name": "Rage Subgenre",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 16,
+   "active": 0,
+   "recovery": 20,
+   "kind": "buff",
+   "air_only": false,
+   "tele_at": 16,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "crimson_stage",
+   "name": "Crimson Stage",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 18,
+   "active": 12,
+   "recovery": 28,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 18,
+   "timing_from_pack": true
+  },
+  {
+   "clip": "the_narcissist",
+   "name": "The Narcissist",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 24,
+   "active": 4,
+   "recovery": 40,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 24,
+   "timing_from_pack": true
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 5,
+   "active": 2,
+   "recovery": 8,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    2
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 3,
+   "active": 4,
+   "recovery": 8,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    0,
+    2
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 6,
+   "active": 4,
+   "recovery": 11,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    1,
+    2
+   ],
+   "tier": "K"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 9,
+   "active": 5,
+   "recovery": 12,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    3
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 9,
+   "active": 6,
+   "recovery": 13,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 3,
+   "active": 4,
+   "recovery": 8,
+   "level": "low",
+   "air": false,
+   "cels": [
+    1,
+    2
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 9,
+   "active": 5,
+   "recovery": 11,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 9,
+   "active": 6,
+   "recovery": 15,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    0,
+    2
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 3,
+   "active": 9,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    1,
+    2
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 9,
+   "active": 9,
+   "recovery": 12,
+   "level": "high",
+   "air": true,
+   "cels": [
+    3,
+    5
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 9,
+   "active": 9,
+   "recovery": 18,
+   "level": "high",
+   "air": true,
+   "cels": [
+    0,
+    0
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 9,
+   "recovery": 16,
+   "level": "high",
+   "air": true,
+   "cels": [
+    0,
+    0
+   ],
+   "tier": "K"
+  },
+  "2M": {
+   "clip": "uppercut",
+   "startup": 7,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "M"
+  },
+  "5M": {
+   "clip": "elbow",
+   "air": false,
+   "cels": [
+    1,
+    1
+   ],
+   "tier": "L",
+   "startup": 5,
+   "active": 4,
+   "recovery": 10,
+   "level": "mid"
+  }
+ },
+ "style": {
+  "name": "Crimson Waltz",
+  "steps": [
+   "shadow_step",
+   "fang_slash",
+   "goth_uppercut"
+  ],
+  "cost": 500
+ },
+ "fx": {
+  "cathedral_portal": {
+   "frames": [
+    "res://assets/fighters/nocturne/fx/cathedral_portal/00.png",
+    "res://assets/fighters/nocturne/fx/cathedral_portal/01.png",
+    "res://assets/fighters/nocturne/fx/cathedral_portal/02.png",
+    "res://assets/fighters/nocturne/fx/cathedral_portal/03.png",
+    "res://assets/fighters/nocturne/fx/cathedral_portal/04.png",
+    "res://assets/fighters/nocturne/fx/cathedral_portal/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ]
+  },
+  "crimson_stage_wave": {
+   "frames": [
+    "res://assets/fighters/nocturne/fx/crimson_stage_wave/00.png",
+    "res://assets/fighters/nocturne/fx/crimson_stage_wave/01.png",
+    "res://assets/fighters/nocturne/fx/crimson_stage_wave/02.png",
+    "res://assets/fighters/nocturne/fx/crimson_stage_wave/03.png",
+    "res://assets/fighters/nocturne/fx/crimson_stage_wave/04.png",
+    "res://assets/fighters/nocturne/fx/crimson_stage_wave/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ]
+  },
+  "low_spikes": {
+   "frames": [
+    "res://assets/fighters/nocturne/fx/low_spikes/00.png",
+    "res://assets/fighters/nocturne/fx/low_spikes/01.png",
+    "res://assets/fighters/nocturne/fx/low_spikes/02.png",
+    "res://assets/fighters/nocturne/fx/low_spikes/03.png",
+    "res://assets/fighters/nocturne/fx/low_spikes/04.png",
+    "res://assets/fighters/nocturne/fx/low_spikes/05.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    4,
+    12,
+    8,
+    10
+   ]
+  },
+  "vinyl_storm": {
+   "frames": [
+    "res://assets/fighters/nocturne/fx/vinyl_storm/00.png",
+    "res://assets/fighters/nocturne/fx/vinyl_storm/01.png",
+    "res://assets/fighters/nocturne/fx/vinyl_storm/02.png",
+    "res://assets/fighters/nocturne/fx/vinyl_storm/03.png",
+    "res://assets/fighters/nocturne/fx/vinyl_storm/04.png",
+    "res://assets/fighters/nocturne/fx/vinyl_storm/05.png",
+    "res://assets/fighters/nocturne/fx/vinyl_storm/06.png",
+    "res://assets/fighters/nocturne/fx/vinyl_storm/07.png"
+   ],
+   "ticks": 8
+  }
+ },
+ "portrait": {
+  "x": 249.0,
+  "y": 200.0,
+  "s": 101.0,
+  "file": "res://assets/fighters/nocturne/portrait.png",
+  "clip": "idle",
+  "cel": 4
+ }
+}

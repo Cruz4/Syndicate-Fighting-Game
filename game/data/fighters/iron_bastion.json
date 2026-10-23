@@ -1,0 +1,9214 @@
+{
+ "id": "iron_bastion",
+ "name": "Iron Bastion",
+ "identity": null,
+ "archetype": null,
+ "appearance": null,
+ "stats": {
+  "STR": 5,
+  "SPD": 2,
+  "DEF": 5,
+  "TECH": 1
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.0684,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/idle/00.png",
+    "res://assets/fighters/iron_bastion/idle/01.png",
+    "res://assets/fighters/iron_bastion/idle/02.png",
+    "res://assets/fighters/iron_bastion/idle/03.png",
+    "res://assets/fighters/iron_bastion/idle/04.png",
+    "res://assets/fighters/iron_bastion/idle/05.png"
+   ],
+   "ticks": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 48,
+   "boxes": [
+    {
+     "bbox": [
+      -105,
+      0,
+      107,
+      321
+     ],
+     "core": [
+      -194,
+      12,
+      -76,
+      330
+     ],
+     "front": [
+      72,
+      2,
+      107,
+      215
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      104,
+      319
+     ],
+     "core": [
+      -197,
+      12,
+      -79,
+      330
+     ],
+     "front": [
+      72,
+      2,
+      104,
+      196
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      102,
+      319
+     ],
+     "core": [
+      -78,
+      0,
+      40,
+      319
+     ],
+     "front": [
+      72,
+      2,
+      102,
+      272
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -100,
+      0,
+      113,
+      320
+     ],
+     "core": [
+      -68,
+      12,
+      50,
+      331
+     ],
+     "front": [
+      17,
+      53,
+      58,
+      296
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -113,
+      0,
+      105,
+      319
+     ],
+     "core": [
+      -200,
+      -11,
+      -82,
+      309
+     ],
+     "front": [
+      72,
+      2,
+      105,
+      199
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -126,
+      0,
+      87,
+      320
+     ],
+     "core": [
+      -153,
+      1,
+      -35,
+      319
+     ],
+     "front": [
+      72,
+      2,
+      87,
+      189
+     ],
+     "top": null,
+     "authored": true
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 0.33915108186191795
+   }
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/walk_backward/00.png",
+    "res://assets/fighters/iron_bastion/walk_backward/01.png",
+    "res://assets/fighters/iron_bastion/walk_backward/02.png",
+    "res://assets/fighters/iron_bastion/walk_backward/03.png",
+    "res://assets/fighters/iron_bastion/walk_backward/04.png",
+    "res://assets/fighters/iron_bastion/walk_backward/05.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -148,
+      -1,
+      138,
+      323
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      1,
+      138,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      115,
+      324
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      115,
+      244
+     ],
+     "top": [
+      12,
+      324,
+      21,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      0,
+      64,
+      327
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -30,
+      324,
+      -4,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -160,
+      0,
+      120,
+      313
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      0,
+      120,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      108,
+      317
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      2,
+      108,
+      252
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      0,
+      104,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      0,
+      104,
+      250
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 0.33915108186191795
+   }
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/walk_forward/00.png",
+    "res://assets/fighters/iron_bastion/walk_forward/01.png",
+    "res://assets/fighters/iron_bastion/walk_forward/02.png",
+    "res://assets/fighters/iron_bastion/walk_forward/03.png",
+    "res://assets/fighters/iron_bastion/walk_forward/04.png",
+    "res://assets/fighters/iron_bastion/walk_forward/05.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -110,
+      0,
+      155,
+      318
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      2,
+      155,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      102,
+      317
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      1,
+      102,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      0,
+      74,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      4,
+      74,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      152,
+      308
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      0,
+      152,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      99,
+      310
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      0,
+      99,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -164,
+      0,
+      116,
+      310
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      2,
+      116,
+      251
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 0.33915108186191795
+   }
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/crouch/00.png"
+   ],
+   "ticks": [
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 3,
+   "boxes": [
+    {
+     "bbox": [
+      -125,
+      0,
+      138,
+      238
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      238
+     ],
+     "front": [
+      72,
+      6,
+      138,
+      224
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/jump/00.png",
+    "res://assets/fighters/iron_bastion/jump/01.png",
+    "res://assets/fighters/iron_bastion/jump/02.png",
+    "res://assets/fighters/iron_bastion/jump/03.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 17,
+   "boxes": [
+    {
+     "bbox": [
+      -146,
+      0,
+      119,
+      237
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      237
+     ],
+     "front": [
+      72,
+      1,
+      119,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -99,
+      0,
+      100,
+      283
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      283
+     ],
+     "front": [
+      72,
+      77,
+      100,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      -1,
+      83,
+      298
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      107,
+      83,
+      226
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      -1,
+      118,
+      224
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      224
+     ],
+     "front": [
+      72,
+      -1,
+      118,
+      177
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/dash/00.png",
+    "res://assets/fighters/iron_bastion/dash/01.png",
+    "res://assets/fighters/iron_bastion/dash/02.png",
+    "res://assets/fighters/iron_bastion/dash/03.png"
+   ],
+   "ticks": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 11,
+   "boxes": [
+    {
+     "bbox": [
+      -134,
+      0,
+      139,
+      220
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      220
+     ],
+     "front": [
+      72,
+      2,
+      139,
+      210
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -185,
+      0,
+      113,
+      288
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      288
+     ],
+     "front": [
+      72,
+      139,
+      113,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -199,
+      0,
+      113,
+      279
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      146,
+      113,
+      216
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      0,
+      157,
+      303
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      0,
+      157,
+      303
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/light_quick/00.png",
+    "res://assets/fighters/iron_bastion/light_quick/01.png",
+    "res://assets/fighters/iron_bastion/light_quick/02.png",
+    "res://assets/fighters/iron_bastion/light_quick/03.png",
+    "res://assets/fighters/iron_bastion/light_quick/04.png",
+    "res://assets/fighters/iron_bastion/light_quick/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -142,
+      0,
+      132,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      132,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      -1,
+      131,
+      309
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      0,
+      131,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -173,
+      0,
+      145,
+      311
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      1,
+      145,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -151,
+      0,
+      224,
+      305
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      1,
+      224,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      0,
+      161,
+      307
+     ],
+     "core": [
+      -59,
+      41,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      2,
+      161,
+      291
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      0,
+      134,
+      307
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      1,
+      134,
+      251
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/heavy_normal/00.png",
+    "res://assets/fighters/iron_bastion/heavy_normal/01.png",
+    "res://assets/fighters/iron_bastion/heavy_normal/02.png",
+    "res://assets/fighters/iron_bastion/heavy_normal/03.png",
+    "res://assets/fighters/iron_bastion/heavy_normal/04.png",
+    "res://assets/fighters/iron_bastion/heavy_normal/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -137,
+      0,
+      131,
+      244
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      244
+     ],
+     "front": [
+      72,
+      1,
+      131,
+      193
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      115,
+      341
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      2,
+      115,
+      105
+     ],
+     "top": [
+      -65,
+      324,
+      -10,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      112,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      1,
+      112,
+      110
+     ],
+     "top": [
+      -56,
+      324,
+      -33,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -160,
+      0,
+      157,
+      260
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      260
+     ],
+     "front": [
+      72,
+      2,
+      157,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      144,
+      227
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      227
+     ],
+     "front": [
+      72,
+      2,
+      144,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      0,
+      132,
+      252
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      252
+     ],
+     "front": [
+      72,
+      3,
+      132,
+      203
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/low_sweep/00.png",
+    "res://assets/fighters/iron_bastion/low_sweep/01.png",
+    "res://assets/fighters/iron_bastion/low_sweep/02.png",
+    "res://assets/fighters/iron_bastion/low_sweep/03.png",
+    "res://assets/fighters/iron_bastion/low_sweep/04.png",
+    "res://assets/fighters/iron_bastion/low_sweep/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -152,
+      0,
+      143,
+      302
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      7,
+      143,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      0,
+      75,
+      294
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      169,
+      75,
+      203
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -191,
+      0,
+      143,
+      231
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      222
+     ],
+     "front": [
+      72,
+      7,
+      143,
+      99
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      0,
+      232,
+      240
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      240
+     ],
+     "front": [
+      72,
+      32,
+      232,
+      203
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      -1,
+      150,
+      289
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      18,
+      150,
+      286
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      0,
+      152,
+      293
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      293
+     ],
+     "front": [
+      72,
+      9,
+      152,
+      237
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/teleport/00.png",
+    "res://assets/fighters/iron_bastion/teleport/01.png",
+    "res://assets/fighters/iron_bastion/teleport/02.png",
+    "res://assets/fighters/iron_bastion/teleport/03.png",
+    "res://assets/fighters/iron_bastion/teleport/04.png",
+    "res://assets/fighters/iron_bastion/teleport/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -137,
+      0,
+      130,
+      309
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      3,
+      130,
+      262
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      0,
+      154,
+      230
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      230
+     ],
+     "front": [
+      72,
+      0,
+      154,
+      214
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      141,
+      219
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      219
+     ],
+     "front": [
+      72,
+      3,
+      141,
+      169
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      0,
+      148,
+      198
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      185
+     ],
+     "front": [
+      72,
+      3,
+      148,
+      182
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      0,
+      162,
+      284
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      3,
+      162,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      0,
+      136,
+      308
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      4,
+      136,
+      267
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/counter_parry/00.png",
+    "res://assets/fighters/iron_bastion/counter_parry/01.png",
+    "res://assets/fighters/iron_bastion/counter_parry/02.png",
+    "res://assets/fighters/iron_bastion/counter_parry/03.png",
+    "res://assets/fighters/iron_bastion/counter_parry/04.png",
+    "res://assets/fighters/iron_bastion/counter_parry/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -143,
+      0,
+      133,
+      304
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      10,
+      133,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      0,
+      166,
+      306
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      10,
+      166,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      0,
+      141,
+      304
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      9,
+      141,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      150,
+      307
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      16,
+      150,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      163,
+      304
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      10,
+      163,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      134,
+      303
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      10,
+      134,
+      268
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/light_hit_reaction/00.png",
+    "res://assets/fighters/iron_bastion/light_hit_reaction/01.png",
+    "res://assets/fighters/iron_bastion/light_hit_reaction/02.png",
+    "res://assets/fighters/iron_bastion/light_hit_reaction/03.png",
+    "res://assets/fighters/iron_bastion/light_hit_reaction/04.png",
+    "res://assets/fighters/iron_bastion/light_hit_reaction/05.png",
+    "res://assets/fighters/iron_bastion/light_hit_reaction/06.png",
+    "res://assets/fighters/iron_bastion/light_hit_reaction/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -126,
+      0,
+      110,
+      317
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      18,
+      110,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      -1,
+      161,
+      304
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      27,
+      161,
+      241
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      -2,
+      180,
+      300
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      36,
+      180,
+      253
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      144,
+      311
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      26,
+      144,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      0,
+      100,
+      316
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      13,
+      100,
+      204
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      0,
+      97,
+      316
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      0,
+      97,
+      194
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      0,
+      98,
+      318
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      2,
+      98,
+      192
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      0,
+      97,
+      319
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      6,
+      97,
+      198
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Grounded light flinch, then catch balance",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/00.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/01.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/02.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/03.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/04.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/05.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/06.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/07.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/08.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/09.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/10.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/11.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/12.png",
+    "res://assets/fighters/iron_bastion/heavy_hit_reaction/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -121,
+      -1,
+      122,
+      313
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      23,
+      122,
+      209
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      -1,
+      178,
+      301
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      34,
+      178,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      0,
+      182,
+      285
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      285
+     ],
+     "front": [
+      72,
+      44,
+      182,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      -1,
+      177,
+      289
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      40,
+      177,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      -1,
+      159,
+      300
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      28,
+      159,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      -1,
+      110,
+      306
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      17,
+      110,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      104,
+      315
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      0,
+      104,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      102,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      0,
+      102,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      -1,
+      103,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      -1,
+      103,
+      236
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      -1,
+      101,
+      311
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      7,
+      101,
+      199
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      -1,
+      115,
+      314
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      19,
+      115,
+      199
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      0,
+      105,
+      318
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      13,
+      105,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      0,
+      98,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      1,
+      98,
+      196
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      0,
+      96,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      4,
+      96,
+      197
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Grounded heavy stagger, then catch balance",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/knockout/00.png",
+    "res://assets/fighters/iron_bastion/knockout/01.png",
+    "res://assets/fighters/iron_bastion/knockout/02.png",
+    "res://assets/fighters/iron_bastion/knockout/03.png",
+    "res://assets/fighters/iron_bastion/knockout/04.png",
+    "res://assets/fighters/iron_bastion/knockout/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -136,
+      0,
+      141,
+      309
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      5,
+      141,
+      292
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      0,
+      203,
+      275
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      50,
+      203,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      0,
+      161,
+      213
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      213
+     ],
+     "front": [
+      72,
+      2,
+      161,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      161,
+      239
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      239
+     ],
+     "front": [
+      72,
+      0,
+      161,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      0,
+      168,
+      139
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      139
+     ],
+     "front": [
+      72,
+      8,
+      168,
+      90
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      0,
+      168,
+      103
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      103
+     ],
+     "front": [
+      72,
+      21,
+      168,
+      97
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "shield_charge": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/shield_charge/00.png",
+    "res://assets/fighters/iron_bastion/shield_charge/01.png",
+    "res://assets/fighters/iron_bastion/shield_charge/02.png",
+    "res://assets/fighters/iron_bastion/shield_charge/03.png",
+    "res://assets/fighters/iron_bastion/shield_charge/04.png",
+    "res://assets/fighters/iron_bastion/shield_charge/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -160,
+      0,
+      138,
+      302
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      6,
+      138,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      0,
+      133,
+      286
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      4,
+      133,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      0,
+      146,
+      297
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      297
+     ],
+     "front": [
+      72,
+      141,
+      146,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      0,
+      152,
+      278
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      268
+     ],
+     "front": [
+      72,
+      9,
+      152,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      0,
+      222,
+      279
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      272
+     ],
+     "front": [
+      72,
+      3,
+      222,
+      279
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      151,
+      289
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      9,
+      151,
+      276
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "basement_slam": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/basement_slam/00.png",
+    "res://assets/fighters/iron_bastion/basement_slam/01.png",
+    "res://assets/fighters/iron_bastion/basement_slam/02.png",
+    "res://assets/fighters/iron_bastion/basement_slam/03.png",
+    "res://assets/fighters/iron_bastion/basement_slam/04.png",
+    "res://assets/fighters/iron_bastion/basement_slam/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -157,
+      0,
+      128,
+      271
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      271
+     ],
+     "front": [
+      72,
+      6,
+      128,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      139,
+      341
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      6,
+      139,
+      126
+     ],
+     "top": [
+      -50,
+      324,
+      -1,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      137,
+      337
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      6,
+      137,
+      149
+     ],
+     "top": [
+      -74,
+      324,
+      0,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -168,
+      0,
+      142,
+      250
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      250
+     ],
+     "front": [
+      72,
+      6,
+      142,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      0,
+      128,
+      228
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      228
+     ],
+     "front": [
+      72,
+      2,
+      128,
+      206
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -151,
+      0,
+      135,
+      268
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      268
+     ],
+     "front": [
+      72,
+      5,
+      135,
+      217
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "club_sweep": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/club_sweep/00.png",
+    "res://assets/fighters/iron_bastion/club_sweep/01.png",
+    "res://assets/fighters/iron_bastion/club_sweep/02.png",
+    "res://assets/fighters/iron_bastion/club_sweep/03.png",
+    "res://assets/fighters/iron_bastion/club_sweep/04.png",
+    "res://assets/fighters/iron_bastion/club_sweep/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -151,
+      0,
+      143,
+      318
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      3,
+      143,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      0,
+      131,
+      256
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      256
+     ],
+     "front": [
+      72,
+      0,
+      131,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -168,
+      0,
+      139,
+      315
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      4,
+      139,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      0,
+      204,
+      285
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      103,
+      204,
+      182
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      0,
+      178,
+      242
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      242
+     ],
+     "front": [
+      72,
+      0,
+      178,
+      216
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      131,
+      306
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      5,
+      131,
+      261
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "riot_uppercut": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/riot_uppercut/00.png",
+    "res://assets/fighters/iron_bastion/riot_uppercut/01.png",
+    "res://assets/fighters/iron_bastion/riot_uppercut/02.png",
+    "res://assets/fighters/iron_bastion/riot_uppercut/03.png",
+    "res://assets/fighters/iron_bastion/riot_uppercut/04.png",
+    "res://assets/fighters/iron_bastion/riot_uppercut/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -134,
+      0,
+      117,
+      221
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      221
+     ],
+     "front": [
+      72,
+      2,
+      117,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      126,
+      264
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      264
+     ],
+     "front": [
+      72,
+      1,
+      126,
+      181
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      0,
+      120,
+      318
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      0,
+      120,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      115,
+      319
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      4,
+      115,
+      319
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      132,
+      252
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      252
+     ],
+     "front": [
+      72,
+      1,
+      132,
+      206
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      0,
+      120,
+      229
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      229
+     ],
+     "front": [
+      72,
+      1,
+      120,
+      148
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "iron_stand": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/iron_stand/00.png",
+    "res://assets/fighters/iron_bastion/iron_stand/01.png",
+    "res://assets/fighters/iron_bastion/iron_stand/02.png",
+    "res://assets/fighters/iron_bastion/iron_stand/03.png",
+    "res://assets/fighters/iron_bastion/iron_stand/04.png",
+    "res://assets/fighters/iron_bastion/iron_stand/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -147,
+      0,
+      131,
+      316
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      7,
+      131,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -162,
+      0,
+      149,
+      308
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      3,
+      149,
+      194
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -153,
+      0,
+      152,
+      230
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      230
+     ],
+     "front": [
+      72,
+      2,
+      152,
+      204
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      0,
+      155,
+      236
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      236
+     ],
+     "front": [
+      72,
+      3,
+      155,
+      193
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      0,
+      167,
+      291
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      2,
+      167,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      0,
+      137,
+      303
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      7,
+      137,
+      258
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "tactical_stomp": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/tactical_stomp/00.png",
+    "res://assets/fighters/iron_bastion/tactical_stomp/01.png",
+    "res://assets/fighters/iron_bastion/tactical_stomp/02.png",
+    "res://assets/fighters/iron_bastion/tactical_stomp/03.png",
+    "res://assets/fighters/iron_bastion/tactical_stomp/04.png",
+    "res://assets/fighters/iron_bastion/tactical_stomp/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -139,
+      0,
+      128,
+      326
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      4,
+      128,
+      275
+     ],
+     "top": [
+      -2,
+      324,
+      23,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -136,
+      0,
+      138,
+      328
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      98,
+      138,
+      274
+     ],
+     "top": [
+      -16,
+      324,
+      12,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -148,
+      0,
+      139,
+      297
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      297
+     ],
+     "front": [
+      72,
+      3,
+      139,
+      239
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -164,
+      -2,
+      163,
+      285
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      2,
+      163,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -182,
+      0,
+      183,
+      255
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      255
+     ],
+     "front": [
+      72,
+      0,
+      183,
+      133
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      129,
+      308
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      4,
+      129,
+      258
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "bulletproof": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/bulletproof/00.png",
+    "res://assets/fighters/iron_bastion/bulletproof/01.png",
+    "res://assets/fighters/iron_bastion/bulletproof/02.png",
+    "res://assets/fighters/iron_bastion/bulletproof/03.png",
+    "res://assets/fighters/iron_bastion/bulletproof/04.png",
+    "res://assets/fighters/iron_bastion/bulletproof/05.png",
+    "res://assets/fighters/iron_bastion/bulletproof/06.png",
+    "res://assets/fighters/iron_bastion/bulletproof/07.png",
+    "res://assets/fighters/iron_bastion/bulletproof/08.png",
+    "res://assets/fighters/iron_bastion/bulletproof/09.png",
+    "res://assets/fighters/iron_bastion/bulletproof/10.png",
+    "res://assets/fighters/iron_bastion/bulletproof/11.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 41,
+   "boxes": [
+    {
+     "bbox": [
+      -147,
+      0,
+      130,
+      318
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      0,
+      130,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -145,
+      0,
+      130,
+      319
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      0,
+      130,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -145,
+      0,
+      134,
+      318
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      2,
+      134,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      0,
+      153,
+      313
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      2,
+      153,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      0,
+      148,
+      319
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      3,
+      148,
+      299
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -145,
+      0,
+      144,
+      317
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      2,
+      144,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      0,
+      151,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      0,
+      151,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      0,
+      155,
+      326
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      4,
+      155,
+      290
+     ],
+     "top": [
+      14,
+      324,
+      45,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -142,
+      -1,
+      136,
+      328
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      3,
+      136,
+      297
+     ],
+     "top": [
+      -22,
+      324,
+      26,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      154,
+      317
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      7,
+      154,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -129,
+      0,
+      133,
+      304
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      7,
+      133,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      0,
+      123,
+      302
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      7,
+      123,
+      248
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "vanguard_strike": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/vanguard_strike/00.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/01.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/02.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/03.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/04.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/05.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/06.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/07.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/08.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/09.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/10.png",
+    "res://assets/fighters/iron_bastion/vanguard_strike/11.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 41,
+   "boxes": [
+    {
+     "bbox": [
+      -157,
+      0,
+      129,
+      230
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      230
+     ],
+     "front": [
+      72,
+      0,
+      129,
+      227
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -162,
+      0,
+      146,
+      279
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      115,
+      146,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -167,
+      0,
+      143,
+      278
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      278
+     ],
+     "front": [
+      72,
+      2,
+      143,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      177,
+      269
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      269
+     ],
+     "front": [
+      72,
+      88,
+      177,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -151,
+      0,
+      141,
+      295
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      295
+     ],
+     "front": [
+      72,
+      0,
+      141,
+      144
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -179,
+      0,
+      148,
+      291
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      2,
+      148,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      0,
+      183,
+      262
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      262
+     ],
+     "front": [
+      72,
+      0,
+      183,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      0,
+      182,
+      305
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      264
+     ],
+     "front": [
+      72,
+      1,
+      182,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      0,
+      148,
+      266
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      266
+     ],
+     "front": [
+      72,
+      1,
+      148,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      0,
+      197,
+      275
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      5,
+      197,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      0,
+      162,
+      285
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      285
+     ],
+     "front": [
+      72,
+      6,
+      162,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      -1,
+      143,
+      295
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      295
+     ],
+     "front": [
+      72,
+      7,
+      143,
+      264
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "the_gold_mine": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/the_gold_mine/00.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/01.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/02.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/03.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/04.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/05.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/06.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/07.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/08.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/09.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/10.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/11.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/12.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/13.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/14.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/15.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/16.png",
+    "res://assets/fighters/iron_bastion/the_gold_mine/17.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 59,
+   "boxes": [
+    {
+     "bbox": [
+      -123,
+      0,
+      113,
+      292
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      6,
+      113,
+      246
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      102,
+      235
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      235
+     ],
+     "front": [
+      72,
+      8,
+      102,
+      220
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -157,
+      0,
+      164,
+      222
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      222
+     ],
+     "front": [
+      72,
+      1,
+      164,
+      195
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -157,
+      -1,
+      161,
+      273
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      13,
+      161,
+      212
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      0,
+      160,
+      315
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      3,
+      160,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      0,
+      161,
+      318
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      0,
+      161,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -158,
+      0,
+      163,
+      319
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      0,
+      163,
+      250
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      0,
+      165,
+      300
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      1,
+      165,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -157,
+      -1,
+      151,
+      283
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      283
+     ],
+     "front": [
+      72,
+      5,
+      151,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      -1,
+      162,
+      308
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      4,
+      162,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -161,
+      -1,
+      161,
+      275
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      5,
+      161,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -194,
+      0,
+      159,
+      290
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      1,
+      159,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -157,
+      0,
+      162,
+      279
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      6,
+      162,
+      226
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -162,
+      -1,
+      160,
+      314
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      -1,
+      160,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -162,
+      0,
+      158,
+      289
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      8,
+      158,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      0,
+      158,
+      298
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      21,
+      158,
+      292
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -131,
+      0,
+      134,
+      295
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      295
+     ],
+     "front": [
+      72,
+      13,
+      134,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      0,
+      138,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      7,
+      138,
+      214
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/light_b/00.png",
+    "res://assets/fighters/iron_bastion/light_b/01.png",
+    "res://assets/fighters/iron_bastion/light_b/02.png",
+    "res://assets/fighters/iron_bastion/light_b/03.png",
+    "res://assets/fighters/iron_bastion/light_b/04.png",
+    "res://assets/fighters/iron_bastion/light_b/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -70,
+      -1,
+      210,
+      336
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      40,
+      210,
+      300
+     ],
+     "top": [
+      9,
+      324,
+      61,
+      336
+     ],
+     "authored": true
+    },
+    {
+     "bbox": [
+      -91,
+      0,
+      208,
+      333
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      41,
+      208,
+      332
+     ],
+     "top": [
+      40,
+      324,
+      86,
+      333
+     ],
+     "authored": true
+    },
+    {
+     "bbox": [
+      -81,
+      0,
+      260,
+      331
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      44,
+      260,
+      331
+     ],
+     "top": [
+      59,
+      324,
+      100,
+      331
+     ],
+     "authored": true
+    },
+    {
+     "bbox": [
+      -106,
+      0,
+      199,
+      325
+     ],
+     "core": [
+      -59,
+      -18,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      44,
+      199,
+      310
+     ],
+     "top": [
+      -11,
+      324,
+      6,
+      325
+     ],
+     "authored": true
+    },
+    {
+     "bbox": [
+      -51,
+      0,
+      238,
+      324
+     ],
+     "core": [
+      -62,
+      0,
+      48,
+      323
+     ],
+     "front": [
+      72,
+      42,
+      238,
+      324
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -70,
+      0,
+      210,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      40,
+      210,
+      286
+     ],
+     "top": [
+      45,
+      324,
+      69,
+      326
+     ],
+     "authored": true
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/light_c/00.png",
+    "res://assets/fighters/iron_bastion/light_c/01.png",
+    "res://assets/fighters/iron_bastion/light_c/02.png",
+    "res://assets/fighters/iron_bastion/light_c/03.png",
+    "res://assets/fighters/iron_bastion/light_c/04.png",
+    "res://assets/fighters/iron_bastion/light_c/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -201,
+      -1,
+      94,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      2,
+      94,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -213,
+      -1,
+      112,
+      305
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      166,
+      112,
+      284
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -231,
+      0,
+      138,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      197,
+      138,
+      263
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -209,
+      0,
+      217,
+      303
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      0,
+      217,
+      298
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -179,
+      0,
+      120,
+      308
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      0,
+      120,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -198,
+      0,
+      86,
+      310
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      0,
+      86,
+      239
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/elbow/00.png",
+    "res://assets/fighters/iron_bastion/elbow/01.png",
+    "res://assets/fighters/iron_bastion/elbow/02.png",
+    "res://assets/fighters/iron_bastion/elbow/03.png",
+    "res://assets/fighters/iron_bastion/elbow/04.png",
+    "res://assets/fighters/iron_bastion/elbow/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -79,
+      -1,
+      204,
+      369
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      369
+     ],
+     "front": [
+      72,
+      54,
+      204,
+      333
+     ],
+     "top": [
+      -43,
+      324,
+      86,
+      369
+     ],
+     "authored": true
+    },
+    {
+     "bbox": [
+      -100,
+      -1,
+      203,
+      367
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      367
+     ],
+     "front": [
+      72,
+      56,
+      203,
+      325
+     ],
+     "top": [
+      -25,
+      324,
+      88,
+      367
+     ],
+     "authored": true
+    },
+    {
+     "bbox": [
+      -114,
+      -1,
+      194,
+      356
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      356
+     ],
+     "front": [
+      72,
+      58,
+      194,
+      348
+     ],
+     "top": [
+      -57,
+      324,
+      147,
+      356
+     ],
+     "authored": true
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      223,
+      366
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      366
+     ],
+     "front": [
+      72,
+      59,
+      223,
+      358
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -48,
+      -1,
+      229,
+      357
+     ],
+     "core": [
+      -48,
+      -1,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      57,
+      229,
+      320
+     ],
+     "top": null,
+     "authored": true
+    },
+    {
+     "bbox": [
+      -73,
+      -1,
+      204,
+      353
+     ],
+     "core": [
+      -50,
+      5,
+      68,
+      359
+     ],
+     "front": [
+      72,
+      54,
+      204,
+      311
+     ],
+     "top": [
+      -143,
+      324,
+      198,
+      381
+     ],
+     "authored": true
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/crouch_light/00.png",
+    "res://assets/fighters/iron_bastion/crouch_light/01.png",
+    "res://assets/fighters/iron_bastion/crouch_light/02.png",
+    "res://assets/fighters/iron_bastion/crouch_light/03.png",
+    "res://assets/fighters/iron_bastion/crouch_light/04.png",
+    "res://assets/fighters/iron_bastion/crouch_light/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -172,
+      0,
+      119,
+      286
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      0,
+      119,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -184,
+      0,
+      129,
+      273
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      0,
+      129,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -203,
+      0,
+      153,
+      281
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      281
+     ],
+     "front": [
+      72,
+      0,
+      153,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -180,
+      -1,
+      238,
+      269
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      269
+     ],
+     "front": [
+      72,
+      -1,
+      238,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      0,
+      150,
+      273
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      0,
+      150,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -168,
+      0,
+      121,
+      273
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      0,
+      121,
+      223
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/air_l/00.png",
+    "res://assets/fighters/iron_bastion/air_l/01.png",
+    "res://assets/fighters/iron_bastion/air_l/02.png",
+    "res://assets/fighters/iron_bastion/air_l/03.png",
+    "res://assets/fighters/iron_bastion/air_l/04.png",
+    "res://assets/fighters/iron_bastion/air_l/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -193,
+      0,
+      95,
+      329
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      0,
+      95,
+      268
+     ],
+     "top": [
+      -3,
+      324,
+      29,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -206,
+      0,
+      114,
+      313
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      0,
+      114,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -224,
+      0,
+      139,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      0,
+      139,
+      271
+     ],
+     "top": [
+      -30,
+      324,
+      -29,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -203,
+      -1,
+      220,
+      309
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      -1,
+      220,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -172,
+      0,
+      122,
+      314
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      0,
+      122,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -191,
+      0,
+      88,
+      315
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      0,
+      88,
+      240
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/heavy_b/00.png",
+    "res://assets/fighters/iron_bastion/heavy_b/01.png",
+    "res://assets/fighters/iron_bastion/heavy_b/02.png",
+    "res://assets/fighters/iron_bastion/heavy_b/03.png",
+    "res://assets/fighters/iron_bastion/heavy_b/04.png",
+    "res://assets/fighters/iron_bastion/heavy_b/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -204,
+      0,
+      98,
+      240
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      240
+     ],
+     "front": [
+      72,
+      55,
+      98,
+      122
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -205,
+      -1,
+      76,
+      342
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      214,
+      76,
+      246
+     ],
+     "top": [
+      -74,
+      324,
+      8,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -213,
+      0,
+      55,
+      333
+     ],
+     "core": [
+      -59,
+      0,
+      55,
+      333
+     ],
+     "front": null,
+     "top": [
+      -84,
+      324,
+      -12,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -229,
+      0,
+      123,
+      263
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      44,
+      123,
+      223
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -212,
+      0,
+      108,
+      236
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      236
+     ],
+     "front": [
+      72,
+      0,
+      108,
+      198
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -216,
+      -1,
+      98,
+      253
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      253
+     ],
+     "front": [
+      72,
+      0,
+      98,
+      142
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/crouch_heavy/00.png",
+    "res://assets/fighters/iron_bastion/crouch_heavy/01.png",
+    "res://assets/fighters/iron_bastion/crouch_heavy/02.png",
+    "res://assets/fighters/iron_bastion/crouch_heavy/03.png",
+    "res://assets/fighters/iron_bastion/crouch_heavy/04.png",
+    "res://assets/fighters/iron_bastion/crouch_heavy/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -90,
+      0,
+      183,
+      233
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      233
+     ],
+     "front": [
+      72,
+      36,
+      183,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -89,
+      0,
+      180,
+      302
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      36,
+      180,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      0,
+      180,
+      288
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      288
+     ],
+     "front": [
+      72,
+      35,
+      180,
+      232
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      219,
+      246
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      246
+     ],
+     "front": [
+      72,
+      40,
+      219,
+      241
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -87,
+      -1,
+      217,
+      219
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      216
+     ],
+     "front": [
+      72,
+      36,
+      217,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -87,
+      -1,
+      207,
+      241
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      237
+     ],
+     "front": [
+      72,
+      38,
+      207,
+      241
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/air_m/00.png",
+    "res://assets/fighters/iron_bastion/air_m/01.png",
+    "res://assets/fighters/iron_bastion/air_m/02.png",
+    "res://assets/fighters/iron_bastion/air_m/03.png",
+    "res://assets/fighters/iron_bastion/air_m/04.png",
+    "res://assets/fighters/iron_bastion/air_m/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -110,
+      0,
+      159,
+      257
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      257
+     ],
+     "front": [
+      72,
+      29,
+      159,
+      219
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      -1,
+      153,
+      339
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      28,
+      153,
+      273
+     ],
+     "top": [
+      -70,
+      324,
+      -19,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      150,
+      324
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      28,
+      150,
+      149
+     ],
+     "top": [
+      -56,
+      324,
+      -47,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      0,
+      186,
+      271
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      271
+     ],
+     "front": [
+      72,
+      32,
+      186,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      0,
+      182,
+      239
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      239
+     ],
+     "front": [
+      72,
+      29,
+      182,
+      237
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      0,
+      168,
+      264
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      264
+     ],
+     "front": [
+      72,
+      33,
+      168,
+      228
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/air_h/00.png",
+    "res://assets/fighters/iron_bastion/air_h/01.png",
+    "res://assets/fighters/iron_bastion/air_h/02.png",
+    "res://assets/fighters/iron_bastion/air_h/03.png",
+    "res://assets/fighters/iron_bastion/air_h/04.png",
+    "res://assets/fighters/iron_bastion/air_h/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -213,
+      -1,
+      100,
+      311
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      1,
+      100,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -226,
+      -1,
+      118,
+      297
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      297
+     ],
+     "front": [
+      72,
+      155,
+      118,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -244,
+      0,
+      147,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      183,
+      147,
+      252
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -223,
+      0,
+      215,
+      291
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      0,
+      215,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -192,
+      0,
+      127,
+      298
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      0,
+      127,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -211,
+      -1,
+      90,
+      301
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      -1,
+      90,
+      232
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/air_k/00.png",
+    "res://assets/fighters/iron_bastion/air_k/01.png",
+    "res://assets/fighters/iron_bastion/air_k/02.png",
+    "res://assets/fighters/iron_bastion/air_k/03.png",
+    "res://assets/fighters/iron_bastion/air_k/04.png",
+    "res://assets/fighters/iron_bastion/air_k/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -81,
+      0,
+      215,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      70,
+      215,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      -1,
+      214,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      73,
+      214,
+      298
+     ],
+     "top": [
+      29,
+      324,
+      57,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      0,
+      206,
+      326
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      76,
+      206,
+      326
+     ],
+     "top": [
+      131,
+      324,
+      148,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -67,
+      0,
+      239,
+      342
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      77,
+      239,
+      342
+     ],
+     "top": [
+      43,
+      324,
+      239,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -48,
+      -1,
+      244,
+      314
+     ],
+     "core": [
+      -48,
+      -1,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      73,
+      244,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      -1,
+      216,
+      309
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      69,
+      216,
+      285
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/run/00.png",
+    "res://assets/fighters/iron_bastion/run/01.png",
+    "res://assets/fighters/iron_bastion/run/02.png",
+    "res://assets/fighters/iron_bastion/run/03.png",
+    "res://assets/fighters/iron_bastion/run/04.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -130,
+      0,
+      102,
+      317
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      1,
+      102,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      0,
+      74,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      4,
+      74,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      152,
+      308
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      0,
+      152,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      0,
+      99,
+      310
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      0,
+      99,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -164,
+      0,
+      116,
+      310
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      2,
+      116,
+      251
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 0.33915108186191795
+   }
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/charge/00.png",
+    "res://assets/fighters/iron_bastion/charge/01.png",
+    "res://assets/fighters/iron_bastion/charge/02.png",
+    "res://assets/fighters/iron_bastion/charge/03.png",
+    "res://assets/fighters/iron_bastion/charge/04.png",
+    "res://assets/fighters/iron_bastion/charge/05.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -146,
+      0,
+      129,
+      319
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      0,
+      129,
+      229
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      133,
+      318
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      2,
+      133,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      0,
+      152,
+      313
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      2,
+      152,
+      280
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -145,
+      0,
+      147,
+      319
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      3,
+      147,
+      298
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -146,
+      0,
+      143,
+      317
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      2,
+      143,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      0,
+      150,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      0,
+      150,
+      287
+     ],
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "intro": {
+   "frames": [],
+   "ticks": [],
+   "loop": false,
+   "reverse": false,
+   "total": 0,
+   "boxes": [],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 0.33915108186191795
+   }
+  },
+  "thrown_up": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/thrown_up/00.png",
+    "res://assets/fighters/iron_bastion/thrown_up/01.png",
+    "res://assets/fighters/iron_bastion/thrown_up/02.png",
+    "res://assets/fighters/iron_bastion/thrown_up/03.png",
+    "res://assets/fighters/iron_bastion/thrown_up/04.png",
+    "res://assets/fighters/iron_bastion/thrown_up/05.png",
+    "res://assets/fighters/iron_bastion/thrown_up/06.png",
+    "res://assets/fighters/iron_bastion/thrown_up/07.png",
+    "res://assets/fighters/iron_bastion/thrown_up/08.png",
+    "res://assets/fighters/iron_bastion/thrown_up/09.png",
+    "res://assets/fighters/iron_bastion/thrown_up/10.png",
+    "res://assets/fighters/iron_bastion/thrown_up/11.png",
+    "res://assets/fighters/iron_bastion/thrown_up/12.png",
+    "res://assets/fighters/iron_bastion/thrown_up/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -131,
+      57,
+      138,
+      329
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      81,
+      138,
+      275
+     ],
+     "top": [
+      19,
+      324,
+      51,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      70,
+      142,
+      355
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      355
+     ],
+     "front": [
+      72,
+      102,
+      142,
+      289
+     ],
+     "top": [
+      -69,
+      324,
+      58,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -135,
+      82,
+      141,
+      441
+     ],
+     "core": [
+      -59,
+      83,
+      59,
+      441
+     ],
+     "front": [
+      72,
+      220,
+      141,
+      371
+     ],
+     "top": [
+      -127,
+      324,
+      139,
+      441
+     ]
+    },
+    {
+     "bbox": [
+      -143,
+      90,
+      153,
+      396
+     ],
+     "core": [
+      -59,
+      122,
+      59,
+      394
+     ],
+     "front": [
+      72,
+      215,
+      153,
+      396
+     ],
+     "top": [
+      -126,
+      324,
+      101,
+      396
+     ]
+    },
+    {
+     "bbox": [
+      -91,
+      92,
+      110,
+      345
+     ],
+     "core": [
+      -59,
+      92,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      152,
+      110,
+      294
+     ],
+     "top": [
+      -70,
+      324,
+      53,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -95,
+      88,
+      114,
+      319
+     ],
+     "core": [
+      -59,
+      88,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      134,
+      114,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      84,
+      110,
+      316
+     ],
+     "core": [
+      -59,
+      84,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      137,
+      110,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      81,
+      102,
+      336
+     ],
+     "core": [
+      -59,
+      81,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      160,
+      102,
+      299
+     ],
+     "top": [
+      -20,
+      324,
+      27,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      73,
+      102,
+      341
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      162,
+      102,
+      300
+     ],
+     "top": [
+      -34,
+      324,
+      17,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      67,
+      101,
+      346
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      161,
+      101,
+      298
+     ],
+     "top": [
+      -41,
+      324,
+      10,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      64,
+      150,
+      360
+     ],
+     "core": [
+      -59,
+      108,
+      59,
+      360
+     ],
+     "front": [
+      72,
+      64,
+      150,
+      295
+     ],
+     "top": [
+      -142,
+      324,
+      8,
+      360
+     ]
+    },
+    {
+     "bbox": [
+      -146,
+      60,
+      133,
+      384
+     ],
+     "core": [
+      -59,
+      110,
+      59,
+      384
+     ],
+     "front": [
+      72,
+      60,
+      133,
+      306
+     ],
+     "top": [
+      -146,
+      324,
+      51,
+      384
+     ]
+    },
+    {
+     "bbox": [
+      -121,
+      59,
+      123,
+      302
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      59,
+      123,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      61,
+      123,
+      303
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      61,
+      123,
+      266
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Straight-up launch. Feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "thrown": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/thrown/00.png",
+    "res://assets/fighters/iron_bastion/thrown/01.png",
+    "res://assets/fighters/iron_bastion/thrown/02.png",
+    "res://assets/fighters/iron_bastion/thrown/03.png",
+    "res://assets/fighters/iron_bastion/thrown/04.png",
+    "res://assets/fighters/iron_bastion/thrown/05.png",
+    "res://assets/fighters/iron_bastion/thrown/06.png",
+    "res://assets/fighters/iron_bastion/thrown/07.png",
+    "res://assets/fighters/iron_bastion/thrown/08.png",
+    "res://assets/fighters/iron_bastion/thrown/09.png",
+    "res://assets/fighters/iron_bastion/thrown/10.png",
+    "res://assets/fighters/iron_bastion/thrown/11.png",
+    "res://assets/fighters/iron_bastion/thrown/12.png",
+    "res://assets/fighters/iron_bastion/thrown/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -135,
+      58,
+      132,
+      289
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      58,
+      132,
+      280
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      69,
+      131,
+      301
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      69,
+      131,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -169,
+      80,
+      165,
+      287
+     ],
+     "core": [
+      -59,
+      103,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      113,
+      165,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -149,
+      87,
+      160,
+      314
+     ],
+     "core": [
+      -59,
+      108,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      166,
+      160,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      82,
+      98,
+      326
+     ],
+     "core": [
+      -59,
+      82,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      151,
+      98,
+      294
+     ],
+     "top": [
+      -11,
+      324,
+      10,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -98,
+      73,
+      90,
+      310
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      148,
+      90,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      77,
+      91,
+      310
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      149,
+      91,
+      279
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      85,
+      102,
+      323
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      157,
+      102,
+      286
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      81,
+      110,
+      318
+     ],
+     "core": [
+      -59,
+      81,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      142,
+      110,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      71,
+      113,
+      318
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      132,
+      113,
+      275
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      64,
+      135,
+      350
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      64,
+      135,
+      273
+     ],
+     "top": [
+      -144,
+      324,
+      26,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -148,
+      59,
+      143,
+      332
+     ],
+     "core": [
+      -59,
+      99,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      59,
+      143,
+      271
+     ],
+     "top": [
+      -94,
+      324,
+      7,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -121,
+      61,
+      125,
+      268
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      268
+     ],
+     "front": [
+      72,
+      61,
+      125,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      59,
+      125,
+      279
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      59,
+      125,
+      243
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Thrown tumble. Drawn victim poses",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "grabbed": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/grabbed/00.png",
+    "res://assets/fighters/iron_bastion/grabbed/01.png",
+    "res://assets/fighters/iron_bastion/grabbed/02.png",
+    "res://assets/fighters/iron_bastion/grabbed/03.png",
+    "res://assets/fighters/iron_bastion/grabbed/04.png",
+    "res://assets/fighters/iron_bastion/grabbed/05.png",
+    "res://assets/fighters/iron_bastion/grabbed/06.png",
+    "res://assets/fighters/iron_bastion/grabbed/07.png",
+    "res://assets/fighters/iron_bastion/grabbed/08.png",
+    "res://assets/fighters/iron_bastion/grabbed/09.png",
+    "res://assets/fighters/iron_bastion/grabbed/10.png",
+    "res://assets/fighters/iron_bastion/grabbed/11.png",
+    "res://assets/fighters/iron_bastion/grabbed/12.png",
+    "res://assets/fighters/iron_bastion/grabbed/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -103,
+      8,
+      110,
+      319
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      8,
+      110,
+      244
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      17,
+      110,
+      319
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      17,
+      110,
+      254
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      29,
+      116,
+      322
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      29,
+      116,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      42,
+      114,
+      322
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      42,
+      114,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      55,
+      116,
+      323
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      55,
+      116,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      61,
+      116,
+      340
+     ],
+     "core": [
+      -59,
+      61,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      74,
+      116,
+      306
+     ],
+     "top": [
+      -21,
+      324,
+      28,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      65,
+      120,
+      342
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      86,
+      120,
+      314
+     ],
+     "top": [
+      -28,
+      324,
+      22,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      68,
+      108,
+      339
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      85,
+      108,
+      250
+     ],
+     "top": [
+      -16,
+      324,
+      32,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      64,
+      106,
+      332
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      64,
+      106,
+      264
+     ],
+     "top": [
+      4,
+      324,
+      45,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      58,
+      108,
+      336
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      58,
+      108,
+      276
+     ],
+     "top": [
+      9,
+      324,
+      58,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      55,
+      110,
+      339
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      55,
+      110,
+      235
+     ],
+     "top": [
+      -4,
+      324,
+      47,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      51,
+      113,
+      337
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      52,
+      113,
+      232
+     ],
+     "top": [
+      -8,
+      324,
+      38,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      53,
+      107,
+      337
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      59,
+      107,
+      236
+     ],
+     "top": [
+      -10,
+      324,
+      38,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      49,
+      108,
+      338
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      49,
+      108,
+      260
+     ],
+     "top": [
+      -2,
+      324,
+      48,
+      338
+     ]
+    }
+   ],
+   "desc": "Held in a grab. Lifted, struggling, feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_hit_heavy": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/air_hit_heavy/00.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/01.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/02.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/03.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/04.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/05.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/06.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/07.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/08.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/09.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/10.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/11.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/12.png",
+    "res://assets/fighters/iron_bastion/air_hit_heavy/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -135,
+      60,
+      132,
+      291
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      291
+     ],
+     "front": [
+      72,
+      60,
+      132,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      71,
+      131,
+      303
+     ],
+     "core": [
+      -59,
+      87,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      71,
+      131,
+      284
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -173,
+      83,
+      163,
+      288
+     ],
+     "core": [
+      -59,
+      100,
+      59,
+      287
+     ],
+     "front": [
+      72,
+      107,
+      163,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -159,
+      87,
+      162,
+      304
+     ],
+     "core": [
+      -59,
+      106,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      142,
+      162,
+      293
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      84,
+      104,
+      325
+     ],
+     "core": [
+      -59,
+      84,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      146,
+      104,
+      284
+     ],
+     "top": [
+      6,
+      324,
+      21,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -96,
+      79,
+      97,
+      334
+     ],
+     "core": [
+      -59,
+      79,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      150,
+      97,
+      299
+     ],
+     "top": [
+      -23,
+      324,
+      18,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -99,
+      73,
+      91,
+      323
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      149,
+      91,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      81,
+      101,
+      336
+     ],
+     "core": [
+      -59,
+      81,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      166,
+      101,
+      298
+     ],
+     "top": [
+      -30,
+      324,
+      16,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -95,
+      85,
+      104,
+      333
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      159,
+      104,
+      295
+     ],
+     "top": [
+      -11,
+      324,
+      32,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -92,
+      83,
+      110,
+      320
+     ],
+     "core": [
+      -59,
+      83,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      144,
+      110,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      76,
+      134,
+      386
+     ],
+     "core": [
+      -59,
+      83,
+      59,
+      382
+     ],
+     "front": [
+      72,
+      76,
+      134,
+      290
+     ],
+     "top": [
+      -132,
+      324,
+      42,
+      386
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      68,
+      133,
+      367
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      366
+     ],
+     "front": [
+      72,
+      68,
+      133,
+      282
+     ],
+     "top": [
+      -137,
+      324,
+      35,
+      367
+     ]
+    },
+    {
+     "bbox": [
+      -120,
+      61,
+      123,
+      276
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      276
+     ],
+     "front": [
+      72,
+      61,
+      123,
+      242
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      64,
+      122,
+      279
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      64,
+      122,
+      243
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Launched crumple. Drawn fold, not a rotating board",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_hit_light": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/air_hit_light/00.png",
+    "res://assets/fighters/iron_bastion/air_hit_light/01.png",
+    "res://assets/fighters/iron_bastion/air_hit_light/02.png",
+    "res://assets/fighters/iron_bastion/air_hit_light/03.png",
+    "res://assets/fighters/iron_bastion/air_hit_light/04.png",
+    "res://assets/fighters/iron_bastion/air_hit_light/05.png",
+    "res://assets/fighters/iron_bastion/air_hit_light/06.png",
+    "res://assets/fighters/iron_bastion/air_hit_light/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -133,
+      55,
+      130,
+      289
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      55,
+      130,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      66,
+      168,
+      299
+     ],
+     "core": [
+      -59,
+      89,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      126,
+      168,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -170,
+      74,
+      163,
+      297
+     ],
+     "core": [
+      -59,
+      101,
+      59,
+      295
+     ],
+     "front": [
+      72,
+      115,
+      163,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      72,
+      107,
+      318
+     ],
+     "core": [
+      -59,
+      72,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      131,
+      107,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      63,
+      105,
+      337
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      144,
+      105,
+      295
+     ],
+     "top": [
+      -9,
+      324,
+      37,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -143,
+      56,
+      131,
+      356
+     ],
+     "core": [
+      -59,
+      101,
+      59,
+      356
+     ],
+     "front": [
+      72,
+      56,
+      131,
+      285
+     ],
+     "top": [
+      -143,
+      324,
+      21,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -151,
+      53,
+      144,
+      347
+     ],
+     "core": [
+      -59,
+      97,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      53,
+      144,
+      280
+     ],
+     "top": [
+      -133,
+      324,
+      16,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -120,
+      55,
+      123,
+      279
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      55,
+      123,
+      244
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Airborne light pop. Drawn hit pose, not a spun sprite",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "jump_forward": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/jump_forward/00.png",
+    "res://assets/fighters/iron_bastion/jump_forward/01.png",
+    "res://assets/fighters/iron_bastion/jump_forward/02.png",
+    "res://assets/fighters/iron_bastion/jump_forward/03.png",
+    "res://assets/fighters/iron_bastion/jump_forward/04.png",
+    "res://assets/fighters/iron_bastion/jump_forward/05.png",
+    "res://assets/fighters/iron_bastion/jump_forward/06.png",
+    "res://assets/fighters/iron_bastion/jump_forward/07.png",
+    "res://assets/fighters/iron_bastion/jump_forward/08.png",
+    "res://assets/fighters/iron_bastion/jump_forward/09.png",
+    "res://assets/fighters/iron_bastion/jump_forward/10.png",
+    "res://assets/fighters/iron_bastion/jump_forward/11.png",
+    "res://assets/fighters/iron_bastion/jump_forward/12.png",
+    "res://assets/fighters/iron_bastion/jump_forward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -101,
+      26,
+      110,
+      344
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      26,
+      110,
+      275
+     ],
+     "top": [
+      4,
+      324,
+      60,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -120,
+      54,
+      112,
+      370
+     ],
+     "core": [
+      -59,
+      56,
+      59,
+      370
+     ],
+     "front": [
+      72,
+      55,
+      112,
+      365
+     ],
+     "top": [
+      -52,
+      324,
+      87,
+      370
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      77,
+      115,
+      387
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      383
+     ],
+     "front": [
+      72,
+      177,
+      115,
+      387
+     ],
+     "top": [
+      -76,
+      324,
+      108,
+      387
+     ]
+    },
+    {
+     "bbox": [
+      -157,
+      97,
+      129,
+      340
+     ],
+     "core": [
+      -59,
+      97,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      149,
+      129,
+      322
+     ],
+     "top": [
+      -55,
+      324,
+      70,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      108,
+      116,
+      383
+     ],
+     "core": [
+      -59,
+      108,
+      59,
+      383
+     ],
+     "front": [
+      72,
+      141,
+      116,
+      292
+     ],
+     "top": [
+      -71,
+      324,
+      52,
+      383
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      119,
+      152,
+      346
+     ],
+     "core": [
+      -59,
+      119,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      154,
+      152,
+      332
+     ],
+     "top": [
+      -82,
+      324,
+      152,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      102,
+      130,
+      338
+     ],
+     "core": [
+      -59,
+      114,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      102,
+      130,
+      338
+     ],
+     "top": [
+      -49,
+      324,
+      108,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -87,
+      64,
+      148,
+      340
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      131,
+      148,
+      314
+     ],
+     "top": [
+      -18,
+      324,
+      35,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -111,
+      87,
+      115,
+      401
+     ],
+     "core": [
+      -59,
+      89,
+      59,
+      401
+     ],
+     "front": [
+      72,
+      87,
+      115,
+      394
+     ],
+     "top": [
+      -75,
+      324,
+      91,
+      401
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      65,
+      131,
+      391
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      391
+     ],
+     "front": [
+      72,
+      87,
+      131,
+      286
+     ],
+     "top": [
+      -81,
+      324,
+      58,
+      391
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      39,
+      135,
+      368
+     ],
+     "core": [
+      -59,
+      39,
+      59,
+      368
+     ],
+     "front": [
+      72,
+      70,
+      135,
+      266
+     ],
+     "top": [
+      -59,
+      324,
+      20,
+      368
+     ]
+    },
+    {
+     "bbox": [
+      -116,
+      7,
+      135,
+      332
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      43,
+      135,
+      232
+     ],
+     "top": [
+      -38,
+      324,
+      3,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      0,
+      112,
+      233
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      233
+     ],
+     "front": [
+      72,
+      22,
+      112,
+      198
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      110,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      5,
+      110,
+      207
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Forward jump: lean, front flip at the apex, braking landing",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "jump_backward": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/jump_backward/00.png",
+    "res://assets/fighters/iron_bastion/jump_backward/01.png",
+    "res://assets/fighters/iron_bastion/jump_backward/02.png",
+    "res://assets/fighters/iron_bastion/jump_backward/03.png",
+    "res://assets/fighters/iron_bastion/jump_backward/04.png",
+    "res://assets/fighters/iron_bastion/jump_backward/05.png",
+    "res://assets/fighters/iron_bastion/jump_backward/06.png",
+    "res://assets/fighters/iron_bastion/jump_backward/07.png",
+    "res://assets/fighters/iron_bastion/jump_backward/08.png",
+    "res://assets/fighters/iron_bastion/jump_backward/09.png",
+    "res://assets/fighters/iron_bastion/jump_backward/10.png",
+    "res://assets/fighters/iron_bastion/jump_backward/11.png",
+    "res://assets/fighters/iron_bastion/jump_backward/12.png",
+    "res://assets/fighters/iron_bastion/jump_backward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -112,
+      27,
+      120,
+      350
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      49,
+      120,
+      241
+     ],
+     "top": [
+      -35,
+      324,
+      22,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -120,
+      54,
+      137,
+      379
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      379
+     ],
+     "front": [
+      72,
+      96,
+      137,
+      283
+     ],
+     "top": [
+      -85,
+      324,
+      32,
+      379
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      76,
+      149,
+      396
+     ],
+     "core": [
+      -59,
+      76,
+      59,
+      396
+     ],
+     "front": [
+      72,
+      133,
+      149,
+      313
+     ],
+     "top": [
+      -111,
+      324,
+      34,
+      396
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      96,
+      129,
+      382
+     ],
+     "core": [
+      -59,
+      96,
+      59,
+      382
+     ],
+     "front": [
+      72,
+      211,
+      129,
+      332
+     ],
+     "top": [
+      -96,
+      324,
+      77,
+      382
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      121,
+      126,
+      352
+     ],
+     "core": [
+      -59,
+      121,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      123,
+      126,
+      323
+     ],
+     "top": [
+      -79,
+      324,
+      71,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -122,
+      113,
+      113,
+      351
+     ],
+     "core": [
+      -59,
+      113,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      199,
+      113,
+      351
+     ],
+     "top": [
+      -120,
+      324,
+      113,
+      351
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      111,
+      101,
+      369
+     ],
+     "core": [
+      -59,
+      111,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      154,
+      101,
+      280
+     ],
+     "top": [
+      -112,
+      324,
+      17,
+      369
+     ]
+    },
+    {
+     "bbox": [
+      -179,
+      81,
+      104,
+      321
+     ],
+     "core": [
+      -59,
+      81,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      154,
+      104,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      86,
+      123,
+      408
+     ],
+     "core": [
+      -59,
+      88,
+      59,
+      408
+     ],
+     "front": [
+      72,
+      119,
+      123,
+      303
+     ],
+     "top": [
+      -111,
+      324,
+      47,
+      408
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      66,
+      102,
+      382
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      382
+     ],
+     "front": [
+      72,
+      66,
+      102,
+      261
+     ],
+     "top": [
+      -80,
+      324,
+      45,
+      382
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      39,
+      105,
+      358
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      358
+     ],
+     "front": [
+      72,
+      39,
+      105,
+      283
+     ],
+     "top": [
+      -42,
+      324,
+      59,
+      358
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      7,
+      111,
+      322
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      7,
+      111,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      0,
+      120,
+      217
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      217
+     ],
+     "front": [
+      72,
+      0,
+      120,
+      199
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      0,
+      107,
+      317
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      0,
+      107,
+      212
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Back jump: legs forward, backflip at the apex, settling landing",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_tumble": {
+   "frames": [
+    "res://assets/fighters/iron_bastion/air_tumble/00.png",
+    "res://assets/fighters/iron_bastion/air_tumble/01.png",
+    "res://assets/fighters/iron_bastion/air_tumble/02.png",
+    "res://assets/fighters/iron_bastion/air_tumble/03.png",
+    "res://assets/fighters/iron_bastion/air_tumble/04.png",
+    "res://assets/fighters/iron_bastion/air_tumble/05.png",
+    "res://assets/fighters/iron_bastion/air_tumble/06.png",
+    "res://assets/fighters/iron_bastion/air_tumble/07.png",
+    "res://assets/fighters/iron_bastion/air_tumble/08.png",
+    "res://assets/fighters/iron_bastion/air_tumble/09.png",
+    "res://assets/fighters/iron_bastion/air_tumble/10.png",
+    "res://assets/fighters/iron_bastion/air_tumble/11.png",
+    "res://assets/fighters/iron_bastion/air_tumble/12.png",
+    "res://assets/fighters/iron_bastion/air_tumble/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -132,
+      68,
+      131,
+      288
+     ],
+     "core": [
+      -59,
+      79,
+      59,
+      288
+     ],
+     "front": [
+      72,
+      68,
+      131,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      75,
+      128,
+      302
+     ],
+     "core": [
+      -59,
+      92,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      75,
+      128,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -154,
+      85,
+      159,
+      298
+     ],
+     "core": [
+      -59,
+      104,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      146,
+      159,
+      292
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      83,
+      152,
+      333
+     ],
+     "core": [
+      -59,
+      110,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      189,
+      152,
+      332
+     ],
+     "top": [
+      44,
+      324,
+      88,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -97,
+      74,
+      92,
+      319
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      146,
+      92,
+      284
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      69,
+      91,
+      305
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      142,
+      91,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      77,
+      96,
+      311
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      146,
+      96,
+      280
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      86,
+      106,
+      323
+     ],
+     "core": [
+      -59,
+      86,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      155,
+      106,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      82,
+      113,
+      318
+     ],
+     "core": [
+      -59,
+      82,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      138,
+      113,
+      275
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      74,
+      108,
+      324
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      142,
+      108,
+      285
+     ],
+     "top": [
+      14,
+      324,
+      17,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -151,
+      67,
+      146,
+      331
+     ],
+     "core": [
+      -59,
+      108,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      67,
+      146,
+      274
+     ],
+     "top": [
+      -81,
+      324,
+      2,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      75,
+      158,
+      310
+     ],
+     "core": [
+      -59,
+      105,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      75,
+      158,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      72,
+      123,
+      267
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      267
+     ],
+     "front": [
+      72,
+      79,
+      123,
+      231
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -122,
+      70,
+      125,
+      282
+     ],
+     "core": [
+      -59,
+      79,
+      59,
+      282
+     ],
+     "front": [
+      72,
+      70,
+      125,
+      246
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Looping ragdoll. New crumpled pose each cel",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "select": {
+   "frames": [],
+   "ticks": [],
+   "loop": false,
+   "reverse": false,
+   "total": 0,
+   "boxes": [],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 0.33915108186191795
+   }
+  },
+  "air_parry": {
+   "frames": [],
+   "ticks": [],
+   "loop": false,
+   "reverse": false,
+   "total": 0,
+   "boxes": [],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  }
+ },
+ "specials": [
+  {
+   "clip": "shield_charge",
+   "name": "Shield Charge",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": false
+  },
+  {
+   "clip": "basement_slam",
+   "name": "Basement Slam",
+   "command": "236H",
+   "tier": "regular",
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": false
+  },
+  {
+   "clip": "club_sweep",
+   "name": "Club Sweep",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": false
+  },
+  {
+   "clip": "riot_uppercut",
+   "name": "Riot Uppercut",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": false
+  },
+  {
+   "clip": "iron_stand",
+   "name": "Iron Stand",
+   "command": "214L",
+   "tier": "regular",
+   "startup": 10,
+   "active": 7,
+   "recovery": 15,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": false
+  },
+  {
+   "clip": "tactical_stomp",
+   "name": "Tactical Stomp",
+   "command": "236K",
+   "tier": "regular",
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 8,
+   "timing_from_pack": false
+  },
+  {
+   "clip": "bulletproof",
+   "name": "Bulletproof",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 20,
+   "active": 0,
+   "recovery": 21,
+   "kind": "buff",
+   "air_only": false,
+   "tele_at": 20,
+   "timing_from_pack": false
+  },
+  {
+   "clip": "vanguard_strike",
+   "name": "Vanguard Strike",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 20,
+   "active": 7,
+   "recovery": 14,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 20,
+   "timing_from_pack": false
+  },
+  {
+   "clip": "the_gold_mine",
+   "name": "The Gold Mine",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 29,
+   "active": 10,
+   "recovery": 20,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 29,
+   "timing_from_pack": false
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 6,
+   "active": 3,
+   "recovery": 11,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    3
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 6,
+   "active": 4,
+   "recovery": 8,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 9,
+   "active": 3,
+   "recovery": 11,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    3
+   ],
+   "tier": "K"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 6,
+   "active": 5,
+   "recovery": 11,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    1,
+    3
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 9,
+   "active": 6,
+   "recovery": 13,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    4
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 6,
+   "active": 3,
+   "recovery": 11,
+   "level": "low",
+   "air": false,
+   "cels": [
+    3,
+    3
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 9,
+   "active": 3,
+   "recovery": 11,
+   "level": "low",
+   "air": false,
+   "cels": [
+    3,
+    3
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 9,
+   "active": 6,
+   "recovery": 13,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    3,
+    5
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 6,
+   "active": 9,
+   "recovery": 11,
+   "level": "high",
+   "air": true,
+   "cels": [
+    3,
+    3
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 9,
+   "active": 9,
+   "recovery": 12,
+   "level": "high",
+   "air": true,
+   "cels": [
+    3,
+    5
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 9,
+   "active": 9,
+   "recovery": 13,
+   "level": "high",
+   "air": true,
+   "cels": [
+    3,
+    3
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 9,
+   "active": 9,
+   "recovery": 11,
+   "level": "high",
+   "air": true,
+   "cels": [
+    3,
+    5
+   ],
+   "tier": "K"
+  },
+  "2M": {
+   "clip": "uppercut",
+   "startup": 7,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "M"
+  },
+  "5M": {
+   "clip": "elbow",
+   "air": false,
+   "cels": [
+    1,
+    1
+   ],
+   "tier": "L"
+  }
+ },
+ "style": {
+  "name": "Wrecking Rush",
+  "steps": [
+   "shield_charge",
+   "basement_slam",
+   "riot_uppercut"
+  ],
+  "cost": 500
+ },
+ "fx": {}
+}

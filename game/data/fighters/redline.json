@@ -1,0 +1,12808 @@
+{
+ "id": "redline",
+ "name": "Redline",
+ "archetype": "High-Speed Rekka",
+ "stats": {
+  "STR": 3,
+  "SPD": 5,
+  "DEF": 2,
+  "TECH": 4
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.0127,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/idle/01.png",
+    "res://assets/fighters/redline/idle/02.png",
+    "res://assets/fighters/redline/idle/03.png",
+    "res://assets/fighters/redline/idle/04.png",
+    "res://assets/fighters/redline/idle/05.png"
+   ],
+   "ticks": [
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 132,
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      68,
+      323
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      67,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -10,
+      324,
+      20,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      67,
+      324
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      13,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      68,
+      322
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/walk/00.png",
+    "res://assets/fighters/redline/walk/01.png",
+    "res://assets/fighters/redline/idle/02.png",
+    "res://assets/fighters/redline/walk/00.png",
+    "res://assets/fighters/redline/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/walk/00.png",
+    "res://assets/fighters/redline/idle/02.png",
+    "res://assets/fighters/redline/walk/01.png",
+    "res://assets/fighters/redline/walk/00.png",
+    "res://assets/fighters/redline/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/redline/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -90,
+      0,
+      89,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      89,
+      16
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/redline/idle/02.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -68,
+      1,
+      67,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -10,
+      324,
+      20,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      67,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -10,
+      324,
+      20,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      67,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -10,
+      324,
+      20,
+      326
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/walk/00.png",
+    "res://assets/fighters/redline/walk/01.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 12,
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/punch/00.png",
+    "res://assets/fighters/redline/punch/01.png",
+    "res://assets/fighters/redline/punch/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_quick",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/punch/00.png",
+    "res://assets/fighters/redline/punch/01.png",
+    "res://assets/fighters/redline/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_normal",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/kick/01.png",
+    "res://assets/fighters/redline/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "low_sweep",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "aerial_attack": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/kick/01.png",
+    "res://assets/fighters/redline/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/punch/00.png",
+    "res://assets/fighters/redline/punch/01.png",
+    "res://assets/fighters/redline/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/punch/00.png"
+   ],
+   "ticks": [
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/redline/light_hit_reaction/00.png",
+    "res://assets/fighters/redline/light_hit_reaction/01.png",
+    "res://assets/fighters/redline/light_hit_reaction/02.png",
+    "res://assets/fighters/redline/light_hit_reaction/03.png",
+    "res://assets/fighters/redline/light_hit_reaction/04.png",
+    "res://assets/fighters/redline/light_hit_reaction/05.png",
+    "res://assets/fighters/redline/light_hit_reaction/06.png",
+    "res://assets/fighters/redline/light_hit_reaction/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -72,
+      0,
+      72,
+      299
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      299
+     ],
+     "front": [
+      72,
+      5,
+      72,
+      7
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      -1,
+      78,
+      290
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      14,
+      78,
+      23
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      -1,
+      83,
+      285
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      285
+     ],
+     "front": [
+      72,
+      21,
+      83,
+      32
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      74,
+      299
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      299
+     ],
+     "front": [
+      72,
+      11,
+      74,
+      16
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      0,
+      66,
+      309
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      309
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      58,
+      319
+     ],
+     "core": [
+      -59,
+      0,
+      58,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      0,
+      62,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -73,
+      -1,
+      65,
+      312
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      312
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "Grounded light flinch, then catch balance",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/redline/heavy_hit_reaction/00.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/01.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/02.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/03.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/04.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/05.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/06.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/07.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/08.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/09.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/10.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/11.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/12.png",
+    "res://assets/fighters/redline/heavy_hit_reaction/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -41,
+      0,
+      179,
+      313
+     ],
+     "core": [
+      -41,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      34,
+      179,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -39,
+      0,
+      179,
+      298
+     ],
+     "core": [
+      -39,
+      0,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      56,
+      179,
+      279
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -37,
+      -1,
+      178,
+      292
+     ],
+     "core": [
+      -37,
+      -1,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      73,
+      178,
+      287
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -37,
+      -1,
+      175,
+      286
+     ],
+     "core": [
+      -37,
+      -1,
+      59,
+      286
+     ],
+     "front": [
+      72,
+      70,
+      175,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -30,
+      -1,
+      173,
+      294
+     ],
+     "core": [
+      -30,
+      -1,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      54,
+      173,
+      275
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -32,
+      -1,
+      171,
+      299
+     ],
+     "core": [
+      -32,
+      -1,
+      59,
+      299
+     ],
+     "front": [
+      72,
+      41,
+      171,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      122,
+      298
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      15,
+      122,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -101,
+      0,
+      131,
+      299
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      299
+     ],
+     "front": [
+      72,
+      3,
+      131,
+      240
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      -1,
+      126,
+      302
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      14,
+      126,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -46,
+      -1,
+      155,
+      304
+     ],
+     "core": [
+      -46,
+      -1,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      30,
+      155,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -27,
+      -1,
+      175,
+      305
+     ],
+     "core": [
+      -27,
+      -1,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      41,
+      175,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -26,
+      -1,
+      174,
+      308
+     ],
+     "core": [
+      -26,
+      -1,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      38,
+      174,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      -1,
+      140,
+      306
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      28,
+      140,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -27,
+      0,
+      172,
+      311
+     ],
+     "core": [
+      -27,
+      0,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      33,
+      172,
+      305
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Grounded heavy stagger, then catch balance",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/redline/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -90,
+      0,
+      89,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      89,
+      16
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/redline/punch/00.png",
+    "res://assets/fighters/redline/punch/01.png",
+    "res://assets/fighters/redline/punch/00.png",
+    "res://assets/fighters/redline/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_b",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/redline/punch/00.png",
+    "res://assets/fighters/redline/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 8,
+   "desc": "light_c",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/kick/01.png",
+    "res://assets/fighters/redline/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_b",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/kick/01.png",
+    "res://assets/fighters/redline/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "crouch_light",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/kick/01.png",
+    "res://assets/fighters/redline/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "crouch_heavy",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/kick/01.png",
+    "res://assets/fighters/redline/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_l",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/kick/01.png",
+    "res://assets/fighters/redline/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_m",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/kick/01.png",
+    "res://assets/fighters/redline/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_h",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/kick/00.png",
+    "res://assets/fighters/redline/kick/01.png",
+    "res://assets/fighters/redline/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_k",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/walk/00.png",
+    "res://assets/fighters/redline/walk/01.png",
+    "res://assets/fighters/redline/idle/02.png",
+    "res://assets/fighters/redline/walk/00.png",
+    "res://assets/fighters/redline/idle/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": true,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/redline/idle/00.png",
+    "res://assets/fighters/redline/idle/01.png",
+    "res://assets/fighters/redline/idle/02.png",
+    "res://assets/fighters/redline/idle/03.png",
+    "res://assets/fighters/redline/idle/04.png",
+    "res://assets/fighters/redline/idle/05.png"
+   ],
+   "ticks": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "loop": true,
+   "total": 60,
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "racer_jab": {
+   "frames": [
+    "res://assets/fighters/redline/racer_jab/00.png",
+    "res://assets/fighters/redline/racer_jab/01.png",
+    "res://assets/fighters/redline/racer_jab/02.png",
+    "res://assets/fighters/redline/racer_jab/03.png",
+    "res://assets/fighters/redline/racer_jab/04.png",
+    "res://assets/fighters/redline/racer_jab/05.png",
+    "res://assets/fighters/redline/racer_jab/06.png",
+    "res://assets/fighters/redline/racer_jab/07.png",
+    "res://assets/fighters/redline/racer_jab/08.png",
+    "res://assets/fighters/redline/racer_jab/09.png",
+    "res://assets/fighters/redline/racer_jab/10.png",
+    "res://assets/fighters/redline/racer_jab/11.png",
+    "res://assets/fighters/redline/racer_jab/12.png",
+    "res://assets/fighters/redline/racer_jab/13.png",
+    "res://assets/fighters/redline/racer_jab/14.png",
+    "res://assets/fighters/redline/racer_jab/15.png",
+    "res://assets/fighters/redline/racer_jab/16.png",
+    "res://assets/fighters/redline/racer_jab/17.png",
+    "res://assets/fighters/redline/racer_jab/18.png",
+    "res://assets/fighters/redline/racer_jab/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "racer_jab",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      -2,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      -2,
+      64,
+      321
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      -3,
+      63,
+      321
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      -14,
+      91,
+      322
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      10,
+      91,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      -6,
+      104,
+      322
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      9,
+      104,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      6,
+      126,
+      321
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      10,
+      126,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      12,
+      147,
+      317
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      12,
+      147,
+      255
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      14,
+      169,
+      316
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      14,
+      169,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      13,
+      168,
+      316
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      13,
+      168,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      12,
+      162,
+      316
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      12,
+      162,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      14,
+      156,
+      318
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      14,
+      156,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      13,
+      151,
+      318
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      13,
+      151,
+      293
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      12,
+      146,
+      318
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      12,
+      146,
+      256
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      11,
+      137,
+      324
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      11,
+      137,
+      259
+     ],
+     "top": [
+      17,
+      324,
+      23,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      10,
+      133,
+      324
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      10,
+      133,
+      260
+     ],
+     "top": [
+      12,
+      324,
+      23,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      8,
+      127,
+      325
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      11,
+      127,
+      262
+     ],
+     "top": [
+      7,
+      324,
+      23,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      4,
+      122,
+      325
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      11,
+      122,
+      263
+     ],
+     "top": [
+      1,
+      324,
+      21,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      1,
+      116,
+      325
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      116,
+      265
+     ],
+     "top": [
+      -5,
+      324,
+      15,
+      325
+     ]
+    }
+   ]
+  },
+  "low_engine": {
+   "frames": [
+    "res://assets/fighters/redline/low_engine/00.png",
+    "res://assets/fighters/redline/low_engine/01.png",
+    "res://assets/fighters/redline/low_engine/02.png",
+    "res://assets/fighters/redline/low_engine/03.png",
+    "res://assets/fighters/redline/low_engine/04.png",
+    "res://assets/fighters/redline/low_engine/05.png",
+    "res://assets/fighters/redline/low_engine/06.png",
+    "res://assets/fighters/redline/low_engine/07.png",
+    "res://assets/fighters/redline/low_engine/08.png",
+    "res://assets/fighters/redline/low_engine/09.png",
+    "res://assets/fighters/redline/low_engine/10.png",
+    "res://assets/fighters/redline/low_engine/11.png",
+    "res://assets/fighters/redline/low_engine/12.png",
+    "res://assets/fighters/redline/low_engine/13.png",
+    "res://assets/fighters/redline/low_engine/14.png",
+    "res://assets/fighters/redline/low_engine/15.png",
+    "res://assets/fighters/redline/low_engine/16.png",
+    "res://assets/fighters/redline/low_engine/17.png",
+    "res://assets/fighters/redline/low_engine/18.png",
+    "res://assets/fighters/redline/low_engine/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "low_engine",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      2,
+      69,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      0,
+      68,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -2,
+      66,
+      323
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -2,
+      64,
+      324
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -16,
+      324,
+      2,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      -2,
+      64,
+      325
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      -22,
+      324,
+      -5,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      0,
+      65,
+      327
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -18,
+      324,
+      16,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      3,
+      70,
+      325
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      7,
+      324,
+      27,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      7,
+      77,
+      323
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      8,
+      77,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      11,
+      98,
+      322
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      11,
+      98,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      10,
+      96,
+      318
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      10,
+      96,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      9,
+      91,
+      318
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      9,
+      91,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      9,
+      86,
+      321
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      9,
+      86,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      7,
+      80,
+      321
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      8,
+      80,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      6,
+      76,
+      318
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      76,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      5,
+      75,
+      320
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      6,
+      75,
+      160
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      4,
+      73,
+      321
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      7,
+      73,
+      12
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      4,
+      72,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      8,
+      72,
+      11
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      3,
+      70,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      2,
+      69,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "bike_hop": {
+   "frames": [
+    "res://assets/fighters/redline/bike_hop/00.png",
+    "res://assets/fighters/redline/bike_hop/01.png",
+    "res://assets/fighters/redline/bike_hop/02.png",
+    "res://assets/fighters/redline/bike_hop/03.png",
+    "res://assets/fighters/redline/bike_hop/04.png",
+    "res://assets/fighters/redline/bike_hop/05.png",
+    "res://assets/fighters/redline/bike_hop/06.png",
+    "res://assets/fighters/redline/bike_hop/07.png",
+    "res://assets/fighters/redline/bike_hop/08.png",
+    "res://assets/fighters/redline/bike_hop/09.png",
+    "res://assets/fighters/redline/bike_hop/10.png",
+    "res://assets/fighters/redline/bike_hop/11.png",
+    "res://assets/fighters/redline/bike_hop/12.png",
+    "res://assets/fighters/redline/bike_hop/13.png",
+    "res://assets/fighters/redline/bike_hop/14.png",
+    "res://assets/fighters/redline/bike_hop/15.png",
+    "res://assets/fighters/redline/bike_hop/16.png",
+    "res://assets/fighters/redline/bike_hop/17.png",
+    "res://assets/fighters/redline/bike_hop/18.png",
+    "res://assets/fighters/redline/bike_hop/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "bike_hop",
+   "boxes": [
+    {
+     "bbox": [
+      -67,
+      3,
+      71,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      2,
+      70,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      68,
+      323
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -1,
+      68,
+      323
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      0,
+      66,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -10,
+      324,
+      4,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      -1,
+      64,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -16,
+      324,
+      2,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      67,
+      326
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -12,
+      324,
+      18,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      4,
+      72,
+      325
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      7,
+      72,
+      10
+     ],
+     "top": [
+      14,
+      324,
+      34,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      8,
+      84,
+      323
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      9,
+      84,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      12,
+      104,
+      320
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      12,
+      104,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      11,
+      102,
+      318
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      11,
+      102,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      10,
+      97,
+      318
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      10,
+      97,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      10,
+      92,
+      320
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      92,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      8,
+      87,
+      321
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      9,
+      87,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      7,
+      82,
+      318
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      8,
+      82,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      6,
+      76,
+      318
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      76,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      6,
+      74,
+      318
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      74,
+      160
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      5,
+      73,
+      321
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      8,
+      73,
+      13
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      4,
+      73,
+      318
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      6,
+      73,
+      12
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      3,
+      71,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "exhaust_rise": {
+   "frames": [
+    "res://assets/fighters/redline/exhaust_rise/00.png",
+    "res://assets/fighters/redline/exhaust_rise/01.png",
+    "res://assets/fighters/redline/exhaust_rise/02.png",
+    "res://assets/fighters/redline/exhaust_rise/03.png",
+    "res://assets/fighters/redline/exhaust_rise/04.png",
+    "res://assets/fighters/redline/exhaust_rise/05.png",
+    "res://assets/fighters/redline/exhaust_rise/06.png",
+    "res://assets/fighters/redline/exhaust_rise/07.png",
+    "res://assets/fighters/redline/exhaust_rise/08.png",
+    "res://assets/fighters/redline/exhaust_rise/09.png",
+    "res://assets/fighters/redline/exhaust_rise/10.png",
+    "res://assets/fighters/redline/exhaust_rise/11.png",
+    "res://assets/fighters/redline/exhaust_rise/12.png",
+    "res://assets/fighters/redline/exhaust_rise/13.png",
+    "res://assets/fighters/redline/exhaust_rise/14.png",
+    "res://assets/fighters/redline/exhaust_rise/15.png",
+    "res://assets/fighters/redline/exhaust_rise/16.png",
+    "res://assets/fighters/redline/exhaust_rise/17.png",
+    "res://assets/fighters/redline/exhaust_rise/18.png",
+    "res://assets/fighters/redline/exhaust_rise/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "exhaust_rise",
+   "boxes": [
+    {
+     "bbox": [
+      -67,
+      4,
+      72,
+      318
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      72,
+      10
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      3,
+      71,
+      318
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      318
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      2,
+      70,
+      322
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      68,
+      322
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      68,
+      324
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -2,
+      324,
+      12,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      0,
+      66,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -8,
+      324,
+      6,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      2,
+      67,
+      326
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -6,
+      324,
+      24,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      5,
+      74,
+      324
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      7,
+      74,
+      15
+     ],
+     "top": [
+      20,
+      324,
+      39,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      9,
+      89,
+      321
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      9,
+      89,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      12,
+      110,
+      318
+     ],
+     "core": [
+      -58,
+      14,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      12,
+      110,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      12,
+      108,
+      317
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      12,
+      108,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      11,
+      103,
+      318
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      11,
+      103,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      11,
+      98,
+      320
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      11,
+      98,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      9,
+      92,
+      320
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      9,
+      92,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      8,
+      87,
+      317
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      9,
+      87,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      8,
+      82,
+      318
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      8,
+      82,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      7,
+      77,
+      318
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      77,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      5,
+      75,
+      318
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      6,
+      75,
+      162
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      5,
+      74,
+      318
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      74,
+      15
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      4,
+      72,
+      318
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      72,
+      10
+     ],
+     "top": null
+    }
+   ]
+  },
+  "nitro_dash": {
+   "frames": [
+    "res://assets/fighters/redline/nitro_dash/00.png",
+    "res://assets/fighters/redline/nitro_dash/01.png",
+    "res://assets/fighters/redline/nitro_dash/02.png",
+    "res://assets/fighters/redline/nitro_dash/03.png",
+    "res://assets/fighters/redline/nitro_dash/04.png",
+    "res://assets/fighters/redline/nitro_dash/05.png",
+    "res://assets/fighters/redline/nitro_dash/06.png",
+    "res://assets/fighters/redline/nitro_dash/07.png",
+    "res://assets/fighters/redline/nitro_dash/08.png",
+    "res://assets/fighters/redline/nitro_dash/09.png",
+    "res://assets/fighters/redline/nitro_dash/10.png",
+    "res://assets/fighters/redline/nitro_dash/11.png",
+    "res://assets/fighters/redline/nitro_dash/12.png",
+    "res://assets/fighters/redline/nitro_dash/13.png",
+    "res://assets/fighters/redline/nitro_dash/14.png",
+    "res://assets/fighters/redline/nitro_dash/15.png",
+    "res://assets/fighters/redline/nitro_dash/16.png",
+    "res://assets/fighters/redline/nitro_dash/17.png",
+    "res://assets/fighters/redline/nitro_dash/18.png",
+    "res://assets/fighters/redline/nitro_dash/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "nitro_dash",
+   "boxes": [
+    {
+     "bbox": [
+      -67,
+      5,
+      74,
+      318
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      74,
+      15
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      4,
+      73,
+      318
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      6,
+      73,
+      12
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      3,
+      72,
+      322
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      9
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      2,
+      70,
+      322
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      2,
+      69,
+      323
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      68,
+      323
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      3,
+      70,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      2,
+      324,
+      29,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      6,
+      74,
+      323
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      8,
+      74,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      10,
+      96,
+      321
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      10,
+      96,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      13,
+      116,
+      318
+     ],
+     "core": [
+      -58,
+      16,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      13,
+      116,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      13,
+      114,
+      316
+     ],
+     "core": [
+      -58,
+      16,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      13,
+      114,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      12,
+      108,
+      316
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      12,
+      108,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      12,
+      104,
+      318
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      12,
+      104,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      11,
+      98,
+      320
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      11,
+      98,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      9,
+      94,
+      317
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      9,
+      94,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      8,
+      89,
+      317
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      8,
+      89,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      8,
+      84,
+      318
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      8,
+      84,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      7,
+      77,
+      318
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      77,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      6,
+      75,
+      317
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      8,
+      75,
+      161
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      5,
+      74,
+      318
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      74,
+      15
+     ],
+     "top": null
+    }
+   ]
+  },
+  "clutch_counter": {
+   "frames": [
+    "res://assets/fighters/redline/clutch_counter/00.png",
+    "res://assets/fighters/redline/clutch_counter/01.png",
+    "res://assets/fighters/redline/clutch_counter/02.png",
+    "res://assets/fighters/redline/clutch_counter/03.png",
+    "res://assets/fighters/redline/clutch_counter/04.png",
+    "res://assets/fighters/redline/clutch_counter/05.png",
+    "res://assets/fighters/redline/clutch_counter/06.png",
+    "res://assets/fighters/redline/clutch_counter/07.png",
+    "res://assets/fighters/redline/clutch_counter/08.png",
+    "res://assets/fighters/redline/clutch_counter/09.png",
+    "res://assets/fighters/redline/clutch_counter/10.png",
+    "res://assets/fighters/redline/clutch_counter/11.png",
+    "res://assets/fighters/redline/clutch_counter/12.png",
+    "res://assets/fighters/redline/clutch_counter/13.png",
+    "res://assets/fighters/redline/clutch_counter/14.png",
+    "res://assets/fighters/redline/clutch_counter/15.png",
+    "res://assets/fighters/redline/clutch_counter/16.png",
+    "res://assets/fighters/redline/clutch_counter/17.png",
+    "res://assets/fighters/redline/clutch_counter/18.png",
+    "res://assets/fighters/redline/clutch_counter/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "clutch_counter",
+   "boxes": [
+    {
+     "bbox": [
+      -65,
+      6,
+      75,
+      317
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      7,
+      75,
+      293
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      5,
+      75,
+      318
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      75,
+      16
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      4,
+      73,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      7,
+      73,
+      12
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      3,
+      72,
+      322
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      9
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      2,
+      70,
+      322
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      2,
+      68,
+      323
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      4,
+      71,
+      325
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      8,
+      324,
+      35,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      7,
+      81,
+      323
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      8,
+      81,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      11,
+      102,
+      321
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      11,
+      102,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -56,
+      14,
+      121,
+      317
+     ],
+     "core": [
+      -56,
+      18,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      14,
+      121,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -56,
+      14,
+      119,
+      315
+     ],
+     "core": [
+      -56,
+      18,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      14,
+      119,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      13,
+      114,
+      316
+     ],
+     "core": [
+      -58,
+      16,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      13,
+      114,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      12,
+      110,
+      316
+     ],
+     "core": [
+      -58,
+      14,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      12,
+      110,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      12,
+      105,
+      317
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      12,
+      105,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      10,
+      100,
+      316
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      10,
+      100,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      10,
+      94,
+      317
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      10,
+      94,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      9,
+      89,
+      317
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      9,
+      89,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      8,
+      84,
+      318
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      8,
+      84,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      7,
+      78,
+      317
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      8,
+      78,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      6,
+      75,
+      317
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      7,
+      75,
+      293
+     ],
+     "top": null
+    }
+   ]
+  },
+  "the_top": {
+   "frames": [
+    "res://assets/fighters/redline/the_top/00.png",
+    "res://assets/fighters/redline/the_top/01.png",
+    "res://assets/fighters/redline/the_top/02.png",
+    "res://assets/fighters/redline/the_top/03.png",
+    "res://assets/fighters/redline/the_top/04.png",
+    "res://assets/fighters/redline/the_top/05.png",
+    "res://assets/fighters/redline/the_top/06.png",
+    "res://assets/fighters/redline/the_top/07.png",
+    "res://assets/fighters/redline/the_top/08.png",
+    "res://assets/fighters/redline/the_top/09.png",
+    "res://assets/fighters/redline/the_top/10.png",
+    "res://assets/fighters/redline/the_top/11.png",
+    "res://assets/fighters/redline/the_top/12.png",
+    "res://assets/fighters/redline/the_top/13.png",
+    "res://assets/fighters/redline/the_top/14.png",
+    "res://assets/fighters/redline/the_top/15.png",
+    "res://assets/fighters/redline/the_top/16.png",
+    "res://assets/fighters/redline/the_top/17.png",
+    "res://assets/fighters/redline/the_top/18.png",
+    "res://assets/fighters/redline/the_top/19.png",
+    "res://assets/fighters/redline/the_top/20.png",
+    "res://assets/fighters/redline/the_top/21.png",
+    "res://assets/fighters/redline/the_top/22.png",
+    "res://assets/fighters/redline/the_top/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_top",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -73,
+      -2,
+      62,
+      320
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      -5,
+      55,
+      321
+     ],
+     "core": [
+      -59,
+      -5,
+      55,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      -10,
+      49,
+      320
+     ],
+     "core": [
+      -59,
+      -10,
+      49,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -87,
+      -12,
+      43,
+      321
+     ],
+     "core": [
+      -59,
+      -12,
+      43,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      -15,
+      37,
+      320
+     ],
+     "core": [
+      -59,
+      -15,
+      37,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -144,
+      -11,
+      104,
+      321
+     ],
+     "core": [
+      -59,
+      -11,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      226,
+      104,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      -5,
+      108,
+      321
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      229,
+      108,
+      252
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      2,
+      119,
+      321
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      10,
+      119,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      3,
+      129,
+      320
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      24,
+      129,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -89,
+      5,
+      139,
+      317
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      39,
+      139,
+      279
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      7,
+      161,
+      316
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      54,
+      161,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      7,
+      156,
+      316
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      51,
+      156,
+      286
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      7,
+      151,
+      317
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      48,
+      151,
+      283
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      7,
+      144,
+      317
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      44,
+      144,
+      281
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      5,
+      140,
+      316
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      40,
+      140,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      5,
+      138,
+      317
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      37,
+      138,
+      276
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      5,
+      135,
+      318
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      33,
+      135,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      4,
+      129,
+      324
+     ],
+     "core": [
+      -59,
+      56,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      29,
+      129,
+      276
+     ],
+     "top": [
+      2,
+      324,
+      16,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      4,
+      126,
+      324
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      25,
+      126,
+      274
+     ],
+     "top": [
+      -1,
+      324,
+      16,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      4,
+      124,
+      325
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      21,
+      124,
+      272
+     ],
+     "top": [
+      -5,
+      324,
+      18,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -109,
+      1,
+      121,
+      324
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      17,
+      121,
+      269
+     ],
+     "top": [
+      -5,
+      324,
+      11,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      1,
+      118,
+      325
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      118,
+      267
+     ],
+     "top": [
+      -5,
+      324,
+      15,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      1,
+      116,
+      325
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      116,
+      265
+     ],
+     "top": [
+      -5,
+      324,
+      15,
+      325
+     ]
+    }
+   ]
+  },
+  "unstoppable_run": {
+   "frames": [
+    "res://assets/fighters/redline/unstoppable_run/00.png",
+    "res://assets/fighters/redline/unstoppable_run/01.png",
+    "res://assets/fighters/redline/unstoppable_run/02.png",
+    "res://assets/fighters/redline/unstoppable_run/03.png",
+    "res://assets/fighters/redline/unstoppable_run/04.png",
+    "res://assets/fighters/redline/unstoppable_run/05.png",
+    "res://assets/fighters/redline/unstoppable_run/06.png",
+    "res://assets/fighters/redline/unstoppable_run/07.png",
+    "res://assets/fighters/redline/unstoppable_run/08.png",
+    "res://assets/fighters/redline/unstoppable_run/09.png",
+    "res://assets/fighters/redline/unstoppable_run/10.png",
+    "res://assets/fighters/redline/unstoppable_run/11.png",
+    "res://assets/fighters/redline/unstoppable_run/12.png",
+    "res://assets/fighters/redline/unstoppable_run/13.png",
+    "res://assets/fighters/redline/unstoppable_run/14.png",
+    "res://assets/fighters/redline/unstoppable_run/15.png",
+    "res://assets/fighters/redline/unstoppable_run/16.png",
+    "res://assets/fighters/redline/unstoppable_run/17.png",
+    "res://assets/fighters/redline/unstoppable_run/18.png",
+    "res://assets/fighters/redline/unstoppable_run/19.png",
+    "res://assets/fighters/redline/unstoppable_run/20.png",
+    "res://assets/fighters/redline/unstoppable_run/21.png",
+    "res://assets/fighters/redline/unstoppable_run/22.png",
+    "res://assets/fighters/redline/unstoppable_run/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "unstoppable_run",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      2,
+      69,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      321
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      0,
+      66,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -1,
+      66,
+      323
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -2,
+      64,
+      324
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -18,
+      324,
+      0,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      -2,
+      64,
+      325
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      -22,
+      324,
+      -5,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      -1,
+      64,
+      327
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      -24,
+      324,
+      10,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      2,
+      69,
+      326
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -4,
+      324,
+      26,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      5,
+      72,
+      324
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      8,
+      72,
+      11
+     ],
+     "top": [
+      23,
+      324,
+      24,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      8,
+      84,
+      323
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      9,
+      84,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      11,
+      100,
+      321
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      11,
+      100,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      10,
+      96,
+      318
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      10,
+      96,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      10,
+      92,
+      320
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      92,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      8,
+      88,
+      320
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      9,
+      88,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      8,
+      84,
+      321
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      9,
+      84,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      7,
+      78,
+      322
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      8,
+      78,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      6,
+      75,
+      320
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      8,
+      75,
+      298
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      6,
+      75,
+      318
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      75,
+      160
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      5,
+      74,
+      321
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      7,
+      74,
+      15
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      4,
+      72,
+      321
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      7,
+      72,
+      10
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      3,
+      72,
+      318
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      9
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      3,
+      71,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      2,
+      69,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "the_arena_tour": {
+   "frames": [
+    "res://assets/fighters/redline/the_arena_tour/00.png",
+    "res://assets/fighters/redline/the_arena_tour/01.png",
+    "res://assets/fighters/redline/the_arena_tour/02.png",
+    "res://assets/fighters/redline/the_arena_tour/03.png",
+    "res://assets/fighters/redline/the_arena_tour/04.png",
+    "res://assets/fighters/redline/the_arena_tour/05.png",
+    "res://assets/fighters/redline/the_arena_tour/06.png",
+    "res://assets/fighters/redline/the_arena_tour/07.png",
+    "res://assets/fighters/redline/the_arena_tour/08.png",
+    "res://assets/fighters/redline/the_arena_tour/09.png",
+    "res://assets/fighters/redline/the_arena_tour/10.png",
+    "res://assets/fighters/redline/the_arena_tour/11.png",
+    "res://assets/fighters/redline/the_arena_tour/12.png",
+    "res://assets/fighters/redline/the_arena_tour/13.png",
+    "res://assets/fighters/redline/the_arena_tour/14.png",
+    "res://assets/fighters/redline/the_arena_tour/15.png",
+    "res://assets/fighters/redline/the_arena_tour/16.png",
+    "res://assets/fighters/redline/the_arena_tour/17.png",
+    "res://assets/fighters/redline/the_arena_tour/18.png",
+    "res://assets/fighters/redline/the_arena_tour/19.png",
+    "res://assets/fighters/redline/the_arena_tour/20.png",
+    "res://assets/fighters/redline/the_arena_tour/21.png",
+    "res://assets/fighters/redline/the_arena_tour/22.png",
+    "res://assets/fighters/redline/the_arena_tour/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_arena_tour",
+   "boxes": [
+    {
+     "bbox": [
+      -67,
+      3,
+      71,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      2,
+      70,
+      318
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      318
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      2,
+      69,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      1,
+      68,
+      323
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      0,
+      66,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -1,
+      66,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -10,
+      324,
+      4,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      -1,
+      64,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -16,
+      324,
+      2,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      0,
+      66,
+      326
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -16,
+      324,
+      14,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -67,
+      3,
+      69,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      2,
+      324,
+      29,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      6,
+      73,
+      323
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      7,
+      73,
+      15
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      9,
+      89,
+      322
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      9,
+      89,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      12,
+      106,
+      320
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      12,
+      106,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      11,
+      102,
+      318
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      11,
+      102,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      11,
+      98,
+      320
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      11,
+      98,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      9,
+      94,
+      320
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      9,
+      94,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      9,
+      89,
+      318
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      10,
+      89,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      9,
+      86,
+      321
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      9,
+      86,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      7,
+      81,
+      318
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      8,
+      81,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      7,
+      76,
+      318
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      8,
+      76,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      6,
+      75,
+      320
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      8,
+      75,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      5,
+      75,
+      320
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      7,
+      75,
+      16
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      4,
+      72,
+      318
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      7,
+      72,
+      12
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      4,
+      72,
+      320
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      8,
+      72,
+      11
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      3,
+      71,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "stand_block": {
+   "frames": [
+    "res://assets/fighters/redline/stand_block/00.png",
+    "res://assets/fighters/redline/stand_block/01.png",
+    "res://assets/fighters/redline/stand_block/02.png",
+    "res://assets/fighters/redline/stand_block/03.png",
+    "res://assets/fighters/redline/stand_block/04.png",
+    "res://assets/fighters/redline/stand_block/05.png",
+    "res://assets/fighters/redline/stand_block/06.png",
+    "res://assets/fighters/redline/stand_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "stand_block",
+   "boxes": [
+    {
+     "bbox": [
+      -119,
+      2,
+      119,
+      321
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      10,
+      119,
+      261
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      2,
+      107,
+      318
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      19,
+      107,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      2,
+      95,
+      314
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      28,
+      95,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      3,
+      93,
+      314
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      31,
+      93,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      3,
+      93,
+      315
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      30,
+      93,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      3,
+      93,
+      315
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      30,
+      93,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      3,
+      90,
+      313
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      32,
+      90,
+      270
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -110,
+      3,
+      89,
+      312
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      34,
+      89,
+      270
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_block": {
+   "frames": [
+    "res://assets/fighters/redline/crouch_block/00.png",
+    "res://assets/fighters/redline/crouch_block/01.png",
+    "res://assets/fighters/redline/crouch_block/02.png",
+    "res://assets/fighters/redline/crouch_block/03.png",
+    "res://assets/fighters/redline/crouch_block/04.png",
+    "res://assets/fighters/redline/crouch_block/05.png",
+    "res://assets/fighters/redline/crouch_block/06.png",
+    "res://assets/fighters/redline/crouch_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "crouch_block",
+   "boxes": [
+    {
+     "bbox": [
+      -90,
+      0,
+      89,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      0,
+      89,
+      16
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -91,
+      13,
+      90,
+      300
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      14,
+      90,
+      28
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      25,
+      90,
+      279
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      26,
+      90,
+      39
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -93,
+      28,
+      91,
+      273
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      31,
+      91,
+      43
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      27,
+      90,
+      276
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      276
+     ],
+     "front": [
+      72,
+      29,
+      90,
+      42
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      28,
+      90,
+      275
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      30,
+      90,
+      43
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      30,
+      90,
+      270
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      270
+     ],
+     "front": [
+      72,
+      34,
+      90,
+      45
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -95,
+      31,
+      89,
+      266
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      266
+     ],
+     "front": [
+      72,
+      37,
+      89,
+      48
+     ],
+     "top": null
+    }
+   ]
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/redline/elbow/00.png",
+    "res://assets/fighters/redline/elbow/01.png",
+    "res://assets/fighters/redline/elbow/02.png",
+    "res://assets/fighters/redline/elbow/03.png",
+    "res://assets/fighters/redline/elbow/04.png",
+    "res://assets/fighters/redline/elbow/05.png",
+    "res://assets/fighters/redline/elbow/06.png",
+    "res://assets/fighters/redline/elbow/07.png",
+    "res://assets/fighters/redline/elbow/08.png",
+    "res://assets/fighters/redline/elbow/09.png",
+    "res://assets/fighters/redline/elbow/10.png",
+    "res://assets/fighters/redline/elbow/11.png",
+    "res://assets/fighters/redline/elbow/12.png",
+    "res://assets/fighters/redline/elbow/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "elbow",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      -3,
+      61,
+      313
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      313
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      -8,
+      52,
+      308
+     ],
+     "core": [
+      -59,
+      -8,
+      52,
+      308
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      -11,
+      45,
+      302
+     ],
+     "core": [
+      -59,
+      -11,
+      45,
+      302
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -132,
+      -5,
+      152,
+      301
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      -5,
+      152,
+      286
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      13,
+      143,
+      332
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      18,
+      143,
+      269
+     ],
+     "top": [
+      10,
+      324,
+      49,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      10,
+      133,
+      356
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      356
+     ],
+     "front": [
+      72,
+      42,
+      133,
+      308
+     ],
+     "top": [
+      -20,
+      324,
+      43,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      15,
+      137,
+      358
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      358
+     ],
+     "front": [
+      72,
+      43,
+      137,
+      307
+     ],
+     "top": [
+      -11,
+      324,
+      52,
+      358
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      15,
+      139,
+      351
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      351
+     ],
+     "front": [
+      72,
+      37,
+      139,
+      297
+     ],
+     "top": [
+      -7,
+      324,
+      55,
+      351
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      16,
+      143,
+      345
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      30,
+      143,
+      287
+     ],
+     "top": [
+      2,
+      324,
+      60,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -95,
+      3,
+      119,
+      344
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      26,
+      119,
+      290
+     ],
+     "top": [
+      -19,
+      324,
+      35,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      5,
+      123,
+      338
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      20,
+      123,
+      281
+     ],
+     "top": [
+      -11,
+      324,
+      36,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -110,
+      -1,
+      112,
+      331
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      15,
+      112,
+      274
+     ],
+     "top": [
+      -17,
+      324,
+      21,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      1,
+      116,
+      325
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      116,
+      265
+     ],
+     "top": [
+      -5,
+      324,
+      15,
+      325
+     ]
+    }
+   ]
+  },
+  "chase": {
+   "frames": [
+    "res://assets/fighters/redline/chase/00.png",
+    "res://assets/fighters/redline/chase/01.png",
+    "res://assets/fighters/redline/chase/02.png",
+    "res://assets/fighters/redline/chase/03.png",
+    "res://assets/fighters/redline/chase/04.png",
+    "res://assets/fighters/redline/chase/05.png",
+    "res://assets/fighters/redline/chase/06.png",
+    "res://assets/fighters/redline/chase/07.png",
+    "res://assets/fighters/redline/chase/08.png",
+    "res://assets/fighters/redline/chase/09.png",
+    "res://assets/fighters/redline/chase/10.png",
+    "res://assets/fighters/redline/chase/11.png",
+    "res://assets/fighters/redline/chase/12.png",
+    "res://assets/fighters/redline/chase/13.png",
+    "res://assets/fighters/redline/chase/14.png",
+    "res://assets/fighters/redline/chase/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "chase",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      -1,
+      64,
+      321
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      -3,
+      60,
+      323
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      -4,
+      57,
+      325
+     ],
+     "core": [
+      -59,
+      -4,
+      57,
+      325
+     ],
+     "front": null,
+     "top": [
+      -30,
+      324,
+      -10,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -122,
+      -2,
+      96,
+      330
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      6,
+      96,
+      30
+     ],
+     "top": [
+      -17,
+      324,
+      21,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -118,
+      1,
+      110,
+      323
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      3,
+      110,
+      235
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      4,
+      129,
+      312
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      4,
+      129,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      9,
+      162,
+      302
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      259
+     ],
+     "front": [
+      72,
+      9,
+      162,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      9,
+      162,
+      302
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      259
+     ],
+     "front": [
+      72,
+      9,
+      162,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -106,
+      9,
+      152,
+      306
+     ],
+     "core": [
+      -59,
+      83,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      9,
+      152,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      7,
+      143,
+      308
+     ],
+     "core": [
+      -59,
+      78,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      7,
+      143,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      6,
+      135,
+      310
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      6,
+      135,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      4,
+      128,
+      315
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      4,
+      128,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      4,
+      124,
+      318
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      4,
+      124,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      2,
+      118,
+      322
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      3,
+      118,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      1,
+      114,
+      324
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      2,
+      114,
+      304
+     ],
+     "top": [
+      37,
+      324,
+      42,
+      324
+     ]
+    }
+   ]
+  },
+  "crash": {
+   "frames": [
+    "res://assets/fighters/redline/crash/00.png",
+    "res://assets/fighters/redline/crash/01.png",
+    "res://assets/fighters/redline/crash/02.png",
+    "res://assets/fighters/redline/crash/03.png",
+    "res://assets/fighters/redline/crash/04.png",
+    "res://assets/fighters/redline/crash/05.png",
+    "res://assets/fighters/redline/crash/06.png",
+    "res://assets/fighters/redline/crash/07.png",
+    "res://assets/fighters/redline/crash/08.png",
+    "res://assets/fighters/redline/crash/09.png",
+    "res://assets/fighters/redline/crash/10.png",
+    "res://assets/fighters/redline/crash/11.png",
+    "res://assets/fighters/redline/crash/12.png",
+    "res://assets/fighters/redline/crash/13.png",
+    "res://assets/fighters/redline/crash/14.png",
+    "res://assets/fighters/redline/crash/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "crash",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      -2,
+      60,
+      320
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      -14,
+      25,
+      322
+     ],
+     "core": [
+      -59,
+      -14,
+      25,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      -15,
+      24,
+      322
+     ],
+     "core": [
+      -59,
+      -15,
+      24,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      -18,
+      23,
+      322
+     ],
+     "core": [
+      -59,
+      -18,
+      23,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      -1,
+      140,
+      315
+     ],
+     "core": [
+      -59,
+      46,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      21,
+      140,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      2,
+      153,
+      317
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      36,
+      153,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      4,
+      181,
+      321
+     ],
+     "core": [
+      -53,
+      4,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      51,
+      181,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -38,
+      5,
+      202,
+      318
+     ],
+     "core": [
+      -38,
+      5,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      58,
+      202,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -44,
+      4,
+      194,
+      318
+     ],
+     "core": [
+      -44,
+      4,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      54,
+      194,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      3,
+      188,
+      317
+     ],
+     "core": [
+      -49,
+      3,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      50,
+      188,
+      299
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      2,
+      148,
+      324
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      35,
+      148,
+      282
+     ],
+     "top": [
+      16,
+      324,
+      30,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      2,
+      145,
+      324
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      32,
+      145,
+      280
+     ],
+     "top": [
+      17,
+      324,
+      28,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      1,
+      142,
+      324
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      28,
+      142,
+      277
+     ],
+     "top": [
+      19,
+      324,
+      27,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      1,
+      119,
+      325
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      13,
+      119,
+      267
+     ],
+     "top": [
+      -4,
+      324,
+      16,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      1,
+      116,
+      325
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      116,
+      265
+     ],
+     "top": [
+      -5,
+      324,
+      15,
+      325
+     ]
+    }
+   ]
+  },
+  "exchange": {
+   "frames": [
+    "res://assets/fighters/redline/exchange/00.png",
+    "res://assets/fighters/redline/exchange/01.png",
+    "res://assets/fighters/redline/exchange/02.png",
+    "res://assets/fighters/redline/exchange/03.png",
+    "res://assets/fighters/redline/exchange/04.png",
+    "res://assets/fighters/redline/exchange/05.png",
+    "res://assets/fighters/redline/exchange/06.png",
+    "res://assets/fighters/redline/exchange/07.png",
+    "res://assets/fighters/redline/exchange/08.png",
+    "res://assets/fighters/redline/exchange/09.png",
+    "res://assets/fighters/redline/exchange/10.png",
+    "res://assets/fighters/redline/exchange/11.png",
+    "res://assets/fighters/redline/exchange/12.png",
+    "res://assets/fighters/redline/exchange/13.png",
+    "res://assets/fighters/redline/exchange/14.png",
+    "res://assets/fighters/redline/exchange/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "exchange",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      2,
+      75,
+      316
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      6,
+      75,
+      15
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      4,
+      82,
+      313
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      7,
+      82,
+      19
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      4,
+      89,
+      309
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      8,
+      89,
+      24
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -103,
+      -21,
+      115,
+      306
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      24,
+      115,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      -4,
+      115,
+      317
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      13,
+      115,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -130,
+      2,
+      131,
+      328
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      230,
+      131,
+      259
+     ],
+     "top": [
+      18,
+      324,
+      43,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -142,
+      -1,
+      145,
+      333
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      217,
+      145,
+      331
+     ],
+     "top": [
+      51,
+      324,
+      84,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -142,
+      -1,
+      145,
+      333
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      217,
+      145,
+      331
+     ],
+     "top": [
+      51,
+      324,
+      84,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -139,
+      -1,
+      141,
+      333
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      220,
+      141,
+      326
+     ],
+     "top": [
+      44,
+      324,
+      74,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -136,
+      0,
+      138,
+      332
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      224,
+      138,
+      314
+     ],
+     "top": [
+      37,
+      324,
+      65,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      0,
+      135,
+      329
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      227,
+      135,
+      259
+     ],
+     "top": [
+      28,
+      324,
+      53,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      2,
+      129,
+      333
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      234,
+      129,
+      262
+     ],
+     "top": [
+      16,
+      324,
+      50,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      5,
+      124,
+      332
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      5,
+      124,
+      263
+     ],
+     "top": [
+      8,
+      324,
+      40,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -121,
+      7,
+      120,
+      328
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      7,
+      120,
+      263
+     ],
+     "top": [
+      -1,
+      324,
+      28,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      1,
+      116,
+      325
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      10,
+      116,
+      265
+     ],
+     "top": [
+      -5,
+      324,
+      15,
+      325
+     ]
+    }
+   ]
+  },
+  "reflect": {
+   "frames": [
+    "res://assets/fighters/redline/reflect/00.png",
+    "res://assets/fighters/redline/reflect/01.png",
+    "res://assets/fighters/redline/reflect/02.png",
+    "res://assets/fighters/redline/reflect/03.png",
+    "res://assets/fighters/redline/reflect/04.png",
+    "res://assets/fighters/redline/reflect/05.png",
+    "res://assets/fighters/redline/reflect/06.png",
+    "res://assets/fighters/redline/reflect/07.png",
+    "res://assets/fighters/redline/reflect/08.png",
+    "res://assets/fighters/redline/reflect/09.png",
+    "res://assets/fighters/redline/reflect/10.png",
+    "res://assets/fighters/redline/reflect/11.png",
+    "res://assets/fighters/redline/reflect/12.png",
+    "res://assets/fighters/redline/reflect/13.png",
+    "res://assets/fighters/redline/reflect/14.png",
+    "res://assets/fighters/redline/reflect/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "reflect",
+   "boxes": [
+    {
+     "bbox": [
+      -69,
+      1,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      -2,
+      67,
+      318
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      318
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -73,
+      -3,
+      64,
+      316
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      316
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      -5,
+      63,
+      315
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      315
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      -7,
+      68,
+      313
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      313
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      -2,
+      66,
+      318
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      318
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      6,
+      73,
+      324
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      12,
+      73,
+      16
+     ],
+     "top": [
+      -9,
+      324,
+      -9,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      9,
+      80,
+      326
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      20,
+      80,
+      33
+     ],
+     "top": [
+      -53,
+      324,
+      -26,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -96,
+      -15,
+      98,
+      326
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      31,
+      98,
+      279
+     ],
+     "top": [
+      -54,
+      324,
+      -29,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      -11,
+      98,
+      327
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      28,
+      98,
+      285
+     ],
+     "top": [
+      -50,
+      324,
+      -19,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      -10,
+      97,
+      326
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      25,
+      97,
+      282
+     ],
+     "top": [
+      -40,
+      324,
+      -18,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      -8,
+      95,
+      325
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      22,
+      95,
+      278
+     ],
+     "top": [
+      -31,
+      324,
+      -12,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -109,
+      -6,
+      100,
+      324
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      19,
+      100,
+      274
+     ],
+     "top": [
+      -18,
+      324,
+      -17,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      -3,
+      107,
+      324
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      16,
+      107,
+      271
+     ],
+     "top": [
+      -11,
+      324,
+      -10,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -116,
+      0,
+      113,
+      322
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      13,
+      113,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      2,
+      119,
+      321
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      10,
+      119,
+      261
+     ],
+     "top": null
+    }
+   ]
+  },
+  "surge": {
+   "frames": [
+    "res://assets/fighters/redline/surge/00.png",
+    "res://assets/fighters/redline/surge/01.png",
+    "res://assets/fighters/redline/surge/02.png",
+    "res://assets/fighters/redline/surge/03.png",
+    "res://assets/fighters/redline/surge/04.png",
+    "res://assets/fighters/redline/surge/05.png",
+    "res://assets/fighters/redline/surge/06.png",
+    "res://assets/fighters/redline/surge/07.png",
+    "res://assets/fighters/redline/surge/08.png",
+    "res://assets/fighters/redline/surge/09.png",
+    "res://assets/fighters/redline/surge/10.png",
+    "res://assets/fighters/redline/surge/11.png",
+    "res://assets/fighters/redline/surge/12.png",
+    "res://assets/fighters/redline/surge/13.png",
+    "res://assets/fighters/redline/surge/14.png",
+    "res://assets/fighters/redline/surge/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": true,
+   "total": 34,
+   "desc": "surge",
+   "boxes": [
+    {
+     "bbox": [
+      -73,
+      2,
+      72,
+      335
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      9
+     ],
+     "top": [
+      -14,
+      324,
+      35,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      2,
+      72,
+      337
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      9
+     ],
+     "top": [
+      -16,
+      324,
+      37,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      2,
+      73,
+      342
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      5,
+      73,
+      11
+     ],
+     "top": [
+      -17,
+      324,
+      41,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      2,
+      74,
+      344
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      5,
+      74,
+      11
+     ],
+     "top": [
+      -18,
+      324,
+      42,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      2,
+      74,
+      346
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      5,
+      74,
+      14
+     ],
+     "top": [
+      -19,
+      324,
+      43,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      1,
+      73,
+      350
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      4,
+      73,
+      11
+     ],
+     "top": [
+      -19,
+      324,
+      44,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      2,
+      74,
+      352
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      5,
+      74,
+      12
+     ],
+     "top": [
+      -19,
+      324,
+      44,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      2,
+      74,
+      352
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      5,
+      74,
+      14
+     ],
+     "top": [
+      -19,
+      324,
+      44,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      2,
+      74,
+      350
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      5,
+      74,
+      14
+     ],
+     "top": [
+      -19,
+      324,
+      43,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      2,
+      74,
+      350
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      5,
+      74,
+      12
+     ],
+     "top": [
+      -19,
+      324,
+      43,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      1,
+      73,
+      348
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      4,
+      73,
+      11
+     ],
+     "top": [
+      -19,
+      324,
+      43,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      2,
+      74,
+      345
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      5,
+      74,
+      14
+     ],
+     "top": [
+      -19,
+      324,
+      43,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      2,
+      74,
+      343
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      5,
+      74,
+      11
+     ],
+     "top": [
+      -17,
+      324,
+      41,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      2,
+      73,
+      341
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      5,
+      73,
+      11
+     ],
+     "top": [
+      -17,
+      324,
+      40,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      2,
+      72,
+      337
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      9
+     ],
+     "top": [
+      -16,
+      324,
+      37,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      2,
+      72,
+      335
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      6,
+      72,
+      9
+     ],
+     "top": [
+      -14,
+      324,
+      35,
+      335
+     ]
+    }
+   ]
+  },
+  "jump_forward": {
+   "frames": [
+    "res://assets/fighters/redline/jump_forward/00.png",
+    "res://assets/fighters/redline/jump_forward/01.png",
+    "res://assets/fighters/redline/jump_forward/02.png",
+    "res://assets/fighters/redline/jump_forward/03.png",
+    "res://assets/fighters/redline/jump_forward/04.png",
+    "res://assets/fighters/redline/jump_forward/05.png",
+    "res://assets/fighters/redline/jump_forward/06.png",
+    "res://assets/fighters/redline/jump_forward/07.png",
+    "res://assets/fighters/redline/jump_forward/08.png",
+    "res://assets/fighters/redline/jump_forward/09.png",
+    "res://assets/fighters/redline/jump_forward/10.png",
+    "res://assets/fighters/redline/jump_forward/11.png",
+    "res://assets/fighters/redline/jump_forward/12.png",
+    "res://assets/fighters/redline/jump_forward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "Forward jump: lean, front flip at the apex, braking landing",
+   "boxes": [
+    {
+     "bbox": [
+      -80,
+      26,
+      57,
+      338
+     ],
+     "core": [
+      -59,
+      26,
+      57,
+      338
+     ],
+     "front": null,
+     "top": [
+      2,
+      324,
+      52,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -94,
+      51,
+      81,
+      360
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      360
+     ],
+     "front": [
+      72,
+      307,
+      81,
+      346
+     ],
+     "top": [
+      21,
+      324,
+      81,
+      360
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      73,
+      102,
+      373
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      370
+     ],
+     "front": [
+      72,
+      303,
+      102,
+      369
+     ],
+     "top": [
+      16,
+      324,
+      102,
+      373
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      91,
+      117,
+      314
+     ],
+     "core": [
+      -59,
+      91,
+      59,
+      295
+     ],
+     "front": [
+      72,
+      254,
+      117,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      163,
+      132,
+      324
+     ],
+     "core": [
+      -59,
+      176,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      163,
+      132,
+      254
+     ],
+     "top": [
+      -66,
+      324,
+      -65,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -49,
+      110,
+      89,
+      357
+     ],
+     "core": [
+      -49,
+      110,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      306,
+      89,
+      334
+     ],
+     "top": [
+      -49,
+      324,
+      89,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      167,
+      125,
+      308
+     ],
+     "core": [
+      -59,
+      176,
+      59,
+      283
+     ],
+     "front": [
+      72,
+      167,
+      125,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      100,
+      123,
+      341
+     ],
+     "core": [
+      -50,
+      100,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      121,
+      123,
+      197
+     ],
+     "top": [
+      -49,
+      324,
+      8,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      83,
+      76,
+      390
+     ],
+     "core": [
+      -59,
+      83,
+      59,
+      390
+     ],
+     "front": [
+      72,
+      346,
+      76,
+      373
+     ],
+     "top": [
+      -7,
+      324,
+      76,
+      390
+     ]
+    },
+    {
+     "bbox": [
+      -49,
+      62,
+      94,
+      368
+     ],
+     "core": [
+      -49,
+      62,
+      59,
+      368
+     ],
+     "front": [
+      72,
+      63,
+      94,
+      83
+     ],
+     "top": [
+      -31,
+      324,
+      28,
+      368
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      37,
+      99,
+      344
+     ],
+     "core": [
+      -56,
+      37,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      45,
+      99,
+      68
+     ],
+     "top": [
+      -44,
+      324,
+      13,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      8,
+      98,
+      307
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      19,
+      98,
+      39
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      80,
+      230
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      230
+     ],
+     "front": [
+      72,
+      3,
+      80,
+      12
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      -1,
+      72,
+      311
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      3,
+      72,
+      4
+     ],
+     "top": null
+    }
+   ]
+  },
+  "jump_backward": {
+   "frames": [
+    "res://assets/fighters/redline/jump_backward/00.png",
+    "res://assets/fighters/redline/jump_backward/01.png",
+    "res://assets/fighters/redline/jump_backward/02.png",
+    "res://assets/fighters/redline/jump_backward/03.png",
+    "res://assets/fighters/redline/jump_backward/04.png",
+    "res://assets/fighters/redline/jump_backward/05.png",
+    "res://assets/fighters/redline/jump_backward/06.png",
+    "res://assets/fighters/redline/jump_backward/07.png",
+    "res://assets/fighters/redline/jump_backward/08.png",
+    "res://assets/fighters/redline/jump_backward/09.png",
+    "res://assets/fighters/redline/jump_backward/10.png",
+    "res://assets/fighters/redline/jump_backward/11.png",
+    "res://assets/fighters/redline/jump_backward/12.png",
+    "res://assets/fighters/redline/jump_backward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "Back jump: legs forward, backflip at the apex, settling landing",
+   "boxes": [
+    {
+     "bbox": [
+      -59,
+      26,
+      84,
+      329
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      30,
+      84,
+      42
+     ],
+     "top": [
+      -36,
+      324,
+      4,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      51,
+      101,
+      348
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      67,
+      101,
+      90
+     ],
+     "top": [
+      -66,
+      324,
+      -5,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      73,
+      113,
+      359
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      359
+     ],
+     "front": [
+      72,
+      99,
+      113,
+      133
+     ],
+     "top": [
+      -88,
+      324,
+      -22,
+      359
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      91,
+      117,
+      314
+     ],
+     "core": [
+      -59,
+      91,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      142,
+      117,
+      185
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      171,
+      106,
+      327
+     ],
+     "core": [
+      -59,
+      171,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      186,
+      106,
+      327
+     ],
+     "top": [
+      78,
+      324,
+      84,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      109,
+      51,
+      349
+     ],
+     "core": [
+      -59,
+      109,
+      51,
+      349
+     ],
+     "front": null,
+     "top": [
+      -90,
+      324,
+      51,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      170,
+      112,
+      309
+     ],
+     "core": [
+      -59,
+      175,
+      59,
+      276
+     ],
+     "front": [
+      72,
+      179,
+      112,
+      238
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -119,
+      86,
+      68,
+      336
+     ],
+     "core": [
+      -59,
+      86,
+      59,
+      336
+     ],
+     "front": null,
+     "top": [
+      16,
+      324,
+      56,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      82,
+      87,
+      379
+     ],
+     "core": [
+      -59,
+      82,
+      59,
+      379
+     ],
+     "front": [
+      72,
+      93,
+      87,
+      106
+     ],
+     "top": [
+      -55,
+      324,
+      4,
+      379
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      61,
+      58,
+      376
+     ],
+     "core": [
+      -59,
+      61,
+      58,
+      376
+     ],
+     "front": null,
+     "top": [
+      -18,
+      324,
+      40,
+      376
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      38,
+      53,
+      354
+     ],
+     "core": [
+      -59,
+      38,
+      53,
+      354
+     ],
+     "front": null,
+     "top": [
+      -5,
+      324,
+      53,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      7,
+      62,
+      317
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      0,
+      64,
+      238
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      238
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      -1,
+      64,
+      314
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      314
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_hit_light": {
+   "frames": [
+    "res://assets/fighters/redline/air_hit_light/00.png",
+    "res://assets/fighters/redline/air_hit_light/01.png",
+    "res://assets/fighters/redline/air_hit_light/02.png",
+    "res://assets/fighters/redline/air_hit_light/03.png",
+    "res://assets/fighters/redline/air_hit_light/04.png",
+    "res://assets/fighters/redline/air_hit_light/05.png",
+    "res://assets/fighters/redline/air_hit_light/06.png",
+    "res://assets/fighters/redline/air_hit_light/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -88,
+      51,
+      59,
+      361
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      361
+     ],
+     "front": null,
+     "top": [
+      -1,
+      324,
+      59,
+      361
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      61,
+      70,
+      355
+     ],
+     "core": [
+      -59,
+      61,
+      59,
+      355
+     ],
+     "front": null,
+     "top": [
+      9,
+      324,
+      70,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -136,
+      68,
+      181,
+      342
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      196,
+      181,
+      237
+     ],
+     "top": [
+      -31,
+      324,
+      21,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      67,
+      175,
+      355
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      355
+     ],
+     "front": [
+      72,
+      227,
+      175,
+      272
+     ],
+     "top": [
+      -38,
+      324,
+      21,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      60,
+      169,
+      357
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      238,
+      169,
+      294
+     ],
+     "top": [
+      -45,
+      324,
+      14,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      53,
+      162,
+      360
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      360
+     ],
+     "front": [
+      72,
+      245,
+      162,
+      308
+     ],
+     "top": [
+      -51,
+      324,
+      8,
+      360
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      49,
+      73,
+      357
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      52,
+      73,
+      57
+     ],
+     "top": [
+      -21,
+      324,
+      37,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      52,
+      58,
+      360
+     ],
+     "core": [
+      -59,
+      52,
+      58,
+      360
+     ],
+     "front": null,
+     "top": [
+      -9,
+      324,
+      49,
+      360
+     ]
+    }
+   ],
+   "desc": "Airborne light pop. Drawn hit pose, not a spun sprite",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_hit_heavy": {
+   "frames": [
+    "res://assets/fighters/redline/air_hit_heavy/00.png",
+    "res://assets/fighters/redline/air_hit_heavy/01.png",
+    "res://assets/fighters/redline/air_hit_heavy/02.png",
+    "res://assets/fighters/redline/air_hit_heavy/03.png",
+    "res://assets/fighters/redline/air_hit_heavy/04.png",
+    "res://assets/fighters/redline/air_hit_heavy/05.png",
+    "res://assets/fighters/redline/air_hit_heavy/06.png",
+    "res://assets/fighters/redline/air_hit_heavy/07.png",
+    "res://assets/fighters/redline/air_hit_heavy/08.png",
+    "res://assets/fighters/redline/air_hit_heavy/09.png",
+    "res://assets/fighters/redline/air_hit_heavy/10.png",
+    "res://assets/fighters/redline/air_hit_heavy/11.png",
+    "res://assets/fighters/redline/air_hit_heavy/12.png",
+    "res://assets/fighters/redline/air_hit_heavy/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -93,
+      58,
+      62,
+      356
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      356
+     ],
+     "front": null,
+     "top": [
+      2,
+      324,
+      62,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      67,
+      73,
+      350
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      310,
+      73,
+      327
+     ],
+     "top": [
+      11,
+      324,
+      72,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      77,
+      77,
+      347
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      300,
+      77,
+      327
+     ],
+     "top": [
+      18,
+      324,
+      74,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -97,
+      82,
+      66,
+      356
+     ],
+     "core": [
+      -59,
+      82,
+      59,
+      356
+     ],
+     "front": null,
+     "top": [
+      7,
+      324,
+      66,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      80,
+      168,
+      355
+     ],
+     "core": [
+      -59,
+      80,
+      59,
+      355
+     ],
+     "front": [
+      72,
+      245,
+      168,
+      295
+     ],
+     "top": [
+      -46,
+      324,
+      13,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      73,
+      151,
+      358
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      358
+     ],
+     "front": [
+      72,
+      267,
+      151,
+      336
+     ],
+     "top": [
+      -61,
+      324,
+      150,
+      358
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      69,
+      142,
+      343
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      267,
+      142,
+      340
+     ],
+     "top": [
+      -65,
+      324,
+      140,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      75,
+      150,
+      346
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      264,
+      150,
+      332
+     ],
+     "top": [
+      -63,
+      324,
+      148,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      80,
+      167,
+      348
+     ],
+     "core": [
+      -59,
+      80,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      244,
+      167,
+      296
+     ],
+     "top": [
+      -49,
+      324,
+      9,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -136,
+      77,
+      177,
+      341
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      220,
+      177,
+      261
+     ],
+     "top": [
+      -40,
+      324,
+      13,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      71,
+      72,
+      348
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      309,
+      72,
+      319
+     ],
+     "top": [
+      12,
+      324,
+      70,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      63,
+      61,
+      350
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      350
+     ],
+     "front": null,
+     "top": [
+      3,
+      324,
+      61,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      58,
+      58,
+      354
+     ],
+     "core": [
+      -59,
+      58,
+      58,
+      354
+     ],
+     "front": null,
+     "top": [
+      -9,
+      324,
+      49,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      59,
+      54,
+      351
+     ],
+     "core": [
+      -59,
+      59,
+      54,
+      351
+     ],
+     "front": null,
+     "top": [
+      -5,
+      324,
+      53,
+      351
+     ]
+    }
+   ],
+   "desc": "Launched crumple. Drawn fold, not a rotating board",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_tumble": {
+   "frames": [
+    "res://assets/fighters/redline/air_tumble/00.png",
+    "res://assets/fighters/redline/air_tumble/01.png",
+    "res://assets/fighters/redline/air_tumble/02.png",
+    "res://assets/fighters/redline/air_tumble/03.png",
+    "res://assets/fighters/redline/air_tumble/04.png",
+    "res://assets/fighters/redline/air_tumble/05.png",
+    "res://assets/fighters/redline/air_tumble/06.png",
+    "res://assets/fighters/redline/air_tumble/07.png",
+    "res://assets/fighters/redline/air_tumble/08.png",
+    "res://assets/fighters/redline/air_tumble/09.png",
+    "res://assets/fighters/redline/air_tumble/10.png",
+    "res://assets/fighters/redline/air_tumble/11.png",
+    "res://assets/fighters/redline/air_tumble/12.png",
+    "res://assets/fighters/redline/air_tumble/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -87,
+      64,
+      58,
+      355
+     ],
+     "core": [
+      -59,
+      64,
+      58,
+      355
+     ],
+     "front": null,
+     "top": [
+      -2,
+      324,
+      57,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -101,
+      72,
+      71,
+      347
+     ],
+     "core": [
+      -59,
+      72,
+      59,
+      347
+     ],
+     "front": null,
+     "top": [
+      11,
+      324,
+      70,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -91,
+      81,
+      62,
+      348
+     ],
+     "core": [
+      -59,
+      81,
+      59,
+      348
+     ],
+     "front": null,
+     "top": [
+      4,
+      324,
+      61,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      77,
+      62,
+      352
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      352
+     ],
+     "front": null,
+     "top": [
+      -13,
+      324,
+      43,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -121,
+      69,
+      144,
+      338
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      261,
+      144,
+      330
+     ],
+     "top": [
+      -61,
+      324,
+      141,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -113,
+      65,
+      137,
+      332
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      259,
+      137,
+      332
+     ],
+     "top": [
+      120,
+      324,
+      131,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      73,
+      149,
+      331
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      253,
+      149,
+      319
+     ],
+     "top": [
+      -57,
+      324,
+      -13,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -135,
+      82,
+      169,
+      338
+     ],
+     "core": [
+      -59,
+      82,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      237,
+      169,
+      287
+     ],
+     "top": [
+      -49,
+      324,
+      5,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -138,
+      77,
+      180,
+      340
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      211,
+      180,
+      252
+     ],
+     "top": [
+      -38,
+      324,
+      14,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      69,
+      174,
+      345
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      225,
+      174,
+      271
+     ],
+     "top": [
+      -41,
+      324,
+      15,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      64,
+      76,
+      341
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      67,
+      76,
+      76
+     ],
+     "top": [
+      -25,
+      324,
+      30,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -52,
+      71,
+      91,
+      336
+     ],
+     "core": [
+      -52,
+      71,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      81,
+      91,
+      96
+     ],
+     "top": [
+      -36,
+      324,
+      13,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      67,
+      72,
+      340
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      70,
+      72,
+      72
+     ],
+     "top": [
+      -20,
+      324,
+      33,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      65,
+      55,
+      350
+     ],
+     "core": [
+      -59,
+      65,
+      55,
+      350
+     ],
+     "front": null,
+     "top": [
+      -5,
+      324,
+      53,
+      350
+     ]
+    }
+   ],
+   "desc": "Looping ragdoll. New crumpled pose each cel",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "thrown": {
+   "frames": [
+    "res://assets/fighters/redline/thrown/00.png",
+    "res://assets/fighters/redline/thrown/01.png",
+    "res://assets/fighters/redline/thrown/02.png",
+    "res://assets/fighters/redline/thrown/03.png",
+    "res://assets/fighters/redline/thrown/04.png",
+    "res://assets/fighters/redline/thrown/05.png",
+    "res://assets/fighters/redline/thrown/06.png",
+    "res://assets/fighters/redline/thrown/07.png",
+    "res://assets/fighters/redline/thrown/08.png",
+    "res://assets/fighters/redline/thrown/09.png",
+    "res://assets/fighters/redline/thrown/10.png",
+    "res://assets/fighters/redline/thrown/11.png",
+    "res://assets/fighters/redline/thrown/12.png",
+    "res://assets/fighters/redline/thrown/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -93,
+      56,
+      62,
+      354
+     ],
+     "core": [
+      -59,
+      56,
+      59,
+      354
+     ],
+     "front": null,
+     "top": [
+      2,
+      324,
+      62,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      65,
+      73,
+      348
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      308,
+      73,
+      325
+     ],
+     "top": [
+      11,
+      324,
+      72,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      75,
+      73,
+      345
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      306,
+      73,
+      321
+     ],
+     "top": [
+      14,
+      324,
+      70,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      82,
+      56,
+      353
+     ],
+     "core": [
+      -59,
+      82,
+      56,
+      353
+     ],
+     "front": null,
+     "top": [
+      -2,
+      324,
+      55,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      77,
+      153,
+      350
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      260,
+      153,
+      323
+     ],
+     "top": [
+      -58,
+      324,
+      0,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -115,
+      69,
+      138,
+      333
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      261,
+      138,
+      333
+     ],
+     "top": [
+      -58,
+      324,
+      133,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -120,
+      73,
+      142,
+      328
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      259,
+      142,
+      328
+     ],
+     "top": [
+      -61,
+      324,
+      137,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -133,
+      80,
+      164,
+      336
+     ],
+     "core": [
+      -59,
+      80,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      238,
+      164,
+      291
+     ],
+     "top": [
+      -49,
+      324,
+      0,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -136,
+      75,
+      177,
+      339
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      218,
+      177,
+      259
+     ],
+     "top": [
+      -40,
+      324,
+      12,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -138,
+      67,
+      181,
+      342
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      342
+     ],
+     "front": [
+      72,
+      209,
+      181,
+      252
+     ],
+     "top": [
+      -37,
+      324,
+      17,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      59,
+      55,
+      344
+     ],
+     "core": [
+      -59,
+      59,
+      55,
+      344
+     ],
+     "front": null,
+     "top": [
+      -4,
+      324,
+      52,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      55,
+      72,
+      341
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      59,
+      72,
+      61
+     ],
+     "top": [
+      -20,
+      324,
+      33,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      58,
+      58,
+      341
+     ],
+     "core": [
+      -59,
+      58,
+      58,
+      341
+     ],
+     "front": null,
+     "top": [
+      -9,
+      324,
+      45,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -86,
+      56,
+      57,
+      348
+     ],
+     "core": [
+      -59,
+      56,
+      57,
+      348
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      57,
+      348
+     ]
+    }
+   ],
+   "desc": "Thrown tumble. Drawn victim poses",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "thrown_up": {
+   "frames": [
+    "res://assets/fighters/redline/thrown_up/00.png",
+    "res://assets/fighters/redline/thrown_up/01.png",
+    "res://assets/fighters/redline/thrown_up/02.png",
+    "res://assets/fighters/redline/thrown_up/03.png",
+    "res://assets/fighters/redline/thrown_up/04.png",
+    "res://assets/fighters/redline/thrown_up/05.png",
+    "res://assets/fighters/redline/thrown_up/06.png",
+    "res://assets/fighters/redline/thrown_up/07.png",
+    "res://assets/fighters/redline/thrown_up/08.png",
+    "res://assets/fighters/redline/thrown_up/09.png",
+    "res://assets/fighters/redline/thrown_up/10.png",
+    "res://assets/fighters/redline/thrown_up/11.png",
+    "res://assets/fighters/redline/thrown_up/12.png",
+    "res://assets/fighters/redline/thrown_up/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -51,
+      53,
+      89,
+      395
+     ],
+     "core": [
+      -51,
+      53,
+      59,
+      395
+     ],
+     "front": [
+      72,
+      54,
+      89,
+      71
+     ],
+     "top": [
+      -37,
+      324,
+      20,
+      395
+     ]
+    },
+    {
+     "bbox": [
+      -54,
+      66,
+      100,
+      420
+     ],
+     "core": [
+      -54,
+      66,
+      59,
+      420
+     ],
+     "front": [
+      72,
+      70,
+      100,
+      98
+     ],
+     "top": [
+      -48,
+      324,
+      9,
+      420
+     ]
+    },
+    {
+     "bbox": [
+      -50,
+      77,
+      94,
+      426
+     ],
+     "core": [
+      -50,
+      77,
+      59,
+      426
+     ],
+     "front": [
+      72,
+      80,
+      94,
+      101
+     ],
+     "top": [
+      -43,
+      324,
+      14,
+      426
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      86,
+      55,
+      426
+     ],
+     "core": [
+      -59,
+      86,
+      55,
+      426
+     ],
+     "front": null,
+     "top": [
+      -35,
+      324,
+      49,
+      426
+     ]
+    },
+    {
+     "bbox": [
+      -136,
+      88,
+      179,
+      382
+     ],
+     "core": [
+      -59,
+      88,
+      59,
+      382
+     ],
+     "front": [
+      72,
+      252,
+      179,
+      297
+     ],
+     "top": [
+      -84,
+      324,
+      23,
+      382
+     ]
+    },
+    {
+     "bbox": [
+      -140,
+      84,
+      184,
+      357
+     ],
+     "core": [
+      -59,
+      84,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      217,
+      184,
+      259
+     ],
+     "top": [
+      -37,
+      324,
+      25,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -137,
+      80,
+      176,
+      349
+     ],
+     "core": [
+      -59,
+      80,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      231,
+      176,
+      275
+     ],
+     "top": [
+      -43,
+      324,
+      16,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      75,
+      163,
+      350
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      250,
+      163,
+      309
+     ],
+     "top": [
+      -55,
+      324,
+      4,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      69,
+      149,
+      352
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      265,
+      149,
+      336
+     ],
+     "top": [
+      -63,
+      324,
+      147,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      63,
+      142,
+      356
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      356
+     ],
+     "front": [
+      72,
+      273,
+      142,
+      349
+     ],
+     "top": [
+      -68,
+      324,
+      141,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -52,
+      60,
+      82,
+      373
+     ],
+     "core": [
+      -52,
+      60,
+      59,
+      373
+     ],
+     "front": [
+      72,
+      62,
+      82,
+      74
+     ],
+     "top": [
+      -30,
+      324,
+      26,
+      373
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      57,
+      63,
+      391
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      391
+     ],
+     "front": null,
+     "top": [
+      -24,
+      324,
+      46,
+      391
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      55,
+      56,
+      384
+     ],
+     "core": [
+      -59,
+      55,
+      56,
+      384
+     ],
+     "front": null,
+     "top": [
+      -17,
+      324,
+      56,
+      384
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      58,
+      57,
+      392
+     ],
+     "core": [
+      -59,
+      58,
+      57,
+      392
+     ],
+     "front": null,
+     "top": [
+      -22,
+      324,
+      50,
+      392
+     ]
+    }
+   ],
+   "desc": "Straight-up launch. Feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "grabbed": {
+   "frames": [
+    "res://assets/fighters/redline/grabbed/00.png",
+    "res://assets/fighters/redline/grabbed/01.png",
+    "res://assets/fighters/redline/grabbed/02.png",
+    "res://assets/fighters/redline/grabbed/03.png",
+    "res://assets/fighters/redline/grabbed/04.png",
+    "res://assets/fighters/redline/grabbed/05.png",
+    "res://assets/fighters/redline/grabbed/06.png",
+    "res://assets/fighters/redline/grabbed/07.png",
+    "res://assets/fighters/redline/grabbed/08.png",
+    "res://assets/fighters/redline/grabbed/09.png",
+    "res://assets/fighters/redline/grabbed/10.png",
+    "res://assets/fighters/redline/grabbed/11.png",
+    "res://assets/fighters/redline/grabbed/12.png",
+    "res://assets/fighters/redline/grabbed/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -80,
+      8,
+      59,
+      315
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      315
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -89,
+      16,
+      59,
+      313
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      313
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -93,
+      28,
+      62,
+      316
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      316
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      39,
+      56,
+      321
+     ],
+     "core": [
+      -59,
+      39,
+      56,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      51,
+      64,
+      326
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      -5,
+      324,
+      24,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      58,
+      76,
+      334
+     ],
+     "core": [
+      -58,
+      58,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      61,
+      76,
+      69
+     ],
+     "top": [
+      -21,
+      324,
+      26,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -49,
+      62,
+      84,
+      331
+     ],
+     "core": [
+      -49,
+      62,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      67,
+      84,
+      77
+     ],
+     "top": [
+      -27,
+      324,
+      15,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -54,
+      64,
+      78,
+      324
+     ],
+     "core": [
+      -54,
+      64,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      67,
+      78,
+      75
+     ],
+     "top": [
+      -10,
+      324,
+      2,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      59,
+      63,
+      333
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      333
+     ],
+     "front": null,
+     "top": [
+      -8,
+      324,
+      36,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      55,
+      54,
+      337
+     ],
+     "core": [
+      -59,
+      55,
+      54,
+      337
+     ],
+     "front": null,
+     "top": [
+      -3,
+      324,
+      48,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      52,
+      58,
+      337
+     ],
+     "core": [
+      -59,
+      52,
+      58,
+      337
+     ],
+     "front": null,
+     "top": [
+      -6,
+      324,
+      44,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -67,
+      48,
+      67,
+      337
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      337
+     ],
+     "front": null,
+     "top": [
+      -14,
+      324,
+      36,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      49,
+      72,
+      328
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      53,
+      72,
+      54
+     ],
+     "top": [
+      -14,
+      324,
+      23,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      45,
+      64,
+      335
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      335
+     ],
+     "front": null,
+     "top": [
+      -9,
+      324,
+      38,
+      335
+     ]
+    }
+   ],
+   "desc": "Held in a grab. Lifted, struggling, feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  }
+ },
+ "specials": [
+  {
+   "clip": "racer_jab",
+   "name": "Racer Jab",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "low_engine",
+   "name": "Low Engine",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 5,
+   "active": 10,
+   "recovery": 14,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 5
+  },
+  {
+   "clip": "bike_hop",
+   "name": "Bike Hop",
+   "command": "236K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "divekick",
+   "air_only": true,
+   "tele_at": 6
+  },
+  {
+   "clip": "exhaust_rise",
+   "name": "Exhaust Rise",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 8,
+   "recovery": 20,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7
+  },
+  {
+   "clip": "nitro_dash",
+   "name": "Nitro Dash",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 8,
+   "active": 0,
+   "recovery": 16,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8
+  },
+  {
+   "clip": "clutch_counter",
+   "name": "Clutch Counter",
+   "command": "214M",
+   "tier": "regular",
+   "startup": 1,
+   "active": 12,
+   "recovery": 18,
+   "kind": "parry",
+   "air_only": false,
+   "tele_at": 1
+  },
+  {
+   "clip": "the_top",
+   "name": "The Top",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 5,
+   "active": 10,
+   "recovery": 14,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 5
+  },
+  {
+   "clip": "unstoppable_run",
+   "name": "Unstoppable Run",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "buff",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "the_arena_tour",
+   "name": "The Arena Tour",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 32,
+   "active": 12,
+   "recovery": 10,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 32
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 5,
+   "active": 4,
+   "recovery": 12,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 7,
+   "active": 4,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 10,
+   "active": 5,
+   "recovery": 16,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 8,
+   "active": 4,
+   "recovery": 16,
+   "level": "low",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 10,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 4,
+   "active": 6,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 8,
+   "active": 8,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5M": {
+   "clip": "elbow",
+   "startup": 5,
+   "active": 4,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "2M": {
+   "clip": "uppercut",
+   "startup": 7,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "M"
+  }
+ },
+ "fx": {},
+ "style": {
+  "name": "Nitro Chain",
+  "cost": 500,
+  "steps": [
+   "racer_jab",
+   "nitro_dash",
+   "exhaust_rise"
+  ]
+ },
+ "portrait": {
+  "x": 183,
+  "y": 98,
+  "s": 148
+ },
+ "generated": true,
+ "size_locked": true,
+ "generated_cels": true
+}

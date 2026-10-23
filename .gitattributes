@@ -1,0 +1,11 @@
+* text=auto
+*.import -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.webp -text
+*.ogg -text
+*.ogv -text
+*.wav -text
+*.mp3 -text
+*.uid -text

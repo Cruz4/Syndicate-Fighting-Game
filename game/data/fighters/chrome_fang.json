@@ -1,0 +1,12443 @@
+{
+ "id": "chrome_fang",
+ "name": "Chrome Fang",
+ "archetype": "Mid-Range Sentinel",
+ "stats": {
+  "STR": 4,
+  "SPD": 3,
+  "DEF": 3,
+  "TECH": 3
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 0.9756,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/idle/01.png",
+    "res://assets/fighters/chrome_fang/idle/02.png",
+    "res://assets/fighters/chrome_fang/idle/03.png",
+    "res://assets/fighters/chrome_fang/idle/04.png",
+    "res://assets/fighters/chrome_fang/idle/05.png"
+   ],
+   "ticks": [
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 132,
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      319
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      0,
+      48,
+      322
+     ],
+     "core": [
+      -48,
+      0,
+      48,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      0,
+      47,
+      325
+     ],
+     "core": [
+      -48,
+      0,
+      47,
+      325
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      14,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -48,
+      0,
+      48,
+      323
+     ],
+     "core": [
+      -48,
+      0,
+      48,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      0,
+      48,
+      321
+     ],
+     "core": [
+      -48,
+      0,
+      48,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      319
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      319
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/walk/00.png",
+    "res://assets/fighters/chrome_fang/walk/01.png",
+    "res://assets/fighters/chrome_fang/idle/02.png",
+    "res://assets/fighters/chrome_fang/walk/00.png",
+    "res://assets/fighters/chrome_fang/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/walk/00.png",
+    "res://assets/fighters/chrome_fang/idle/02.png",
+    "res://assets/fighters/chrome_fang/walk/01.png",
+    "res://assets/fighters/chrome_fang/walk/00.png",
+    "res://assets/fighters/chrome_fang/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -64,
+      0,
+      63,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/02.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -48,
+      0,
+      47,
+      325
+     ],
+     "core": [
+      -48,
+      0,
+      47,
+      325
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      14,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -48,
+      0,
+      47,
+      325
+     ],
+     "core": [
+      -48,
+      0,
+      47,
+      325
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      14,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -48,
+      0,
+      47,
+      325
+     ],
+     "core": [
+      -48,
+      0,
+      47,
+      325
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      14,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/walk/00.png",
+    "res://assets/fighters/chrome_fang/walk/01.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 12,
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/punch/00.png",
+    "res://assets/fighters/chrome_fang/punch/01.png",
+    "res://assets/fighters/chrome_fang/punch/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_quick",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/punch/00.png",
+    "res://assets/fighters/chrome_fang/punch/01.png",
+    "res://assets/fighters/chrome_fang/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_normal",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/kick/01.png",
+    "res://assets/fighters/chrome_fang/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "low_sweep",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "aerial_attack": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/kick/01.png",
+    "res://assets/fighters/chrome_fang/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/punch/00.png",
+    "res://assets/fighters/chrome_fang/punch/01.png",
+    "res://assets/fighters/chrome_fang/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/punch/00.png"
+   ],
+   "ticks": [
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/light_hit_reaction/00.png",
+    "res://assets/fighters/chrome_fang/light_hit_reaction/01.png",
+    "res://assets/fighters/chrome_fang/light_hit_reaction/02.png",
+    "res://assets/fighters/chrome_fang/light_hit_reaction/03.png",
+    "res://assets/fighters/chrome_fang/light_hit_reaction/04.png",
+    "res://assets/fighters/chrome_fang/light_hit_reaction/05.png",
+    "res://assets/fighters/chrome_fang/light_hit_reaction/06.png",
+    "res://assets/fighters/chrome_fang/light_hit_reaction/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -58,
+      0,
+      47,
+      306
+     ],
+     "core": [
+      -58,
+      0,
+      47,
+      306
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      0,
+      50,
+      293
+     ],
+     "core": [
+      -59,
+      0,
+      50,
+      293
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      0,
+      53,
+      284
+     ],
+     "core": [
+      -59,
+      0,
+      53,
+      284
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      0,
+      47,
+      303
+     ],
+     "core": [
+      -59,
+      0,
+      47,
+      303
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -54,
+      0,
+      46,
+      314
+     ],
+     "core": [
+      -54,
+      0,
+      46,
+      314
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      0,
+      51,
+      318
+     ],
+     "core": [
+      -47,
+      0,
+      51,
+      318
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      47,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      47,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -51,
+      0,
+      45,
+      316
+     ],
+     "core": [
+      -51,
+      0,
+      45,
+      316
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "Grounded light flinch, then catch balance",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/00.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/01.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/02.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/03.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/04.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/05.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/06.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/07.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/08.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/09.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/10.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/11.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/12.png",
+    "res://assets/fighters/chrome_fang/heavy_hit_reaction/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -100,
+      0,
+      210,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      45,
+      210,
+      299
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      192,
+      307
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      78,
+      192,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      0,
+      189,
+      317
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      95,
+      189,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      185,
+      310
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      93,
+      185,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      183,
+      301
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      287
+     ],
+     "front": [
+      72,
+      76,
+      183,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      0,
+      179,
+      295
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      287
+     ],
+     "front": [
+      72,
+      69,
+      179,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      0,
+      170,
+      292
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      44,
+      170,
+      275
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      0,
+      183,
+      293
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      293
+     ],
+     "front": [
+      72,
+      31,
+      183,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      0,
+      176,
+      295
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      295
+     ],
+     "front": [
+      72,
+      42,
+      176,
+      275
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -93,
+      0,
+      181,
+      294
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      294
+     ],
+     "front": [
+      72,
+      60,
+      181,
+      291
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -96,
+      0,
+      182,
+      300
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      70,
+      182,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      0,
+      182,
+      301
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      297
+     ],
+     "front": [
+      72,
+      67,
+      182,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -89,
+      0,
+      178,
+      297
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      297
+     ],
+     "front": [
+      72,
+      56,
+      178,
+      291
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      0,
+      180,
+      297
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      297
+     ],
+     "front": [
+      72,
+      63,
+      180,
+      297
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Grounded heavy stagger, then catch balance",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -64,
+      0,
+      63,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/punch/00.png",
+    "res://assets/fighters/chrome_fang/punch/01.png",
+    "res://assets/fighters/chrome_fang/punch/00.png",
+    "res://assets/fighters/chrome_fang/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_b",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/punch/00.png",
+    "res://assets/fighters/chrome_fang/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 8,
+   "desc": "light_c",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/kick/01.png",
+    "res://assets/fighters/chrome_fang/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_b",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/kick/01.png",
+    "res://assets/fighters/chrome_fang/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "crouch_light",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/kick/01.png",
+    "res://assets/fighters/chrome_fang/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "crouch_heavy",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/kick/01.png",
+    "res://assets/fighters/chrome_fang/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_l",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/kick/01.png",
+    "res://assets/fighters/chrome_fang/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_m",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/kick/01.png",
+    "res://assets/fighters/chrome_fang/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_h",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/kick/00.png",
+    "res://assets/fighters/chrome_fang/kick/01.png",
+    "res://assets/fighters/chrome_fang/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_k",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/walk/00.png",
+    "res://assets/fighters/chrome_fang/walk/01.png",
+    "res://assets/fighters/chrome_fang/idle/02.png",
+    "res://assets/fighters/chrome_fang/walk/00.png",
+    "res://assets/fighters/chrome_fang/idle/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": true,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/idle/00.png",
+    "res://assets/fighters/chrome_fang/idle/01.png",
+    "res://assets/fighters/chrome_fang/idle/02.png",
+    "res://assets/fighters/chrome_fang/idle/03.png",
+    "res://assets/fighters/chrome_fang/idle/04.png",
+    "res://assets/fighters/chrome_fang/idle/05.png"
+   ],
+   "ticks": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "loop": true,
+   "total": 60,
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "blade_slice": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/blade_slice/00.png",
+    "res://assets/fighters/chrome_fang/blade_slice/01.png",
+    "res://assets/fighters/chrome_fang/blade_slice/02.png",
+    "res://assets/fighters/chrome_fang/blade_slice/03.png",
+    "res://assets/fighters/chrome_fang/blade_slice/04.png",
+    "res://assets/fighters/chrome_fang/blade_slice/05.png",
+    "res://assets/fighters/chrome_fang/blade_slice/06.png",
+    "res://assets/fighters/chrome_fang/blade_slice/07.png",
+    "res://assets/fighters/chrome_fang/blade_slice/08.png",
+    "res://assets/fighters/chrome_fang/blade_slice/09.png",
+    "res://assets/fighters/chrome_fang/blade_slice/10.png",
+    "res://assets/fighters/chrome_fang/blade_slice/11.png",
+    "res://assets/fighters/chrome_fang/blade_slice/12.png",
+    "res://assets/fighters/chrome_fang/blade_slice/13.png",
+    "res://assets/fighters/chrome_fang/blade_slice/14.png",
+    "res://assets/fighters/chrome_fang/blade_slice/15.png",
+    "res://assets/fighters/chrome_fang/blade_slice/16.png",
+    "res://assets/fighters/chrome_fang/blade_slice/17.png",
+    "res://assets/fighters/chrome_fang/blade_slice/18.png",
+    "res://assets/fighters/chrome_fang/blade_slice/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "blade_slice",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -51,
+      0,
+      45,
+      320
+     ],
+     "core": [
+      -51,
+      0,
+      45,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      -9,
+      38,
+      320
+     ],
+     "core": [
+      -58,
+      -9,
+      38,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      -11,
+      37,
+      320
+     ],
+     "core": [
+      -59,
+      -11,
+      37,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      -13,
+      37,
+      320
+     ],
+     "core": [
+      -59,
+      -13,
+      37,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -15,
+      36,
+      321
+     ],
+     "core": [
+      -59,
+      -15,
+      36,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      11,
+      169,
+      320
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      19,
+      169,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      18,
+      194,
+      317
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      18,
+      194,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -135,
+      16,
+      217,
+      313
+     ],
+     "core": [
+      -59,
+      91,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      16,
+      217,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -126,
+      16,
+      240,
+      310
+     ],
+     "core": [
+      -59,
+      95,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      16,
+      240,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      14,
+      248,
+      306
+     ],
+     "core": [
+      -59,
+      99,
+      59,
+      293
+     ],
+     "front": [
+      72,
+      14,
+      248,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      14,
+      248,
+      307
+     ],
+     "core": [
+      -59,
+      96,
+      59,
+      293
+     ],
+     "front": [
+      72,
+      14,
+      248,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      16,
+      242,
+      309
+     ],
+     "core": [
+      -59,
+      95,
+      59,
+      295
+     ],
+     "front": [
+      72,
+      16,
+      242,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      16,
+      237,
+      311
+     ],
+     "core": [
+      -59,
+      92,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      16,
+      237,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -134,
+      17,
+      198,
+      320
+     ],
+     "core": [
+      -59,
+      89,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      17,
+      198,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -137,
+      17,
+      193,
+      321
+     ],
+     "core": [
+      -59,
+      87,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      17,
+      193,
+      271
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      17,
+      187,
+      321
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      17,
+      187,
+      273
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      18,
+      181,
+      322
+     ],
+     "core": [
+      -59,
+      85,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      18,
+      181,
+      274
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -150,
+      4,
+      151,
+      325
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      19,
+      151,
+      280
+     ],
+     "top": [
+      0,
+      324,
+      18,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      145,
+      325
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      19,
+      145,
+      281
+     ],
+     "top": [
+      -5,
+      324,
+      12,
+      325
+     ]
+    }
+   ]
+  },
+  "low_caliber": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/low_caliber/00.png",
+    "res://assets/fighters/chrome_fang/low_caliber/01.png",
+    "res://assets/fighters/chrome_fang/low_caliber/02.png",
+    "res://assets/fighters/chrome_fang/low_caliber/03.png",
+    "res://assets/fighters/chrome_fang/low_caliber/04.png",
+    "res://assets/fighters/chrome_fang/low_caliber/05.png",
+    "res://assets/fighters/chrome_fang/low_caliber/06.png",
+    "res://assets/fighters/chrome_fang/low_caliber/07.png",
+    "res://assets/fighters/chrome_fang/low_caliber/08.png",
+    "res://assets/fighters/chrome_fang/low_caliber/09.png",
+    "res://assets/fighters/chrome_fang/low_caliber/10.png",
+    "res://assets/fighters/chrome_fang/low_caliber/11.png",
+    "res://assets/fighters/chrome_fang/low_caliber/12.png",
+    "res://assets/fighters/chrome_fang/low_caliber/13.png",
+    "res://assets/fighters/chrome_fang/low_caliber/14.png",
+    "res://assets/fighters/chrome_fang/low_caliber/15.png",
+    "res://assets/fighters/chrome_fang/low_caliber/16.png",
+    "res://assets/fighters/chrome_fang/low_caliber/17.png",
+    "res://assets/fighters/chrome_fang/low_caliber/18.png",
+    "res://assets/fighters/chrome_fang/low_caliber/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "low_caliber",
+   "boxes": [
+    {
+     "bbox": [
+      -47,
+      2,
+      51,
+      320
+     ],
+     "core": [
+      -47,
+      2,
+      51,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -55,
+      -7,
+      40,
+      323
+     ],
+     "core": [
+      -55,
+      -7,
+      40,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -57,
+      -9,
+      40,
+      324
+     ],
+     "core": [
+      -57,
+      -9,
+      40,
+      324
+     ],
+     "front": null,
+     "top": [
+      -23,
+      324,
+      -18,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      -11,
+      39,
+      325
+     ],
+     "core": [
+      -59,
+      -11,
+      39,
+      325
+     ],
+     "front": null,
+     "top": [
+      -37,
+      324,
+      -21,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      -13,
+      39,
+      324
+     ],
+     "core": [
+      -59,
+      -13,
+      39,
+      324
+     ],
+     "front": null,
+     "top": [
+      -39,
+      324,
+      -26,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -42,
+      8,
+      60,
+      325
+     ],
+     "core": [
+      -42,
+      8,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      22,
+      324,
+      33,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -35,
+      14,
+      75,
+      321
+     ],
+     "core": [
+      -35,
+      14,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      147,
+      75,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -28,
+      20,
+      95,
+      317
+     ],
+     "core": [
+      -28,
+      20,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      97,
+      95,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -20,
+      28,
+      118,
+      313
+     ],
+     "core": [
+      -20,
+      28,
+      59,
+      278
+     ],
+     "front": [
+      72,
+      81,
+      118,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -16,
+      30,
+      129,
+      306
+     ],
+     "core": [
+      -16,
+      30,
+      59,
+      270
+     ],
+     "front": [
+      72,
+      81,
+      129,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -18,
+      28,
+      123,
+      307
+     ],
+     "core": [
+      -18,
+      28,
+      59,
+      272
+     ],
+     "front": [
+      72,
+      80,
+      123,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -20,
+      28,
+      119,
+      310
+     ],
+     "core": [
+      -20,
+      28,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      81,
+      119,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -23,
+      26,
+      113,
+      311
+     ],
+     "core": [
+      -23,
+      26,
+      59,
+      281
+     ],
+     "front": [
+      72,
+      80,
+      113,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -32,
+      17,
+      85,
+      315
+     ],
+     "core": [
+      -32,
+      17,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      142,
+      85,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -33,
+      15,
+      80,
+      316
+     ],
+     "core": [
+      -33,
+      15,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      142,
+      80,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -34,
+      14,
+      78,
+      316
+     ],
+     "core": [
+      -34,
+      14,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      142,
+      78,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -37,
+      13,
+      73,
+      318
+     ],
+     "core": [
+      -37,
+      13,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      149,
+      73,
+      159
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      4,
+      54,
+      320
+     ],
+     "core": [
+      -45,
+      4,
+      54,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      2,
+      51,
+      320
+     ],
+     "core": [
+      -47,
+      2,
+      51,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "chrome_hook": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/chrome_hook/00.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/01.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/02.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/03.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/04.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/05.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/06.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/07.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/08.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/09.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/10.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/11.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/12.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/13.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/14.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/15.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/16.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/17.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/18.png",
+    "res://assets/fighters/chrome_fang/chrome_hook/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "chrome_hook",
+   "boxes": [
+    {
+     "bbox": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "core": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      2,
+      53,
+      319
+     ],
+     "core": [
+      -47,
+      2,
+      53,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      -5,
+      40,
+      323
+     ],
+     "core": [
+      -53,
+      -5,
+      40,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -55,
+      -6,
+      40,
+      324
+     ],
+     "core": [
+      -55,
+      -6,
+      40,
+      324
+     ],
+     "front": null,
+     "top": [
+      -23,
+      324,
+      -15,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      -9,
+      39,
+      325
+     ],
+     "core": [
+      -56,
+      -9,
+      39,
+      325
+     ],
+     "front": null,
+     "top": [
+      -30,
+      324,
+      -17,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      -10,
+      39,
+      325
+     ],
+     "core": [
+      -58,
+      -10,
+      39,
+      325
+     ],
+     "front": null,
+     "top": [
+      -35,
+      324,
+      -22,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -40,
+      10,
+      63,
+      323
+     ],
+     "core": [
+      -40,
+      10,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -33,
+      16,
+      79,
+      320
+     ],
+     "core": [
+      -33,
+      16,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      144,
+      79,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -26,
+      22,
+      101,
+      314
+     ],
+     "core": [
+      -26,
+      22,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      81,
+      101,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -18,
+      30,
+      124,
+      310
+     ],
+     "core": [
+      -18,
+      30,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      82,
+      124,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -15,
+      32,
+      135,
+      304
+     ],
+     "core": [
+      -15,
+      32,
+      59,
+      265
+     ],
+     "front": [
+      72,
+      35,
+      135,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -17,
+      30,
+      130,
+      305
+     ],
+     "core": [
+      -17,
+      30,
+      59,
+      270
+     ],
+     "front": [
+      72,
+      80,
+      130,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -18,
+      29,
+      124,
+      308
+     ],
+     "core": [
+      -18,
+      29,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      81,
+      124,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -20,
+      28,
+      119,
+      310
+     ],
+     "core": [
+      -20,
+      28,
+      59,
+      276
+     ],
+     "front": [
+      72,
+      81,
+      119,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -31,
+      20,
+      92,
+      314
+     ],
+     "core": [
+      -31,
+      20,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      116,
+      92,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -32,
+      18,
+      86,
+      315
+     ],
+     "core": [
+      -32,
+      18,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      142,
+      86,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -33,
+      16,
+      81,
+      316
+     ],
+     "core": [
+      -33,
+      16,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      142,
+      81,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -35,
+      16,
+      77,
+      318
+     ],
+     "core": [
+      -35,
+      16,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      144,
+      77,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -43,
+      6,
+      59,
+      319
+     ],
+     "core": [
+      -43,
+      6,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "core": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "sky_slice": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/sky_slice/00.png",
+    "res://assets/fighters/chrome_fang/sky_slice/01.png",
+    "res://assets/fighters/chrome_fang/sky_slice/02.png",
+    "res://assets/fighters/chrome_fang/sky_slice/03.png",
+    "res://assets/fighters/chrome_fang/sky_slice/04.png",
+    "res://assets/fighters/chrome_fang/sky_slice/05.png",
+    "res://assets/fighters/chrome_fang/sky_slice/06.png",
+    "res://assets/fighters/chrome_fang/sky_slice/07.png",
+    "res://assets/fighters/chrome_fang/sky_slice/08.png",
+    "res://assets/fighters/chrome_fang/sky_slice/09.png",
+    "res://assets/fighters/chrome_fang/sky_slice/10.png",
+    "res://assets/fighters/chrome_fang/sky_slice/11.png",
+    "res://assets/fighters/chrome_fang/sky_slice/12.png",
+    "res://assets/fighters/chrome_fang/sky_slice/13.png",
+    "res://assets/fighters/chrome_fang/sky_slice/14.png",
+    "res://assets/fighters/chrome_fang/sky_slice/15.png",
+    "res://assets/fighters/chrome_fang/sky_slice/16.png",
+    "res://assets/fighters/chrome_fang/sky_slice/17.png",
+    "res://assets/fighters/chrome_fang/sky_slice/18.png",
+    "res://assets/fighters/chrome_fang/sky_slice/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "sky_slice",
+   "boxes": [
+    {
+     "bbox": [
+      -43,
+      6,
+      60,
+      319
+     ],
+     "core": [
+      -43,
+      6,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "core": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      -2,
+      43,
+      323
+     ],
+     "core": [
+      -52,
+      -2,
+      43,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -54,
+      -3,
+      42,
+      324
+     ],
+     "core": [
+      -54,
+      -3,
+      42,
+      324
+     ],
+     "front": null,
+     "top": [
+      -17,
+      324,
+      -8,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -55,
+      -5,
+      40,
+      325
+     ],
+     "core": [
+      -55,
+      -5,
+      40,
+      325
+     ],
+     "front": null,
+     "top": [
+      -25,
+      324,
+      -9,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      -7,
+      41,
+      325
+     ],
+     "core": [
+      -56,
+      -7,
+      41,
+      325
+     ],
+     "front": null,
+     "top": [
+      -28,
+      324,
+      -14,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -40,
+      12,
+      67,
+      323
+     ],
+     "core": [
+      -40,
+      12,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -32,
+      18,
+      84,
+      320
+     ],
+     "core": [
+      -32,
+      18,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      144,
+      84,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -25,
+      24,
+      107,
+      314
+     ],
+     "core": [
+      -25,
+      24,
+      59,
+      293
+     ],
+     "front": [
+      72,
+      81,
+      107,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -16,
+      32,
+      130,
+      309
+     ],
+     "core": [
+      -16,
+      32,
+      59,
+      271
+     ],
+     "front": [
+      72,
+      82,
+      130,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -13,
+      34,
+      143,
+      302
+     ],
+     "core": [
+      -13,
+      34,
+      59,
+      250
+     ],
+     "front": [
+      72,
+      34,
+      143,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -13,
+      32,
+      137,
+      304
+     ],
+     "core": [
+      -13,
+      32,
+      59,
+      265
+     ],
+     "front": [
+      72,
+      34,
+      137,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -15,
+      31,
+      131,
+      306
+     ],
+     "core": [
+      -15,
+      31,
+      59,
+      268
+     ],
+     "front": [
+      72,
+      34,
+      131,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -18,
+      30,
+      126,
+      309
+     ],
+     "core": [
+      -18,
+      30,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      81,
+      126,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -28,
+      22,
+      98,
+      313
+     ],
+     "core": [
+      -28,
+      22,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      80,
+      98,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -29,
+      20,
+      92,
+      314
+     ],
+     "core": [
+      -29,
+      20,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      108,
+      92,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -31,
+      18,
+      87,
+      315
+     ],
+     "core": [
+      -31,
+      18,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      135,
+      87,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -33,
+      18,
+      81,
+      317
+     ],
+     "core": [
+      -33,
+      18,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      143,
+      81,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -41,
+      8,
+      64,
+      319
+     ],
+     "core": [
+      -41,
+      8,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -43,
+      6,
+      60,
+      319
+     ],
+     "core": [
+      -43,
+      6,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "cyber_drift": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/cyber_drift/00.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/01.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/02.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/03.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/04.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/05.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/06.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/07.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/08.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/09.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/10.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/11.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/12.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/13.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/14.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/15.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/16.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/17.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/18.png",
+    "res://assets/fighters/chrome_fang/cyber_drift/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "cyber_drift",
+   "boxes": [
+    {
+     "bbox": [
+      -42,
+      8,
+      64,
+      318
+     ],
+     "core": [
+      -42,
+      8,
+      59,
+      318
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -44,
+      6,
+      60,
+      319
+     ],
+     "core": [
+      -44,
+      6,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      0,
+      44,
+      322
+     ],
+     "core": [
+      -50,
+      0,
+      44,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      -1,
+      43,
+      324
+     ],
+     "core": [
+      -52,
+      -1,
+      43,
+      324
+     ],
+     "front": null,
+     "top": [
+      -2,
+      324,
+      -1,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -53,
+      -3,
+      41,
+      325
+     ],
+     "core": [
+      -53,
+      -3,
+      41,
+      325
+     ],
+     "front": null,
+     "top": [
+      -16,
+      324,
+      -4,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -54,
+      -5,
+      41,
+      325
+     ],
+     "core": [
+      -54,
+      -5,
+      41,
+      325
+     ],
+     "front": null,
+     "top": [
+      -21,
+      324,
+      -9,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -37,
+      15,
+      71,
+      323
+     ],
+     "core": [
+      -37,
+      15,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -29,
+      21,
+      91,
+      319
+     ],
+     "core": [
+      -29,
+      21,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      103,
+      91,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -21,
+      26,
+      114,
+      312
+     ],
+     "core": [
+      -21,
+      26,
+      59,
+      279
+     ],
+     "front": [
+      72,
+      80,
+      114,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -15,
+      33,
+      137,
+      307
+     ],
+     "core": [
+      -15,
+      33,
+      59,
+      264
+     ],
+     "front": [
+      72,
+      35,
+      137,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -11,
+      35,
+      148,
+      300
+     ],
+     "core": [
+      -11,
+      36,
+      59,
+      239
+     ],
+     "front": [
+      72,
+      35,
+      148,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -12,
+      34,
+      142,
+      302
+     ],
+     "core": [
+      -12,
+      34,
+      59,
+      247
+     ],
+     "front": [
+      72,
+      35,
+      142,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -13,
+      33,
+      137,
+      305
+     ],
+     "core": [
+      -13,
+      33,
+      59,
+      263
+     ],
+     "front": [
+      72,
+      35,
+      137,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -15,
+      32,
+      131,
+      307
+     ],
+     "core": [
+      -15,
+      32,
+      59,
+      269
+     ],
+     "front": [
+      72,
+      36,
+      131,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -25,
+      24,
+      104,
+      311
+     ],
+     "core": [
+      -25,
+      24,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      80,
+      104,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -27,
+      22,
+      99,
+      312
+     ],
+     "core": [
+      -27,
+      22,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      83,
+      99,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -29,
+      20,
+      94,
+      313
+     ],
+     "core": [
+      -29,
+      20,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      89,
+      94,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -31,
+      20,
+      88,
+      315
+     ],
+     "core": [
+      -31,
+      20,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      131,
+      88,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -40,
+      10,
+      68,
+      318
+     ],
+     "core": [
+      -40,
+      10,
+      59,
+      318
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -42,
+      8,
+      64,
+      318
+     ],
+     "core": [
+      -42,
+      8,
+      59,
+      318
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "shield_module": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/shield_module/00.png",
+    "res://assets/fighters/chrome_fang/shield_module/01.png",
+    "res://assets/fighters/chrome_fang/shield_module/02.png",
+    "res://assets/fighters/chrome_fang/shield_module/03.png",
+    "res://assets/fighters/chrome_fang/shield_module/04.png",
+    "res://assets/fighters/chrome_fang/shield_module/05.png",
+    "res://assets/fighters/chrome_fang/shield_module/06.png",
+    "res://assets/fighters/chrome_fang/shield_module/07.png",
+    "res://assets/fighters/chrome_fang/shield_module/08.png",
+    "res://assets/fighters/chrome_fang/shield_module/09.png",
+    "res://assets/fighters/chrome_fang/shield_module/10.png",
+    "res://assets/fighters/chrome_fang/shield_module/11.png",
+    "res://assets/fighters/chrome_fang/shield_module/12.png",
+    "res://assets/fighters/chrome_fang/shield_module/13.png",
+    "res://assets/fighters/chrome_fang/shield_module/14.png",
+    "res://assets/fighters/chrome_fang/shield_module/15.png",
+    "res://assets/fighters/chrome_fang/shield_module/16.png",
+    "res://assets/fighters/chrome_fang/shield_module/17.png",
+    "res://assets/fighters/chrome_fang/shield_module/18.png",
+    "res://assets/fighters/chrome_fang/shield_module/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "shield_module",
+   "boxes": [
+    {
+     "bbox": [
+      -40,
+      11,
+      68,
+      318
+     ],
+     "core": [
+      -40,
+      11,
+      59,
+      318
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -41,
+      9,
+      64,
+      319
+     ],
+     "core": [
+      -41,
+      9,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      47,
+      322
+     ],
+     "core": [
+      -49,
+      0,
+      47,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -51,
+      0,
+      44,
+      323
+     ],
+     "core": [
+      -51,
+      0,
+      44,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      -2,
+      42,
+      324
+     ],
+     "core": [
+      -53,
+      -2,
+      42,
+      324
+     ],
+     "front": null,
+     "top": [
+      -9,
+      324,
+      -2,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -54,
+      -3,
+      42,
+      324
+     ],
+     "core": [
+      -54,
+      -3,
+      42,
+      324
+     ],
+     "front": null,
+     "top": [
+      -14,
+      324,
+      -7,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -36,
+      17,
+      75,
+      322
+     ],
+     "core": [
+      -36,
+      17,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      150,
+      75,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -27,
+      23,
+      97,
+      318
+     ],
+     "core": [
+      -27,
+      23,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      86,
+      97,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -19,
+      28,
+      120,
+      311
+     ],
+     "core": [
+      -19,
+      28,
+      59,
+      277
+     ],
+     "front": [
+      72,
+      81,
+      120,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -14,
+      35,
+      143,
+      305
+     ],
+     "core": [
+      -14,
+      35,
+      59,
+      251
+     ],
+     "front": [
+      72,
+      36,
+      143,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -10,
+      36,
+      155,
+      299
+     ],
+     "core": [
+      -10,
+      39,
+      59,
+      231
+     ],
+     "front": [
+      72,
+      36,
+      155,
+      299
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -11,
+      36,
+      149,
+      301
+     ],
+     "core": [
+      -11,
+      37,
+      59,
+      236
+     ],
+     "front": [
+      72,
+      36,
+      149,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -12,
+      36,
+      143,
+      304
+     ],
+     "core": [
+      -12,
+      36,
+      59,
+      248
+     ],
+     "front": [
+      72,
+      36,
+      143,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -14,
+      34,
+      137,
+      306
+     ],
+     "core": [
+      -14,
+      34,
+      59,
+      262
+     ],
+     "front": [
+      72,
+      36,
+      137,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -23,
+      26,
+      110,
+      310
+     ],
+     "core": [
+      -23,
+      26,
+      59,
+      287
+     ],
+     "front": [
+      72,
+      80,
+      110,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -25,
+      25,
+      105,
+      311
+     ],
+     "core": [
+      -25,
+      25,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      80,
+      105,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -27,
+      23,
+      100,
+      312
+     ],
+     "core": [
+      -27,
+      23,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      80,
+      100,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -29,
+      23,
+      94,
+      314
+     ],
+     "core": [
+      -29,
+      23,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      91,
+      94,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -38,
+      13,
+      72,
+      317
+     ],
+     "core": [
+      -38,
+      13,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      153,
+      72,
+      157
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -40,
+      11,
+      68,
+      318
+     ],
+     "core": [
+      -40,
+      11,
+      59,
+      318
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "no_heart": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/no_heart/00.png",
+    "res://assets/fighters/chrome_fang/no_heart/01.png",
+    "res://assets/fighters/chrome_fang/no_heart/02.png",
+    "res://assets/fighters/chrome_fang/no_heart/03.png",
+    "res://assets/fighters/chrome_fang/no_heart/04.png",
+    "res://assets/fighters/chrome_fang/no_heart/05.png",
+    "res://assets/fighters/chrome_fang/no_heart/06.png",
+    "res://assets/fighters/chrome_fang/no_heart/07.png",
+    "res://assets/fighters/chrome_fang/no_heart/08.png",
+    "res://assets/fighters/chrome_fang/no_heart/09.png",
+    "res://assets/fighters/chrome_fang/no_heart/10.png",
+    "res://assets/fighters/chrome_fang/no_heart/11.png",
+    "res://assets/fighters/chrome_fang/no_heart/12.png",
+    "res://assets/fighters/chrome_fang/no_heart/13.png",
+    "res://assets/fighters/chrome_fang/no_heart/14.png",
+    "res://assets/fighters/chrome_fang/no_heart/15.png",
+    "res://assets/fighters/chrome_fang/no_heart/16.png",
+    "res://assets/fighters/chrome_fang/no_heart/17.png",
+    "res://assets/fighters/chrome_fang/no_heart/18.png",
+    "res://assets/fighters/chrome_fang/no_heart/19.png",
+    "res://assets/fighters/chrome_fang/no_heart/20.png",
+    "res://assets/fighters/chrome_fang/no_heart/21.png",
+    "res://assets/fighters/chrome_fang/no_heart/22.png",
+    "res://assets/fighters/chrome_fang/no_heart/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "no_heart",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      0,
+      44,
+      320
+     ],
+     "core": [
+      -52,
+      0,
+      44,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -56,
+      -3,
+      41,
+      320
+     ],
+     "core": [
+      -56,
+      -3,
+      41,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      -16,
+      26,
+      320
+     ],
+     "core": [
+      -59,
+      -16,
+      26,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      -17,
+      26,
+      320
+     ],
+     "core": [
+      -59,
+      -17,
+      26,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -82,
+      -19,
+      25,
+      321
+     ],
+     "core": [
+      -59,
+      -19,
+      25,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      -21,
+      25,
+      320
+     ],
+     "core": [
+      -59,
+      -21,
+      25,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -156,
+      0,
+      149,
+      320
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      16,
+      149,
+      277
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -152,
+      3,
+      162,
+      319
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      33,
+      162,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -148,
+      4,
+      171,
+      317
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      49,
+      171,
+      296
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      6,
+      182,
+      316
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      65,
+      182,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      9,
+      204,
+      322
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      82,
+      204,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -129,
+      14,
+      230,
+      335
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      102,
+      230,
+      335
+     ],
+     "top": [
+      161,
+      324,
+      200,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      14,
+      225,
+      331
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      98,
+      225,
+      331
+     ],
+     "top": [
+      162,
+      324,
+      192,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -132,
+      13,
+      219,
+      330
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      94,
+      219,
+      330
+     ],
+     "top": [
+      171,
+      324,
+      196,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      11,
+      213,
+      325
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      88,
+      213,
+      325
+     ],
+     "top": [
+      187,
+      324,
+      194,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -135,
+      10,
+      207,
+      323
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      84,
+      207,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -140,
+      6,
+      176,
+      322
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      63,
+      176,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      6,
+      169,
+      322
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      59,
+      169,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      6,
+      165,
+      323
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      56,
+      165,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -143,
+      5,
+      163,
+      322
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      51,
+      163,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -151,
+      0,
+      150,
+      324
+     ],
+     "core": [
+      -59,
+      72,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      26,
+      150,
+      286
+     ],
+     "top": [
+      -2,
+      324,
+      9,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -151,
+      0,
+      148,
+      324
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      23,
+      148,
+      284
+     ],
+     "top": [
+      -2,
+      324,
+      9,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      145,
+      325
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      19,
+      145,
+      281
+     ],
+     "top": [
+      -5,
+      324,
+      12,
+      325
+     ]
+    }
+   ]
+  },
+  "the_slaughter": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/the_slaughter/00.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/01.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/02.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/03.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/04.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/05.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/06.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/07.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/08.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/09.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/10.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/11.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/12.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/13.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/14.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/15.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/16.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/17.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/18.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/19.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/20.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/21.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/22.png",
+    "res://assets/fighters/chrome_fang/the_slaughter/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_slaughter",
+   "boxes": [
+    {
+     "bbox": [
+      -47,
+      2,
+      51,
+      320
+     ],
+     "core": [
+      -47,
+      2,
+      51,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      0,
+      47,
+      320
+     ],
+     "core": [
+      -50,
+      0,
+      47,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -54,
+      0,
+      44,
+      320
+     ],
+     "core": [
+      -54,
+      0,
+      44,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      -11,
+      29,
+      324
+     ],
+     "core": [
+      -59,
+      -11,
+      29,
+      324
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      0,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      -13,
+      26,
+      324
+     ],
+     "core": [
+      -59,
+      -13,
+      26,
+      324
+     ],
+     "front": null,
+     "top": [
+      -14,
+      324,
+      0,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      -15,
+      23,
+      325
+     ],
+     "core": [
+      -59,
+      -15,
+      23,
+      325
+     ],
+     "front": null,
+     "top": [
+      -16,
+      324,
+      0,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      -17,
+      19,
+      325
+     ],
+     "core": [
+      -59,
+      -17,
+      19,
+      325
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      0,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -57,
+      -1,
+      48,
+      322
+     ],
+     "core": [
+      -57,
+      -1,
+      48,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -43,
+      7,
+      61,
+      322
+     ],
+     "core": [
+      -43,
+      7,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -31,
+      15,
+      75,
+      322
+     ],
+     "core": [
+      -31,
+      15,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      36,
+      75,
+      172
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -18,
+      26,
+      93,
+      323
+     ],
+     "core": [
+      -18,
+      26,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      44,
+      93,
+      203
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -3,
+      36,
+      115,
+      323
+     ],
+     "core": [
+      -3,
+      36,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      55,
+      115,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      0,
+      42,
+      116,
+      324
+     ],
+     "core": [
+      0,
+      42,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      61,
+      116,
+      323
+     ],
+     "top": [
+      59,
+      324,
+      67,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -3,
+      40,
+      113,
+      323
+     ],
+     "core": [
+      -3,
+      40,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      58,
+      113,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -6,
+      39,
+      109,
+      323
+     ],
+     "core": [
+      -6,
+      39,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      55,
+      109,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -9,
+      36,
+      105,
+      322
+     ],
+     "core": [
+      -9,
+      36,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      50,
+      105,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -12,
+      33,
+      102,
+      322
+     ],
+     "core": [
+      -12,
+      33,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      47,
+      102,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -20,
+      24,
+      87,
+      320
+     ],
+     "core": [
+      -20,
+      24,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      40,
+      87,
+      204
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -23,
+      22,
+      83,
+      320
+     ],
+     "core": [
+      -23,
+      22,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      38,
+      83,
+      197
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -27,
+      20,
+      80,
+      320
+     ],
+     "core": [
+      -27,
+      20,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      36,
+      80,
+      186
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -30,
+      16,
+      76,
+      320
+     ],
+     "core": [
+      -30,
+      16,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      150,
+      76,
+      173
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -40,
+      6,
+      58,
+      320
+     ],
+     "core": [
+      -40,
+      6,
+      58,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -44,
+      4,
+      55,
+      319
+     ],
+     "core": [
+      -44,
+      4,
+      55,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      2,
+      51,
+      320
+     ],
+     "core": [
+      -47,
+      2,
+      51,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "the_core_dump": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/the_core_dump/00.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/01.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/02.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/03.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/04.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/05.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/06.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/07.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/08.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/09.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/10.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/11.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/12.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/13.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/14.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/15.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/16.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/17.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/18.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/19.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/20.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/21.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/22.png",
+    "res://assets/fighters/chrome_fang/the_core_dump/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_core_dump",
+   "boxes": [
+    {
+     "bbox": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "core": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      2,
+      52,
+      320
+     ],
+     "core": [
+      -48,
+      2,
+      52,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      0,
+      49,
+      319
+     ],
+     "core": [
+      -52,
+      0,
+      49,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      -9,
+      33,
+      324
+     ],
+     "core": [
+      -59,
+      -9,
+      33,
+      324
+     ],
+     "front": null,
+     "top": [
+      -5,
+      324,
+      2,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      -11,
+      30,
+      324
+     ],
+     "core": [
+      -59,
+      -11,
+      30,
+      324
+     ],
+     "front": null,
+     "top": [
+      -4,
+      324,
+      0,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -67,
+      -12,
+      26,
+      325
+     ],
+     "core": [
+      -59,
+      -12,
+      26,
+      325
+     ],
+     "front": null,
+     "top": [
+      -6,
+      324,
+      3,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      -15,
+      23,
+      324
+     ],
+     "core": [
+      -59,
+      -15,
+      23,
+      324
+     ],
+     "front": null,
+     "top": [
+      -5,
+      324,
+      4,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -54,
+      0,
+      54,
+      321
+     ],
+     "core": [
+      -54,
+      0,
+      54,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -41,
+      9,
+      64,
+      322
+     ],
+     "core": [
+      -41,
+      9,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -29,
+      18,
+      78,
+      322
+     ],
+     "core": [
+      -29,
+      18,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      36,
+      78,
+      183
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -16,
+      28,
+      93,
+      323
+     ],
+     "core": [
+      -16,
+      28,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      46,
+      93,
+      222
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -1,
+      38,
+      115,
+      324
+     ],
+     "core": [
+      -1,
+      38,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      57,
+      115,
+      284
+     ],
+     "top": [
+      43,
+      324,
+      48,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      1,
+      45,
+      120,
+      325
+     ],
+     "core": [
+      1,
+      45,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      63,
+      120,
+      325
+     ],
+     "top": [
+      64,
+      324,
+      77,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -1,
+      43,
+      117,
+      324
+     ],
+     "core": [
+      -1,
+      43,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      60,
+      117,
+      324
+     ],
+     "top": [
+      67,
+      324,
+      75,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -4,
+      41,
+      114,
+      324
+     ],
+     "core": [
+      -4,
+      41,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      57,
+      114,
+      324
+     ],
+     "top": [
+      65,
+      324,
+      73,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -7,
+      38,
+      110,
+      322
+     ],
+     "core": [
+      -7,
+      38,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      52,
+      110,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -11,
+      35,
+      106,
+      322
+     ],
+     "core": [
+      -11,
+      35,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      49,
+      106,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -20,
+      26,
+      91,
+      320
+     ],
+     "core": [
+      -20,
+      26,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      41,
+      91,
+      300
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -22,
+      24,
+      87,
+      320
+     ],
+     "core": [
+      -22,
+      24,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      40,
+      87,
+      258
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -26,
+      22,
+      83,
+      320
+     ],
+     "core": [
+      -26,
+      22,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      37,
+      83,
+      200
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -29,
+      19,
+      80,
+      320
+     ],
+     "core": [
+      -29,
+      19,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      95,
+      80,
+      182
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -39,
+      8,
+      63,
+      319
+     ],
+     "core": [
+      -39,
+      8,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -42,
+      6,
+      60,
+      319
+     ],
+     "core": [
+      -42,
+      6,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "core": [
+      -45,
+      4,
+      56,
+      319
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "stand_block": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/stand_block/00.png",
+    "res://assets/fighters/chrome_fang/stand_block/01.png",
+    "res://assets/fighters/chrome_fang/stand_block/02.png",
+    "res://assets/fighters/chrome_fang/stand_block/03.png",
+    "res://assets/fighters/chrome_fang/stand_block/04.png",
+    "res://assets/fighters/chrome_fang/stand_block/05.png",
+    "res://assets/fighters/chrome_fang/stand_block/06.png",
+    "res://assets/fighters/chrome_fang/stand_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "stand_block",
+   "boxes": [
+    {
+     "bbox": [
+      -155,
+      1,
+      155,
+      320
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      19,
+      155,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -160,
+      2,
+      126,
+      316
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      39,
+      126,
+      288
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -162,
+      1,
+      112,
+      311
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      47,
+      112,
+      291
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -164,
+      2,
+      104,
+      305
+     ],
+     "core": [
+      -59,
+      61,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      61,
+      104,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -164,
+      3,
+      103,
+      307
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      60,
+      103,
+      296
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      2,
+      103,
+      305
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      62,
+      103,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -165,
+      3,
+      102,
+      304
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      304
+     ],
+     "front": [
+      72,
+      63,
+      102,
+      298
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -166,
+      2,
+      101,
+      300
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      66,
+      101,
+      298
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_block": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/crouch_block/00.png",
+    "res://assets/fighters/chrome_fang/crouch_block/01.png",
+    "res://assets/fighters/chrome_fang/crouch_block/02.png",
+    "res://assets/fighters/chrome_fang/crouch_block/03.png",
+    "res://assets/fighters/chrome_fang/crouch_block/04.png",
+    "res://assets/fighters/chrome_fang/crouch_block/05.png",
+    "res://assets/fighters/chrome_fang/crouch_block/06.png",
+    "res://assets/fighters/chrome_fang/crouch_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "crouch_block",
+   "boxes": [
+    {
+     "bbox": [
+      -64,
+      0,
+      63,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      20,
+      62,
+      281
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      281
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -73,
+      29,
+      60,
+      263
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      263
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      41,
+      58,
+      236
+     ],
+     "core": [
+      -59,
+      41,
+      58,
+      236
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      40,
+      58,
+      241
+     ],
+     "core": [
+      -59,
+      40,
+      58,
+      241
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -77,
+      43,
+      56,
+      236
+     ],
+     "core": [
+      -59,
+      43,
+      56,
+      236
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -78,
+      44,
+      56,
+      232
+     ],
+     "core": [
+      -59,
+      44,
+      56,
+      232
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      48,
+      55,
+      225
+     ],
+     "core": [
+      -59,
+      48,
+      55,
+      225
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/elbow/00.png",
+    "res://assets/fighters/chrome_fang/elbow/01.png",
+    "res://assets/fighters/chrome_fang/elbow/02.png",
+    "res://assets/fighters/chrome_fang/elbow/03.png",
+    "res://assets/fighters/chrome_fang/elbow/04.png",
+    "res://assets/fighters/chrome_fang/elbow/05.png",
+    "res://assets/fighters/chrome_fang/elbow/06.png",
+    "res://assets/fighters/chrome_fang/elbow/07.png",
+    "res://assets/fighters/chrome_fang/elbow/08.png",
+    "res://assets/fighters/chrome_fang/elbow/09.png",
+    "res://assets/fighters/chrome_fang/elbow/10.png",
+    "res://assets/fighters/chrome_fang/elbow/11.png",
+    "res://assets/fighters/chrome_fang/elbow/12.png",
+    "res://assets/fighters/chrome_fang/elbow/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "elbow",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      0,
+      46,
+      314
+     ],
+     "core": [
+      -53,
+      0,
+      46,
+      314
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      -8,
+      37,
+      289
+     ],
+     "core": [
+      -59,
+      -8,
+      37,
+      289
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -79,
+      -9,
+      40,
+      282
+     ],
+     "core": [
+      -59,
+      -9,
+      40,
+      282
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -142,
+      9,
+      185,
+      316
+     ],
+     "core": [
+      -59,
+      80,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      9,
+      185,
+      266
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -138,
+      10,
+      166,
+      344
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      38,
+      166,
+      307
+     ],
+     "top": [
+      -3,
+      324,
+      40,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -131,
+      7,
+      160,
+      366
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      366
+     ],
+     "front": [
+      72,
+      65,
+      160,
+      350
+     ],
+     "top": [
+      -40,
+      324,
+      141,
+      366
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      13,
+      174,
+      386
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      386
+     ],
+     "front": [
+      72,
+      90,
+      174,
+      384
+     ],
+     "top": [
+      -56,
+      324,
+      129,
+      386
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      13,
+      170,
+      381
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      381
+     ],
+     "front": [
+      72,
+      82,
+      170,
+      373
+     ],
+     "top": [
+      -48,
+      324,
+      137,
+      381
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      12,
+      166,
+      375
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      375
+     ],
+     "front": [
+      72,
+      76,
+      166,
+      362
+     ],
+     "top": [
+      -40,
+      324,
+      146,
+      375
+     ]
+    },
+    {
+     "bbox": [
+      -138,
+      0,
+      142,
+      361
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      361
+     ],
+     "front": [
+      72,
+      55,
+      142,
+      342
+     ],
+     "top": [
+      -47,
+      324,
+      125,
+      361
+     ]
+    },
+    {
+     "bbox": [
+      -140,
+      0,
+      138,
+      357
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      48,
+      138,
+      331
+     ],
+     "top": [
+      -41,
+      324,
+      132,
+      357
+     ]
+    },
+    {
+     "bbox": [
+      -151,
+      0,
+      139,
+      331
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      25,
+      139,
+      292
+     ],
+     "top": [
+      -17,
+      324,
+      15,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      145,
+      325
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      19,
+      145,
+      281
+     ],
+     "top": [
+      -5,
+      324,
+      12,
+      325
+     ]
+    }
+   ]
+  },
+  "chase": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/chase/00.png",
+    "res://assets/fighters/chrome_fang/chase/01.png",
+    "res://assets/fighters/chrome_fang/chase/02.png",
+    "res://assets/fighters/chrome_fang/chase/03.png",
+    "res://assets/fighters/chrome_fang/chase/04.png",
+    "res://assets/fighters/chrome_fang/chase/05.png",
+    "res://assets/fighters/chrome_fang/chase/06.png",
+    "res://assets/fighters/chrome_fang/chase/07.png",
+    "res://assets/fighters/chrome_fang/chase/08.png",
+    "res://assets/fighters/chrome_fang/chase/09.png",
+    "res://assets/fighters/chrome_fang/chase/10.png",
+    "res://assets/fighters/chrome_fang/chase/11.png",
+    "res://assets/fighters/chrome_fang/chase/12.png",
+    "res://assets/fighters/chrome_fang/chase/13.png",
+    "res://assets/fighters/chrome_fang/chase/14.png",
+    "res://assets/fighters/chrome_fang/chase/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "chase",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      -1,
+      42,
+      320
+     ],
+     "core": [
+      -53,
+      -1,
+      42,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      -13,
+      30,
+      326
+     ],
+     "core": [
+      -59,
+      -13,
+      30,
+      326
+     ],
+     "front": null,
+     "top": [
+      -48,
+      324,
+      -30,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      -15,
+      26,
+      328
+     ],
+     "core": [
+      -59,
+      -15,
+      26,
+      328
+     ],
+     "front": null,
+     "top": [
+      -58,
+      324,
+      -36,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      -18,
+      23,
+      329
+     ],
+     "core": [
+      -59,
+      -18,
+      23,
+      329
+     ],
+     "front": null,
+     "top": [
+      -67,
+      324,
+      -43,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      3,
+      120,
+      317
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      3,
+      120,
+      177
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -96,
+      5,
+      140,
+      307
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      5,
+      140,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      8,
+      159,
+      295
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      253
+     ],
+     "front": [
+      72,
+      8,
+      159,
+      295
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      8,
+      173,
+      284
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      217
+     ],
+     "front": [
+      72,
+      8,
+      173,
+      284
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      9,
+      167,
+      289
+     ],
+     "core": [
+      -59,
+      40,
+      59,
+      224
+     ],
+     "front": [
+      72,
+      9,
+      167,
+      289
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -79,
+      9,
+      163,
+      292
+     ],
+     "core": [
+      -59,
+      37,
+      59,
+      238
+     ],
+     "front": [
+      72,
+      9,
+      163,
+      292
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      6,
+      142,
+      306
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      283
+     ],
+     "front": [
+      72,
+      6,
+      142,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -94,
+      6,
+      137,
+      309
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      6,
+      137,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      5,
+      132,
+      312
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      5,
+      132,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      1,
+      114,
+      322
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      1,
+      114,
+      171
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -111,
+      0,
+      110,
+      323
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      1,
+      110,
+      163
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crash": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/crash/00.png",
+    "res://assets/fighters/chrome_fang/crash/01.png",
+    "res://assets/fighters/chrome_fang/crash/02.png",
+    "res://assets/fighters/chrome_fang/crash/03.png",
+    "res://assets/fighters/chrome_fang/crash/04.png",
+    "res://assets/fighters/chrome_fang/crash/05.png",
+    "res://assets/fighters/chrome_fang/crash/06.png",
+    "res://assets/fighters/chrome_fang/crash/07.png",
+    "res://assets/fighters/chrome_fang/crash/08.png",
+    "res://assets/fighters/chrome_fang/crash/09.png",
+    "res://assets/fighters/chrome_fang/crash/10.png",
+    "res://assets/fighters/chrome_fang/crash/11.png",
+    "res://assets/fighters/chrome_fang/crash/12.png",
+    "res://assets/fighters/chrome_fang/crash/13.png",
+    "res://assets/fighters/chrome_fang/crash/14.png",
+    "res://assets/fighters/chrome_fang/crash/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "crash",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      0,
+      43,
+      320
+     ],
+     "core": [
+      -53,
+      0,
+      43,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -89,
+      -11,
+      13,
+      320
+     ],
+     "core": [
+      -59,
+      -11,
+      13,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -93,
+      -11,
+      11,
+      320
+     ],
+     "core": [
+      -59,
+      -7,
+      11,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      -13,
+      10,
+      320
+     ],
+     "core": [
+      -59,
+      -2,
+      10,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      0,
+      183,
+      318
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      43,
+      183,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      2,
+      194,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      61,
+      194,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -117,
+      5,
+      221,
+      324
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      78,
+      221,
+      324
+     ],
+     "top": [
+      199,
+      324,
+      199,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -100,
+      10,
+      248,
+      344
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      101,
+      248,
+      344
+     ],
+     "top": [
+      35,
+      324,
+      226,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      9,
+      248,
+      340
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      96,
+      248,
+      340
+     ],
+     "top": [
+      44,
+      324,
+      224,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -105,
+      8,
+      247,
+      335
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      90,
+      247,
+      335
+     ],
+     "top": [
+      179,
+      324,
+      221,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      2,
+      188,
+      326
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      60,
+      188,
+      314
+     ],
+     "top": [
+      8,
+      324,
+      32,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      2,
+      182,
+      326
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      56,
+      182,
+      310
+     ],
+     "top": [
+      8,
+      324,
+      30,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      2,
+      176,
+      326
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      52,
+      176,
+      306
+     ],
+     "top": [
+      8,
+      324,
+      30,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      0,
+      148,
+      325
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      23,
+      148,
+      284
+     ],
+     "top": [
+      -4,
+      324,
+      13,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      145,
+      325
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      19,
+      145,
+      281
+     ],
+     "top": [
+      -5,
+      324,
+      12,
+      325
+     ]
+    }
+   ]
+  },
+  "exchange": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/exchange/00.png",
+    "res://assets/fighters/chrome_fang/exchange/01.png",
+    "res://assets/fighters/chrome_fang/exchange/02.png",
+    "res://assets/fighters/chrome_fang/exchange/03.png",
+    "res://assets/fighters/chrome_fang/exchange/04.png",
+    "res://assets/fighters/chrome_fang/exchange/05.png",
+    "res://assets/fighters/chrome_fang/exchange/06.png",
+    "res://assets/fighters/chrome_fang/exchange/07.png",
+    "res://assets/fighters/chrome_fang/exchange/08.png",
+    "res://assets/fighters/chrome_fang/exchange/09.png",
+    "res://assets/fighters/chrome_fang/exchange/10.png",
+    "res://assets/fighters/chrome_fang/exchange/11.png",
+    "res://assets/fighters/chrome_fang/exchange/12.png",
+    "res://assets/fighters/chrome_fang/exchange/13.png",
+    "res://assets/fighters/chrome_fang/exchange/14.png",
+    "res://assets/fighters/chrome_fang/exchange/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "exchange",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      0,
+      52,
+      317
+     ],
+     "core": [
+      -48,
+      0,
+      52,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      -2,
+      75,
+      301
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      28,
+      75,
+      35
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      -1,
+      80,
+      296
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      29,
+      80,
+      40
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      0,
+      84,
+      292
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      292
+     ],
+     "front": [
+      72,
+      31,
+      84,
+      43
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      11,
+      164,
+      325
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      11,
+      164,
+      275
+     ],
+     "top": [
+      13,
+      324,
+      26,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -143,
+      0,
+      179,
+      330
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      235,
+      179,
+      319
+     ],
+     "top": [
+      43,
+      324,
+      68,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      -4,
+      189,
+      331
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      219,
+      189,
+      331
+     ],
+     "top": [
+      80,
+      324,
+      103,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      -2,
+      194,
+      326
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      203,
+      194,
+      326
+     ],
+     "top": [
+      110,
+      324,
+      122,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      -3,
+      193,
+      328
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      208,
+      193,
+      328
+     ],
+     "top": [
+      100,
+      324,
+      116,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      -4,
+      192,
+      329
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      213,
+      192,
+      329
+     ],
+     "top": [
+      89,
+      324,
+      110,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -144,
+      -1,
+      175,
+      337
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      236,
+      175,
+      334
+     ],
+     "top": [
+      52,
+      324,
+      82,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -142,
+      0,
+      171,
+      335
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      240,
+      171,
+      327
+     ],
+     "top": [
+      42,
+      324,
+      74,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -139,
+      2,
+      168,
+      336
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      3,
+      168,
+      277
+     ],
+     "top": [
+      34,
+      324,
+      65,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -148,
+      6,
+      151,
+      328
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      15,
+      151,
+      279
+     ],
+     "top": [
+      0,
+      324,
+      25,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      0,
+      145,
+      325
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      19,
+      145,
+      281
+     ],
+     "top": [
+      -5,
+      324,
+      12,
+      325
+     ]
+    }
+   ]
+  },
+  "reflect": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/reflect/00.png",
+    "res://assets/fighters/chrome_fang/reflect/01.png",
+    "res://assets/fighters/chrome_fang/reflect/02.png",
+    "res://assets/fighters/chrome_fang/reflect/03.png",
+    "res://assets/fighters/chrome_fang/reflect/04.png",
+    "res://assets/fighters/chrome_fang/reflect/05.png",
+    "res://assets/fighters/chrome_fang/reflect/06.png",
+    "res://assets/fighters/chrome_fang/reflect/07.png",
+    "res://assets/fighters/chrome_fang/reflect/08.png",
+    "res://assets/fighters/chrome_fang/reflect/09.png",
+    "res://assets/fighters/chrome_fang/reflect/10.png",
+    "res://assets/fighters/chrome_fang/reflect/11.png",
+    "res://assets/fighters/chrome_fang/reflect/12.png",
+    "res://assets/fighters/chrome_fang/reflect/13.png",
+    "res://assets/fighters/chrome_fang/reflect/14.png",
+    "res://assets/fighters/chrome_fang/reflect/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "reflect",
+   "boxes": [
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      50,
+      319
+     ],
+     "core": [
+      -49,
+      0,
+      50,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      65,
+      311
+     ],
+     "core": [
+      -49,
+      0,
+      59,
+      311
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      72,
+      310
+     ],
+     "core": [
+      -49,
+      0,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      281,
+      72,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      1,
+      80,
+      306
+     ],
+     "core": [
+      -50,
+      1,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      251,
+      80,
+      298
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      49,
+      321
+     ],
+     "core": [
+      -49,
+      0,
+      49,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      1,
+      55,
+      324
+     ],
+     "core": [
+      -59,
+      1,
+      55,
+      324
+     ],
+     "front": null,
+     "top": [
+      -30,
+      324,
+      -30,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      5,
+      60,
+      324
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      -62,
+      324,
+      -57,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -161,
+      -27,
+      116,
+      334
+     ],
+     "core": [
+      -59,
+      -23,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      60,
+      116,
+      106
+     ],
+     "top": [
+      28,
+      324,
+      50,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -161,
+      -24,
+      115,
+      332
+     ],
+     "core": [
+      -59,
+      -19,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      58,
+      115,
+      103
+     ],
+     "top": [
+      -82,
+      324,
+      59,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -162,
+      -23,
+      115,
+      328
+     ],
+     "core": [
+      -59,
+      -14,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      55,
+      115,
+      106
+     ],
+     "top": [
+      -77,
+      324,
+      68,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -160,
+      -17,
+      115,
+      325
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      42,
+      115,
+      312
+     ],
+     "top": [
+      -48,
+      324,
+      -38,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -160,
+      -14,
+      114,
+      324
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      39,
+      114,
+      307
+     ],
+     "top": [
+      -40,
+      324,
+      -38,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -160,
+      -11,
+      117,
+      325
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      36,
+      117,
+      303
+     ],
+     "top": [
+      -34,
+      324,
+      -23,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -156,
+      0,
+      148,
+      321
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      23,
+      148,
+      282
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -155,
+      1,
+      155,
+      320
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      19,
+      155,
+      278
+     ],
+     "top": null
+    }
+   ]
+  },
+  "surge": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/surge/00.png",
+    "res://assets/fighters/chrome_fang/surge/01.png",
+    "res://assets/fighters/chrome_fang/surge/02.png",
+    "res://assets/fighters/chrome_fang/surge/03.png",
+    "res://assets/fighters/chrome_fang/surge/04.png",
+    "res://assets/fighters/chrome_fang/surge/05.png",
+    "res://assets/fighters/chrome_fang/surge/06.png",
+    "res://assets/fighters/chrome_fang/surge/07.png",
+    "res://assets/fighters/chrome_fang/surge/08.png",
+    "res://assets/fighters/chrome_fang/surge/09.png",
+    "res://assets/fighters/chrome_fang/surge/10.png",
+    "res://assets/fighters/chrome_fang/surge/11.png",
+    "res://assets/fighters/chrome_fang/surge/12.png",
+    "res://assets/fighters/chrome_fang/surge/13.png",
+    "res://assets/fighters/chrome_fang/surge/14.png",
+    "res://assets/fighters/chrome_fang/surge/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": true,
+   "total": 34,
+   "desc": "surge",
+   "boxes": [
+    {
+     "bbox": [
+      -55,
+      0,
+      54,
+      350
+     ],
+     "core": [
+      -55,
+      0,
+      54,
+      350
+     ],
+     "front": null,
+     "top": [
+      -11,
+      324,
+      34,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -55,
+      0,
+      54,
+      352
+     ],
+     "core": [
+      -55,
+      0,
+      54,
+      352
+     ],
+     "front": null,
+     "top": [
+      -11,
+      324,
+      34,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      0,
+      56,
+      364
+     ],
+     "core": [
+      -56,
+      0,
+      56,
+      364
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      36,
+      364
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      0,
+      56,
+      366
+     ],
+     "core": [
+      -56,
+      0,
+      56,
+      366
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      36,
+      366
+     ]
+    },
+    {
+     "bbox": [
+      -57,
+      1,
+      57,
+      369
+     ],
+     "core": [
+      -57,
+      1,
+      57,
+      369
+     ],
+     "front": null,
+     "top": [
+      -16,
+      324,
+      36,
+      369
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      0,
+      57,
+      378
+     ],
+     "core": [
+      -58,
+      0,
+      57,
+      378
+     ],
+     "front": null,
+     "top": [
+      -22,
+      324,
+      35,
+      378
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      0,
+      57,
+      380
+     ],
+     "core": [
+      -58,
+      0,
+      57,
+      380
+     ],
+     "front": null,
+     "top": [
+      -25,
+      324,
+      35,
+      380
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      0,
+      57,
+      380
+     ],
+     "core": [
+      -58,
+      0,
+      57,
+      380
+     ],
+     "front": null,
+     "top": [
+      -25,
+      324,
+      35,
+      380
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      0,
+      59,
+      377
+     ],
+     "core": [
+      -58,
+      0,
+      59,
+      377
+     ],
+     "front": null,
+     "top": [
+      -23,
+      324,
+      36,
+      377
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      0,
+      58,
+      376
+     ],
+     "core": [
+      -58,
+      0,
+      58,
+      376
+     ],
+     "front": null,
+     "top": [
+      -23,
+      324,
+      36,
+      376
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      0,
+      58,
+      375
+     ],
+     "core": [
+      -58,
+      0,
+      58,
+      375
+     ],
+     "front": null,
+     "top": [
+      -20,
+      324,
+      36,
+      375
+     ]
+    },
+    {
+     "bbox": [
+      -57,
+      1,
+      57,
+      367
+     ],
+     "core": [
+      -57,
+      1,
+      57,
+      367
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      36,
+      367
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      0,
+      56,
+      365
+     ],
+     "core": [
+      -56,
+      0,
+      56,
+      365
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      36,
+      365
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      0,
+      56,
+      363
+     ],
+     "core": [
+      -56,
+      0,
+      56,
+      363
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      36,
+      363
+     ]
+    },
+    {
+     "bbox": [
+      -55,
+      0,
+      54,
+      352
+     ],
+     "core": [
+      -55,
+      0,
+      54,
+      352
+     ],
+     "front": null,
+     "top": [
+      -11,
+      324,
+      34,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -55,
+      0,
+      54,
+      350
+     ],
+     "core": [
+      -55,
+      0,
+      54,
+      350
+     ],
+     "front": null,
+     "top": [
+      -11,
+      324,
+      34,
+      350
+     ]
+    }
+   ]
+  },
+  "jump_forward": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/jump_forward/00.png",
+    "res://assets/fighters/chrome_fang/jump_forward/01.png",
+    "res://assets/fighters/chrome_fang/jump_forward/02.png",
+    "res://assets/fighters/chrome_fang/jump_forward/03.png",
+    "res://assets/fighters/chrome_fang/jump_forward/04.png",
+    "res://assets/fighters/chrome_fang/jump_forward/05.png",
+    "res://assets/fighters/chrome_fang/jump_forward/06.png",
+    "res://assets/fighters/chrome_fang/jump_forward/07.png",
+    "res://assets/fighters/chrome_fang/jump_forward/08.png",
+    "res://assets/fighters/chrome_fang/jump_forward/09.png",
+    "res://assets/fighters/chrome_fang/jump_forward/10.png",
+    "res://assets/fighters/chrome_fang/jump_forward/11.png",
+    "res://assets/fighters/chrome_fang/jump_forward/12.png",
+    "res://assets/fighters/chrome_fang/jump_forward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "Forward jump: lean, front flip at the apex, braking landing",
+   "boxes": [
+    {
+     "bbox": [
+      -54,
+      24,
+      49,
+      331
+     ],
+     "core": [
+      -54,
+      24,
+      49,
+      331
+     ],
+     "front": null,
+     "top": [
+      10,
+      324,
+      39,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      50,
+      70,
+      342
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      342
+     ],
+     "front": null,
+     "top": [
+      33,
+      324,
+      70,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -76,
+      71,
+      92,
+      345
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      268,
+      92,
+      344
+     ],
+     "top": [
+      45,
+      324,
+      91,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -87,
+      88,
+      110,
+      284
+     ],
+     "core": [
+      -59,
+      88,
+      59,
+      274
+     ],
+     "front": [
+      72,
+      214,
+      110,
+      284
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      169,
+      128,
+      289
+     ],
+     "core": [
+      -59,
+      180,
+      59,
+      289
+     ],
+     "front": [
+      72,
+      169,
+      128,
+      241
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -39,
+      107,
+      65,
+      349
+     ],
+     "core": [
+      -39,
+      107,
+      59,
+      349
+     ],
+     "front": null,
+     "top": [
+      -27,
+      324,
+      50,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -114,
+      179,
+      129,
+      280
+     ],
+     "core": [
+      -59,
+      180,
+      59,
+      275
+     ],
+     "front": [
+      72,
+      185,
+      129,
+      280
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      101,
+      97,
+      335
+     ],
+     "core": [
+      -50,
+      101,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      130,
+      97,
+      190
+     ],
+     "top": [
+      -44,
+      324,
+      -7,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -55,
+      79,
+      65,
+      374
+     ],
+     "core": [
+      -55,
+      79,
+      59,
+      374
+     ],
+     "front": null,
+     "top": [
+      -1,
+      324,
+      65,
+      374
+     ]
+    },
+    {
+     "bbox": [
+      -39,
+      60,
+      68,
+      372
+     ],
+     "core": [
+      -39,
+      60,
+      59,
+      372
+     ],
+     "front": null,
+     "top": [
+      -31,
+      324,
+      16,
+      372
+     ]
+    },
+    {
+     "bbox": [
+      -49,
+      37,
+      73,
+      347
+     ],
+     "core": [
+      -49,
+      37,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      66,
+      73,
+      69
+     ],
+     "top": [
+      -39,
+      324,
+      0,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      6,
+      72,
+      309
+     ],
+     "core": [
+      -58,
+      6,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      39,
+      72,
+      39
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      54,
+      237
+     ],
+     "core": [
+      -49,
+      0,
+      54,
+      237
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      315
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      315
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "jump_backward": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/jump_backward/00.png",
+    "res://assets/fighters/chrome_fang/jump_backward/01.png",
+    "res://assets/fighters/chrome_fang/jump_backward/02.png",
+    "res://assets/fighters/chrome_fang/jump_backward/03.png",
+    "res://assets/fighters/chrome_fang/jump_backward/04.png",
+    "res://assets/fighters/chrome_fang/jump_backward/05.png",
+    "res://assets/fighters/chrome_fang/jump_backward/06.png",
+    "res://assets/fighters/chrome_fang/jump_backward/07.png",
+    "res://assets/fighters/chrome_fang/jump_backward/08.png",
+    "res://assets/fighters/chrome_fang/jump_backward/09.png",
+    "res://assets/fighters/chrome_fang/jump_backward/10.png",
+    "res://assets/fighters/chrome_fang/jump_backward/11.png",
+    "res://assets/fighters/chrome_fang/jump_backward/12.png",
+    "res://assets/fighters/chrome_fang/jump_backward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "Back jump: legs forward, backflip at the apex, settling landing",
+   "boxes": [
+    {
+     "bbox": [
+      -48,
+      25,
+      58,
+      333
+     ],
+     "core": [
+      -48,
+      25,
+      58,
+      333
+     ],
+     "front": null,
+     "top": [
+      -33,
+      324,
+      0,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -67,
+      49,
+      73,
+      347
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      83,
+      73,
+      86
+     ],
+     "top": [
+      -59,
+      324,
+      -19,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -83,
+      72,
+      85,
+      352
+     ],
+     "core": [
+      -59,
+      72,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      107,
+      85,
+      119
+     ],
+     "top": [
+      -82,
+      324,
+      -41,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      87,
+      92,
+      285
+     ],
+     "core": [
+      -59,
+      87,
+      59,
+      266
+     ],
+     "front": [
+      72,
+      110,
+      92,
+      151
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -133,
+      175,
+      107,
+      297
+     ],
+     "core": [
+      -59,
+      179,
+      59,
+      284
+     ],
+     "front": [
+      72,
+      219,
+      107,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      106,
+      37,
+      350
+     ],
+     "core": [
+      -59,
+      106,
+      37,
+      350
+     ],
+     "front": null,
+     "top": [
+      -65,
+      324,
+      12,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -129,
+      178,
+      112,
+      282
+     ],
+     "core": [
+      -59,
+      178,
+      59,
+      282
+     ],
+     "front": [
+      72,
+      188,
+      112,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -89,
+      103,
+      60,
+      329
+     ],
+     "core": [
+      -59,
+      103,
+      59,
+      329
+     ],
+     "front": null,
+     "top": [
+      26,
+      324,
+      48,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      79,
+      61,
+      380
+     ],
+     "core": [
+      -59,
+      79,
+      59,
+      380
+     ],
+     "front": null,
+     "top": [
+      -59,
+      324,
+      -1,
+      380
+     ]
+    },
+    {
+     "bbox": [
+      -57,
+      60,
+      42,
+      373
+     ],
+     "core": [
+      -57,
+      60,
+      42,
+      373
+     ],
+     "front": null,
+     "top": [
+      -26,
+      324,
+      28,
+      373
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      36,
+      45,
+      347
+     ],
+     "core": [
+      -58,
+      36,
+      45,
+      347
+     ],
+     "front": null,
+     "top": [
+      3,
+      324,
+      40,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -57,
+      6,
+      50,
+      309
+     ],
+     "core": [
+      -57,
+      6,
+      50,
+      309
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -55,
+      0,
+      49,
+      235
+     ],
+     "core": [
+      -55,
+      0,
+      49,
+      235
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      0,
+      46,
+      315
+     ],
+     "core": [
+      -52,
+      0,
+      46,
+      315
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_hit_light": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/air_hit_light/00.png",
+    "res://assets/fighters/chrome_fang/air_hit_light/01.png",
+    "res://assets/fighters/chrome_fang/air_hit_light/02.png",
+    "res://assets/fighters/chrome_fang/air_hit_light/03.png",
+    "res://assets/fighters/chrome_fang/air_hit_light/04.png",
+    "res://assets/fighters/chrome_fang/air_hit_light/05.png",
+    "res://assets/fighters/chrome_fang/air_hit_light/06.png",
+    "res://assets/fighters/chrome_fang/air_hit_light/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -62,
+      50,
+      45,
+      352
+     ],
+     "core": [
+      -59,
+      50,
+      45,
+      352
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      44,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      59,
+      56,
+      335
+     ],
+     "core": [
+      -59,
+      59,
+      56,
+      335
+     ],
+     "front": null,
+     "top": [
+      18,
+      324,
+      54,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      66,
+      213,
+      331
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      211,
+      213,
+      308
+     ],
+     "top": [
+      -26,
+      324,
+      4,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      65,
+      202,
+      344
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      232,
+      202,
+      332
+     ],
+     "top": [
+      -44,
+      324,
+      83,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      58,
+      194,
+      347
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      243,
+      194,
+      343
+     ],
+     "top": [
+      -53,
+      324,
+      75,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -115,
+      51,
+      185,
+      354
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      354
+     ],
+     "front": [
+      72,
+      252,
+      185,
+      321
+     ],
+     "top": [
+      -53,
+      324,
+      66,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -47,
+      48,
+      48,
+      359
+     ],
+     "core": [
+      -47,
+      48,
+      48,
+      359
+     ],
+     "front": null,
+     "top": [
+      -19,
+      324,
+      23,
+      359
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      50,
+      45,
+      355
+     ],
+     "core": [
+      -56,
+      50,
+      45,
+      355
+     ],
+     "front": null,
+     "top": [
+      -6,
+      324,
+      36,
+      355
+     ]
+    }
+   ],
+   "desc": "Airborne light pop. Drawn hit pose, not a spun sprite",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_hit_heavy": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/air_hit_heavy/00.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/01.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/02.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/03.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/04.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/05.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/06.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/07.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/08.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/09.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/10.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/11.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/12.png",
+    "res://assets/fighters/chrome_fang/air_hit_heavy/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -64,
+      55,
+      49,
+      342
+     ],
+     "core": [
+      -59,
+      55,
+      49,
+      342
+     ],
+     "front": null,
+     "top": [
+      11,
+      324,
+      49,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      65,
+      60,
+      326
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      27,
+      324,
+      43,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      75,
+      65,
+      320
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      79,
+      54,
+      337
+     ],
+     "core": [
+      -59,
+      79,
+      54,
+      337
+     ],
+     "front": null,
+     "top": [
+      18,
+      324,
+      52,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      78,
+      193,
+      344
+     ],
+     "core": [
+      -59,
+      78,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      248,
+      193,
+      333
+     ],
+     "top": [
+      -49,
+      324,
+      74,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -111,
+      72,
+      166,
+      362
+     ],
+     "core": [
+      -59,
+      72,
+      59,
+      362
+     ],
+     "front": [
+      72,
+      276,
+      166,
+      349
+     ],
+     "top": [
+      -64,
+      324,
+      166,
+      362
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      67,
+      153,
+      355
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      355
+     ],
+     "front": [
+      72,
+      160,
+      153,
+      354
+     ],
+     "top": [
+      -68,
+      324,
+      153,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -111,
+      73,
+      163,
+      353
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      353
+     ],
+     "front": [
+      72,
+      271,
+      163,
+      345
+     ],
+     "top": [
+      -66,
+      324,
+      163,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      78,
+      190,
+      339
+     ],
+     "core": [
+      -59,
+      78,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      248,
+      190,
+      305
+     ],
+     "top": [
+      -49,
+      324,
+      70,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      75,
+      205,
+      330
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      226,
+      205,
+      318
+     ],
+     "top": [
+      -37,
+      324,
+      -6,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      68,
+      59,
+      325
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      30,
+      324,
+      38,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      61,
+      48,
+      337
+     ],
+     "core": [
+      -59,
+      61,
+      48,
+      337
+     ],
+     "front": null,
+     "top": [
+      10,
+      324,
+      47,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      56,
+      45,
+      348
+     ],
+     "core": [
+      -56,
+      56,
+      45,
+      348
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      36,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      58,
+      44,
+      343
+     ],
+     "core": [
+      -58,
+      58,
+      44,
+      343
+     ],
+     "front": null,
+     "top": [
+      1,
+      324,
+      39,
+      343
+     ]
+    }
+   ],
+   "desc": "Launched crumple. Drawn fold, not a rotating board",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_tumble": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/air_tumble/00.png",
+    "res://assets/fighters/chrome_fang/air_tumble/01.png",
+    "res://assets/fighters/chrome_fang/air_tumble/02.png",
+    "res://assets/fighters/chrome_fang/air_tumble/03.png",
+    "res://assets/fighters/chrome_fang/air_tumble/04.png",
+    "res://assets/fighters/chrome_fang/air_tumble/05.png",
+    "res://assets/fighters/chrome_fang/air_tumble/06.png",
+    "res://assets/fighters/chrome_fang/air_tumble/07.png",
+    "res://assets/fighters/chrome_fang/air_tumble/08.png",
+    "res://assets/fighters/chrome_fang/air_tumble/09.png",
+    "res://assets/fighters/chrome_fang/air_tumble/10.png",
+    "res://assets/fighters/chrome_fang/air_tumble/11.png",
+    "res://assets/fighters/chrome_fang/air_tumble/12.png",
+    "res://assets/fighters/chrome_fang/air_tumble/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -61,
+      62,
+      45,
+      344
+     ],
+     "core": [
+      -59,
+      62,
+      45,
+      344
+     ],
+     "front": null,
+     "top": [
+      6,
+      324,
+      42,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      69,
+      58,
+      325
+     ],
+     "core": [
+      -59,
+      69,
+      58,
+      325
+     ],
+     "front": null,
+     "top": [
+      30,
+      324,
+      41,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      78,
+      49,
+      331
+     ],
+     "core": [
+      -59,
+      78,
+      49,
+      331
+     ],
+     "front": null,
+     "top": [
+      13,
+      324,
+      42,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -51,
+      76,
+      44,
+      348
+     ],
+     "core": [
+      -51,
+      76,
+      44,
+      348
+     ],
+     "front": null,
+     "top": [
+      -10,
+      324,
+      30,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      67,
+      157,
+      347
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      270,
+      157,
+      344
+     ],
+     "top": [
+      -55,
+      324,
+      157,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      63,
+      140,
+      346
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      158,
+      140,
+      346
+     ],
+     "top": [
+      3,
+      324,
+      140,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -110,
+      71,
+      164,
+      339
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      261,
+      164,
+      332
+     ],
+     "top": [
+      16,
+      324,
+      164,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -120,
+      79,
+      194,
+      328
+     ],
+     "core": [
+      -59,
+      79,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      241,
+      194,
+      296
+     ],
+     "top": [
+      -47,
+      324,
+      68,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      75,
+      209,
+      331
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      221,
+      209,
+      314
+     ],
+     "top": [
+      -35,
+      324,
+      -4,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -123,
+      68,
+      200,
+      334
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      231,
+      200,
+      322
+     ],
+     "top": [
+      -39,
+      324,
+      69,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -45,
+      62,
+      51,
+      343
+     ],
+     "core": [
+      -45,
+      62,
+      51,
+      343
+     ],
+     "front": null,
+     "top": [
+      -19,
+      324,
+      17,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -45,
+      69,
+      64,
+      335
+     ],
+     "core": [
+      -45,
+      69,
+      59,
+      335
+     ],
+     "front": null,
+     "top": [
+      -36,
+      324,
+      0,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -47,
+      66,
+      47,
+      340
+     ],
+     "core": [
+      -47,
+      66,
+      47,
+      340
+     ],
+     "front": null,
+     "top": [
+      -14,
+      324,
+      21,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      64,
+      45,
+      342
+     ],
+     "core": [
+      -59,
+      64,
+      45,
+      342
+     ],
+     "front": null,
+     "top": [
+      1,
+      324,
+      39,
+      342
+     ]
+    }
+   ],
+   "desc": "Looping ragdoll. New crumpled pose each cel",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "thrown": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/thrown/00.png",
+    "res://assets/fighters/chrome_fang/thrown/01.png",
+    "res://assets/fighters/chrome_fang/thrown/02.png",
+    "res://assets/fighters/chrome_fang/thrown/03.png",
+    "res://assets/fighters/chrome_fang/thrown/04.png",
+    "res://assets/fighters/chrome_fang/thrown/05.png",
+    "res://assets/fighters/chrome_fang/thrown/06.png",
+    "res://assets/fighters/chrome_fang/thrown/07.png",
+    "res://assets/fighters/chrome_fang/thrown/08.png",
+    "res://assets/fighters/chrome_fang/thrown/09.png",
+    "res://assets/fighters/chrome_fang/thrown/10.png",
+    "res://assets/fighters/chrome_fang/thrown/11.png",
+    "res://assets/fighters/chrome_fang/thrown/12.png",
+    "res://assets/fighters/chrome_fang/thrown/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -64,
+      53,
+      49,
+      340
+     ],
+     "core": [
+      -59,
+      53,
+      49,
+      340
+     ],
+     "front": null,
+     "top": [
+      11,
+      324,
+      49,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      63,
+      60,
+      324
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      31,
+      324,
+      35,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      73,
+      61,
+      320
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      79,
+      44,
+      343
+     ],
+     "core": [
+      -59,
+      79,
+      44,
+      343
+     ],
+     "front": null,
+     "top": [
+      6,
+      324,
+      42,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -111,
+      75,
+      170,
+      352
+     ],
+     "core": [
+      -59,
+      75,
+      59,
+      352
+     ],
+     "front": [
+      72,
+      267,
+      170,
+      335
+     ],
+     "top": [
+      -60,
+      324,
+      170,
+      352
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      66,
+      145,
+      346
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      159,
+      145,
+      346
+     ],
+     "top": [
+      3,
+      324,
+      145,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      71,
+      153,
+      342
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      270,
+      153,
+      342
+     ],
+     "top": [
+      8,
+      324,
+      153,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -117,
+      77,
+      188,
+      328
+     ],
+     "core": [
+      -59,
+      77,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      243,
+      188,
+      301
+     ],
+     "top": [
+      -40,
+      324,
+      63,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      73,
+      205,
+      328
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      224,
+      205,
+      316
+     ],
+     "top": [
+      -36,
+      324,
+      -9,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      65,
+      211,
+      331
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      219,
+      211,
+      316
+     ],
+     "top": [
+      -34,
+      324,
+      -1,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      58,
+      45,
+      336
+     ],
+     "core": [
+      -59,
+      58,
+      45,
+      336
+     ],
+     "front": null,
+     "top": [
+      1,
+      324,
+      38,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -47,
+      54,
+      47,
+      341
+     ],
+     "core": [
+      -47,
+      54,
+      47,
+      341
+     ],
+     "front": null,
+     "top": [
+      -14,
+      324,
+      21,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -55,
+      56,
+      45,
+      335
+     ],
+     "core": [
+      -55,
+      56,
+      45,
+      335
+     ],
+     "front": null,
+     "top": [
+      -1,
+      324,
+      33,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      54,
+      45,
+      337
+     ],
+     "core": [
+      -59,
+      54,
+      45,
+      337
+     ],
+     "front": null,
+     "top": [
+      7,
+      324,
+      43,
+      337
+     ]
+    }
+   ],
+   "desc": "Thrown tumble. Drawn victim poses",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "thrown_up": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/thrown_up/00.png",
+    "res://assets/fighters/chrome_fang/thrown_up/01.png",
+    "res://assets/fighters/chrome_fang/thrown_up/02.png",
+    "res://assets/fighters/chrome_fang/thrown_up/03.png",
+    "res://assets/fighters/chrome_fang/thrown_up/04.png",
+    "res://assets/fighters/chrome_fang/thrown_up/05.png",
+    "res://assets/fighters/chrome_fang/thrown_up/06.png",
+    "res://assets/fighters/chrome_fang/thrown_up/07.png",
+    "res://assets/fighters/chrome_fang/thrown_up/08.png",
+    "res://assets/fighters/chrome_fang/thrown_up/09.png",
+    "res://assets/fighters/chrome_fang/thrown_up/10.png",
+    "res://assets/fighters/chrome_fang/thrown_up/11.png",
+    "res://assets/fighters/chrome_fang/thrown_up/12.png",
+    "res://assets/fighters/chrome_fang/thrown_up/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -43,
+      51,
+      62,
+      401
+     ],
+     "core": [
+      -43,
+      51,
+      59,
+      401
+     ],
+     "front": null,
+     "top": [
+      -43,
+      324,
+      13,
+      401
+     ]
+    },
+    {
+     "bbox": [
+      -43,
+      44,
+      53,
+      385
+     ],
+     "core": [
+      -43,
+      44,
+      53,
+      385
+     ],
+     "front": null,
+     "top": [
+      -35,
+      324,
+      17,
+      385
+     ]
+    },
+    {
+     "bbox": [
+      -43,
+      52,
+      49,
+      390
+     ],
+     "core": [
+      -43,
+      52,
+      49,
+      390
+     ],
+     "front": null,
+     "top": [
+      -36,
+      324,
+      17,
+      390
+     ]
+    },
+    {
+     "bbox": [
+      -51,
+      58,
+      45,
+      388
+     ],
+     "core": [
+      -51,
+      58,
+      45,
+      388
+     ],
+     "front": null,
+     "top": [
+      -27,
+      324,
+      30,
+      388
+     ]
+    },
+    {
+     "bbox": [
+      -126,
+      84,
+      207,
+      370
+     ],
+     "core": [
+      -59,
+      84,
+      59,
+      370
+     ],
+     "front": [
+      72,
+      254,
+      207,
+      359
+     ],
+     "top": [
+      -62,
+      324,
+      88,
+      370
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      80,
+      215,
+      347
+     ],
+     "core": [
+      -59,
+      80,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      229,
+      215,
+      326
+     ],
+     "top": [
+      -43,
+      324,
+      83,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -125,
+      78,
+      203,
+      338
+     ],
+     "core": [
+      -59,
+      78,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      236,
+      203,
+      326
+     ],
+     "top": [
+      -40,
+      324,
+      79,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -116,
+      74,
+      185,
+      346
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      254,
+      185,
+      320
+     ],
+     "top": [
+      -55,
+      324,
+      63,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -111,
+      67,
+      162,
+      359
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      359
+     ],
+     "front": [
+      72,
+      275,
+      162,
+      351
+     ],
+     "top": [
+      -68,
+      324,
+      162,
+      359
+     ]
+    },
+    {
+     "bbox": [
+      -107,
+      60,
+      151,
+      366
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      366
+     ],
+     "front": [
+      72,
+      160,
+      151,
+      364
+     ],
+     "top": [
+      -74,
+      324,
+      151,
+      366
+     ]
+    },
+    {
+     "bbox": [
+      -41,
+      58,
+      56,
+      377
+     ],
+     "core": [
+      -41,
+      58,
+      56,
+      377
+     ],
+     "front": null,
+     "top": [
+      -36,
+      324,
+      13,
+      377
+     ]
+    },
+    {
+     "bbox": [
+      -54,
+      56,
+      45,
+      388
+     ],
+     "core": [
+      -54,
+      56,
+      45,
+      388
+     ],
+     "front": null,
+     "top": [
+      -28,
+      324,
+      32,
+      388
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      53,
+      45,
+      376
+     ],
+     "core": [
+      -59,
+      53,
+      45,
+      376
+     ],
+     "front": null,
+     "top": [
+      -18,
+      324,
+      42,
+      376
+     ]
+    },
+    {
+     "bbox": [
+      -56,
+      56,
+      45,
+      386
+     ],
+     "core": [
+      -56,
+      56,
+      45,
+      386
+     ],
+     "front": null,
+     "top": [
+      -24,
+      324,
+      37,
+      386
+     ]
+    }
+   ],
+   "desc": "Straight-up launch. Feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "grabbed": {
+   "frames": [
+    "res://assets/fighters/chrome_fang/grabbed/00.png",
+    "res://assets/fighters/chrome_fang/grabbed/01.png",
+    "res://assets/fighters/chrome_fang/grabbed/02.png",
+    "res://assets/fighters/chrome_fang/grabbed/03.png",
+    "res://assets/fighters/chrome_fang/grabbed/04.png",
+    "res://assets/fighters/chrome_fang/grabbed/05.png",
+    "res://assets/fighters/chrome_fang/grabbed/06.png",
+    "res://assets/fighters/chrome_fang/grabbed/07.png",
+    "res://assets/fighters/chrome_fang/grabbed/08.png",
+    "res://assets/fighters/chrome_fang/grabbed/09.png",
+    "res://assets/fighters/chrome_fang/grabbed/10.png",
+    "res://assets/fighters/chrome_fang/grabbed/11.png",
+    "res://assets/fighters/chrome_fang/grabbed/12.png",
+    "res://assets/fighters/chrome_fang/grabbed/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -57,
+      7,
+      46,
+      312
+     ],
+     "core": [
+      -57,
+      7,
+      46,
+      312
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      15,
+      46,
+      305
+     ],
+     "core": [
+      -59,
+      15,
+      46,
+      305
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      26,
+      48,
+      304
+     ],
+     "core": [
+      -59,
+      26,
+      48,
+      304
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      39,
+      46,
+      313
+     ],
+     "core": [
+      -59,
+      39,
+      46,
+      313
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      50,
+      46,
+      322
+     ],
+     "core": [
+      -53,
+      50,
+      46,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      56,
+      50,
+      335
+     ],
+     "core": [
+      -45,
+      56,
+      50,
+      335
+     ],
+     "front": null,
+     "top": [
+      -19,
+      324,
+      15,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -39,
+      60,
+      58,
+      332
+     ],
+     "core": [
+      -39,
+      60,
+      58,
+      332
+     ],
+     "front": null,
+     "top": [
+      -26,
+      324,
+      6,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -43,
+      61,
+      54,
+      326
+     ],
+     "core": [
+      -43,
+      61,
+      54,
+      326
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      3,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -53,
+      58,
+      45,
+      329
+     ],
+     "core": [
+      -53,
+      58,
+      45,
+      329
+     ],
+     "front": null,
+     "top": [
+      -3,
+      324,
+      22,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      54,
+      45,
+      329
+     ],
+     "core": [
+      -58,
+      54,
+      45,
+      329
+     ],
+     "front": null,
+     "top": [
+      5,
+      324,
+      32,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -55,
+      50,
+      44,
+      330
+     ],
+     "core": [
+      -55,
+      50,
+      44,
+      330
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      30,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -50,
+      46,
+      45,
+      335
+     ],
+     "core": [
+      -50,
+      46,
+      45,
+      335
+     ],
+     "front": null,
+     "top": [
+      -9,
+      324,
+      25,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -47,
+      48,
+      47,
+      328
+     ],
+     "core": [
+      -47,
+      48,
+      47,
+      328
+     ],
+     "front": null,
+     "top": [
+      -10,
+      324,
+      17,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -53,
+      44,
+      46,
+      331
+     ],
+     "core": [
+      -53,
+      44,
+      46,
+      331
+     ],
+     "front": null,
+     "top": [
+      -3,
+      324,
+      27,
+      331
+     ]
+    }
+   ],
+   "desc": "Held in a grab. Lifted, struggling, feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  }
+ },
+ "specials": [
+  {
+   "clip": "blade_slice",
+   "name": "Blade Slice",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "low_caliber",
+   "name": "Low Caliber",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "chrome_hook",
+   "name": "Chrome Hook",
+   "command": "236H",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "grab",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "sky_slice",
+   "name": "Sky Slice",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 8,
+   "recovery": 20,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7
+  },
+  {
+   "clip": "cyber_drift",
+   "name": "Cyber Drift",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 8,
+   "active": 0,
+   "recovery": 16,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8
+  },
+  {
+   "clip": "shield_module",
+   "name": "Shield Module",
+   "command": "214M",
+   "tier": "regular",
+   "startup": 1,
+   "active": 12,
+   "recovery": 18,
+   "kind": "parry",
+   "air_only": false,
+   "tele_at": 1
+  },
+  {
+   "clip": "no_heart",
+   "name": "No Heart",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "buff",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "the_slaughter",
+   "name": "The Slaughter",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "the_core_dump",
+   "name": "The Core Dump",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 32,
+   "active": 12,
+   "recovery": 10,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 32
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 5,
+   "active": 4,
+   "recovery": 12,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 7,
+   "active": 4,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 10,
+   "active": 5,
+   "recovery": 16,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 8,
+   "active": 4,
+   "recovery": 16,
+   "level": "low",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 10,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 4,
+   "active": 6,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 8,
+   "active": 8,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5M": {
+   "clip": "elbow",
+   "startup": 5,
+   "active": 4,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "2M": {
+   "clip": "uppercut",
+   "startup": 7,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "M"
+  }
+ },
+ "fx": {},
+ "style": {
+  "name": "Cold Edge",
+  "cost": 500,
+  "steps": [
+   "blade_slice",
+   "cyber_drift",
+   "sky_slice"
+  ]
+ },
+ "portrait": {
+  "x": 183,
+  "y": 86,
+  "s": 148
+ },
+ "generated": true,
+ "size_locked": true,
+ "generated_cels": true
+}

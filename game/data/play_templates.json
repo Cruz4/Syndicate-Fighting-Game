@@ -1,0 +1,289 @@
+{
+  "body_template_id": "approved_biped_standard",
+  "off_creator": [
+    "commodious_spells",
+    "ill_mask"
+  ],
+  "templates": [
+    {
+      "id": "nocturne",
+      "class": "Rushdown",
+      "blurb": "Fast and light. Stays in your face. Low health, high speed.",
+      "stat_range": {
+        "STR": [
+          2,
+          4
+        ],
+        "SPD": [
+          4,
+          5
+        ],
+        "DEF": [
+          1,
+          3
+        ],
+        "TECH": [
+          2,
+          4
+        ]
+      },
+      "stat_budget": [
+        12,
+        14
+      ],
+      "keywords": "fast quick agile ninja assassin speed swift rush claw sprint stalker shadow"
+    },
+    {
+      "id": "redline",
+      "class": "Rekka",
+      "blurb": "Long strings and follow-ups. Technique and speed, not armor.",
+      "stat_range": {
+        "STR": [
+          2,
+          4
+        ],
+        "SPD": [
+          4,
+          5
+        ],
+        "DEF": [
+          1,
+          3
+        ],
+        "TECH": [
+          3,
+          5
+        ]
+      },
+      "stat_budget": [
+        13,
+        15
+      ],
+      "keywords": "combo flurry relentless chain racer rapid striker martial barrage blades"
+    },
+    {
+      "id": "pink_noir",
+      "class": "Mixup",
+      "blurb": "Feints and cross-ups. Very fast, easy to open, light when hit.",
+      "stat_range": {
+        "STR": [
+          1,
+          3
+        ],
+        "SPD": [
+          4,
+          5
+        ],
+        "DEF": [
+          1,
+          3
+        ],
+        "TECH": [
+          3,
+          5
+        ]
+      },
+      "stat_budget": [
+        12,
+        14
+      ],
+      "keywords": "trick illusion deceive charm magic magician cross-up feint clown phantom thief jester mirage"
+    },
+    {
+      "id": "silent_verse",
+      "class": "Counter",
+      "blurb": "Footsies and whiff punishes. Even stats, a step of speed.",
+      "stat_range": {
+        "STR": [
+          2,
+          4
+        ],
+        "SPD": [
+          3,
+          5
+        ],
+        "DEF": [
+          2,
+          4
+        ],
+        "TECH": [
+          3,
+          5
+        ]
+      },
+      "stat_budget": [
+        13,
+        15
+      ],
+      "keywords": "counter parry calm poet duelist samurai patient monk defensive wait punish"
+    },
+    {
+      "id": "byte_brawler",
+      "class": "Zoner",
+      "blurb": "Keeps them out. High technique, low strength.",
+      "stat_range": {
+        "STR": [
+          1,
+          3
+        ],
+        "SPD": [
+          3,
+          5
+        ],
+        "DEF": [
+          1,
+          3
+        ],
+        "TECH": [
+          4,
+          5
+        ]
+      },
+      "stat_budget": [
+        12,
+        14
+      ],
+      "keywords": "ranged shoot gun archer projectile hacker mage wizard cannon bow laser energy sorcerer"
+    },
+    {
+      "id": "tidal_captain",
+      "class": "Trapper",
+      "blurb": "Setups and traps. Technique over power.",
+      "stat_range": {
+        "STR": [
+          1,
+          3
+        ],
+        "SPD": [
+          3,
+          5
+        ],
+        "DEF": [
+          1,
+          3
+        ],
+        "TECH": [
+          4,
+          5
+        ]
+      },
+      "stat_budget": [
+        12,
+        14
+      ],
+      "keywords": "trap pirate net snare mine spider web setup tide rope hook captain"
+    },
+    {
+      "id": "sauce_boss",
+      "class": "Grappler",
+      "blurb": "Command grabs and heavy damage. Slow walk, hard hits.",
+      "stat_range": {
+        "STR": [
+          3,
+          5
+        ],
+        "SPD": [
+          1,
+          3
+        ],
+        "DEF": [
+          3,
+          5
+        ],
+        "TECH": [
+          2,
+          4
+        ]
+      },
+      "stat_budget": [
+        12,
+        14
+      ],
+      "keywords": "grab wrestler throw slam chef bruiser strongman hold brawny"
+    },
+    {
+      "id": "iron_bastion",
+      "class": "Juggernaut",
+      "blurb": "Heavy and sturdy. Slow, hits hard, takes a lot.",
+      "stat_range": {
+        "STR": [
+          4,
+          5
+        ],
+        "SPD": [
+          1,
+          3
+        ],
+        "DEF": [
+          4,
+          5
+        ],
+        "TECH": [
+          1,
+          2
+        ]
+      },
+      "stat_budget": [
+        12,
+        14
+      ],
+      "keywords": "giant armor armour tank heavy golem knight fortress huge stone robot titan"
+    },
+    {
+      "id": "chrome_fang",
+      "class": "Sentinel",
+      "blurb": "Midrange pokes. Controls space and punishes steps.",
+      "stat_range": {
+        "STR": [
+          3,
+          5
+        ],
+        "SPD": [
+          2,
+          4
+        ],
+        "DEF": [
+          2,
+          4
+        ],
+        "TECH": [
+          2,
+          4
+        ]
+      },
+      "stat_budget": [
+        12,
+        14
+      ],
+      "keywords": "guard sentinel wolf fang poke spear lancer keeper hound beast watcher"
+    },
+    {
+      "id": "bass_riot",
+      "class": "Pressure",
+      "blurb": "Plus frames and frame traps. Stays on you after the first hit.",
+      "stat_range": {
+        "STR": [
+          2,
+          4
+        ],
+        "SPD": [
+          3,
+          5
+        ],
+        "DEF": [
+          1,
+          3
+        ],
+        "TECH": [
+          3,
+          5
+        ]
+      },
+      "stat_budget": [
+        12,
+        14
+      ],
+      "keywords": "pressure rock riot loud music aggressive punk gang drummer thug"
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+{
+ "id": "homie_6b04f8",
+ "name": "Homie 6B04F8",
+ "identity": "",
+ "archetype": "",
+ "appearance": "",
+ "stats": {
+  "STR": 3,
+  "SPD": 3,
+  "DEF": 3,
+  "TECH": 3
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 1.0,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/homie_6b04f8/idle/00.png",
+    "res://assets/fighters/homie_6b04f8/idle/01.png",
+    "res://assets/fighters/homie_6b04f8/idle/02.png",
+    "res://assets/fighters/homie_6b04f8/idle/03.png",
+    "res://assets/fighters/homie_6b04f8/idle/04.png",
+    "res://assets/fighters/homie_6b04f8/idle/05.png"
+   ],
+   "ticks": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 48,
+   "boxes": [
+    {
+     "bbox": [
+      -52,
+      0,
+      51,
+      317
+     ],
+     "core": [
+      -52,
+      0,
+      51,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -56,
+      0,
+      55,
+      311
+     ],
+     "core": [
+      -56,
+      0,
+      55,
+      311
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      0,
+      49,
+      319
+     ],
+     "core": [
+      -50,
+      0,
+      49,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      0,
+      59,
+      310
+     ],
+     "core": [
+      -60,
+      0,
+      59,
+      310
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      307
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      307
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      0,
+      51,
+      312
+     ],
+     "core": [
+      -52,
+      0,
+      51,
+      312
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 0.6783021637238359
+   }
+  },
+  "exchange": {
+   "frames": [],
+   "ticks": [],
+   "loop": false,
+   "reverse": false,
+   "total": 0,
+   "boxes": [],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "throw": {
+   "frames": [],
+   "ticks": [],
+   "loop": false,
+   "reverse": false,
+   "total": 0,
+   "boxes": [],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/homie_6b04f8/light_quick/00.png",
+    "res://assets/fighters/homie_6b04f8/light_quick/01.png",
+    "res://assets/fighters/homie_6b04f8/light_quick/02.png",
+    "res://assets/fighters/homie_6b04f8/light_quick/03.png",
+    "res://assets/fighters/homie_6b04f8/light_quick/04.png",
+    "res://assets/fighters/homie_6b04f8/light_quick/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -87,
+      0,
+      86,
+      315
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      157,
+      86,
+      188
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      0,
+      103,
+      315
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      165,
+      103,
+      197
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      0,
+      107,
+      315
+     ],
+     "core": [
+      -60,
+      1,
+      60,
+      315
+     ],
+     "front": [
+      72,
+      168,
+      107,
+      201
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      0,
+      88,
+      313
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      313
+     ],
+     "front": [
+      72,
+      166,
+      88,
+      198
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      70,
+      317
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -51,
+      0,
+      51,
+      319
+     ],
+     "core": [
+      -51,
+      0,
+      51,
+      319
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/homie_6b04f8/light_b/00.png",
+    "res://assets/fighters/homie_6b04f8/light_b/01.png",
+    "res://assets/fighters/homie_6b04f8/light_b/02.png",
+    "res://assets/fighters/homie_6b04f8/light_b/03.png",
+    "res://assets/fighters/homie_6b04f8/light_b/04.png",
+    "res://assets/fighters/homie_6b04f8/light_b/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -88,
+      0,
+      88,
+      318
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      1,
+      88,
+      136
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -104,
+      0,
+      103,
+      319
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      319
+     ],
+     "front": [
+      72,
+      1,
+      103,
+      205
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      0,
+      111,
+      317
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      317
+     ],
+     "front": [
+      72,
+      168,
+      111,
+      198
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      104,
+      319
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      319
+     ],
+     "front": [
+      72,
+      3,
+      104,
+      200
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -107,
+      0,
+      107,
+      318
+     ],
+     "core": [
+      -52,
+      0,
+      60,
+      318
+     ],
+     "front": [
+      72,
+      1,
+      107,
+      169
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      0,
+      57,
+      319
+     ],
+     "core": [
+      -58,
+      0,
+      57,
+      319
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/homie_6b04f8/crouch/00.png",
+    "res://assets/fighters/homie_6b04f8/crouch/01.png",
+    "res://assets/fighters/homie_6b04f8/crouch/02.png",
+    "res://assets/fighters/homie_6b04f8/crouch/03.png",
+    "res://assets/fighters/homie_6b04f8/crouch/04.png",
+    "res://assets/fighters/homie_6b04f8/crouch/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -58,
+      0,
+      58,
+      314
+     ],
+     "core": [
+      -58,
+      0,
+      58,
+      314
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      0,
+      70,
+      284
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      284
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      0,
+      80,
+      228
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      228
+     ],
+     "front": [
+      72,
+      49,
+      80,
+      74
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      0,
+      58,
+      301
+     ],
+     "core": [
+      -59,
+      0,
+      58,
+      301
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      0,
+      48,
+      319
+     ],
+     "core": [
+      -49,
+      0,
+      48,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -56,
+      0,
+      55,
+      300
+     ],
+     "core": [
+      -56,
+      0,
+      55,
+      300
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/homie_6b04f8/jump/00.png",
+    "res://assets/fighters/homie_6b04f8/jump/01.png",
+    "res://assets/fighters/homie_6b04f8/jump/02.png",
+    "res://assets/fighters/homie_6b04f8/jump/03.png",
+    "res://assets/fighters/homie_6b04f8/jump/04.png",
+    "res://assets/fighters/homie_6b04f8/jump/05.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    8
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 23,
+   "boxes": [
+    {
+     "bbox": [
+      -74,
+      0,
+      74,
+      237
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      237
+     ],
+     "front": [
+      72,
+      51,
+      74,
+      66
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      0,
+      63,
+      319
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      0,
+      69,
+      310
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      310
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -73,
+      0,
+      73,
+      309
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      309
+     ],
+     "front": [
+      72,
+      111,
+      73,
+      125
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -87,
+      0,
+      86,
+      254
+     ],
+     "core": [
+      -60,
+      0,
+      60,
+      254
+     ],
+     "front": [
+      72,
+      94,
+      86,
+      121
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      0,
+      51,
+      313
+     ],
+     "core": [
+      -52,
+      0,
+      51,
+      313
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  }
+ },
+ "specials": [],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "air": false,
+   "cels": [
+    1,
+    1
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "air": false,
+   "cels": [
+    1,
+    1
+   ],
+   "tier": "L"
+  }
+ },
+ "fx": {},
+ "style": {},
+ "custom": true,
+ "palettes": [
+  [
+   "CLASSIC",
+   0.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  [
+   "VERDANT",
+   0.3,
+   1.0,
+   1.0,
+   0.3,
+   0.25
+  ],
+  [
+   "EMBER",
+   -0.22,
+   1.1,
+   1.0,
+   0.0,
+   0.3
+  ],
+  [
+   "ARCTIC",
+   0.55,
+   1.0,
+   1.0,
+   0.58,
+   0.3
+  ]
+ ]
+}

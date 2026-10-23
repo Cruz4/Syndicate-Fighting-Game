@@ -1,0 +1,972 @@
+{
+ "byte_brawler": [
+  {
+   "name": "Pixel Pop",
+   "route": "2L > 5L > 5H xx [Byte Kick]"
+  },
+  {
+   "name": "Popup Skip",
+   "route": "66 > 6L > 5H xx [Web Dash] > 2L xx [Grid Sweep]"
+  },
+  {
+   "name": "Mirror Buffer",
+   "route": "[Console Parry] > 66 > 5H xx [Retro Uppercut]"
+  },
+  {
+   "name": "Arcade Launcher",
+   "route": "2H xx [Retro Uppercut] > j.H > j.L"
+  },
+  {
+   "name": "Backdoor Cross",
+   "route": "j.H > 5L > 6H xx [Data Stream] > 2L"
+  },
+  {
+   "name": "Glitch Sweep",
+   "route": "44 > 2L > 5L xx [Grid Sweep] > 66 > 5H"
+  },
+  {
+   "name": "Lag Spike",
+   "route": "[Web Dash] > 5L > 5H xx [Byte Kick]"
+  },
+  {
+   "name": "Viral Payload",
+   "route": "2L > 5H xx SP-[Viral Upload]"
+  },
+  {
+   "name": "Drone Screen",
+   "route": "j.L > 5L > 5H xx SP-[The Trendsetter]"
+  },
+  {
+   "name": "Global Sync Lock",
+   "route": "2L > 5L > 5H xx ULT-[Global Sync]"
+  }
+ ],
+ "iron_bastion": [
+  {
+   "name": "Bunker Breaker",
+   "route": "2L > 5H xx [Club Sweep]"
+  },
+  {
+   "name": "Shieldwall Drive",
+   "route": "66 > [Shield Charge] > 5H xx [Basement Slam]"
+  },
+  {
+   "name": "Concrete Lift",
+   "route": "j.H > 5L > 5H xx [Riot Uppercut]"
+  },
+  {
+   "name": "Stomp Quake",
+   "route": "2L > 2H xx [Tactical Stomp] > 5H"
+  },
+  {
+   "name": "Bunker Ambush",
+   "route": "[Iron Stand] > 6L > 5H xx [Riot Uppercut]"
+  },
+  {
+   "name": "Armor Ram",
+   "route": "[Shield Charge] (absorb hit) > 6H > [Basement Slam]"
+  },
+  {
+   "name": "Iron Ceiling",
+   "route": "j.H > 2L > 5H xx [Club Sweep]"
+  },
+  {
+   "name": "Vanguard Wallbreak",
+   "route": "5L > 5H xx SP-[Vanguard Strike]"
+  },
+  {
+   "name": "Bulletproof Advance",
+   "route": "2L > 5H xx SP-[Bulletproof]"
+  },
+  {
+   "name": "Gold Mine Finish",
+   "route": "2L > 5H xx ULT-[The Gold Mine]"
+  }
+ ],
+ "sauce_boss": [
+  {
+   "name": "Tenderizer Tasting",
+   "route": "2L > 5L > 5H xx [Tenderizer]"
+  },
+  {
+   "name": "Silver Platter Slide",
+   "route": "66 > [Platter Slide] > 5L > 5H xx [Cleaver Sweep]"
+  },
+  {
+   "name": "Kitchen Lift",
+   "route": "j.H > 5L > 5H xx [Kitchen Rise]"
+  },
+  {
+   "name": "Steam-Cross Special",
+   "route": "2L > 5H xx [Smoke Screen] > 6L > [Cleaver Sweep]"
+  },
+  {
+   "name": "Order Up Punish",
+   "route": "[Order Up] > 6H > [Kitchen Rise]"
+  },
+  {
+   "name": "Cleaver-to-Counter",
+   "route": "2L > 2L xx [Cleaver Sweep] > 66 > 5H"
+  },
+  {
+   "name": "Tray-to-Tenderizer",
+   "route": "j.L > 5L xx [Platter Slide] > 5H xx [Tenderizer]"
+  },
+  {
+   "name": "The Feast Course",
+   "route": "5L > 5H xx SP-[The Feast]"
+  },
+  {
+   "name": "Heavy Market Serve",
+   "route": "[Smoke Screen] > 5L > 5H xx SP-[Heavy Market]"
+  },
+  {
+   "name": "Masterpiece Service",
+   "route": "2L > 5H xx ULT-[The Masterpiece]"
+  }
+ ],
+ "nocturne": [
+  {
+   "name": "Crimson Opening",
+   "route": "j.H > 5L > 5H xx [Fang Slash]"
+  },
+  {
+   "name": "Bat-Through Crossup",
+   "route": "66 > 6L xx [Shadow Step] > 5L > 5H"
+  },
+  {
+   "name": "Gothic Launch",
+   "route": "2H xx [Goth Uppercut] > j.H > [Vamp Kick]"
+  },
+  {
+   "name": "Nightfall Trap",
+   "route": "2L > 5H xx [Low Spikes] > 66 > 2L"
+  },
+  {
+   "name": "Mist Reversal",
+   "route": "[Mist Displace] > j.L > j.H > 5L"
+  },
+  {
+   "name": "Raven Rush",
+   "route": "j.H > 2L > 5H xx [Shadow Step] > 6H"
+  },
+  {
+   "name": "Fang-and-Flight",
+   "route": "5L > 5L > 5H xx [Goth Uppercut] > j.H"
+  },
+  {
+   "name": "Rage Crescendo",
+   "route": "j.H > 5L > 5H xx SP-[Rage Subgenre]"
+  },
+  {
+   "name": "Crimson Stage Dive",
+   "route": "[Goth Uppercut] > j.H > SP-[Crimson Stage]"
+  },
+  {
+   "name": "Narcissist's Finale",
+   "route": "2L > 5H xx ULT-[The Narcissist]"
+  }
+ ],
+ "silent_verse": [
+  {
+   "name": "Quiet Meter",
+   "route": "2L > 5L > 5H xx [Poetic Jab]"
+  },
+  {
+   "name": "Low Verse Sweep",
+   "route": "[Low Stance] > 2L > 2H"
+  },
+  {
+   "name": "Flip-Phrase Dive",
+   "route": "[Acrobatic Flip] > j.H > 5L > [Zen Palm]"
+  },
+  {
+   "name": "Mirage Refrain",
+   "route": "5L > 5H xx [Verse Shift] > 2L > 5H"
+  },
+  {
+   "name": "Perfect Meter",
+   "route": "[Focus Guard] > 66 > 5H xx [Poetic Jab]"
+  },
+  {
+   "name": "Palm-to-Page",
+   "route": "j.L > 2L > 5H xx [Zen Palm]"
+  },
+  {
+   "name": "Stillness Punish",
+   "route": "[Low Stance] > 5L > 5H xx [Verse Shift] > 6L"
+  },
+  {
+   "name": "Pulitzer Line Edit",
+   "route": "5L > 5H xx SP-[The Pulitzer]"
+  },
+  {
+   "name": "Narrative Control",
+   "route": "2L > 5H xx SP-[Control the Narrative]"
+  },
+  {
+   "name": "Masterpiece in One",
+   "route": "j.H > 5L > 5H xx ULT-[The Masterpiece]"
+  }
+ ],
+ "tidal_captain": [
+  {
+   "name": "Deckhand Low Tide",
+   "route": "2L > 5L > 5H xx [Slide Deck]"
+  },
+  {
+   "name": "Rubber Boat Bounce",
+   "route": "[Toy Toss] > 66 > 5H > [Anchor Kick]"
+  },
+  {
+   "name": "Wavebreaker",
+   "route": "j.H > 5L > 5H xx [Rising Wave]"
+  },
+  {
+   "name": "Bubble Pop Cross",
+   "route": "[Bubble Warp] > 6L > 5H xx [Anchor Kick]"
+  },
+  {
+   "name": "Harpoon Reel-In",
+   "route": "[Harpoon Hook] > 5L > 5H xx [Slide Deck]"
+  },
+  {
+   "name": "Slippery Harbor",
+   "route": "66 > 2L > 2H xx [Slide Deck] > 5L"
+  },
+  {
+   "name": "Anchor from Above",
+   "route": "j.L > j.H > 5L xx [Harpoon Hook]"
+  },
+  {
+   "name": "Yacht Party Wake",
+   "route": "5L > 5H xx SP-[The Yacht Party]"
+  },
+  {
+   "name": "Neon Slick Spill",
+   "route": "2L > 5H xx SP-[Neon Aquarium]"
+  },
+  {
+   "name": "Deep Dive Descent",
+   "route": "[Toy Toss] (bounce confirm) > 5H xx ULT-[Deep Dive]"
+  }
+ ],
+ "mudjaw": [
+  {
+   "name": "Bootleg Opener",
+   "route": "2L > 5L > 5H xx [Heavy Boot]"
+  },
+  {
+   "name": "Gator Undercut",
+   "route": "[Gator Crawl] > 2L > 5H xx [Rising Sickle]"
+  },
+  {
+   "name": "Dirty Lift",
+   "route": "[Mud Slap] (hit confirm) > 6H > [Rising Sickle]"
+  },
+  {
+   "name": "Swamp Switch",
+   "route": "j.H > 5L xx [Swamp Warp] > 2L > [Heavy Boot]"
+  },
+  {
+   "name": "Voodoo Reversal",
+   "route": "[Voodoo Counter] > 5H xx [Heavy Boot]"
+  },
+  {
+   "name": "Sickle-and-Sink",
+   "route": "2H xx [Rising Sickle] > j.H > [Swamp Warp] > 5L"
+  },
+  {
+   "name": "Mudslide Stomp",
+   "route": "66 > 2L > 2H xx [Gator Crawl] > 5L xx [Mud Slap]"
+  },
+  {
+   "name": "Tunnel Frenzy",
+   "route": "5L > 5H xx SP-[The Tunnel Vision]"
+  },
+  {
+   "name": "Bompano Beam Trap",
+   "route": "[Mud Slap] (hit) > 5H xx SP-[Bompano Blast]"
+  },
+  {
+   "name": "Everglades Dragdown",
+   "route": "2L > 5H xx ULT-[The Everglades]"
+  }
+ ],
+ "chrome_fang": [
+  {
+   "name": "Chrome Check",
+   "route": "2L > 5L > 5H xx [Blade Slice]"
+  },
+  {
+   "name": "Caliber Sweep Route",
+   "route": "66 > 2L > 2H xx [Low Caliber] > 5H"
+  },
+  {
+   "name": "Long Arm Catch",
+   "route": "[Chrome Hook] (hit) > 6H xx [Blade Slice]"
+  },
+  {
+   "name": "Skyline Launcher",
+   "route": "j.H > 5L > 5H xx [Sky Slice]"
+  },
+  {
+   "name": "Binary Reposition",
+   "route": "5L > 5H xx [Cyber Drift] > 2L > [Low Caliber]"
+  },
+  {
+   "name": "Shield Punish Protocol",
+   "route": "[Shield Module]"
+  },
+  {
+   "name": "Blade-to-Sky",
+   "route": "2L > 5H xx [Blade Slice] > 66 > 5L xx [Sky Slice]"
+  },
+  {
+   "name": "No Heart Sequence",
+   "route": "5L > 5H xx SP-[No Heart]"
+  },
+  {
+   "name": "Slaughter Circuit",
+   "route": "[Chrome Hook] (hit) > 5H xx SP-[The Slaughter]"
+  },
+  {
+   "name": "Core Dump Finish",
+   "route": "2L > 5H xx ULT-[The Core Dump]"
+  }
+ ],
+ "ampstorm": [
+  {
+   "name": "Soundcheck Starter",
+   "route": "2L > 5L > 5H xx [Cord Whip]"
+  },
+  {
+   "name": "Stage-Dive Encore",
+   "route": "j.H > 5L > [Stage Dive] > 5H"
+  },
+  {
+   "name": "Feedback Reversal",
+   "route": "[Feedback Loop] > 5H xx [Amplifier Rise]"
+  },
+  {
+   "name": "Guitar Floor Sweep",
+   "route": "66 > 2L > 2H xx [Guitar Sweep] > 5L"
+  },
+  {
+   "name": "Tape-Deck Cross",
+   "route": "5L > 5H xx [Mixtape Teleport] > 6L > [Cord Whip]"
+  },
+  {
+   "name": "Amplified Airplay",
+   "route": "2H xx [Amplifier Rise] > j.H > [Stage Dive]"
+  },
+  {
+   "name": "Whip-to-Guitar",
+   "route": "[Cord Whip] (tip hit) > 66 > 2L xx [Guitar Sweep]"
+  },
+  {
+   "name": "Carter's Headliner",
+   "route": "5L > 5H xx SP-[The Carter]"
+  },
+  {
+   "name": "Fireman Feedback Drop",
+   "route": "[Stage Dive] (hit) > 5H xx SP-[Fireman]"
+  },
+  {
+   "name": "Meteor Encore Finale",
+   "route": "j.H > 5L > 5H xx ULT-[Meteor Encore]"
+  }
+ ],
+ "gold_jackal": [
+  {
+   "name": "Cane-Ember Tax",
+   "route": "[Cigar Flick] (hit) > 66 > 5H xx [Cane Sweep]"
+  },
+  {
+   "name": "Executive Order",
+   "route": "6H xx [The Executive] > wall bounce > 5H"
+  },
+  {
+   "name": "Maybach Lift",
+   "route": "j.H > 5L > 5H xx [Maybach Rise]"
+  },
+  {
+   "name": "Smoke-Filled Ambush",
+   "route": "2L > 5H xx [Smoke Illusion] > 6L > [Cane Sweep]"
+  },
+  {
+   "name": "Rich Guard Rebate",
+   "route": "[Rich Guard] > 6H xx [The Executive]"
+  },
+  {
+   "name": "Slow-Burn Sweep",
+   "route": "[Cigar Flick] > 2L > 5H xx [Cane Sweep]"
+  },
+  {
+   "name": "Golden Wall Return",
+   "route": "j.H > 5H xx [The Executive] > wall bounce > 5L > [Maybach Rise]"
+  },
+  {
+   "name": "Port of Miami Closeout",
+   "route": "5L > 5H xx SP-[The Port of Miami]"
+  },
+  {
+   "name": "Rich Forever Ledger",
+   "route": "2L > 5H xx SP-[Rich Forever]"
+  },
+  {
+   "name": "Mastermind's Vault",
+   "route": "[The Executive] (wall bounce) > 5H xx ULT-[The Mastermind]"
+  }
+ ],
+ "redline": [
+  {
+   "name": "Racer Rekka",
+   "route": "2L > 5L > 5H xx [Racer Jab]"
+  },
+  {
+   "name": "Low Engine Pass",
+   "route": "66 > [Low Engine] > 5L > 5H"
+  },
+  {
+   "name": "Bike Hop Breaker",
+   "route": "2L > 5H xx [Bike Hop] > j.H"
+  },
+  {
+   "name": "Exhaust Launch",
+   "route": "5H xx [Exhaust Rise] > j.H > [Low Engine]"
+  },
+  {
+   "name": "Nitro Side-Swap",
+   "route": "5L > 5H xx [Nitro Dash] > 6L > [Racer Jab]"
+  },
+  {
+   "name": "Clutch Grab Confirm",
+   "route": "[Clutch Counter] > 6H > grab follow-up"
+  },
+  {
+   "name": "Tire-Track Loop",
+   "route": "[Low Engine] > 66 > 2L > 5H xx [Exhaust Rise]"
+  },
+  {
+   "name": "The Top Spinout",
+   "route": "j.H > 5L > 5H xx SP-[The Top]"
+  },
+  {
+   "name": "Unstoppable Rekka Window",
+   "route": "5L > 5H xx SP-[Unstoppable Run]"
+  },
+  {
+   "name": "Arena Tour Lap",
+   "route": "2L > 5H xx ULT-[The Arena Tour]"
+  }
+ ],
+ "pink_noir": [
+  {
+   "name": "Tip-Tap Overture",
+   "route": "2L > 2L > 5H xx [Tip Tap]"
+  },
+  {
+   "name": "Slide into Spotlight",
+   "route": "66 > [Slide Step] > 5L > 5H xx [Spotlight Warp] > 6L"
+  },
+  {
+   "name": "Hat Trick Return",
+   "route": "[Hat Throw] (boomerang hit) > 66 > 5H xx [Cane Spin]"
+  },
+  {
+   "name": "Broadway High Note",
+   "route": "2H xx [Broadway Rise] > j.H > 5L"
+  },
+  {
+   "name": "Cane-Step Waltz",
+   "route": "[Cane Spin] (projectile block) > 66 > 2L xx [Tip Tap]"
+  },
+  {
+   "name": "Spotlight Cross-Cut",
+   "route": "j.H > 5L > 5H xx [Spotlight Warp] > 2L > [Slide Step]"
+  },
+  {
+   "name": "Hat-and-Cane Encore",
+   "route": "5L > 5H xx [Hat Throw] > 66 > 6H xx [Broadway Rise]"
+  },
+  {
+   "name": "Big Stage Finale",
+   "route": "5L > 5H xx SP-[The Big Stage]"
+  },
+  {
+   "name": "Curtain Call Rush",
+   "route": "[Slide Step] > 5H xx SP-[Curtain Call]"
+  },
+  {
+   "name": "Final Act Drop",
+   "route": "j.H > 5L > 5H xx ULT-[The Final Act]"
+  }
+ ],
+ "candy_crash": [
+  {
+   "name": "Skatepark Opener",
+   "route": "2L > 5L > 5H xx [Skate Slap]"
+  },
+  {
+   "name": "Grindline Dash",
+   "route": "66 > [Grind Slide] > 2L > 5H"
+  },
+  {
+   "name": "Neon Flip Launch",
+   "route": "[Neon Rise] > j.H > [Flip Trick] > 5L"
+  },
+  {
+   "name": "Glitchboard Crossup",
+   "route": "j.H > 5L xx [Glitch Warp] > 6L > [Skate Slap]"
+  },
+  {
+   "name": "Paint-Tagged Combo",
+   "route": "[Spray Blind] (hit) > 66 > 5H xx [Grind Slide]"
+  },
+  {
+   "name": "Flip-Grind Rebound",
+   "route": "2H xx [Flip Trick] > j.H > 2L xx [Grind Slide]"
+  },
+  {
+   "name": "Candy Chain",
+   "route": "[Skate Slap] > 5L > 5H xx [Neon Rise] > j.H"
+  },
+  {
+   "name": "Gucci Gang Stampede",
+   "route": "5L > 5H xx SP-[Gucci Gang]"
+  },
+  {
+   "name": "Hype Train Express",
+   "route": "[Grind Slide] (hit) > 5H xx SP-[The Hype Train]"
+  },
+  {
+   "name": "Viral Drop Upload",
+   "route": "j.H > 5L > 5H xx ULT-[The Viral Drop]"
+  }
+ ],
+ "bass_knuckle": [
+  {
+   "name": "Cord-Check Starter",
+   "route": "2L > 5L > 5H xx [Cord Lash]"
+  },
+  {
+   "name": "Low-Frequency Trip",
+   "route": "[Bass Sweep] (run punish) > 5L > 5H xx [Platform Stomp]"
+  },
+  {
+   "name": "Equalizer Launch",
+   "route": "2H xx [Drill Rise] > j.H > 5L"
+  },
+  {
+   "name": "Sonic Wave Cross",
+   "route": "66 > [Sonic Warp] > 2L > 5H xx [Cord Lash]"
+  },
+  {
+   "name": "Vocal Guard Punish",
+   "route": "[Vocal Shield] > 6H > [Bass Sweep]"
+  },
+  {
+   "name": "Platform-to-Drill",
+   "route": "j.H > 5L > 5H xx [Platform Stomp] > 2L xx [Bass Sweep]"
+  },
+  {
+   "name": "Cord Snare Reel",
+   "route": "[Cord Lash] (tip hit) > 66 > 5H xx [Sonic Warp] > 2L"
+  },
+  {
+   "name": "Bronx Bounce Drop",
+   "route": "2L > 5H xx SP-[The Bronx Bounce]"
+  },
+  {
+   "name": "Munch-Time Clamp",
+   "route": "5L > 5H xx SP-[Munch]"
+  },
+  {
+   "name": "Sound Clash Finale",
+   "route": "2L > 5H xx ULT-[The Sound Clash]"
+  }
+ ],
+ "iron_empress": [
+  {
+   "name": "Primal Starter",
+   "route": "2L > 5L > 5H xx [Primal Fist]"
+  },
+  {
+   "name": "Earthquake Overhead",
+   "route": "6H xx [Earth Crack] > 5L > 5H"
+  },
+  {
+   "name": "Ankle-to-Alpha",
+   "route": "[Ankle Cracker] > 66 > 5H xx [Alpha Rise]"
+  },
+  {
+   "name": "Clay-Buried Cross",
+   "route": "j.H > 5L xx [Clay Shroud] > 6H > [Primal Fist]"
+  },
+  {
+   "name": "Roar Stagger Punish",
+   "route": "[Iron Roar] (stagger) > 6H xx [Earth Crack]"
+  },
+  {
+   "name": "Armor-Queen Counter",
+   "route": "[Alpha Rise] (armor absorbs hit) > j.H > 5H"
+  },
+  {
+   "name": "Cracked-Anvil Route",
+   "route": "2L > 5H xx [Earth Crack] > 66 > 2L xx [Ankle Cracker]"
+  },
+  {
+   "name": "Crunk Energy Rampage",
+   "route": "5L > 5H xx SP-[The Crunk Energy]"
+  },
+  {
+   "name": "FGD Wall Carry",
+   "route": "6H xx SP-[FGD] > wall impact"
+  },
+  {
+   "name": "Tribal Kingdom Collapse",
+   "route": "2L > 5H xx ULT-[The Tribal Kingdom]"
+  }
+ ],
+ "razor_veil": [
+  {
+   "name": "Diamond Entry",
+   "route": "2L > 5L > 5H xx [Diamond Slash]"
+  },
+  {
+   "name": "Heel-to-Glitz",
+   "route": "[Heel Sweep] > 66 > 5L > 5H xx [Glitz Dash]"
+  },
+  {
+   "name": "Vogue Launcher",
+   "route": "2H xx [Vogue Rise] > j.H > [Diamond Slash]"
+  },
+  {
+   "name": "Flash-Paparazzi Cross",
+   "route": "5L > 5H xx [Flash Warp] > 6L > [Heel Sweep]"
+  },
+  {
+   "name": "Bling-Parry Punish",
+   "route": "[Bling Block] > 6H xx [Diamond Slash]"
+  },
+  {
+   "name": "Glitzline Pressure",
+   "route": "66 > 6L > 5H xx [Glitz Dash] > 2L xx [Heel Sweep]"
+  },
+  {
+   "name": "Claw-to-Vogue",
+   "route": "j.H > 5L > 5H xx [Diamond Slash] > 2H xx [Vogue Rise]"
+  },
+  {
+   "name": "Bodak Fury String",
+   "route": "5L > 5H xx SP-[Bodak Fury]"
+  },
+  {
+   "name": "Privacy Beam Punish",
+   "route": "[Bling Block] (successful parry) > 5H xx SP-[Invasion of Privacy]"
+  },
+  {
+   "name": "Platinum Record Finish",
+   "route": "2L > 5H xx ULT-[The Platinum Record]"
+  }
+ ],
+ "bass_riot": [
+  {
+   "name": "Boombox Beatdown",
+   "route": "2L > 5L > 5H xx [Boombox Bash]"
+  },
+  {
+   "name": "Bassline Slide-In",
+   "route": "66 > [Bass Slide] > 2L > 5H"
+  },
+  {
+   "name": "Party-Hop Overhead",
+   "route": "2L > 5H xx [Party Hop] > j.H"
+  },
+  {
+   "name": "Volume Launcher",
+   "route": "2H xx [Volume Rise] > j.H > [Bass Slide]"
+  },
+  {
+   "name": "Red-Confetti Crossup",
+   "route": "j.H > 5L xx [Red Shift] > 6L > [Boombox Bash]"
+  },
+  {
+   "name": "Audio Counter Drop",
+   "route": "[Audio Counter] > 5H xx [Volume Rise]"
+  },
+  {
+   "name": "Subwoofer Sweep",
+   "route": "[Bass Slide] > 2L > 2H xx [Boombox Bash]"
+  },
+  {
+   "name": "SkeeYee Soundwall",
+   "route": "5L > 5H xx SP-[The SkeeYee]"
+  },
+  {
+   "name": "Pound Town Carry",
+   "route": "6H xx SP-[Pound Town]"
+  },
+  {
+   "name": "Ultimate Afterparty",
+   "route": "j.H > 5L > 5H xx ULT-[The Ultimate Afterparty]"
+  }
+ ],
+ "commodious_spells": [
+  {
+   "name": "Loc-Line Opening",
+   "route": "2L > 5L > 5H xx [Dread Lash]"
+  },
+  {
+   "name": "Mirror-Side Script",
+   "route": "66 > 6L xx [Mirror Step] > 5L > 5H"
+  },
+  {
+   "name": "Sigil Delay",
+   "route": "[Rune Palm] > 44 > 5H > delayed rune hit > [Dread Lash]"
+  },
+  {
+   "name": "Crossfade Crown",
+   "route": "2H xx [Crossfade Lift] > j.H > j.L"
+  },
+  {
+   "name": "Double-Take Ambush",
+   "route": "j.H > 5L xx [Double Take] > 6H > [Rune Palm]"
+  },
+  {
+   "name": "Read-and-Return",
+   "route": "[Identity Guard] > 66 > 5H xx [Dread Lash]"
+  },
+  {
+   "name": "Active-Loc Relay",
+   "route": "[Dread Lash] (tip hit) > 66 > 2L > 5H xx [Crossfade Lift]"
+  },
+  {
+   "name": "Borrowed Face Window",
+   "route": "5L > 5H xx SP-[Borrowed Face]"
+  },
+  {
+   "name": "Dread Constellation Lock",
+   "route": "[Rune Palm] (delayed hit) > 5H xx SP-[Dread Constellation]"
+  },
+  {
+   "name": "Many Faces Finale",
+   "route": "j.H > 5L > 5H xx ULT-[House of Many Faces]"
+  }
+ ],
+ "algorithm": [
+  {
+   "name": "Binary Branch",
+   "route": "2L > 5L > 5H xx [Binary Jab]"
+  },
+  {
+   "name": "Sorted Low Route",
+   "route": "66 > 2L > 2H xx [Sort Sweep]"
+  },
+  {
+   "name": "Forecast Lunge",
+   "route": "44 > [Predictive Lunge] > 5L > 5H"
+  },
+  {
+   "name": "Overflow Launch",
+   "route": "2H xx [Stack Overflow] > j.H > j.L"
+  },
+  {
+   "name": "Packet-Side Rewrite",
+   "route": "5L > 5H xx [Packet Shift] > 6L > [Binary Jab]"
+  },
+  {
+   "name": "Conditional Punish",
+   "route": "[If-Then Counter]"
+  },
+  {
+   "name": "Looped Sweep",
+   "route": "[Sort Sweep] > 66 > 2L > 5H xx [Stack Overflow]"
+  },
+  {
+   "name": "Recursive Assault Chain",
+   "route": "5L > 5H xx SP-[Recursive Assault]"
+  },
+  {
+   "name": "Zero-Day Download",
+   "route": "2L > 5H xx SP-[Zero-Day Forecast]"
+  },
+  {
+   "name": "Final Calculation",
+   "route": "[Predictive Lunge] (counter-hit) > 5H xx ULT-[Final Calculation]"
+  }
+ ],
+ "inkwraith": [
+  {
+   "name": "Wet-Ink Starter",
+   "route": "2L > 5L > 5H xx [Tag Slash]"
+  },
+  {
+   "name": "Dripline Knockdown",
+   "route": "[Drip Trip] > 66 > 2L > 5H"
+  },
+  {
+   "name": "Paste-Up Overhead",
+   "route": "2L > 5H xx [Paste-Up Pounce] > j.H"
+  },
+  {
+   "name": "Wildstyle Launcher",
+   "route": "2H xx [Wildstyle Rise] > j.H > [Tag Slash]"
+  },
+  {
+   "name": "Wallfade Cross-Mural",
+   "route": "j.H > 5L xx [Wallfade] > 6L > [Drip Trip]"
+  },
+  {
+   "name": "Fresh-Coat Reversal",
+   "route": "[Fresh-Coat Counter] > 5H xx [Tag Slash]"
+  },
+  {
+   "name": "Paper-and-Paint Relay",
+   "route": "[Paste-Up Pounce] (hit) > 2L xx [Drip Trip] > 66 > 5H"
+  },
+  {
+   "name": "Whole-Car Collision",
+   "route": "5L > 5H xx SP-[Whole Car]"
+  },
+  {
+   "name": "Blackbook Setup",
+   "route": "2L > 5H xx SP-[Blackbook Riot]"
+  },
+  {
+   "name": "Last Piece Finale",
+   "route": "[Wallfade] > 6L > 5H xx ULT-[Last Piece]"
+  }
+ ],
+ "ill_mask": [
+  {
+   "name": "Mic Check One-Two",
+   "route": "5L > 5L2 > 5L3 xx [Sick Cough]"
+  },
+  {
+   "name": "Heavy Rotation",
+   "route": "j.H > 5L > 5H xx [Overhead Mic]"
+  },
+  {
+   "name": "Keep It Down",
+   "route": "2L > 5M xx [Sole Check]"
+  },
+  {
+   "name": "Hot Mic Climb",
+   "route": "2M > jump-cancel > j.L > j.M > j.H"
+  },
+  {
+   "name": "Personal Space",
+   "route": "5L > 5M xx [YAP!]"
+  },
+  {
+   "name": "Reel and Release",
+   "route": "[Gold Rope Reel] + throw direction"
+  },
+  {
+   "name": "Side-Stage Ambush",
+   "route": "[Backstage Slip] > 5L > 5H xx [Sick Cough]"
+  },
+  {
+   "name": "Feedback Check",
+   "route": "2L > 5M xx SP-[Feedback Fever]"
+  },
+  {
+   "name": "Gold Certified",
+   "route": "5L > 5H xx SP-[Rope-a-Dope]"
+  },
+  {
+   "name": "Fever Break Set",
+   "route": "5L > 5H xx ULT-[FEVER BREAK]"
+  }
+ ],
+ "ill_mask_fire": [
+  {
+   "name": "Pilot to Piston",
+   "route": "5L > 5L2 > 5L3 xx [Stretch Furnace]"
+  },
+  {
+   "name": "Redline Breath",
+   "route": "j.M > 5L > 5M xx [Firebreath]"
+  },
+  {
+   "name": "Wick at the Ankles",
+   "route": "2L > 5M xx [Wick Whip]"
+  },
+  {
+   "name": "Furnace Ladder",
+   "route": "2H xx [Furnace Rise] > j.L > j.H"
+  },
+  {
+   "name": "Pilot-Light Climb",
+   "route": "2M > jump-cancel > j.L > j.K"
+  },
+  {
+   "name": "Empty Head, Full Heat",
+   "route": "[Hollow-Head Clinch]"
+  },
+  {
+   "name": "Melt Around",
+   "route": "[Flashmelt Step] > 2L xx [Wick Whip]"
+  },
+  {
+   "name": "Kiln Turn",
+   "route": "5L > 5H xx SP-[Kiln Carousel]"
+  },
+  {
+   "name": "Chimney Setup",
+   "route": "2L > 5H xx SP-[Chimney Choir]"
+  },
+  {
+   "name": "Last Word in Ash",
+   "route": "5L > 5H xx ULT-[LAST EMBER]"
+  }
+ ],
+ "slipnote": [
+  {
+   "name": "Paper Pop",
+   "route": "2L > 5L > 5H xx [Paper Cut]"
+  },
+  {
+   "name": "Fold Skip",
+   "route": "66 > 6L > 5H xx [Sheet Dash] > 2L xx [Ream Sweep]"
+  },
+  {
+   "name": "Fan Buffer",
+   "route": "[Fold Guard] > 66 > 5H xx [Origami Rise]"
+  },
+  {
+   "name": "Crane Launcher",
+   "route": "2H xx [Origami Rise] > j.H > j.L"
+  },
+  {
+   "name": "Page Cross",
+   "route": "j.H > 5L > 5H xx [Page Skip] > 2L"
+  },
+  {
+   "name": "Floor Ream",
+   "route": "44 > 2L > 5L xx [Ream Sweep] > 66 > 5H"
+  },
+  {
+   "name": "Slide Cut",
+   "route": "[Sheet Dash] > 5L > 5H xx [Paper Cut]"
+  },
+  {
+   "name": "Storm Payload",
+   "route": "2L > 5H xx SP-[Paper Storm]"
+  },
+  {
+   "name": "Bind Screen",
+   "route": "j.L > 5L > 5H xx SP-[Manila Bind]"
+  },
+  {
+   "name": "Thousand Fold Lock",
+   "route": "2L > 5L > 5H xx ULT-[Thousand Folds]"
+  },
+  {
+   "name": "Uppercut Climb",
+   "route": "2M (Down+Y) > jump-cancel > j.L > j.H"
+  }
+ ]
+}

@@ -1,0 +1,12978 @@
+{
+ "id": "gold_jackal",
+ "name": "Gold Jackal",
+ "archetype": "Luxury Juggernaut",
+ "stats": {
+  "STR": 5,
+  "SPD": 1,
+  "DEF": 4,
+  "TECH": 4
+ },
+ "canvas": [
+  512,
+  512
+ ],
+ "origin": [
+  256,
+  430
+ ],
+ "scale": 0.9222,
+ "idle_top": 320,
+ "clips": {
+  "idle": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/idle/01.png",
+    "res://assets/fighters/gold_jackal/idle/02.png",
+    "res://assets/fighters/gold_jackal/idle/03.png",
+    "res://assets/fighters/gold_jackal/idle/04.png",
+    "res://assets/fighters/gold_jackal/idle/05.png"
+   ],
+   "ticks": [
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 132,
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      65,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      64,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      55,
+      324,
+      61,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      65,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      65,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "walk_forward": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/walk/00.png",
+    "res://assets/fighters/gold_jackal/walk/01.png",
+    "res://assets/fighters/gold_jackal/idle/02.png",
+    "res://assets/fighters/gold_jackal/walk/00.png",
+    "res://assets/fighters/gold_jackal/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "walk_backward": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/walk/00.png",
+    "res://assets/fighters/gold_jackal/idle/02.png",
+    "res://assets/fighters/gold_jackal/walk/01.png",
+    "res://assets/fighters/gold_jackal/walk/00.png",
+    "res://assets/fighters/gold_jackal/idle/00.png"
+   ],
+   "ticks": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "loop": true,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "crouch": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": true,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -85,
+      0,
+      85,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      17,
+      85,
+      320
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "jump": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/02.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/idle/00.png"
+   ],
+   "ticks": [
+    6,
+    6,
+    6
+   ],
+   "loop": false,
+   "total": 18,
+   "boxes": [
+    {
+     "bbox": [
+      -65,
+      0,
+      64,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      55,
+      324,
+      62,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      64,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      55,
+      324,
+      62,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      64,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      55,
+      324,
+      62,
+      325
+     ]
+    }
+   ],
+   "desc": ""
+  },
+  "dash": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/walk/00.png",
+    "res://assets/fighters/gold_jackal/walk/01.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 12,
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_quick": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/punch/00.png",
+    "res://assets/fighters/gold_jackal/punch/01.png",
+    "res://assets/fighters/gold_jackal/punch/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_quick",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "heavy_normal": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/punch/00.png",
+    "res://assets/fighters/gold_jackal/punch/01.png",
+    "res://assets/fighters/gold_jackal/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_normal",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "low_sweep": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/kick/01.png",
+    "res://assets/fighters/gold_jackal/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "low_sweep",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "aerial_attack": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/kick/01.png",
+    "res://assets/fighters/gold_jackal/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "teleport": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/punch/00.png",
+    "res://assets/fighters/gold_jackal/punch/01.png",
+    "res://assets/fighters/gold_jackal/punch/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "counter_parry": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/punch/00.png"
+   ],
+   "ticks": [
+    8,
+    8
+   ],
+   "loop": false,
+   "total": 16,
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/light_hit_reaction/00.png",
+    "res://assets/fighters/gold_jackal/light_hit_reaction/01.png",
+    "res://assets/fighters/gold_jackal/light_hit_reaction/02.png",
+    "res://assets/fighters/gold_jackal/light_hit_reaction/03.png",
+    "res://assets/fighters/gold_jackal/light_hit_reaction/04.png",
+    "res://assets/fighters/gold_jackal/light_hit_reaction/05.png",
+    "res://assets/fighters/gold_jackal/light_hit_reaction/06.png",
+    "res://assets/fighters/gold_jackal/light_hit_reaction/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -74,
+      0,
+      76,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      25,
+      76,
+      33
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -82,
+      0,
+      89,
+      310
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      31,
+      89,
+      43
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -88,
+      0,
+      96,
+      307
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      35,
+      96,
+      49
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      0,
+      81,
+      315
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      29,
+      81,
+      40
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      0,
+      71,
+      317
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -55,
+      0,
+      79,
+      313
+     ],
+     "core": [
+      -55,
+      0,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      280,
+      79,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      0,
+      71,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      315
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -64,
+      0,
+      70,
+      317
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      317
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": "Grounded light flinch, then catch balance",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "heavy_hit_reaction": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/00.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/01.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/02.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/03.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/04.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/05.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/06.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/07.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/08.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/09.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/10.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/11.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/12.png",
+    "res://assets/fighters/gold_jackal/heavy_hit_reaction/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -53,
+      0,
+      182,
+      321
+     ],
+     "core": [
+      -53,
+      0,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      35,
+      182,
+      321
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      0,
+      183,
+      313
+     ],
+     "core": [
+      -50,
+      0,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      58,
+      183,
+      289
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -56,
+      0,
+      183,
+      312
+     ],
+     "core": [
+      -56,
+      0,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      74,
+      183,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -57,
+      0,
+      178,
+      308
+     ],
+     "core": [
+      -57,
+      0,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      73,
+      178,
+      285
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -40,
+      0,
+      176,
+      311
+     ],
+     "core": [
+      -40,
+      0,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      57,
+      176,
+      278
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -41,
+      0,
+      174,
+      310
+     ],
+     "core": [
+      -41,
+      0,
+      59,
+      293
+     ],
+     "front": [
+      72,
+      42,
+      174,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -87,
+      0,
+      139,
+      300
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      293
+     ],
+     "front": [
+      72,
+      16,
+      139,
+      299
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -102,
+      0,
+      140,
+      297
+     ],
+     "core": [
+      -59,
+      9,
+      59,
+      296
+     ],
+     "front": [
+      72,
+      6,
+      140,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      0,
+      141,
+      304
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      17,
+      141,
+      304
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -42,
+      0,
+      173,
+      311
+     ],
+     "core": [
+      -42,
+      0,
+      59,
+      299
+     ],
+     "front": [
+      72,
+      34,
+      173,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -37,
+      0,
+      177,
+      318
+     ],
+     "core": [
+      -37,
+      0,
+      59,
+      300
+     ],
+     "front": [
+      72,
+      44,
+      177,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -36,
+      0,
+      177,
+      320
+     ],
+     "core": [
+      -36,
+      0,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      40,
+      177,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -43,
+      0,
+      170,
+      314
+     ],
+     "core": [
+      -43,
+      0,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      30,
+      170,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -37,
+      0,
+      174,
+      318
+     ],
+     "core": [
+      -37,
+      0,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      35,
+      174,
+      318
+     ],
+     "top": null
+    }
+   ],
+   "desc": "Grounded heavy stagger, then catch balance",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "knockout": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/crouch/00.png"
+   ],
+   "ticks": [
+    20
+   ],
+   "loop": false,
+   "total": 20,
+   "boxes": [
+    {
+     "bbox": [
+      -85,
+      0,
+      85,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      17,
+      85,
+      320
+     ],
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "light_b": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/punch/00.png",
+    "res://assets/fighters/gold_jackal/punch/01.png",
+    "res://assets/fighters/gold_jackal/punch/00.png",
+    "res://assets/fighters/gold_jackal/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "light_b",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "light_c": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/punch/00.png",
+    "res://assets/fighters/gold_jackal/idle/00.png"
+   ],
+   "ticks": [
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 8,
+   "desc": "light_c",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "heavy_b": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/kick/01.png",
+    "res://assets/fighters/gold_jackal/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "heavy_b",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "crouch_light": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/kick/01.png",
+    "res://assets/fighters/gold_jackal/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "crouch_light",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "crouch_heavy": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/kick/01.png",
+    "res://assets/fighters/gold_jackal/kick/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": false,
+   "total": 20,
+   "desc": "crouch_heavy",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_l": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/kick/01.png",
+    "res://assets/fighters/gold_jackal/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_l",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_m": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/kick/01.png",
+    "res://assets/fighters/gold_jackal/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_m",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_h": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/kick/01.png",
+    "res://assets/fighters/gold_jackal/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_h",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "air_k": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/kick/00.png",
+    "res://assets/fighters/gold_jackal/kick/01.png",
+    "res://assets/fighters/gold_jackal/kick/00.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": false,
+   "total": 16,
+   "desc": "air_k",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "run": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/walk/00.png",
+    "res://assets/fighters/gold_jackal/walk/01.png",
+    "res://assets/fighters/gold_jackal/idle/02.png",
+    "res://assets/fighters/gold_jackal/walk/00.png",
+    "res://assets/fighters/gold_jackal/idle/00.png"
+   ],
+   "ticks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "loop": true,
+   "total": 30,
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "charge": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/idle/00.png",
+    "res://assets/fighters/gold_jackal/idle/01.png",
+    "res://assets/fighters/gold_jackal/idle/02.png",
+    "res://assets/fighters/gold_jackal/idle/03.png",
+    "res://assets/fighters/gold_jackal/idle/04.png",
+    "res://assets/fighters/gold_jackal/idle/05.png"
+   ],
+   "ticks": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "loop": true,
+   "total": 60,
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    }
+   ],
+   "desc": ""
+  },
+  "cigar_flick": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/cigar_flick/00.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/01.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/02.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/03.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/04.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/05.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/06.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/07.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/08.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/09.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/10.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/11.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/12.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/13.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/14.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/15.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/16.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/17.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/18.png",
+    "res://assets/fighters/gold_jackal/cigar_flick/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "cigar_flick",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      0,
+      60,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      -3,
+      59,
+      321
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      -4,
+      59,
+      324
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      37,
+      324,
+      45,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -79,
+      -6,
+      58,
+      325
+     ],
+     "core": [
+      -59,
+      -6,
+      58,
+      325
+     ],
+     "front": null,
+     "top": [
+      32,
+      324,
+      38,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -120,
+      -14,
+      98,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      11,
+      98,
+      268
+     ],
+     "top": [
+      25,
+      324,
+      31,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -124,
+      -7,
+      110,
+      323
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      12,
+      110,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      5,
+      131,
+      318
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      12,
+      131,
+      257
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      13,
+      153,
+      315
+     ],
+     "core": [
+      -59,
+      18,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      13,
+      153,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      13,
+      172,
+      314
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      13,
+      172,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      13,
+      170,
+      313
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      13,
+      170,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      12,
+      165,
+      313
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      12,
+      165,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      13,
+      161,
+      314
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      13,
+      161,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      13,
+      156,
+      315
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      13,
+      156,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -128,
+      12,
+      151,
+      315
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      12,
+      151,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      11,
+      142,
+      320
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      11,
+      142,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      10,
+      138,
+      320
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      12,
+      138,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -124,
+      7,
+      132,
+      323
+     ],
+     "core": [
+      -59,
+      15,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      12,
+      132,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -123,
+      4,
+      128,
+      324
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      12,
+      128,
+      262
+     ],
+     "top": [
+      61,
+      324,
+      66,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      122,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      11,
+      122,
+      264
+     ],
+     "top": [
+      55,
+      324,
+      60,
+      325
+     ]
+    }
+   ]
+  },
+  "the_executive": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/the_executive/00.png",
+    "res://assets/fighters/gold_jackal/the_executive/01.png",
+    "res://assets/fighters/gold_jackal/the_executive/02.png",
+    "res://assets/fighters/gold_jackal/the_executive/03.png",
+    "res://assets/fighters/gold_jackal/the_executive/04.png",
+    "res://assets/fighters/gold_jackal/the_executive/05.png",
+    "res://assets/fighters/gold_jackal/the_executive/06.png",
+    "res://assets/fighters/gold_jackal/the_executive/07.png",
+    "res://assets/fighters/gold_jackal/the_executive/08.png",
+    "res://assets/fighters/gold_jackal/the_executive/09.png",
+    "res://assets/fighters/gold_jackal/the_executive/10.png",
+    "res://assets/fighters/gold_jackal/the_executive/11.png",
+    "res://assets/fighters/gold_jackal/the_executive/12.png",
+    "res://assets/fighters/gold_jackal/the_executive/13.png",
+    "res://assets/fighters/gold_jackal/the_executive/14.png",
+    "res://assets/fighters/gold_jackal/the_executive/15.png",
+    "res://assets/fighters/gold_jackal/the_executive/16.png",
+    "res://assets/fighters/gold_jackal/the_executive/17.png",
+    "res://assets/fighters/gold_jackal/the_executive/18.png",
+    "res://assets/fighters/gold_jackal/the_executive/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "the_executive",
+   "boxes": [
+    {
+     "bbox": [
+      -63,
+      2,
+      72,
+      319
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      286,
+      72,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      0,
+      61,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      -3,
+      59,
+      324
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      45,
+      324,
+      51,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      -4,
+      58,
+      326
+     ],
+     "core": [
+      -59,
+      -4,
+      58,
+      326
+     ],
+     "front": null,
+     "top": [
+      39,
+      324,
+      45,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      -6,
+      58,
+      328
+     ],
+     "core": [
+      -59,
+      -6,
+      58,
+      328
+     ],
+     "front": null,
+     "top": [
+      32,
+      324,
+      39,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      -1,
+      59,
+      328
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      328
+     ],
+     "front": null,
+     "top": [
+      45,
+      324,
+      53,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -58,
+      5,
+      78,
+      321
+     ],
+     "core": [
+      -58,
+      5,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      288,
+      78,
+      321
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      12,
+      102,
+      317
+     ],
+     "core": [
+      -49,
+      12,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      128,
+      102,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      22,
+      123,
+      317
+     ],
+     "core": [
+      -47,
+      22,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      26,
+      123,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      21,
+      121,
+      314
+     ],
+     "core": [
+      -47,
+      21,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      24,
+      121,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      18,
+      116,
+      315
+     ],
+     "core": [
+      -47,
+      18,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      25,
+      116,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      17,
+      111,
+      316
+     ],
+     "core": [
+      -48,
+      17,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      128,
+      111,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      14,
+      105,
+      316
+     ],
+     "core": [
+      -48,
+      14,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      128,
+      105,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      12,
+      101,
+      314
+     ],
+     "core": [
+      -52,
+      12,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      128,
+      101,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      10,
+      94,
+      314
+     ],
+     "core": [
+      -53,
+      10,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      129,
+      94,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -55,
+      8,
+      88,
+      315
+     ],
+     "core": [
+      -55,
+      8,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      129,
+      88,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      7,
+      83,
+      318
+     ],
+     "core": [
+      -58,
+      7,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      279,
+      83,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      4,
+      78,
+      317
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      283,
+      78,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      2,
+      72,
+      319
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      286,
+      72,
+      307
+     ],
+     "top": null
+    }
+   ]
+  },
+  "cane_sweep": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/cane_sweep/00.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/01.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/02.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/03.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/04.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/05.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/06.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/07.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/08.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/09.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/10.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/11.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/12.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/13.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/14.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/15.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/16.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/17.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/18.png",
+    "res://assets/fighters/gold_jackal/cane_sweep/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "cane_sweep",
+   "boxes": [
+    {
+     "bbox": [
+      -59,
+      5,
+      79,
+      316
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      283,
+      79,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      2,
+      74,
+      318
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      284,
+      74,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      67,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      0,
+      61,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      -2,
+      59,
+      325
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      46,
+      324,
+      52,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      -4,
+      58,
+      326
+     ],
+     "core": [
+      -59,
+      -4,
+      58,
+      326
+     ],
+     "front": null,
+     "top": [
+      39,
+      324,
+      46,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      62,
+      325
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      53,
+      324,
+      60,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -55,
+      8,
+      85,
+      320
+     ],
+     "core": [
+      -55,
+      8,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      280,
+      85,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      15,
+      107,
+      317
+     ],
+     "core": [
+      -48,
+      15,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      128,
+      107,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      24,
+      129,
+      316
+     ],
+     "core": [
+      -47,
+      24,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      27,
+      129,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -46,
+      23,
+      128,
+      313
+     ],
+     "core": [
+      -46,
+      23,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      25,
+      128,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      21,
+      122,
+      314
+     ],
+     "core": [
+      -47,
+      21,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      25,
+      122,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      20,
+      118,
+      315
+     ],
+     "core": [
+      -47,
+      20,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      118,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      17,
+      112,
+      315
+     ],
+     "core": [
+      -47,
+      17,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      112,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      14,
+      106,
+      314
+     ],
+     "core": [
+      -50,
+      14,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      127,
+      106,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -51,
+      12,
+      101,
+      314
+     ],
+     "core": [
+      -51,
+      12,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      127,
+      101,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      11,
+      94,
+      315
+     ],
+     "core": [
+      -53,
+      11,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      128,
+      94,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -55,
+      9,
+      90,
+      316
+     ],
+     "core": [
+      -55,
+      9,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      130,
+      90,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -57,
+      7,
+      85,
+      315
+     ],
+     "core": [
+      -57,
+      7,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      275,
+      85,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      5,
+      79,
+      316
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      283,
+      79,
+      316
+     ],
+     "top": null
+    }
+   ]
+  },
+  "maybach_rise": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/maybach_rise/00.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/01.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/02.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/03.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/04.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/05.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/06.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/07.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/08.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/09.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/10.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/11.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/12.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/13.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/14.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/15.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/16.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/17.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/18.png",
+    "res://assets/fighters/gold_jackal/maybach_rise/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "maybach_rise",
+   "boxes": [
+    {
+     "bbox": [
+      -57,
+      7,
+      86,
+      315
+     ],
+     "core": [
+      -57,
+      7,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      275,
+      86,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      5,
+      80,
+      316
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      283,
+      80,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      2,
+      73,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      286,
+      73,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      67,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      0,
+      63,
+      324
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      53,
+      324,
+      59,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      -1,
+      59,
+      325
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      47,
+      324,
+      53,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      2,
+      68,
+      324
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      59,
+      324,
+      67,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -53,
+      10,
+      93,
+      319
+     ],
+     "core": [
+      -53,
+      10,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      130,
+      93,
+      319
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      17,
+      114,
+      317
+     ],
+     "core": [
+      -47,
+      17,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      127,
+      114,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -46,
+      26,
+      135,
+      314
+     ],
+     "core": [
+      -46,
+      26,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      26,
+      135,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      25,
+      133,
+      313
+     ],
+     "core": [
+      -45,
+      25,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      26,
+      133,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -46,
+      23,
+      129,
+      313
+     ],
+     "core": [
+      -46,
+      23,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      26,
+      129,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      22,
+      123,
+      315
+     ],
+     "core": [
+      -47,
+      22,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      123,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      20,
+      118,
+      315
+     ],
+     "core": [
+      -47,
+      20,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      25,
+      118,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      17,
+      112,
+      313
+     ],
+     "core": [
+      -48,
+      17,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      127,
+      112,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      15,
+      106,
+      314
+     ],
+     "core": [
+      -50,
+      15,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      127,
+      106,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      12,
+      102,
+      314
+     ],
+     "core": [
+      -50,
+      12,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      127,
+      102,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      11,
+      96,
+      314
+     ],
+     "core": [
+      -53,
+      11,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      127,
+      96,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -55,
+      9,
+      92,
+      314
+     ],
+     "core": [
+      -55,
+      9,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      128,
+      92,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -57,
+      7,
+      86,
+      315
+     ],
+     "core": [
+      -57,
+      7,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      275,
+      86,
+      315
+     ],
+     "top": null
+    }
+   ]
+  },
+  "smoke_illusion": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/smoke_illusion/00.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/01.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/02.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/03.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/04.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/05.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/06.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/07.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/08.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/09.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/10.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/11.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/12.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/13.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/14.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/15.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/16.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/17.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/18.png",
+    "res://assets/fighters/gold_jackal/smoke_illusion/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "smoke_illusion",
+   "boxes": [
+    {
+     "bbox": [
+      -55,
+      10,
+      93,
+      314
+     ],
+     "core": [
+      -55,
+      10,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      129,
+      93,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -56,
+      8,
+      87,
+      315
+     ],
+     "core": [
+      -56,
+      8,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      129,
+      87,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      6,
+      82,
+      319
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      284,
+      82,
+      319
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      3,
+      75,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      285,
+      75,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      2,
+      69,
+      321
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      0,
+      63,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      4,
+      76,
+      323
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      289,
+      76,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      12,
+      98,
+      318
+     ],
+     "core": [
+      -50,
+      12,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      130,
+      98,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      21,
+      120,
+      316
+     ],
+     "core": [
+      -47,
+      21,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      25,
+      120,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      27,
+      142,
+      314
+     ],
+     "core": [
+      -45,
+      28,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      27,
+      142,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      27,
+      140,
+      313
+     ],
+     "core": [
+      -45,
+      28,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      27,
+      140,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -46,
+      25,
+      134,
+      313
+     ],
+     "core": [
+      -46,
+      25,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      26,
+      134,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -46,
+      24,
+      130,
+      314
+     ],
+     "core": [
+      -46,
+      24,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      27,
+      130,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      22,
+      123,
+      315
+     ],
+     "core": [
+      -47,
+      22,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      123,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      20,
+      119,
+      313
+     ],
+     "core": [
+      -47,
+      20,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      25,
+      119,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      17,
+      114,
+      313
+     ],
+     "core": [
+      -48,
+      17,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      25,
+      114,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      15,
+      108,
+      313
+     ],
+     "core": [
+      -49,
+      15,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      127,
+      108,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      12,
+      103,
+      313
+     ],
+     "core": [
+      -50,
+      12,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      127,
+      103,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      11,
+      97,
+      313
+     ],
+     "core": [
+      -52,
+      11,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      127,
+      97,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -55,
+      10,
+      93,
+      314
+     ],
+     "core": [
+      -55,
+      10,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      129,
+      93,
+      314
+     ],
+     "top": null
+    }
+   ]
+  },
+  "rich_guard": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/rich_guard/00.png",
+    "res://assets/fighters/gold_jackal/rich_guard/01.png",
+    "res://assets/fighters/gold_jackal/rich_guard/02.png",
+    "res://assets/fighters/gold_jackal/rich_guard/03.png",
+    "res://assets/fighters/gold_jackal/rich_guard/04.png",
+    "res://assets/fighters/gold_jackal/rich_guard/05.png",
+    "res://assets/fighters/gold_jackal/rich_guard/06.png",
+    "res://assets/fighters/gold_jackal/rich_guard/07.png",
+    "res://assets/fighters/gold_jackal/rich_guard/08.png",
+    "res://assets/fighters/gold_jackal/rich_guard/09.png",
+    "res://assets/fighters/gold_jackal/rich_guard/10.png",
+    "res://assets/fighters/gold_jackal/rich_guard/11.png",
+    "res://assets/fighters/gold_jackal/rich_guard/12.png",
+    "res://assets/fighters/gold_jackal/rich_guard/13.png",
+    "res://assets/fighters/gold_jackal/rich_guard/14.png",
+    "res://assets/fighters/gold_jackal/rich_guard/15.png",
+    "res://assets/fighters/gold_jackal/rich_guard/16.png",
+    "res://assets/fighters/gold_jackal/rich_guard/17.png",
+    "res://assets/fighters/gold_jackal/rich_guard/18.png",
+    "res://assets/fighters/gold_jackal/rich_guard/19.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "rich_guard",
+   "boxes": [
+    {
+     "bbox": [
+      -51,
+      12,
+      100,
+      312
+     ],
+     "core": [
+      -51,
+      12,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      127,
+      100,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -54,
+      10,
+      94,
+      313
+     ],
+     "core": [
+      -54,
+      10,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      128,
+      94,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -56,
+      8,
+      87,
+      317
+     ],
+     "core": [
+      -56,
+      8,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      278,
+      87,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      6,
+      82,
+      319
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      281,
+      82,
+      319
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      3,
+      75,
+      320
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      285,
+      75,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      2,
+      69,
+      321
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -57,
+      7,
+      82,
+      321
+     ],
+     "core": [
+      -57,
+      7,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      283,
+      82,
+      321
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      14,
+      106,
+      318
+     ],
+     "core": [
+      -48,
+      14,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      129,
+      106,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      23,
+      126,
+      315
+     ],
+     "core": [
+      -47,
+      23,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      25,
+      126,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -44,
+      28,
+      148,
+      314
+     ],
+     "core": [
+      -44,
+      31,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      28,
+      148,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -44,
+      28,
+      145,
+      311
+     ],
+     "core": [
+      -44,
+      31,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      28,
+      145,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      27,
+      140,
+      312
+     ],
+     "core": [
+      -45,
+      28,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      27,
+      140,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      26,
+      136,
+      312
+     ],
+     "core": [
+      -45,
+      26,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      26,
+      136,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -45,
+      24,
+      130,
+      314
+     ],
+     "core": [
+      -45,
+      24,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      26,
+      130,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      22,
+      125,
+      313
+     ],
+     "core": [
+      -47,
+      22,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      25,
+      125,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      20,
+      119,
+      313
+     ],
+     "core": [
+      -47,
+      20,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      25,
+      119,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      17,
+      114,
+      313
+     ],
+     "core": [
+      -48,
+      17,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      27,
+      114,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -49,
+      16,
+      109,
+      313
+     ],
+     "core": [
+      -49,
+      16,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      127,
+      109,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      14,
+      105,
+      312
+     ],
+     "core": [
+      -50,
+      14,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      127,
+      105,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -51,
+      12,
+      100,
+      312
+     ],
+     "core": [
+      -51,
+      12,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      127,
+      100,
+      311
+     ],
+     "top": null
+    }
+   ]
+  },
+  "the_port_of_miami": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/the_port_of_miami/00.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/01.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/02.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/03.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/04.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/05.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/06.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/07.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/08.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/09.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/10.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/11.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/12.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/13.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/14.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/15.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/16.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/17.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/18.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/19.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/20.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/21.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/22.png",
+    "res://assets/fighters/gold_jackal/the_port_of_miami/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_port_of_miami",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      0,
+      65,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      -2,
+      64,
+      319
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      -5,
+      64,
+      317
+     ],
+     "core": [
+      -59,
+      -5,
+      59,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      -7,
+      64,
+      316
+     ],
+     "core": [
+      -59,
+      -7,
+      59,
+      316
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      -9,
+      63,
+      316
+     ],
+     "core": [
+      -59,
+      -9,
+      59,
+      316
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -147,
+      -8,
+      110,
+      319
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      216,
+      110,
+      248
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -141,
+      -2,
+      114,
+      318
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      218,
+      114,
+      251
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -127,
+      2,
+      125,
+      320
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      11,
+      125,
+      259
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -112,
+      2,
+      134,
+      321
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      25,
+      134,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -96,
+      3,
+      145,
+      324
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      39,
+      145,
+      276
+     ],
+     "top": [
+      60,
+      324,
+      65,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      4,
+      167,
+      326
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      53,
+      167,
+      319
+     ],
+     "top": [
+      63,
+      324,
+      70,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      4,
+      163,
+      326
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      50,
+      163,
+      317
+     ],
+     "top": [
+      62,
+      324,
+      69,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      4,
+      158,
+      326
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      47,
+      158,
+      299
+     ],
+     "top": [
+      62,
+      324,
+      68,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -92,
+      4,
+      152,
+      325
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      45,
+      152,
+      280
+     ],
+     "top": [
+      61,
+      324,
+      67,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -96,
+      3,
+      146,
+      324
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      39,
+      146,
+      277
+     ],
+     "top": [
+      66,
+      324,
+      66,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -99,
+      3,
+      142,
+      324
+     ],
+     "core": [
+      -59,
+      26,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      36,
+      142,
+      275
+     ],
+     "top": [
+      65,
+      324,
+      66,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -104,
+      3,
+      141,
+      323
+     ],
+     "core": [
+      -59,
+      30,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      34,
+      141,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      2,
+      135,
+      328
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      30,
+      135,
+      275
+     ],
+     "top": [
+      55,
+      324,
+      62,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -108,
+      1,
+      132,
+      327
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      27,
+      132,
+      273
+     ],
+     "top": [
+      55,
+      324,
+      61,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -112,
+      2,
+      130,
+      327
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      23,
+      130,
+      271
+     ],
+     "top": [
+      54,
+      324,
+      61,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -116,
+      1,
+      127,
+      326
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      18,
+      127,
+      268
+     ],
+     "top": [
+      54,
+      324,
+      61,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      0,
+      125,
+      325
+     ],
+     "core": [
+      -59,
+      16,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      15,
+      125,
+      266
+     ],
+     "top": [
+      56,
+      324,
+      61,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      122,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      11,
+      122,
+      264
+     ],
+     "top": [
+      55,
+      324,
+      60,
+      325
+     ]
+    }
+   ]
+  },
+  "rich_forever": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/rich_forever/00.png",
+    "res://assets/fighters/gold_jackal/rich_forever/01.png",
+    "res://assets/fighters/gold_jackal/rich_forever/02.png",
+    "res://assets/fighters/gold_jackal/rich_forever/03.png",
+    "res://assets/fighters/gold_jackal/rich_forever/04.png",
+    "res://assets/fighters/gold_jackal/rich_forever/05.png",
+    "res://assets/fighters/gold_jackal/rich_forever/06.png",
+    "res://assets/fighters/gold_jackal/rich_forever/07.png",
+    "res://assets/fighters/gold_jackal/rich_forever/08.png",
+    "res://assets/fighters/gold_jackal/rich_forever/09.png",
+    "res://assets/fighters/gold_jackal/rich_forever/10.png",
+    "res://assets/fighters/gold_jackal/rich_forever/11.png",
+    "res://assets/fighters/gold_jackal/rich_forever/12.png",
+    "res://assets/fighters/gold_jackal/rich_forever/13.png",
+    "res://assets/fighters/gold_jackal/rich_forever/14.png",
+    "res://assets/fighters/gold_jackal/rich_forever/15.png",
+    "res://assets/fighters/gold_jackal/rich_forever/16.png",
+    "res://assets/fighters/gold_jackal/rich_forever/17.png",
+    "res://assets/fighters/gold_jackal/rich_forever/18.png",
+    "res://assets/fighters/gold_jackal/rich_forever/19.png",
+    "res://assets/fighters/gold_jackal/rich_forever/20.png",
+    "res://assets/fighters/gold_jackal/rich_forever/21.png",
+    "res://assets/fighters/gold_jackal/rich_forever/22.png",
+    "res://assets/fighters/gold_jackal/rich_forever/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "rich_forever",
+   "boxes": [
+    {
+     "bbox": [
+      -63,
+      2,
+      72,
+      319
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      286,
+      72,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -65,
+      0,
+      68,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      0,
+      64,
+      321
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      321
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      -1,
+      59,
+      324
+     ],
+     "core": [
+      -59,
+      -1,
+      59,
+      324
+     ],
+     "front": null,
+     "top": [
+      47,
+      324,
+      54,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      -3,
+      59,
+      325
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      43,
+      324,
+      49,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -75,
+      -4,
+      58,
+      327
+     ],
+     "core": [
+      -59,
+      -4,
+      58,
+      327
+     ],
+     "front": null,
+     "top": [
+      37,
+      324,
+      44,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -77,
+      -6,
+      57,
+      328
+     ],
+     "core": [
+      -59,
+      -6,
+      57,
+      328
+     ],
+     "front": null,
+     "top": [
+      33,
+      324,
+      39,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -72,
+      -3,
+      58,
+      328
+     ],
+     "core": [
+      -59,
+      -3,
+      58,
+      328
+     ],
+     "front": null,
+     "top": [
+      39,
+      324,
+      47,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      2,
+      71,
+      324
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      321
+     ],
+     "front": null,
+     "top": [
+      60,
+      324,
+      69,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -54,
+      8,
+      88,
+      319
+     ],
+     "core": [
+      -54,
+      8,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      166,
+      88,
+      319
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      15,
+      107,
+      317
+     ],
+     "core": [
+      -48,
+      15,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      128,
+      107,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      22,
+      124,
+      316
+     ],
+     "core": [
+      -47,
+      22,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      26,
+      124,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      21,
+      122,
+      314
+     ],
+     "core": [
+      -47,
+      21,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      25,
+      122,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      20,
+      118,
+      315
+     ],
+     "core": [
+      -47,
+      20,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      118,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      17,
+      113,
+      315
+     ],
+     "core": [
+      -48,
+      17,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      127,
+      113,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      15,
+      109,
+      315
+     ],
+     "core": [
+      -48,
+      15,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      128,
+      109,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      14,
+      105,
+      316
+     ],
+     "core": [
+      -48,
+      14,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      129,
+      105,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -51,
+      12,
+      99,
+      314
+     ],
+     "core": [
+      -51,
+      12,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      128,
+      99,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -53,
+      11,
+      94,
+      315
+     ],
+     "core": [
+      -53,
+      11,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      128,
+      94,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -55,
+      9,
+      91,
+      316
+     ],
+     "core": [
+      -55,
+      9,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      129,
+      91,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -57,
+      7,
+      85,
+      317
+     ],
+     "core": [
+      -57,
+      7,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      277,
+      85,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      6,
+      82,
+      316
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      278,
+      82,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      4,
+      78,
+      318
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      284,
+      78,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      2,
+      72,
+      319
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      286,
+      72,
+      307
+     ],
+     "top": null
+    }
+   ]
+  },
+  "the_mastermind": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/the_mastermind/00.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/01.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/02.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/03.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/04.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/05.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/06.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/07.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/08.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/09.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/10.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/11.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/12.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/13.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/14.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/15.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/16.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/17.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/18.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/19.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/20.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/21.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/22.png",
+    "res://assets/fighters/gold_jackal/the_mastermind/23.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 50,
+   "desc": "the_mastermind",
+   "boxes": [
+    {
+     "bbox": [
+      -59,
+      5,
+      79,
+      316
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      283,
+      79,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      2,
+      74,
+      317
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      284,
+      74,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      2,
+      70,
+      319
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      65,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -69,
+      0,
+      59,
+      323
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      323
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      -2,
+      59,
+      325
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      325
+     ],
+     "front": null,
+     "top": [
+      45,
+      324,
+      51,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -73,
+      -4,
+      59,
+      326
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      40,
+      324,
+      46,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -68,
+      0,
+      59,
+      326
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      326
+     ],
+     "front": null,
+     "top": [
+      47,
+      324,
+      55,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      4,
+      76,
+      322
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      289,
+      76,
+      322
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      11,
+      94,
+      318
+     ],
+     "core": [
+      -52,
+      11,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      130,
+      94,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      17,
+      113,
+      317
+     ],
+     "core": [
+      -47,
+      17,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      127,
+      113,
+      312
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -46,
+      24,
+      130,
+      315
+     ],
+     "core": [
+      -46,
+      24,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      27,
+      130,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      23,
+      128,
+      313
+     ],
+     "core": [
+      -47,
+      23,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      26,
+      128,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      22,
+      123,
+      315
+     ],
+     "core": [
+      -47,
+      22,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      26,
+      123,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      20,
+      119,
+      315
+     ],
+     "core": [
+      -47,
+      20,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      25,
+      119,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -47,
+      18,
+      114,
+      315
+     ],
+     "core": [
+      -47,
+      18,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      126,
+      114,
+      309
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -48,
+      17,
+      111,
+      316
+     ],
+     "core": [
+      -48,
+      17,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      128,
+      111,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -50,
+      14,
+      106,
+      314
+     ],
+     "core": [
+      -50,
+      14,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      127,
+      106,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -51,
+      12,
+      101,
+      314
+     ],
+     "core": [
+      -51,
+      12,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      127,
+      101,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -52,
+      11,
+      96,
+      316
+     ],
+     "core": [
+      -52,
+      11,
+      59,
+      316
+     ],
+     "front": [
+      72,
+      128,
+      96,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -54,
+      10,
+      93,
+      315
+     ],
+     "core": [
+      -54,
+      10,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      129,
+      93,
+      315
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -56,
+      8,
+      88,
+      313
+     ],
+     "core": [
+      -56,
+      8,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      129,
+      88,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      7,
+      84,
+      316
+     ],
+     "core": [
+      -58,
+      7,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      277,
+      84,
+      316
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      5,
+      79,
+      316
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      283,
+      79,
+      316
+     ],
+     "top": null
+    }
+   ]
+  },
+  "stand_block": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/stand_block/00.png",
+    "res://assets/fighters/gold_jackal/stand_block/01.png",
+    "res://assets/fighters/gold_jackal/stand_block/02.png",
+    "res://assets/fighters/gold_jackal/stand_block/03.png",
+    "res://assets/fighters/gold_jackal/stand_block/04.png",
+    "res://assets/fighters/gold_jackal/stand_block/05.png",
+    "res://assets/fighters/gold_jackal/stand_block/06.png",
+    "res://assets/fighters/gold_jackal/stand_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "stand_block",
+   "boxes": [
+    {
+     "bbox": [
+      -125,
+      1,
+      125,
+      320
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      12,
+      125,
+      260
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -121,
+      1,
+      114,
+      320
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      22,
+      114,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -118,
+      1,
+      103,
+      320
+     ],
+     "core": [
+      -59,
+      29,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      29,
+      103,
+      267
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      1,
+      99,
+      319
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      33,
+      99,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      1,
+      100,
+      320
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      32,
+      100,
+      268
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -116,
+      1,
+      100,
+      320
+     ],
+     "core": [
+      -59,
+      32,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      32,
+      100,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -115,
+      1,
+      98,
+      320
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      34,
+      98,
+      269
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -114,
+      1,
+      98,
+      318
+     ],
+     "core": [
+      -59,
+      34,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      35,
+      98,
+      270
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crouch_block": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/crouch_block/00.png",
+    "res://assets/fighters/gold_jackal/crouch_block/01.png",
+    "res://assets/fighters/gold_jackal/crouch_block/02.png",
+    "res://assets/fighters/gold_jackal/crouch_block/03.png",
+    "res://assets/fighters/gold_jackal/crouch_block/04.png",
+    "res://assets/fighters/gold_jackal/crouch_block/05.png",
+    "res://assets/fighters/gold_jackal/crouch_block/06.png",
+    "res://assets/fighters/gold_jackal/crouch_block/07.png"
+   ],
+   "ticks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "loop": true,
+   "total": 32,
+   "desc": "crouch_block",
+   "boxes": [
+    {
+     "bbox": [
+      -85,
+      0,
+      85,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      17,
+      85,
+      320
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -92,
+      11,
+      82,
+      303
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      298
+     ],
+     "front": [
+      72,
+      30,
+      82,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -97,
+      20,
+      81,
+      285
+     ],
+     "core": [
+      -59,
+      20,
+      59,
+      285
+     ],
+     "front": [
+      72,
+      41,
+      81,
+      134
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      23,
+      82,
+      280
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      280
+     ],
+     "front": [
+      72,
+      45,
+      82,
+      135
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      22,
+      82,
+      284
+     ],
+     "core": [
+      -59,
+      22,
+      59,
+      283
+     ],
+     "front": [
+      72,
+      43,
+      82,
+      135
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -98,
+      23,
+      82,
+      282
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      281
+     ],
+     "front": [
+      72,
+      45,
+      82,
+      135
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -99,
+      25,
+      82,
+      277
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      277
+     ],
+     "front": [
+      72,
+      47,
+      82,
+      134
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      27,
+      81,
+      273
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      273
+     ],
+     "front": [
+      72,
+      50,
+      81,
+      58
+     ],
+     "top": null
+    }
+   ]
+  },
+  "elbow": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/elbow/00.png",
+    "res://assets/fighters/gold_jackal/elbow/01.png",
+    "res://assets/fighters/gold_jackal/elbow/02.png",
+    "res://assets/fighters/gold_jackal/elbow/03.png",
+    "res://assets/fighters/gold_jackal/elbow/04.png",
+    "res://assets/fighters/gold_jackal/elbow/05.png",
+    "res://assets/fighters/gold_jackal/elbow/06.png",
+    "res://assets/fighters/gold_jackal/elbow/07.png",
+    "res://assets/fighters/gold_jackal/elbow/08.png",
+    "res://assets/fighters/gold_jackal/elbow/09.png",
+    "res://assets/fighters/gold_jackal/elbow/10.png",
+    "res://assets/fighters/gold_jackal/elbow/11.png",
+    "res://assets/fighters/gold_jackal/elbow/12.png",
+    "res://assets/fighters/gold_jackal/elbow/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "elbow",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      0,
+      71,
+      311
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      308
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      -3,
+      63,
+      307
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      307
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -76,
+      -4,
+      67,
+      298
+     ],
+     "core": [
+      -59,
+      -4,
+      59,
+      298
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -139,
+      -2,
+      158,
+      301
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      301
+     ],
+     "front": [
+      72,
+      -2,
+      158,
+      292
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -113,
+      11,
+      147,
+      329
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      20,
+      147,
+      329
+     ],
+     "top": [
+      -7,
+      324,
+      82,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      6,
+      141,
+      361
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      361
+     ],
+     "front": [
+      72,
+      41,
+      141,
+      305
+     ],
+     "top": [
+      -43,
+      324,
+      60,
+      361
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      11,
+      143,
+      360
+     ],
+     "core": [
+      -59,
+      12,
+      59,
+      357
+     ],
+     "front": [
+      72,
+      42,
+      143,
+      304
+     ],
+     "top": [
+      -36,
+      324,
+      70,
+      360
+     ]
+    },
+    {
+     "bbox": [
+      -91,
+      12,
+      143,
+      353
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      36,
+      143,
+      347
+     ],
+     "top": [
+      -31,
+      324,
+      74,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -98,
+      13,
+      148,
+      343
+     ],
+     "core": [
+      -59,
+      31,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      31,
+      148,
+      343
+     ],
+     "top": [
+      -21,
+      324,
+      82,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -102,
+      1,
+      124,
+      346
+     ],
+     "core": [
+      -59,
+      27,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      27,
+      124,
+      287
+     ],
+     "top": [
+      -40,
+      324,
+      58,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -109,
+      2,
+      129,
+      339
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      22,
+      129,
+      279
+     ],
+     "top": [
+      -29,
+      324,
+      64,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -116,
+      -1,
+      118,
+      332
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      16,
+      118,
+      274
+     ],
+     "top": [
+      -24,
+      324,
+      55,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      122,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      11,
+      122,
+      264
+     ],
+     "top": [
+      55,
+      324,
+      60,
+      325
+     ]
+    }
+   ]
+  },
+  "chase": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/chase/00.png",
+    "res://assets/fighters/gold_jackal/chase/01.png",
+    "res://assets/fighters/gold_jackal/chase/02.png",
+    "res://assets/fighters/gold_jackal/chase/03.png",
+    "res://assets/fighters/gold_jackal/chase/04.png",
+    "res://assets/fighters/gold_jackal/chase/05.png",
+    "res://assets/fighters/gold_jackal/chase/06.png",
+    "res://assets/fighters/gold_jackal/chase/07.png",
+    "res://assets/fighters/gold_jackal/chase/08.png",
+    "res://assets/fighters/gold_jackal/chase/09.png",
+    "res://assets/fighters/gold_jackal/chase/10.png",
+    "res://assets/fighters/gold_jackal/chase/11.png",
+    "res://assets/fighters/gold_jackal/chase/12.png",
+    "res://assets/fighters/gold_jackal/chase/13.png",
+    "res://assets/fighters/gold_jackal/chase/14.png",
+    "res://assets/fighters/gold_jackal/chase/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "chase",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      -2,
+      59,
+      322
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      322
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      -5,
+      55,
+      325
+     ],
+     "core": [
+      -59,
+      -5,
+      55,
+      325
+     ],
+     "front": null,
+     "top": [
+      36,
+      324,
+      42,
+      325
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      -7,
+      51,
+      328
+     ],
+     "core": [
+      -59,
+      -7,
+      51,
+      328
+     ],
+     "front": null,
+     "top": [
+      24,
+      324,
+      32,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -89,
+      -8,
+      71,
+      330
+     ],
+     "core": [
+      -59,
+      -8,
+      59,
+      330
+     ],
+     "front": null,
+     "top": [
+      3,
+      324,
+      11,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      0,
+      82,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      11,
+      82,
+      26
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      6,
+      97,
+      311
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      10,
+      97,
+      311
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      12,
+      119,
+      305
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      13,
+      119,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      12,
+      119,
+      305
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      305
+     ],
+     "front": [
+      72,
+      13,
+      119,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -82,
+      11,
+      109,
+      307
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      13,
+      109,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -82,
+      10,
+      106,
+      308
+     ],
+     "core": [
+      -59,
+      10,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      12,
+      106,
+      305
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      8,
+      102,
+      309
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      11,
+      102,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -83,
+      5,
+      96,
+      314
+     ],
+     "core": [
+      -59,
+      5,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      10,
+      96,
+      314
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      4,
+      93,
+      317
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      314
+     ],
+     "front": [
+      72,
+      11,
+      93,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -86,
+      2,
+      89,
+      320
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      10,
+      89,
+      149
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -86,
+      0,
+      85,
+      322
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      10,
+      85,
+      26
+     ],
+     "top": null
+    }
+   ]
+  },
+  "crash": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/crash/00.png",
+    "res://assets/fighters/gold_jackal/crash/01.png",
+    "res://assets/fighters/gold_jackal/crash/02.png",
+    "res://assets/fighters/gold_jackal/crash/03.png",
+    "res://assets/fighters/gold_jackal/crash/04.png",
+    "res://assets/fighters/gold_jackal/crash/05.png",
+    "res://assets/fighters/gold_jackal/crash/06.png",
+    "res://assets/fighters/gold_jackal/crash/07.png",
+    "res://assets/fighters/gold_jackal/crash/08.png",
+    "res://assets/fighters/gold_jackal/crash/09.png",
+    "res://assets/fighters/gold_jackal/crash/10.png",
+    "res://assets/fighters/gold_jackal/crash/11.png",
+    "res://assets/fighters/gold_jackal/crash/12.png",
+    "res://assets/fighters/gold_jackal/crash/13.png",
+    "res://assets/fighters/gold_jackal/crash/14.png",
+    "res://assets/fighters/gold_jackal/crash/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "crash",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -68,
+      0,
+      64,
+      319
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      319
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -85,
+      -7,
+      53,
+      317
+     ],
+     "core": [
+      -59,
+      -7,
+      53,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -90,
+      -9,
+      52,
+      317
+     ],
+     "core": [
+      -59,
+      -9,
+      52,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -96,
+      -9,
+      50,
+      317
+     ],
+     "core": [
+      -59,
+      -8,
+      50,
+      317
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -105,
+      0,
+      144,
+      319
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      23,
+      144,
+      318
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -84,
+      0,
+      159,
+      324
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      36,
+      159,
+      324
+     ],
+     "top": [
+      71,
+      324,
+      76,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      2,
+      187,
+      330
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      50,
+      187,
+      330
+     ],
+     "top": [
+      74,
+      324,
+      83,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -50,
+      2,
+      205,
+      331
+     ],
+     "core": [
+      -50,
+      2,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      58,
+      205,
+      331
+     ],
+     "top": [
+      82,
+      324,
+      93,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -55,
+      1,
+      200,
+      330
+     ],
+     "core": [
+      -55,
+      1,
+      59,
+      310
+     ],
+     "front": [
+      72,
+      55,
+      200,
+      330
+     ],
+     "top": [
+      80,
+      324,
+      88,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      0,
+      192,
+      328
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      50,
+      192,
+      328
+     ],
+     "top": [
+      79,
+      324,
+      87,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -84,
+      0,
+      154,
+      331
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      36,
+      154,
+      331
+     ],
+     "top": [
+      66,
+      324,
+      72,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      0,
+      150,
+      330
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      317
+     ],
+     "front": [
+      72,
+      33,
+      150,
+      330
+     ],
+     "top": [
+      66,
+      324,
+      72,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -94,
+      0,
+      146,
+      329
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      29,
+      146,
+      321
+     ],
+     "top": [
+      64,
+      324,
+      71,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -118,
+      0,
+      125,
+      326
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      15,
+      125,
+      266
+     ],
+     "top": [
+      56,
+      324,
+      62,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      122,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      11,
+      122,
+      264
+     ],
+     "top": [
+      55,
+      324,
+      60,
+      325
+     ]
+    }
+   ]
+  },
+  "exchange": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/exchange/00.png",
+    "res://assets/fighters/gold_jackal/exchange/01.png",
+    "res://assets/fighters/gold_jackal/exchange/02.png",
+    "res://assets/fighters/gold_jackal/exchange/03.png",
+    "res://assets/fighters/gold_jackal/exchange/04.png",
+    "res://assets/fighters/gold_jackal/exchange/05.png",
+    "res://assets/fighters/gold_jackal/exchange/06.png",
+    "res://assets/fighters/gold_jackal/exchange/07.png",
+    "res://assets/fighters/gold_jackal/exchange/08.png",
+    "res://assets/fighters/gold_jackal/exchange/09.png",
+    "res://assets/fighters/gold_jackal/exchange/10.png",
+    "res://assets/fighters/gold_jackal/exchange/11.png",
+    "res://assets/fighters/gold_jackal/exchange/12.png",
+    "res://assets/fighters/gold_jackal/exchange/13.png",
+    "res://assets/fighters/gold_jackal/exchange/14.png",
+    "res://assets/fighters/gold_jackal/exchange/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "exchange",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      69,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -75,
+      -2,
+      74,
+      319
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      24,
+      74,
+      30
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -80,
+      -3,
+      80,
+      319
+     ],
+     "core": [
+      -59,
+      -3,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      24,
+      80,
+      35
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -108,
+      -21,
+      125,
+      318
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      318
+     ],
+     "front": [
+      72,
+      25,
+      125,
+      272
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -120,
+      -4,
+      121,
+      319
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      319
+     ],
+     "front": [
+      72,
+      15,
+      121,
+      262
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -136,
+      3,
+      136,
+      324
+     ],
+     "core": [
+      -59,
+      4,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      3,
+      136,
+      318
+     ],
+     "top": [
+      16,
+      324,
+      17,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -147,
+      -2,
+      147,
+      331
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      205,
+      147,
+      320
+     ],
+     "top": [
+      30,
+      324,
+      66,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -147,
+      -2,
+      147,
+      331
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      205,
+      147,
+      320
+     ],
+     "top": [
+      30,
+      324,
+      66,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -145,
+      -2,
+      145,
+      330
+     ],
+     "core": [
+      -59,
+      -2,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      209,
+      145,
+      315
+     ],
+     "top": [
+      23,
+      324,
+      55,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -142,
+      0,
+      142,
+      329
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      213,
+      142,
+      316
+     ],
+     "top": [
+      12,
+      324,
+      46,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -140,
+      0,
+      140,
+      327
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      216,
+      140,
+      318
+     ],
+     "top": [
+      7,
+      324,
+      34,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -134,
+      2,
+      133,
+      329
+     ],
+     "core": [
+      -59,
+      3,
+      59,
+      329
+     ],
+     "front": [
+      72,
+      2,
+      133,
+      324
+     ],
+     "top": [
+      -3,
+      324,
+      86,
+      329
+     ]
+    },
+    {
+     "bbox": [
+      -130,
+      6,
+      130,
+      328
+     ],
+     "core": [
+      -59,
+      8,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      6,
+      130,
+      325
+     ],
+     "top": [
+      -7,
+      324,
+      78,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -127,
+      6,
+      126,
+      326
+     ],
+     "core": [
+      -59,
+      11,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      9,
+      126,
+      261
+     ],
+     "top": [
+      -5,
+      324,
+      70,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -123,
+      0,
+      122,
+      325
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      325
+     ],
+     "front": [
+      72,
+      11,
+      122,
+      264
+     ],
+     "top": [
+      55,
+      324,
+      60,
+      325
+     ]
+    }
+   ]
+  },
+  "reflect": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/reflect/00.png",
+    "res://assets/fighters/gold_jackal/reflect/01.png",
+    "res://assets/fighters/gold_jackal/reflect/02.png",
+    "res://assets/fighters/gold_jackal/reflect/03.png",
+    "res://assets/fighters/gold_jackal/reflect/04.png",
+    "res://assets/fighters/gold_jackal/reflect/05.png",
+    "res://assets/fighters/gold_jackal/reflect/06.png",
+    "res://assets/fighters/gold_jackal/reflect/07.png",
+    "res://assets/fighters/gold_jackal/reflect/08.png",
+    "res://assets/fighters/gold_jackal/reflect/09.png",
+    "res://assets/fighters/gold_jackal/reflect/10.png",
+    "res://assets/fighters/gold_jackal/reflect/11.png",
+    "res://assets/fighters/gold_jackal/reflect/12.png",
+    "res://assets/fighters/gold_jackal/reflect/13.png",
+    "res://assets/fighters/gold_jackal/reflect/14.png",
+    "res://assets/fighters/gold_jackal/reflect/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": false,
+   "total": 34,
+   "desc": "reflect",
+   "boxes": [
+    {
+     "bbox": [
+      -66,
+      0,
+      66,
+      320
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      320
+     ],
+     "front": null,
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      0,
+      74,
+      317
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      313
+     ],
+     "front": [
+      72,
+      283,
+      74,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      0,
+      81,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      278,
+      81,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      1,
+      88,
+      311
+     ],
+     "core": [
+      -59,
+      1,
+      59,
+      311
+     ],
+     "front": [
+      72,
+      270,
+      88,
+      310
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      2,
+      95,
+      309
+     ],
+     "core": [
+      -59,
+      2,
+      59,
+      309
+     ],
+     "front": [
+      72,
+      260,
+      95,
+      306
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -63,
+      0,
+      74,
+      316
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      312
+     ],
+     "front": [
+      72,
+      282,
+      74,
+      308
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -74,
+      0,
+      66,
+      327
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      33,
+      324,
+      39,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -90,
+      0,
+      71,
+      336
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      336
+     ],
+     "front": null,
+     "top": [
+      0,
+      324,
+      11,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -99,
+      -16,
+      107,
+      335
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      33,
+      107,
+      285
+     ],
+     "top": [
+      0,
+      324,
+      9,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -103,
+      -12,
+      106,
+      335
+     ],
+     "core": [
+      -59,
+      28,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      31,
+      106,
+      284
+     ],
+     "top": [
+      7,
+      324,
+      17,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -106,
+      -11,
+      106,
+      332
+     ],
+     "core": [
+      -59,
+      25,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      27,
+      106,
+      281
+     ],
+     "top": [
+      15,
+      324,
+      23,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -111,
+      -10,
+      105,
+      331
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      24,
+      105,
+      276
+     ],
+     "top": [
+      23,
+      324,
+      30,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -115,
+      -7,
+      107,
+      327
+     ],
+     "core": [
+      -59,
+      21,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      21,
+      107,
+      272
+     ],
+     "top": [
+      31,
+      324,
+      37,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -118,
+      -3,
+      113,
+      326
+     ],
+     "core": [
+      -59,
+      19,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      18,
+      113,
+      269
+     ],
+     "top": [
+      40,
+      324,
+      46,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -121,
+      0,
+      119,
+      322
+     ],
+     "core": [
+      -59,
+      17,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      16,
+      119,
+      264
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -125,
+      1,
+      125,
+      320
+     ],
+     "core": [
+      -59,
+      14,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      12,
+      125,
+      260
+     ],
+     "top": null
+    }
+   ]
+  },
+  "surge": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/surge/00.png",
+    "res://assets/fighters/gold_jackal/surge/01.png",
+    "res://assets/fighters/gold_jackal/surge/02.png",
+    "res://assets/fighters/gold_jackal/surge/03.png",
+    "res://assets/fighters/gold_jackal/surge/04.png",
+    "res://assets/fighters/gold_jackal/surge/05.png",
+    "res://assets/fighters/gold_jackal/surge/06.png",
+    "res://assets/fighters/gold_jackal/surge/07.png",
+    "res://assets/fighters/gold_jackal/surge/08.png",
+    "res://assets/fighters/gold_jackal/surge/09.png",
+    "res://assets/fighters/gold_jackal/surge/10.png",
+    "res://assets/fighters/gold_jackal/surge/11.png",
+    "res://assets/fighters/gold_jackal/surge/12.png",
+    "res://assets/fighters/gold_jackal/surge/13.png",
+    "res://assets/fighters/gold_jackal/surge/14.png",
+    "res://assets/fighters/gold_jackal/surge/15.png"
+   ],
+   "ticks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "loop": true,
+   "total": 34,
+   "desc": "surge",
+   "boxes": [
+    {
+     "bbox": [
+      -70,
+      0,
+      70,
+      333
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      333
+     ],
+     "front": null,
+     "top": [
+      -23,
+      324,
+      69,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      336
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      334
+     ],
+     "front": null,
+     "top": [
+      -24,
+      324,
+      70,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      70,
+      341
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      341
+     ],
+     "front": null,
+     "top": [
+      -35,
+      324,
+      70,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      343
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      340
+     ],
+     "front": null,
+     "top": [
+      -36,
+      324,
+      71,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      345
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      342
+     ],
+     "front": null,
+     "top": [
+      -36,
+      324,
+      71,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      349
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      346
+     ],
+     "front": null,
+     "top": [
+      -40,
+      324,
+      71,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      350
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      347
+     ],
+     "front": null,
+     "top": [
+      -40,
+      324,
+      71,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      351
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      347
+     ],
+     "front": null,
+     "top": [
+      -40,
+      324,
+      71,
+      351
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      348
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      344
+     ],
+     "front": null,
+     "top": [
+      -40,
+      324,
+      71,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      348
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      344
+     ],
+     "front": null,
+     "top": [
+      -40,
+      324,
+      71,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      347
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      343
+     ],
+     "front": null,
+     "top": [
+      -40,
+      324,
+      71,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      344
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      341
+     ],
+     "front": null,
+     "top": [
+      -36,
+      324,
+      71,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      343
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      339
+     ],
+     "front": null,
+     "top": [
+      -35,
+      324,
+      71,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      70,
+      340
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      340
+     ],
+     "front": null,
+     "top": [
+      -33,
+      324,
+      70,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -71,
+      0,
+      71,
+      336
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      334
+     ],
+     "front": null,
+     "top": [
+      -24,
+      324,
+      70,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      0,
+      70,
+      333
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      333
+     ],
+     "front": null,
+     "top": [
+      -23,
+      324,
+      69,
+      333
+     ]
+    }
+   ]
+  },
+  "jump_forward": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/jump_forward/00.png",
+    "res://assets/fighters/gold_jackal/jump_forward/01.png",
+    "res://assets/fighters/gold_jackal/jump_forward/02.png",
+    "res://assets/fighters/gold_jackal/jump_forward/03.png",
+    "res://assets/fighters/gold_jackal/jump_forward/04.png",
+    "res://assets/fighters/gold_jackal/jump_forward/05.png",
+    "res://assets/fighters/gold_jackal/jump_forward/06.png",
+    "res://assets/fighters/gold_jackal/jump_forward/07.png",
+    "res://assets/fighters/gold_jackal/jump_forward/08.png",
+    "res://assets/fighters/gold_jackal/jump_forward/09.png",
+    "res://assets/fighters/gold_jackal/jump_forward/10.png",
+    "res://assets/fighters/gold_jackal/jump_forward/11.png",
+    "res://assets/fighters/gold_jackal/jump_forward/12.png",
+    "res://assets/fighters/gold_jackal/jump_forward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "Forward jump: lean, front flip at the apex, braking landing",
+   "boxes": [
+    {
+     "bbox": [
+      -57,
+      23,
+      88,
+      326
+     ],
+     "core": [
+      -57,
+      23,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      285,
+      88,
+      323
+     ],
+     "top": [
+      3,
+      324,
+      22,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      47,
+      114,
+      337
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      181,
+      114,
+      322
+     ],
+     "top": [
+      6,
+      324,
+      65,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -88,
+      67,
+      138,
+      350
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      350
+     ],
+     "front": [
+      72,
+      188,
+      138,
+      343
+     ],
+     "top": [
+      21,
+      324,
+      90,
+      350
+     ]
+    },
+    {
+     "bbox": [
+      -97,
+      82,
+      148,
+      304
+     ],
+     "core": [
+      -59,
+      82,
+      59,
+      302
+     ],
+     "front": [
+      72,
+      178,
+      148,
+      301
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -109,
+      120,
+      127,
+      294
+     ],
+     "core": [
+      -59,
+      155,
+      59,
+      287
+     ],
+     "front": [
+      72,
+      120,
+      127,
+      265
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -72,
+      105,
+      70,
+      343
+     ],
+     "core": [
+      -59,
+      105,
+      59,
+      343
+     ],
+     "front": null,
+     "top": [
+      -50,
+      324,
+      65,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -119,
+      155,
+      130,
+      297
+     ],
+     "core": [
+      -59,
+      155,
+      59,
+      288
+     ],
+     "front": [
+      72,
+      178,
+      130,
+      297
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -67,
+      91,
+      117,
+      354
+     ],
+     "core": [
+      -59,
+      91,
+      59,
+      354
+     ],
+     "front": [
+      72,
+      124,
+      117,
+      236
+     ],
+     "top": [
+      -29,
+      324,
+      35,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -65,
+      74,
+      109,
+      366
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      366
+     ],
+     "front": [
+      72,
+      206,
+      109,
+      355
+     ],
+     "top": [
+      -3,
+      324,
+      109,
+      366
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      57,
+      91,
+      379
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      379
+     ],
+     "front": [
+      72,
+      82,
+      91,
+      202
+     ],
+     "top": [
+      -48,
+      324,
+      58,
+      379
+     ]
+    },
+    {
+     "bbox": [
+      -70,
+      35,
+      95,
+      359
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      359
+     ],
+     "front": [
+      72,
+      64,
+      95,
+      81
+     ],
+     "top": [
+      -54,
+      324,
+      44,
+      359
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      7,
+      94,
+      326
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      38,
+      94,
+      53
+     ],
+     "top": [
+      20,
+      324,
+      25,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      0,
+      78,
+      243
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      243
+     ],
+     "front": [
+      72,
+      21,
+      78,
+      27
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      0,
+      71,
+      317
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      316
+     ],
+     "front": null,
+     "top": null
+    }
+   ]
+  },
+  "jump_backward": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/jump_backward/00.png",
+    "res://assets/fighters/gold_jackal/jump_backward/01.png",
+    "res://assets/fighters/gold_jackal/jump_backward/02.png",
+    "res://assets/fighters/gold_jackal/jump_backward/03.png",
+    "res://assets/fighters/gold_jackal/jump_backward/04.png",
+    "res://assets/fighters/gold_jackal/jump_backward/05.png",
+    "res://assets/fighters/gold_jackal/jump_backward/06.png",
+    "res://assets/fighters/gold_jackal/jump_backward/07.png",
+    "res://assets/fighters/gold_jackal/jump_backward/08.png",
+    "res://assets/fighters/gold_jackal/jump_backward/09.png",
+    "res://assets/fighters/gold_jackal/jump_backward/10.png",
+    "res://assets/fighters/gold_jackal/jump_backward/11.png",
+    "res://assets/fighters/gold_jackal/jump_backward/12.png",
+    "res://assets/fighters/gold_jackal/jump_backward/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "total": 42,
+   "desc": "Back jump: legs forward, backflip at the apex, settling landing",
+   "boxes": [
+    {
+     "bbox": [
+      -71,
+      23,
+      81,
+      343
+     ],
+     "core": [
+      -59,
+      23,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      51,
+      81,
+      60
+     ],
+     "top": [
+      -33,
+      324,
+      46,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      47,
+      96,
+      365
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      365
+     ],
+     "front": [
+      72,
+      83,
+      96,
+      99
+     ],
+     "top": [
+      -71,
+      324,
+      25,
+      365
+     ]
+    },
+    {
+     "bbox": [
+      -98,
+      67,
+      108,
+      379
+     ],
+     "core": [
+      -59,
+      67,
+      59,
+      379
+     ],
+     "front": [
+      72,
+      110,
+      108,
+      141
+     ],
+     "top": [
+      -94,
+      324,
+      2,
+      379
+     ]
+    },
+    {
+     "bbox": [
+      -111,
+      83,
+      109,
+      330
+     ],
+     "core": [
+      -59,
+      83,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      134,
+      109,
+      175
+     ],
+     "top": [
+      -55,
+      324,
+      -42,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -148,
+      149,
+      111,
+      313
+     ],
+     "core": [
+      -59,
+      149,
+      59,
+      290
+     ],
+     "front": [
+      72,
+      195,
+      111,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -86,
+      94,
+      54,
+      344
+     ],
+     "core": [
+      -59,
+      99,
+      54,
+      344
+     ],
+     "front": null,
+     "top": [
+      -83,
+      324,
+      29,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -128,
+      138,
+      109,
+      281
+     ],
+     "core": [
+      -59,
+      154,
+      59,
+      281
+     ],
+     "front": [
+      72,
+      138,
+      109,
+      249
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -100,
+      88,
+      103,
+      326
+     ],
+     "core": [
+      -59,
+      88,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      269,
+      103,
+      297
+     ],
+     "top": [
+      4,
+      324,
+      26,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      74,
+      84,
+      391
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      391
+     ],
+     "front": [
+      72,
+      107,
+      84,
+      118
+     ],
+     "top": [
+      -71,
+      324,
+      35,
+      391
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      57,
+      71,
+      366
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      364
+     ],
+     "front": null,
+     "top": [
+      -36,
+      324,
+      71,
+      366
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      35,
+      84,
+      341
+     ],
+     "core": [
+      -59,
+      35,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      300,
+      84,
+      337
+     ],
+     "top": [
+      -19,
+      324,
+      84,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      6,
+      94,
+      303
+     ],
+     "core": [
+      -59,
+      6,
+      59,
+      303
+     ],
+     "front": [
+      72,
+      261,
+      94,
+      298
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      0,
+      82,
+      230
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      230
+     ],
+     "front": [
+      72,
+      202,
+      82,
+      230
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      0,
+      72,
+      313
+     ],
+     "core": [
+      -59,
+      0,
+      59,
+      308
+     ],
+     "front": [
+      72,
+      283,
+      72,
+      302
+     ],
+     "top": null
+    }
+   ]
+  },
+  "air_hit_light": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/air_hit_light/00.png",
+    "res://assets/fighters/gold_jackal/air_hit_light/01.png",
+    "res://assets/fighters/gold_jackal/air_hit_light/02.png",
+    "res://assets/fighters/gold_jackal/air_hit_light/03.png",
+    "res://assets/fighters/gold_jackal/air_hit_light/04.png",
+    "res://assets/fighters/gold_jackal/air_hit_light/05.png",
+    "res://assets/fighters/gold_jackal/air_hit_light/06.png",
+    "res://assets/fighters/gold_jackal/air_hit_light/07.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 24,
+   "boxes": [
+    {
+     "bbox": [
+      -65,
+      47,
+      90,
+      344
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      344
+     ],
+     "front": [
+      72,
+      302,
+      90,
+      339
+     ],
+     "top": [
+      -19,
+      324,
+      90,
+      344
+     ]
+    },
+    {
+     "bbox": [
+      -78,
+      57,
+      105,
+      332
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      277,
+      105,
+      319
+     ],
+     "top": [
+      -2,
+      324,
+      47,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -156,
+      60,
+      187,
+      339
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      140,
+      187,
+      313
+     ],
+     "top": [
+      -30,
+      324,
+      20,
+      339
+     ]
+    },
+    {
+     "bbox": [
+      -156,
+      59,
+      181,
+      349
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      165,
+      181,
+      265
+     ],
+     "top": [
+      -44,
+      324,
+      63,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -155,
+      53,
+      177,
+      353
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      353
+     ],
+     "front": [
+      72,
+      182,
+      177,
+      277
+     ],
+     "top": [
+      -51,
+      324,
+      52,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -152,
+      48,
+      173,
+      355
+     ],
+     "core": [
+      -59,
+      48,
+      59,
+      355
+     ],
+     "front": [
+      72,
+      192,
+      173,
+      283
+     ],
+     "top": [
+      -56,
+      324,
+      44,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      45,
+      71,
+      356
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      355
+     ],
+     "front": null,
+     "top": [
+      -39,
+      324,
+      65,
+      356
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      47,
+      80,
+      347
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      315,
+      80,
+      347
+     ],
+     "top": [
+      -28,
+      324,
+      80,
+      347
+     ]
+    }
+   ],
+   "desc": "Airborne light pop. Drawn hit pose, not a spun sprite",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_hit_heavy": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/air_hit_heavy/00.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/01.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/02.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/03.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/04.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/05.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/06.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/07.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/08.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/09.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/10.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/11.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/12.png",
+    "res://assets/fighters/gold_jackal/air_hit_heavy/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -71,
+      52,
+      94,
+      335
+     ],
+     "core": [
+      -59,
+      52,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      292,
+      94,
+      327
+     ],
+     "top": [
+      -11,
+      324,
+      94,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      62,
+      108,
+      326
+     ],
+     "core": [
+      -59,
+      62,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      271,
+      108,
+      309
+     ],
+     "top": [
+      8,
+      324,
+      35,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -85,
+      71,
+      112,
+      324
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      265,
+      112,
+      301
+     ],
+     "top": [
+      24,
+      324,
+      28,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -74,
+      74,
+      100,
+      331
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      281,
+      100,
+      319
+     ],
+     "top": [
+      -4,
+      324,
+      45,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -155,
+      70,
+      177,
+      347
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      347
+     ],
+     "front": [
+      72,
+      188,
+      177,
+      276
+     ],
+     "top": [
+      -51,
+      324,
+      51,
+      347
+     ]
+    },
+    {
+     "bbox": [
+      -150,
+      63,
+      165,
+      355
+     ],
+     "core": [
+      -59,
+      63,
+      59,
+      355
+     ],
+     "front": [
+      72,
+      212,
+      165,
+      292
+     ],
+     "top": [
+      -67,
+      324,
+      29,
+      355
+     ]
+    },
+    {
+     "bbox": [
+      -143,
+      64,
+      157,
+      349
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      349
+     ],
+     "front": [
+      72,
+      213,
+      157,
+      291
+     ],
+     "top": [
+      -66,
+      324,
+      17,
+      349
+     ]
+    },
+    {
+     "bbox": [
+      -149,
+      66,
+      164,
+      346
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      346
+     ],
+     "front": [
+      72,
+      211,
+      164,
+      287
+     ],
+     "top": [
+      -63,
+      324,
+      24,
+      346
+     ]
+    },
+    {
+     "bbox": [
+      -155,
+      72,
+      177,
+      343
+     ],
+     "core": [
+      -59,
+      72,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      193,
+      177,
+      276
+     ],
+     "top": [
+      -51,
+      324,
+      47,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -159,
+      68,
+      184,
+      334
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      161,
+      184,
+      255
+     ],
+     "top": [
+      -36,
+      324,
+      7,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      66,
+      106,
+      326
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      326
+     ],
+     "front": [
+      72,
+      271,
+      106,
+      309
+     ],
+     "top": [
+      11,
+      324,
+      31,
+      326
+     ]
+    },
+    {
+     "bbox": [
+      -69,
+      58,
+      92,
+      330
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      287,
+      92,
+      320
+     ],
+     "top": [
+      -5,
+      324,
+      33,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      53,
+      79,
+      341
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      309,
+      79,
+      341
+     ],
+     "top": [
+      -25,
+      324,
+      79,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      54,
+      82,
+      334
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      297,
+      82,
+      331
+     ],
+     "top": [
+      -15,
+      324,
+      82,
+      334
+     ]
+    }
+   ],
+   "desc": "Launched crumple. Drawn fold, not a rotating board",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "air_tumble": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/air_tumble/00.png",
+    "res://assets/fighters/gold_jackal/air_tumble/01.png",
+    "res://assets/fighters/gold_jackal/air_tumble/02.png",
+    "res://assets/fighters/gold_jackal/air_tumble/03.png",
+    "res://assets/fighters/gold_jackal/air_tumble/04.png",
+    "res://assets/fighters/gold_jackal/air_tumble/05.png",
+    "res://assets/fighters/gold_jackal/air_tumble/06.png",
+    "res://assets/fighters/gold_jackal/air_tumble/07.png",
+    "res://assets/fighters/gold_jackal/air_tumble/08.png",
+    "res://assets/fighters/gold_jackal/air_tumble/09.png",
+    "res://assets/fighters/gold_jackal/air_tumble/10.png",
+    "res://assets/fighters/gold_jackal/air_tumble/11.png",
+    "res://assets/fighters/gold_jackal/air_tumble/12.png",
+    "res://assets/fighters/gold_jackal/air_tumble/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -64,
+      58,
+      89,
+      335
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      335
+     ],
+     "front": [
+      72,
+      296,
+      89,
+      331
+     ],
+     "top": [
+      -16,
+      324,
+      88,
+      335
+     ]
+    },
+    {
+     "bbox": [
+      -80,
+      65,
+      106,
+      323
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      268,
+      106,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      73,
+      93,
+      323
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      283,
+      93,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -58,
+      71,
+      72,
+      342
+     ],
+     "core": [
+      -58,
+      71,
+      59,
+      339
+     ],
+     "front": [
+      72,
+      313,
+      72,
+      315
+     ],
+     "top": [
+      -26,
+      324,
+      71,
+      342
+     ]
+    },
+    {
+     "bbox": [
+      -145,
+      60,
+      159,
+      341
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      341
+     ],
+     "front": [
+      72,
+      208,
+      159,
+      281
+     ],
+     "top": [
+      -60,
+      324,
+      19,
+      341
+     ]
+    },
+    {
+     "bbox": [
+      -139,
+      57,
+      152,
+      333
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      208,
+      152,
+      289
+     ],
+     "top": [
+      -2,
+      324,
+      8,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -149,
+      64,
+      165,
+      332
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      202,
+      165,
+      276
+     ],
+     "top": [
+      14,
+      324,
+      23,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -159,
+      74,
+      180,
+      331
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      331
+     ],
+     "front": [
+      72,
+      188,
+      180,
+      268
+     ],
+     "top": [
+      -43,
+      324,
+      46,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -161,
+      68,
+      188,
+      334
+     ],
+     "core": [
+      -59,
+      68,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      154,
+      188,
+      250
+     ],
+     "top": [
+      -34,
+      324,
+      9,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -157,
+      60,
+      181,
+      340
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      340
+     ],
+     "front": [
+      72,
+      166,
+      181,
+      260
+     ],
+     "top": [
+      -40,
+      324,
+      58,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      59,
+      73,
+      343
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      80,
+      73,
+      83
+     ],
+     "top": [
+      -35,
+      324,
+      59,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -66,
+      65,
+      85,
+      345
+     ],
+     "core": [
+      -59,
+      65,
+      59,
+      345
+     ],
+     "front": [
+      72,
+      94,
+      85,
+      104
+     ],
+     "top": [
+      -34,
+      324,
+      38,
+      345
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      61,
+      70,
+      338
+     ],
+     "core": [
+      -59,
+      61,
+      59,
+      338
+     ],
+     "front": null,
+     "top": [
+      -27,
+      324,
+      64,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      60,
+      83,
+      333
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      297,
+      83,
+      331
+     ],
+     "top": [
+      -16,
+      324,
+      82,
+      333
+     ]
+    }
+   ],
+   "desc": "Looping ragdoll. New crumpled pose each cel",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "thrown": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/thrown/00.png",
+    "res://assets/fighters/gold_jackal/thrown/01.png",
+    "res://assets/fighters/gold_jackal/thrown/02.png",
+    "res://assets/fighters/gold_jackal/thrown/03.png",
+    "res://assets/fighters/gold_jackal/thrown/04.png",
+    "res://assets/fighters/gold_jackal/thrown/05.png",
+    "res://assets/fighters/gold_jackal/thrown/06.png",
+    "res://assets/fighters/gold_jackal/thrown/07.png",
+    "res://assets/fighters/gold_jackal/thrown/08.png",
+    "res://assets/fighters/gold_jackal/thrown/09.png",
+    "res://assets/fighters/gold_jackal/thrown/10.png",
+    "res://assets/fighters/gold_jackal/thrown/11.png",
+    "res://assets/fighters/gold_jackal/thrown/12.png",
+    "res://assets/fighters/gold_jackal/thrown/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -71,
+      50,
+      94,
+      333
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      290,
+      94,
+      325
+     ],
+     "top": [
+      -7,
+      324,
+      94,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -81,
+      60,
+      108,
+      324
+     ],
+     "core": [
+      -59,
+      60,
+      59,
+      324
+     ],
+     "front": [
+      72,
+      269,
+      108,
+      308
+     ],
+     "top": [
+      18,
+      324,
+      30,
+      324
+     ]
+    },
+    {
+     "bbox": [
+      -82,
+      69,
+      108,
+      322
+     ],
+     "core": [
+      -59,
+      69,
+      59,
+      322
+     ],
+     "front": [
+      72,
+      267,
+      108,
+      302
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      74,
+      85,
+      333
+     ],
+     "core": [
+      -59,
+      74,
+      59,
+      333
+     ],
+     "front": [
+      72,
+      296,
+      85,
+      328
+     ],
+     "top": [
+      -13,
+      324,
+      85,
+      333
+     ]
+    },
+    {
+     "bbox": [
+      -149,
+      71,
+      167,
+      348
+     ],
+     "core": [
+      -59,
+      71,
+      59,
+      348
+     ],
+     "front": [
+      72,
+      210,
+      167,
+      286
+     ],
+     "top": [
+      -61,
+      324,
+      32,
+      348
+     ]
+    },
+    {
+     "bbox": [
+      -141,
+      59,
+      153,
+      336
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      336
+     ],
+     "front": [
+      72,
+      210,
+      153,
+      287
+     ],
+     "top": [
+      0,
+      324,
+      11,
+      336
+     ]
+    },
+    {
+     "bbox": [
+      -144,
+      64,
+      157,
+      334
+     ],
+     "core": [
+      -59,
+      64,
+      59,
+      334
+     ],
+     "front": [
+      72,
+      208,
+      157,
+      283
+     ],
+     "top": [
+      6,
+      324,
+      16,
+      334
+     ]
+    },
+    {
+     "bbox": [
+      -156,
+      72,
+      176,
+      328
+     ],
+     "core": [
+      -59,
+      72,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      191,
+      176,
+      267
+     ],
+     "top": [
+      -40,
+      324,
+      41,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -159,
+      66,
+      184,
+      332
+     ],
+     "core": [
+      -59,
+      66,
+      59,
+      332
+     ],
+     "front": [
+      72,
+      159,
+      184,
+      253
+     ],
+     "top": [
+      -33,
+      324,
+      5,
+      332
+     ]
+    },
+    {
+     "bbox": [
+      -161,
+      59,
+      188,
+      338
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      151,
+      188,
+      251
+     ],
+     "top": [
+      -35,
+      324,
+      16,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      55,
+      83,
+      328
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      328
+     ],
+     "front": [
+      72,
+      292,
+      83,
+      325
+     ],
+     "top": [
+      -10,
+      324,
+      82,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      50,
+      70,
+      340
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      339
+     ],
+     "front": null,
+     "top": [
+      -30,
+      324,
+      64,
+      340
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      53,
+      79,
+      327
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      327
+     ],
+     "front": [
+      72,
+      298,
+      79,
+      327
+     ],
+     "top": [
+      -8,
+      324,
+      77,
+      327
+     ]
+    },
+    {
+     "bbox": [
+      -64,
+      50,
+      88,
+      330
+     ],
+     "core": [
+      -59,
+      50,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      289,
+      88,
+      324
+     ],
+     "top": [
+      -9,
+      324,
+      88,
+      330
+     ]
+    }
+   ],
+   "desc": "Thrown tumble. Drawn victim poses",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "thrown_up": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/thrown_up/00.png",
+    "res://assets/fighters/gold_jackal/thrown_up/01.png",
+    "res://assets/fighters/gold_jackal/thrown_up/02.png",
+    "res://assets/fighters/gold_jackal/thrown_up/03.png",
+    "res://assets/fighters/gold_jackal/thrown_up/04.png",
+    "res://assets/fighters/gold_jackal/thrown_up/05.png",
+    "res://assets/fighters/gold_jackal/thrown_up/06.png",
+    "res://assets/fighters/gold_jackal/thrown_up/07.png",
+    "res://assets/fighters/gold_jackal/thrown_up/08.png",
+    "res://assets/fighters/gold_jackal/thrown_up/09.png",
+    "res://assets/fighters/gold_jackal/thrown_up/10.png",
+    "res://assets/fighters/gold_jackal/thrown_up/11.png",
+    "res://assets/fighters/gold_jackal/thrown_up/12.png",
+    "res://assets/fighters/gold_jackal/thrown_up/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": false,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -61,
+      33,
+      71,
+      371
+     ],
+     "core": [
+      -59,
+      33,
+      59,
+      371
+     ],
+     "front": null,
+     "top": [
+      -41,
+      324,
+      61,
+      371
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      41,
+      73,
+      386
+     ],
+     "core": [
+      -59,
+      41,
+      59,
+      386
+     ],
+     "front": [
+      72,
+      67,
+      73,
+      71
+     ],
+     "top": [
+      -45,
+      324,
+      56,
+      386
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      49,
+      71,
+      391
+     ],
+     "core": [
+      -59,
+      49,
+      59,
+      391
+     ],
+     "front": null,
+     "top": [
+      -43,
+      324,
+      59,
+      391
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      53,
+      71,
+      381
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      378
+     ],
+     "front": null,
+     "top": [
+      -33,
+      324,
+      71,
+      381
+     ]
+    },
+    {
+     "bbox": [
+      -158,
+      76,
+      186,
+      375
+     ],
+     "core": [
+      -59,
+      76,
+      59,
+      375
+     ],
+     "front": [
+      72,
+      185,
+      186,
+      288
+     ],
+     "top": [
+      -43,
+      324,
+      65,
+      375
+     ]
+    },
+    {
+     "bbox": [
+      -160,
+      73,
+      191,
+      353
+     ],
+     "core": [
+      -59,
+      73,
+      59,
+      353
+     ],
+     "front": [
+      72,
+      158,
+      191,
+      320
+     ],
+     "top": [
+      -39,
+      324,
+      71,
+      353
+     ]
+    },
+    {
+     "bbox": [
+      -160,
+      70,
+      184,
+      343
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      172,
+      184,
+      265
+     ],
+     "top": [
+      -47,
+      324,
+      58,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -156,
+      70,
+      175,
+      343
+     ],
+     "core": [
+      -59,
+      70,
+      59,
+      343
+     ],
+     "front": [
+      72,
+      201,
+      175,
+      282
+     ],
+     "top": [
+      -58,
+      324,
+      40,
+      343
+     ]
+    },
+    {
+     "bbox": [
+      -149,
+      59,
+      164,
+      354
+     ],
+     "core": [
+      -59,
+      59,
+      59,
+      354
+     ],
+     "front": [
+      72,
+      211,
+      164,
+      291
+     ],
+     "top": [
+      -69,
+      324,
+      25,
+      354
+     ]
+    },
+    {
+     "bbox": [
+      -144,
+      54,
+      157,
+      362
+     ],
+     "core": [
+      -59,
+      54,
+      59,
+      362
+     ],
+     "front": [
+      72,
+      216,
+      157,
+      298
+     ],
+     "top": [
+      -75,
+      324,
+      17,
+      362
+     ]
+    },
+    {
+     "bbox": [
+      -63,
+      55,
+      78,
+      380
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      380
+     ],
+     "front": [
+      72,
+      80,
+      78,
+      89
+     ],
+     "top": [
+      -48,
+      324,
+      53,
+      380
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      53,
+      75,
+      381
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      378
+     ],
+     "front": [
+      72,
+      346,
+      75,
+      381
+     ],
+     "top": [
+      -33,
+      324,
+      75,
+      381
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      51,
+      86,
+      368
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      368
+     ],
+     "front": [
+      72,
+      327,
+      86,
+      367
+     ],
+     "top": [
+      -24,
+      324,
+      86,
+      368
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      53,
+      81,
+      379
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      377
+     ],
+     "front": [
+      72,
+      341,
+      81,
+      379
+     ],
+     "top": [
+      -27,
+      324,
+      81,
+      379
+     ]
+    }
+   ],
+   "desc": "Straight-up launch. Feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  },
+  "grabbed": {
+   "frames": [
+    "res://assets/fighters/gold_jackal/grabbed/00.png",
+    "res://assets/fighters/gold_jackal/grabbed/01.png",
+    "res://assets/fighters/gold_jackal/grabbed/02.png",
+    "res://assets/fighters/gold_jackal/grabbed/03.png",
+    "res://assets/fighters/gold_jackal/grabbed/04.png",
+    "res://assets/fighters/gold_jackal/grabbed/05.png",
+    "res://assets/fighters/gold_jackal/grabbed/06.png",
+    "res://assets/fighters/gold_jackal/grabbed/07.png",
+    "res://assets/fighters/gold_jackal/grabbed/08.png",
+    "res://assets/fighters/gold_jackal/grabbed/09.png",
+    "res://assets/fighters/gold_jackal/grabbed/10.png",
+    "res://assets/fighters/gold_jackal/grabbed/11.png",
+    "res://assets/fighters/gold_jackal/grabbed/12.png",
+    "res://assets/fighters/gold_jackal/grabbed/13.png"
+   ],
+   "ticks": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "loop": true,
+   "reverse": false,
+   "total": 42,
+   "boxes": [
+    {
+     "bbox": [
+      -60,
+      7,
+      81,
+      307
+     ],
+     "core": [
+      -59,
+      7,
+      59,
+      307
+     ],
+     "front": [
+      72,
+      272,
+      81,
+      307
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -66,
+      13,
+      91,
+      299
+     ],
+     "core": [
+      -59,
+      13,
+      59,
+      299
+     ],
+     "front": [
+      72,
+      258,
+      91,
+      294
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -70,
+      24,
+      94,
+      299
+     ],
+     "core": [
+      -59,
+      24,
+      59,
+      299
+     ],
+     "front": [
+      72,
+      256,
+      94,
+      290
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -62,
+      36,
+      85,
+      306
+     ],
+     "core": [
+      -59,
+      36,
+      59,
+      306
+     ],
+     "front": [
+      72,
+      270,
+      85,
+      303
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      47,
+      74,
+      317
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      315
+     ],
+     "front": [
+      72,
+      288,
+      74,
+      317
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -61,
+      53,
+      72,
+      337
+     ],
+     "core": [
+      -59,
+      53,
+      59,
+      337
+     ],
+     "front": [
+      72,
+      75,
+      72,
+      77
+     ],
+     "top": [
+      -24,
+      324,
+      58,
+      337
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      57,
+      78,
+      338
+     ],
+     "core": [
+      -59,
+      57,
+      59,
+      338
+     ],
+     "front": [
+      72,
+      82,
+      78,
+      89
+     ],
+     "top": [
+      -24,
+      324,
+      47,
+      338
+     ]
+    },
+    {
+     "bbox": [
+      -62,
+      58,
+      75,
+      330
+     ],
+     "core": [
+      -59,
+      58,
+      59,
+      330
+     ],
+     "front": [
+      72,
+      82,
+      75,
+      87
+     ],
+     "top": [
+      42,
+      324,
+      50,
+      330
+     ]
+    },
+    {
+     "bbox": [
+      -59,
+      55,
+      73,
+      322
+     ],
+     "core": [
+      -59,
+      55,
+      59,
+      320
+     ],
+     "front": [
+      72,
+      295,
+      73,
+      313
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      51,
+      82,
+      321
+     ],
+     "core": [
+      -59,
+      51,
+      59,
+      321
+     ],
+     "front": [
+      72,
+      287,
+      82,
+      319
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -59,
+      47,
+      78,
+      323
+     ],
+     "core": [
+      -59,
+      47,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      294,
+      78,
+      323
+     ],
+     "top": null
+    },
+    {
+     "bbox": [
+      -60,
+      43,
+      69,
+      331
+     ],
+     "core": [
+      -59,
+      43,
+      59,
+      331
+     ],
+     "front": null,
+     "top": [
+      -15,
+      324,
+      66,
+      331
+     ]
+    },
+    {
+     "bbox": [
+      -61,
+      45,
+      70,
+      328
+     ],
+     "core": [
+      -59,
+      45,
+      59,
+      327
+     ],
+     "front": null,
+     "top": [
+      52,
+      324,
+      61,
+      328
+     ]
+    },
+    {
+     "bbox": [
+      -60,
+      42,
+      74,
+      325
+     ],
+     "core": [
+      -59,
+      42,
+      59,
+      323
+     ],
+     "front": [
+      72,
+      296,
+      74,
+      325
+     ],
+     "top": [
+      66,
+      324,
+      72,
+      325
+     ]
+    }
+   ],
+   "desc": "Held in a grab. Lifted, struggling, feet off the floor",
+   "studio": {
+    "params": {},
+    "speed": 1.0
+   }
+  }
+ },
+ "specials": [
+  {
+   "clip": "cigar_flick",
+   "name": "Cigar Flick",
+   "command": "236L",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "the_executive",
+   "name": "The Executive",
+   "command": "66M",
+   "tier": "regular",
+   "startup": 5,
+   "active": 10,
+   "recovery": 14,
+   "kind": "dash",
+   "air_only": false,
+   "tele_at": 5
+  },
+  {
+   "clip": "cane_sweep",
+   "name": "Cane Sweep",
+   "command": "214K",
+   "tier": "regular",
+   "startup": 6,
+   "active": 5,
+   "recovery": 16,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 6
+  },
+  {
+   "clip": "maybach_rise",
+   "name": "Maybach Rise",
+   "command": "623H",
+   "tier": "regular",
+   "startup": 7,
+   "active": 8,
+   "recovery": 20,
+   "kind": "rising",
+   "air_only": false,
+   "tele_at": 7
+  },
+  {
+   "clip": "smoke_illusion",
+   "name": "Smoke Illusion",
+   "command": "22M",
+   "tier": "regular",
+   "startup": 8,
+   "active": 0,
+   "recovery": 16,
+   "kind": "teleport",
+   "air_only": false,
+   "tele_at": 8
+  },
+  {
+   "clip": "rich_guard",
+   "name": "Rich Guard",
+   "command": "214M",
+   "tier": "regular",
+   "startup": 1,
+   "active": 12,
+   "recovery": 18,
+   "kind": "parry",
+   "air_only": false,
+   "tele_at": 1
+  },
+  {
+   "clip": "the_port_of_miami",
+   "name": "The Port of Miami",
+   "command": "236236L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "rich_forever",
+   "name": "Rich Forever",
+   "command": "214214L",
+   "tier": "super",
+   "startup": 12,
+   "active": 8,
+   "recovery": 22,
+   "kind": "projectile",
+   "air_only": false,
+   "tele_at": 12
+  },
+  {
+   "clip": "the_mastermind",
+   "name": "The Mastermind",
+   "command": "236236H",
+   "tier": "finisher",
+   "startup": 32,
+   "active": 12,
+   "recovery": 10,
+   "kind": "strike",
+   "air_only": false,
+   "tele_at": 32
+  }
+ ],
+ "normals": {
+  "5L": {
+   "clip": "light_quick",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L2": {
+   "clip": "light_b",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5L3": {
+   "clip": "light_c",
+   "startup": 5,
+   "active": 4,
+   "recovery": 12,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "5K": {
+   "clip": "heavy_b",
+   "startup": 7,
+   "active": 4,
+   "recovery": 14,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5H": {
+   "clip": "heavy_normal",
+   "startup": 10,
+   "active": 5,
+   "recovery": 16,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "2L": {
+   "clip": "crouch_light",
+   "startup": 4,
+   "active": 3,
+   "recovery": 10,
+   "level": "low",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "2K": {
+   "clip": "low_sweep",
+   "startup": 8,
+   "active": 4,
+   "recovery": 16,
+   "level": "low",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "2H": {
+   "clip": "crouch_heavy",
+   "startup": 10,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jL": {
+   "clip": "air_l",
+   "startup": 4,
+   "active": 6,
+   "recovery": 8,
+   "level": "high",
+   "air": true,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "L"
+  },
+  "jM": {
+   "clip": "air_m",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "jH": {
+   "clip": "air_h",
+   "startup": 8,
+   "active": 8,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    6,
+    10
+   ],
+   "tier": "H"
+  },
+  "jK": {
+   "clip": "air_k",
+   "startup": 6,
+   "active": 6,
+   "recovery": 10,
+   "level": "high",
+   "air": true,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "K"
+  },
+  "5M": {
+   "clip": "elbow",
+   "startup": 5,
+   "active": 4,
+   "recovery": 10,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    4,
+    7
+   ],
+   "tier": "M"
+  },
+  "2M": {
+   "clip": "uppercut",
+   "startup": 7,
+   "active": 4,
+   "recovery": 18,
+   "level": "mid",
+   "air": false,
+   "cels": [
+    2,
+    4
+   ],
+   "tier": "M"
+  }
+ },
+ "fx": {},
+ "style": {
+  "name": "Gold Rush",
+  "cost": 500,
+  "steps": [
+   "the_executive",
+   "cane_sweep",
+   "maybach_rise"
+  ]
+ },
+ "portrait": {
+  "x": 156,
+  "y": 61,
+  "s": 201
+ },
+ "generated": true,
+ "size_locked": true,
+ "generated_cels": true
+}

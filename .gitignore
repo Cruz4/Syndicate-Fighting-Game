@@ -1,0 +1,41 @@
+# Godot cache and imports that regenerate
+**/.godot/
+
+# Exports and screenshot dumps
+build/
+shots/
+game/user_shots/
+
+# Source sprite packs and archives (playable art lives in game/assets)
+Characters/
+extracted game/
+
+# Secrets and machine-local files
+.env
+.env.*
+*.pem
+credentials.json
+*.local
+tools/forge/secrets.env
+tools/forge/config.local.json
+
+# Personal build notes. A zip of the whole folder still includes this.
+docs/private/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Tool caches, SDKs, and machine-local paths
+**/node_modules/
+**/__pycache__/
+*.pyc
+tools/.venv/
+tools/android-sdk/
+tools/jdk17/
+tools/vendor/
+tools/godot_path.txt
+tools/_backup_*/
+tools/_poses/
+tools/_pose_preview/
