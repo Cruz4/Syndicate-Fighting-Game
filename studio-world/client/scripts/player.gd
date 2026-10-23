@@ -1,8 +1,11 @@
 extends Node2D
 
+signal grid_changed(g: Vector2i)
+
 @export var grid_pos := Vector2i(4, 4)
 var _path: Array[Vector2i] = []
 var _walk_speed := 240.0
+var movement_enabled := true
 
 func _ready() -> void:
 	_snap()
@@ -11,10 +14,15 @@ func grid() -> Vector2i:
 	return grid_pos
 
 func set_grid(g: Vector2i) -> void:
+	if grid_pos == g:
+		return
 	grid_pos = g
 	_snap()
+	grid_changed.emit(grid_pos)
 
 func walk_to(target: Vector2i, blocked: Callable) -> void:
+	if not movement_enabled:
+		return
 	_path = _build_path(grid_pos, target, blocked)
 	if _path.is_empty() and grid_pos != target:
 		return
@@ -49,9 +57,12 @@ func _process(delta: float) -> void:
 	var dir := target_screen - position
 	var dist := dir.length()
 	if dist < 4.0:
+		var prev := grid_pos
 		grid_pos = target_grid
 		_path.remove_at(0)
 		_snap()
+		if prev != grid_pos:
+			grid_changed.emit(grid_pos)
 		return
 	position += dir.normalized() * _walk_speed * delta
 	z_index = grid_pos.x + grid_pos.y

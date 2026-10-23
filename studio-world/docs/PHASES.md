@@ -21,11 +21,12 @@ Each phase ends with **demo recording + checklist**. Do not start the next phase
 
 ## Phase 2 — Game server + presence
 
-- [ ] Auth, apartment save/load, door mode API
-- [ ] Two clients see each other in room (no AV yet)
-- [ ] Text chat + knock/accept flow
+- [x] Demo room WebSocket (`studio-world/server`, `/ws`)
+- [x] Two clients see each other; movement sync
+- [x] Text chat + knock/accept + owner door modes
+- [ ] Persisted auth / apartment save (still demo-only)
 
-**Exit:** Two accounts; B knocks; A accepts; B enters.
+**Exit:** Two clients; guest knocks on recording door; host accepts; guest enters and chats.
 
 ## Phase 3 — Audio MVP
 

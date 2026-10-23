@@ -40,11 +40,14 @@ Clones land in `vendor/` (gitignored).
    - Click tiles to walk; click the **PC** to focus Studio 4000 (via Bridge).
    - **P** — phone panel; **L** — cycle door light mode.
 
-3. **Game server** (stub for Phase 2):
+3. **Game server** (Phase 2 — required for multiplayer):
 
    ```bash
-   cd studio-world/server && npm start
+   cd studio-world/server && npm install && npm start
    ```
+
+   Run **two** Godot instances (or two PCs): one **Host studio**, one **Visit studio**.  
+   Set door to **Recording** (L) on host, guest presses **K** to knock, host **Let in**.
 
 Upstream **Studio-4000** and **BAR-4-BAR-CURSOR-5-29-2026** repos are unchanged; clone locally with `./scripts/clone-vendor.sh` if needed.
 
