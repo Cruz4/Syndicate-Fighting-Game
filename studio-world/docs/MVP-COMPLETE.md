@@ -16,17 +16,11 @@ This document describes what ships on **`cursor/studio-world-integration-1759`**
 | **AKAsheet** | **P** opens browser to akasheet.com; auth/embed stub `501` on server |
 | **Docs + contracts** | GDD, phases, integration spec, bridge/door/postMessage contracts |
 
-## Run locally (Windows PC recommended)
+## Run locally (Windows PC — one task)
 
-```bash
-# Terminal 1 — game server (required for MP + building + shop)
-cd studio-world/server && npm install && npm start
+Install **Godot 4.7**, then double-click **`studio-world/PLAY.bat`**. See [PLAY.md](../PLAY.md) for asset paths and controls.
 
-# Terminal 2 — Studio bridge (optional; Windows + Studio 4000.exe)
-cd studio-world/bridge && npm install && npm start
-
-# Godot 4.7 — open studio-world/client, F5
-```
+Manual equivalent: `server` + `bridge` npm start, open `client/` in Godot, **F5**.
 
 **Smoke test:** two Godot instances → one Host, one Visit → host sets door **Recording** (L) → guest **K** knock → host **Let in**. Open building hall from lobby with server running; enter `unit-2`. Press **S** in apartment to buy a demo item.
 

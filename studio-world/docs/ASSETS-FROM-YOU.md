@@ -1,6 +1,8 @@
-# What we need from you (custom art & 3D)
+# Optional later — your custom art (NOT required to play)
 
-**You can play today without sending anything** — Kenney CC0 is already in the repo (see [PLAY.md](../PLAY.md)). This page is the explicit ask for **your** Studio World look (not Coke IP, not ripped Habbo art).
+**Stop:** if you are trying to get the game running on your PC, close this file and read **[START-HERE.md](../START-HERE.md)** instead. You do **not** need to send any files to play.
+
+This page is only for when **you** have **replacement** branded 3D/furni (not Kenney). Kenney CC0 is already in the repo (see [PLAY.md](../PLAY.md)).
 
 ---
 

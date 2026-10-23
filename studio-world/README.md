@@ -1,6 +1,6 @@
 # Studio World — integration & game blueprint
 
-**On your PC:** install Godot 4.7, then double-click **[PLAY.bat](./PLAY.bat)** — [PLAY.md](./PLAY.md) has the full one-task flow and **where every asset file lives**.
+**Agent status: playable MVP is done.** You only run it on a PC → read **[START-HERE.md](./START-HERE.md)** (then double-click **[PLAY.bat](./PLAY.bat)**, press **F5** in Godot).
 
 Planning package for an **isometric social studio MMO** (Coke Music / Habbo-style interaction patterns only—no Coca-Cola IP) that connects:
 
