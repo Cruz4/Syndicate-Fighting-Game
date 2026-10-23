@@ -13,16 +13,22 @@ var movement_enabled := true
 func _ready() -> void:
 	var use_glb := _char_vis != null
 	if use_glb:
-		_char_vis.position = Vector2(-36, -72)
+		_char_vis.position = Vector2(-44, -88)
 		if _sprite:
 			_sprite.visible = false
 	else:
 		var tex := load("res://assets/characters/host_male_a.png") as Texture2D
 		if tex and _sprite:
 			_sprite.texture = tex
-			_sprite.scale = Vector2(1.8, 1.8)
-			_sprite.offset = Vector2(0, -24)
+			_sprite.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+			_sprite.scale = Vector2(2.0, 2.0)
+			_sprite.offset = Vector2(0, -28)
+			_sprite.modulate = Color(0.95, 0.93, 1.0)
 	_snap()
+
+func _draw() -> void:
+	# Contact shadow — reads more "in the room" than a floating block.
+	draw_ellipse(Vector2(0, -4), Vector2(14, 6), Color(0, 0, 0, 0.35))
 
 func grid() -> Vector2i:
 	return grid_pos

@@ -9,6 +9,7 @@ const DOOR_COLORS := {
 	"invite": Color(0.35, 0.55, 1.0),
 }
 const RemotePeerScene := preload("res://scenes/remote_peer.tscn")
+const RoomBackdrop := preload("res://scripts/room_backdrop.gd")
 
 @onready var player: Node2D = $Player
 @onready var furni_root: Node2D = $Furni
@@ -27,6 +28,7 @@ var _floor_tex: Texture2D
 var _wall_tex: Texture2D
 
 func _ready() -> void:
+	add_child(RoomBackdrop.new())
 	_floor_tex = IsoAssets.load_iso("floorFull")
 	_wall_tex = IsoAssets.load_iso("wallHalf")
 	_load_room()
@@ -255,6 +257,8 @@ func _is_blocked(g: Vector2i) -> bool:
 	return false
 
 func _draw() -> void:
+	var tw := GameConfig.TILE_W
+	var th := GameConfig.TILE_H
 	for x in _grid_w:
 		for y in _grid_h:
 			var c := Vector2i(x, y)
@@ -263,9 +267,9 @@ func _draw() -> void:
 			if tex:
 				var sz := tex.get_size()
 				draw_texture(tex, center - Vector2(sz.x * 0.5, sz.y * 0.72))
+				if not _blocked.has(c):
+					draw_ellipse(center + Vector2(0, 2), Vector2(tw * 0.22, th * 0.12), Color(0, 0, 0, 0.12))
 			else:
-				var tw := GameConfig.TILE_W
-				var th := GameConfig.TILE_H
 				var pts := PackedVector2Array([
 					center + Vector2(0, -th * 0.5),
 					center + Vector2(tw * 0.5, 0),

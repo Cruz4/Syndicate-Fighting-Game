@@ -18,5 +18,8 @@ static func sprite_for(base: String, suffix: String = DEFAULT_SUFFIX) -> Sprite2
 	s.texture = load_iso(base, suffix)
 	if s.texture:
 		s.offset = Vector2(0, -s.texture.get_height() * 0.35)
+		s.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+		# Slightly unify Kenney saturation so the room feels less like toy blocks.
+		s.modulate = Color(0.92, 0.88, 0.96, 1.0)
 	s.centered = true
 	return s
