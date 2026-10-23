@@ -7,7 +7,14 @@ var _path: Array[Vector2i] = []
 var _walk_speed := 240.0
 var movement_enabled := true
 
+@onready var _sprite: Sprite2D = $Sprite
+
 func _ready() -> void:
+	var tex := load("res://assets/characters/host_male_a.png") as Texture2D
+	if tex and _sprite:
+		_sprite.texture = tex
+		_sprite.scale = Vector2(1.8, 1.8)
+		_sprite.offset = Vector2(0, -24)
 	_snap()
 
 func grid() -> Vector2i:
@@ -34,7 +41,6 @@ func _build_path(from: Vector2i, to: Vector2i, blocked: Callable) -> Array[Vecto
 		return []
 	if blocked.call(to):
 		return []
-	# Simple straight-ish steps (Phase 1); replace with A* later.
 	var out: Array[Vector2i] = []
 	var cur := from
 	while cur != to:
@@ -66,6 +72,8 @@ func _process(delta: float) -> void:
 		return
 	position += dir.normalized() * _walk_speed * delta
 	z_index = grid_pos.x + grid_pos.y
+	if _sprite:
+		_sprite.flip_h = dir.x < -0.1
 
 func _snap() -> void:
 	position = Iso.grid_to_screen(grid_pos)

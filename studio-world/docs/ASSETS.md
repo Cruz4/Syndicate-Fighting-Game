@@ -1,16 +1,17 @@
 # Assets — what exists today vs what you need
 
-## Honest status (Phase 1–3 code)
+## Honest status (updated)
 
-**No production art is being generated in this agent work.** The playable client uses:
+**v1 visual pass (Kenney CC0)** is in the repo under `client/assets/furni_iso/` and `client/assets/characters/`:
 
-- **Isometric floor** — colored diamond tiles drawn in code (`apartment.gd` `_draw`)
-- **Avatars** — simple `Polygon2D` bodies + name labels (`player.gd`, `remote_peer.tscn`)
-- **Furniture** — colored rectangles (“PC”, couch, lamp) from `furni_catalog.json`, not sprites
-- **Animations** — none (no walk cycles, sit poses, or emotes yet)
-- **Character modules / paper doll clothes** — not implemented; only a data shape in the GDD
+- **Isometric floor/walls** — Kenney Furniture Kit isometric PNGs
+- **Furniture** — isometric sprites (desk, sofa, TV/PC, bed, chair) from the same pack
+- **Avatars** — Kenney Mini Characters preview sprites (+ `character-male-a.glb` for future 3D viewport)
+- **Animations** — not wired yet (GLB includes walk/sit in Godot after import)
 
-That is intentional for **systems first** (multiplayer, door, knock, audio bleed stub). Art is a **parallel track** you or an artist (or a dedicated art agent + pipeline) must feed in.
+See `client/assets/CREDITS.md`. Re-fetch zips with `scripts/fetch-kenney-assets.sh` (not committed).
+
+Custom branded art, paper-doll clothes, and sponsor SKUs are still **your** art track.
 
 ## What Coke-style games need (target)
 

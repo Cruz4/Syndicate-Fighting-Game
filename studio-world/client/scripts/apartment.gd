@@ -22,8 +22,13 @@ var _door_i := 1
 var _door_mode := "open"
 var _furni: Array = []
 var _remotes: Dictionary = {}
+var _catalog: Dictionary = {}
+var _floor_tex: Texture2D
+var _wall_tex: Texture2D
 
 func _ready() -> void:
+	_floor_tex = IsoAssets.load_iso("floorFull")
+	_wall_tex = IsoAssets.load_iso("wallHalf")
 	_load_room()
 	_draw_floor()
 	_spawn_furni()
@@ -162,6 +167,7 @@ func _spawn_furni() -> void:
 	var root = JSON.parse_string(f.get_as_text())
 	if not root is Dictionary:
 		return
+	_catalog = root.get("items", {})
 	for p in root.get("starter_placements", []):
 		if p is Dictionary:
 			_add_furni(p)
@@ -172,9 +178,17 @@ func _add_furni(p: Dictionary) -> void:
 	_blocked[g] = true
 	var node := Node2D.new()
 	node.position = Iso.grid_to_screen(g)
+	var item: Dictionary = _catalog.get(id, {})
+	var iso_base := String(item.get("iso_base", ""))
+	if iso_base.is_empty() and id == "studio_pc":
+		iso_base = "cabinetTelevision"
+	var spr := IsoAssets.sprite_for(iso_base)
+	if spr.texture:
+		node.add_child(spr)
+		node.z_index = g.x + g.y
 	furni_root.add_child(node)
 	_furni.append({"node": node, "id": id, "grid": g})
-	if id == "studio_pc":
+	if id == "studio_pc" or String(item.get("interact", "")) == "studio4000":
 		var area := Area2D.new()
 		var col := CollisionShape2D.new()
 		var shape := RectangleShape2D.new()
@@ -241,30 +255,19 @@ func _draw() -> void:
 		for y in _grid_h:
 			var c := Vector2i(x, y)
 			var center := Iso.grid_to_screen(c)
-			var tw := GameConfig.TILE_W
-			var th := GameConfig.TILE_H
-			var pts := PackedVector2Array([
-				center + Vector2(0, -th * 0.5),
-				center + Vector2(tw * 0.5, 0),
-				center + Vector2(0, th * 0.5),
-				center + Vector2(-tw * 0.5, 0),
-			])
-			var col := Color(0.12, 0.11, 0.16) if (x + y) % 2 == 0 else Color(0.16, 0.14, 0.2)
-			if _blocked.has(c):
-				col = col.darkened(0.15)
-			elif x >= 7:
-				col = col.lerp(Color(0.08, 0.06, 0.1), 0.35)
-			draw_colored_polygon(pts, col)
-			draw_polyline(pts + PackedVector2Array([pts[0]]), Color(0.05, 0.05, 0.08), 1.0)
+			var tex := _wall_tex if _blocked.has(c) else _floor_tex
+			if tex:
+				var sz := tex.get_size()
+				draw_texture(tex, center - Vector2(sz.x * 0.5, sz.y * 0.72))
+			else:
+				var tw := GameConfig.TILE_W
+				var th := GameConfig.TILE_H
+				var pts := PackedVector2Array([
+					center + Vector2(0, -th * 0.5),
+					center + Vector2(tw * 0.5, 0),
+					center + Vector2(0, th * 0.5),
+					center + Vector2(-tw * 0.5, 0),
+				])
+				draw_colored_polygon(pts, Color(0.14, 0.13, 0.18))
 	var door_g := Vector2i(_grid_w - 1, int(_grid_h / 2))
 	draw_circle(Iso.grid_to_screen(door_g) + Vector2(0, -24), 6.0, DOOR_COLORS.get(_door_mode, Color.WHITE))
-	for item in _furni:
-		var node: Node2D = item.node
-		var fid: String = item.id
-		if fid == "studio_pc":
-			draw_rect(Rect2(node.position + Vector2(-22, -52), Vector2(44, 32)), Color(0.08, 0.08, 0.12))
-			draw_rect(Rect2(node.position + Vector2(-18, -48), Vector2(36, 24)), Color(0.15, 0.55, 0.95, 0.9))
-		elif fid == "couch":
-			draw_rect(Rect2(node.position + Vector2(-28, -20), Vector2(56, 24)), Color(0.45, 0.22, 0.55))
-		else:
-			draw_rect(Rect2(node.position + Vector2(-16, -16), Vector2(32, 32)), Color(0.35, 0.35, 0.4))

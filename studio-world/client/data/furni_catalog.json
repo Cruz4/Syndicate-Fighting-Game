@@ -1,12 +1,17 @@
 {
-  "items": [
-    { "sku": "studio_pc", "label": "Studio computer", "interact": "studio4000" },
-    { "sku": "couch", "label": "Couch", "sit": true },
-    { "sku": "desk_lamp", "label": "Desk lamp" }
-  ],
+  "iso_suffix_default": "SW",
+  "items": {
+    "studio_pc": { "label": "Studio PC", "iso_base": "cabinetTelevision", "interact": "studio4000" },
+    "desk": { "label": "Desk", "iso_base": "desk" },
+    "couch": { "label": "Couch", "iso_base": "loungeSofa" },
+    "bed": { "label": "Bed", "iso_base": "bedSingle" },
+    "chair": { "label": "Chair", "iso_base": "chairDesk" }
+  },
   "starter_placements": [
     { "id": "studio_pc", "x": 7, "y": 2 },
+    { "id": "desk", "x": 6, "y": 2 },
     { "id": "couch", "x": 3, "y": 4 },
-    { "id": "desk_lamp", "x": 6, "y": 3 }
+    { "id": "chair", "x": 5, "y": 3 },
+    { "id": "bed", "x": 2, "y": 2 }
   ]
 }
