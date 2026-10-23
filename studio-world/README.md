@@ -18,6 +18,7 @@ This folder lives in **Syndicate-Fighting-Game** as documentation only. It does 
 | [docs/MASTER-PROMPT.md](./docs/MASTER-PROMPT.md) | Copy-paste agent prompt with exact repo URLs |
 | [docs/ASSETS.md](./docs/ASSETS.md) | What art exists (placeholders) vs what you need to create |
 | [docs/REPO-STRATEGY.md](./docs/REPO-STRATEGY.md) | Studio World vs Syndicate fighter vs Studio 4000 / AKAsheet |
+| [docs/GODOT-AGENT-SKILLS.md](./docs/GODOT-AGENT-SKILLS.md) | [gamedev-skills Godot 4.7 agent skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot) — install + map to this project |
 | [contracts/](./contracts/) | Protocols for Bridge, door states, postMessage |
 
 ## Local upstream clones (optional)

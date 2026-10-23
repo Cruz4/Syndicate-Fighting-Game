@@ -106,7 +106,7 @@ func send_studio_audio(is_playing: bool, level_rms: float, is_recording: bool) -
 	_send({
 		"type": "studio_audio",
 		"playing": is_playing,
-		"rms": snappedf(level_rms, 0.001),
+		"rms": snapped(level_rms, 0.001),
 		"recording": is_recording,
 	})
 
