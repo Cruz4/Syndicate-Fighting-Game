@@ -27,10 +27,32 @@ chmod +x scripts/clone-vendor.sh
 
 Clones land in `vendor/` (gitignored).
 
-## Intended future monorepo (not scaffolded here)
+## Run Phase 1 (your Windows PC)
+
+1. **Bridge** (launch Studio 4000 from the game):
+
+   ```bash
+   cd studio-world/bridge && npm install && npm start
+   ```
+
+2. **Godot client** — open `studio-world/client/` in Godot 4.7 and press F5.
+
+   - Click tiles to walk; click the **PC** to focus Studio 4000 (via Bridge).
+   - **P** — phone panel; **L** — cycle door light mode.
+
+3. **Game server** (stub for Phase 2):
+
+   ```bash
+   cd studio-world/server && npm start
+   ```
+
+Upstream **Studio-4000** and **BAR-4-BAR-CURSOR-5-29-2026** repos are unchanged; clone locally with `./scripts/clone-vendor.sh` if needed.
+
+## Layout
 
 ```
-studio-world-game/          # new Godot client + game-server (future repo)
-game-bridge-win/            # Windows companion for Studio 4000 (future)
-# Studio-4000 and BAR remain separate git repos
+studio-world/client/     Godot 4.7 isometric apartment (Phase 1)
+studio-world/bridge/     localhost WebSocket → Studio 4000.exe
+studio-world/server/     HTTP stub → Phase 2 presence/economy
+studio-world/docs/       Blueprint + master prompt
 ```

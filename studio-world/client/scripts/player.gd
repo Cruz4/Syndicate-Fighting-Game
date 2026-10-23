@@ -1,0 +1,61 @@
+extends Node2D
+
+@export var grid_pos := Vector2i(4, 4)
+var _path: Array[Vector2i] = []
+var _walk_speed := 240.0
+
+func _ready() -> void:
+	_snap()
+
+func grid() -> Vector2i:
+	return grid_pos
+
+func set_grid(g: Vector2i) -> void:
+	grid_pos = g
+	_snap()
+
+func walk_to(target: Vector2i, blocked: Callable) -> void:
+	_path = _build_path(grid_pos, target, blocked)
+	if _path.is_empty() and grid_pos != target:
+		return
+	if _path.is_empty():
+		_snap()
+
+func _build_path(from: Vector2i, to: Vector2i, blocked: Callable) -> Array[Vector2i]:
+	if from == to:
+		return []
+	if blocked.call(to):
+		return []
+	# Simple straight-ish steps (Phase 1); replace with A* later.
+	var out: Array[Vector2i] = []
+	var cur := from
+	while cur != to:
+		var dx := clampi(to.x - cur.x, -1, 1)
+		var dy := clampi(to.y - cur.y, -1, 1)
+		var next := Vector2i(cur.x + dx, cur.y + dy)
+		if blocked.call(next):
+			break
+		out.append(next)
+		cur = next
+		if out.size() > 64:
+			break
+	return out
+
+func _process(delta: float) -> void:
+	if _path.is_empty():
+		return
+	var target_grid: Vector2i = _path[0]
+	var target_screen := Iso.grid_to_screen(target_grid)
+	var dir := target_screen - position
+	var dist := dir.length()
+	if dist < 4.0:
+		grid_pos = target_grid
+		_path.remove_at(0)
+		_snap()
+		return
+	position += dir.normalized() * _walk_speed * delta
+	z_index = grid_pos.x + grid_pos.y
+
+func _snap() -> void:
+	position = Iso.grid_to_screen(grid_pos)
+	z_index = grid_pos.x + grid_pos.y

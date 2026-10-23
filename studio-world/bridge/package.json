@@ -1,0 +1,13 @@
+{
+  "name": "studio-world-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Localhost WS bridge: launch Studio 4000 from Studio World (Windows)",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.22.0"
+  }
+}

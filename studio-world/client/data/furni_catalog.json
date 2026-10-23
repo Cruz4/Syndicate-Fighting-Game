@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "sku": "studio_pc", "label": "Studio computer", "interact": "studio4000" },
+    { "sku": "couch", "label": "Couch", "sit": true },
+    { "sku": "desk_lamp", "label": "Desk lamp" }
+  ],
+  "starter_placements": [
+    { "id": "studio_pc", "x": 7, "y": 2 },
+    { "id": "couch", "x": 3, "y": 4 },
+    { "id": "desk_lamp", "x": 6, "y": 3 }
+  ]
+}

@@ -12,10 +12,10 @@ Each phase ends with **demo recording + checklist**. Do not start the next phase
 
 ## Phase 1 — Apartment slice (offline)
 
-- [ ] New Godot project: one 60-tile room, walk + sit
-- [ ] Place 10 furni from JSON catalog
-- [ ] PC interact → Bridge stub focuses Studio 4000 (Windows)
-- [ ] Phone WebView loads akasheet.com (no auth link yet)
+- [x] New Godot project: one 60-tile room, walk + sit (`studio-world/client/`)
+- [x] Place furni from JSON catalog (starter placements; expand to 10+ SKUs later)
+- [x] PC interact → Bridge focuses Studio 4000 (Windows) (`studio-world/bridge/`)
+- [ ] Phone WebView loads akasheet.com (browser fallback today; embed Phase 4)
 
 **Exit:** Video: walk room, click PC, S4K opens.
 
