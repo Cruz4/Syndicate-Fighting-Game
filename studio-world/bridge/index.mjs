@@ -6,16 +6,28 @@
 import { createServer } from 'node:http';
 import { WebSocketServer } from 'ws';
 import { spawn } from 'node:child_process';
-import { existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const PORT = Number(process.env.STUDIOWORLD_BRIDGE_PORT || 39200);
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DEFAULT_EXE = join(
   process.env.LOCALAPPDATA || '',
   'Programs',
   'Studio 4000',
   'Studio 4000.exe',
 );
+
+function resolveStudioExe() {
+  if (process.env.STUDIO4000_EXE) return process.env.STUDIO4000_EXE;
+  const hintFile = join(ROOT, 'tools', 'studio4000_path.txt');
+  if (existsSync(hintFile)) {
+    const line = readFileSync(hintFile, 'utf8').split(/\r?\n/).find((l) => l.trim() && !l.trim().startsWith('#'));
+    if (line && existsSync(line.trim())) return line.trim();
+  }
+  return DEFAULT_EXE;
+}
 
 /** @type {Set<import('ws').WebSocket>} */
 const clients = new Set();
@@ -24,7 +36,7 @@ let simRecording = false;
 let simPhase = 0;
 
 function launchStudio4000(raise) {
-  const exe = process.env.STUDIO4000_EXE || DEFAULT_EXE;
+  const exe = resolveStudioExe();
   if (process.platform !== 'win32') {
     return { ok: false, error: 'Studio 4000 launch is supported on Windows hosts only.' };
   }

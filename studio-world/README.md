@@ -1,5 +1,7 @@
 # Studio World — integration & game blueprint
 
+**On your PC:** install Godot 4.7, then double-click **[PLAY.bat](./PLAY.bat)** — [PLAY.md](./PLAY.md) has the full one-task flow and **where every asset file lives**.
+
 Planning package for an **isometric social studio MMO** (Coke Music / Habbo-style interaction patterns only—no Coca-Cola IP) that connects:
 
 - **[Studio 4000](https://github.com/Cruz4/Studio-4000)** — native Windows DAW (record, mix, export, live collab)

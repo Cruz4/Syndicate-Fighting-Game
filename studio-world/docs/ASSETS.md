@@ -1,5 +1,8 @@
 # Assets — what exists today vs what you need
 
+**Play now:** art is already in `client/assets/` — see [PLAY.md](../PLAY.md).  
+**Your custom 3D/furni:** explicit checklist in [ASSETS-FROM-YOU.md](./ASSETS-FROM-YOU.md) and drop folder `client/assets/incoming/`.
+
 ## Honest status (updated)
 
 **v1 visual pass (Kenney CC0)** is in the repo under `client/assets/furni_iso/` and `client/assets/characters/`:
