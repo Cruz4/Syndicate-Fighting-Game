@@ -1,13 +1,18 @@
 # Art credits
 
+## Screaming Brain Studios (CC0)
+
+Curated into `sbs_curated/`:
+
+- [Isometric Stone Soup](https://opengameart.org/content/isometric-stone-soup) — 64×32 floors/walls
+- [400+ Isometric Town Tiles](https://opengameart.org/content/400-isometric-town-tiles) — building slices (background)
+
 ## Kenney (CC0 1.0)
 
-Used in Studio World visual pass v1:
+- [Isometric Miniature Dungeon](https://opengameart.org/content/isometric-miniature-dungeon) — `dungeon_curated/` props + `characters/dungeon_male/` walk/idle
+- [Furniture Kit](https://kenney.nl/assets/furniture-kit) — legacy `furni_iso/` + PC prop
+- [Mini Characters](https://kenney.nl/assets/mini-characters) — GLB fallback
 
-- [Furniture Kit](https://kenney.nl/assets/furniture-kit) — isometric furniture renders, OBJ models
-- [Mini Characters](https://kenney.nl/assets/mini-characters) — character GLB + preview sprites
+License: CC0 — https://creativecommons.org/publicdomain/zero/1.0/
 
-License: CC0 — https://creativecommons.org/publicdomain/zero/1.0/  
-Optional credit: Kenney (kenney.nl)
-
-Source zips are **not** committed; run `studio-world/scripts/fetch-kenney-assets.sh` to re-download locally.
+Re-download: `scripts/fetch-cc0-iso-packs.sh` then `python3 scripts/import-external-assets.py`

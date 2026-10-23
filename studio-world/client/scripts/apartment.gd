@@ -29,8 +29,9 @@ var _wall_tex: Texture2D
 
 func _ready() -> void:
 	add_child(RoomBackdrop.new())
-	_floor_tex = IsoAssets.load_iso("floorFull")
-	_wall_tex = IsoAssets.load_iso("wallHalf")
+	_floor_tex = _load_tex("res://assets/sbs_curated/floor_marble.png", IsoAssets.load_iso("floorFull"))
+	_wall_tex = _load_tex("res://assets/sbs_curated/wall_brick.png", IsoAssets.load_iso("wallHalf"))
+	_spawn_cityscape()
 	_load_room()
 	_draw_floor()
 	_spawn_furni()
@@ -147,6 +148,31 @@ func _on_knock(knock_id: String, from_name: String) -> void:
 	if hud.has_method("show_knock"):
 		hud.show_knock(knock_id, from_name)
 
+func _load_tex(path: String, fallback: Texture2D) -> Texture2D:
+	if ResourceLoader.exists(path):
+		return load(path) as Texture2D
+	return fallback
+
+func _spawn_cityscape() -> void:
+	# Screaming Brain town slices — depth behind the walkable grid.
+	var backs := [
+		"res://assets/sbs_curated/building_0_2.png",
+		"res://assets/sbs_curated/building_1_1.png",
+		"res://assets/sbs_curated/building_0_3.png",
+	]
+	var xs := [2, 5, 8]
+	for i in range(mini(backs.size(), xs.size())):
+		if not ResourceLoader.exists(backs[i]):
+			continue
+		var spr := Sprite2D.new()
+		spr.texture = load(backs[i]) as Texture2D
+		spr.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+		spr.position = Iso.grid_to_screen(Vector2i(xs[i], 0)) + Vector2(0, -48)
+		spr.z_index = -5
+		spr.modulate = Color(0.85, 0.88, 1.0, 0.95)
+		add_child(spr)
+		move_child(spr, 1)
+
 func _load_room() -> void:
 	var f := FileAccess.open("res://data/room_template_60.json", FileAccess.READ)
 	if f == null:
@@ -181,13 +207,25 @@ func _add_furni(p: Dictionary) -> void:
 	var node := Node2D.new()
 	node.position = Iso.grid_to_screen(g)
 	var item: Dictionary = _catalog.get(id, {})
-	var iso_base := String(item.get("iso_base", ""))
-	if iso_base.is_empty() and id == "studio_pc":
-		iso_base = "cabinetTelevision"
-	var spr := IsoAssets.sprite_for(iso_base)
-	if spr.texture:
+	var tex_path := String(item.get("texture", ""))
+	if not tex_path.is_empty() and ResourceLoader.exists(tex_path):
+		var spr := Sprite2D.new()
+		spr.texture = load(tex_path) as Texture2D
+		spr.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+		var sc := float(item.get("scale", 0.2))
+		spr.scale = Vector2(sc, sc)
+		spr.offset = Vector2(0, -spr.texture.get_height() * sc * 0.45)
+		spr.centered = true
 		node.add_child(spr)
-		node.z_index = g.x + g.y
+		node.z_index = g.x + g.y + (10 if item.get("y_sort") else 0)
+	elif true:
+		var iso_base := String(item.get("iso_base", ""))
+		if iso_base.is_empty() and id == "studio_pc":
+			iso_base = "cabinetTelevision"
+		var spr2 := IsoAssets.sprite_for(iso_base)
+		if spr2.texture:
+			node.add_child(spr2)
+			node.z_index = g.x + g.y
 	furni_root.add_child(node)
 	_furni.append({"node": node, "id": id, "grid": g})
 	if id == "studio_pc" or String(item.get("interact", "")) == "studio4000":

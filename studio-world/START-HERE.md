@@ -11,7 +11,7 @@
 
 There is **no** “send files first” step. All play assets are **already inside the repo** under `client/assets/`.
 
-**Look:** default art is **Kenney CC0 placeholders** (blocky). It is fine for testing, not for shipping. Read [docs/ART-QUALITY.md](./docs/ART-QUALITY.md) if you want Habbo/Coke-level visuals — that requires **your** art or a paid pack, not more cloud agent time alone.
+**Look:** art pass v2 uses **CC0 Screaming Brain Stone Soup** floors/walls + **Kenney dungeon** avatar/props (committed under `client/assets/sbs_curated/`). Still not Habbo/Coke bespoke art — see [docs/ART-QUALITY.md](./docs/ART-QUALITY.md).
 
 ---
 

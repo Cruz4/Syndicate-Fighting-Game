@@ -1,11 +1,12 @@
 {
   "iso_suffix_default": "SW",
+  "visual_pack": "sbs_stone_soup_and_kenney_dungeon",
   "items": {
     "studio_pc": { "label": "Studio PC", "iso_base": "cabinetTelevision", "interact": "studio4000" },
-    "desk": { "label": "Desk", "iso_base": "desk" },
-    "couch": { "label": "Couch", "iso_base": "loungeSofa" },
-    "bed": { "label": "Bed", "iso_base": "bedSingle" },
-    "chair": { "label": "Chair", "iso_base": "chairDesk" }
+    "desk": { "label": "Round table", "texture": "res://assets/dungeon_curated/table_round_S.png", "scale": 0.2, "y_sort": true },
+    "couch": { "label": "Chair", "texture": "res://assets/dungeon_curated/chair_S.png", "scale": 0.2, "y_sort": true },
+    "bed": { "label": "Barrel", "texture": "res://assets/dungeon_curated/barrel_S.png", "scale": 0.18, "y_sort": true },
+    "chair": { "label": "Chair", "texture": "res://assets/dungeon_curated/chair_S.png", "scale": 0.2, "y_sort": true }
   },
   "starter_placements": [
     { "id": "studio_pc", "x": 7, "y": 2 },

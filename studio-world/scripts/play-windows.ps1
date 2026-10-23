@@ -92,6 +92,13 @@ function Open-GodotProject {
 
 if (-not (Test-Node)) { exit 1 }
 
+$curated = Join-Path $Root "client\assets\sbs_curated\floor_marble.png"
+if (-not (Test-Path $curated)) {
+  Write-Host "Fetching CC0 isometric art packs (first run)..."
+  bash (Join-Path $Root "scripts\fetch-cc0-iso-packs.sh") 2>&1 | Out-Host
+  python3 (Join-Path $Root "scripts\import-external-assets.py") 2>&1 | Out-Host
+}
+
 Install-Npm (Join-Path $Root "server")
 Install-Npm (Join-Path $Root "bridge")
 
