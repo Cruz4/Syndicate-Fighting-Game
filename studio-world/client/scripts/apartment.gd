@@ -213,6 +213,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		if hud.has_method("toggle_phone"):
 			hud.toggle_phone()
 		get_viewport().set_input_as_handled()
+	if event.is_action_pressed("toggle_shop"):
+		if hud.has_method("toggle_shop"):
+			hud.toggle_shop()
+		get_viewport().set_input_as_handled()
 	if event.is_action_pressed("toggle_chat"):
 		if hud.has_method("toggle_chat"):
 			hud.toggle_chat()

@@ -19,6 +19,8 @@ This folder lives in **Syndicate-Fighting-Game** as documentation only. It does 
 | [docs/ASSETS.md](./docs/ASSETS.md) | What art exists (placeholders) vs what you need to create |
 | [docs/REPO-STRATEGY.md](./docs/REPO-STRATEGY.md) | Studio World vs Syndicate fighter vs Studio 4000 / AKAsheet |
 | [docs/GODOT-AGENT-SKILLS.md](./docs/GODOT-AGENT-SKILLS.md) | [gamedev-skills Godot 4.7 agent skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/main/skills/godot) — install + map to this project |
+| [docs/MVP-COMPLETE.md](./docs/MVP-COMPLETE.md) | What this branch ships vs production backlog |
+| [docs/UPSTREAM-PATCHES.md](./docs/UPSTREAM-PATCHES.md) | Suggested PRs for Studio-4000 and AKAsheet (not applied here) |
 | [contracts/](./contracts/) | Protocols for Bridge, door states, postMessage |
 
 ## Local upstream clones (optional)
@@ -41,7 +43,8 @@ Clones land in `vendor/` (gitignored).
 2. **Godot client** — open `studio-world/client/` in Godot 4.7 and press F5.
 
    - Click tiles to walk; click the **PC** to focus Studio 4000 (via Bridge).
-   - **P** — phone; **L** — door; **B** — host simulates studio playback (Phase 3 bleed test).
+   - **P** — phone; **L** — door; **S** — shop; **B** — host simulates studio playback (Phase 3 bleed test).
+   - Lobby → **Explore studio building** for multi-unit hallway (server required).
 
    Optional: `STUDIOWORLD_SIM_AUDIO=1 npm start` in `bridge/` keeps meter running without clicking PC.
 
@@ -61,6 +64,6 @@ Upstream **Studio-4000** and **BAR-4-BAR-CURSOR-5-29-2026** repos are unchanged;
 ```
 studio-world/client/     Godot 4.7 isometric apartment (Phase 1)
 studio-world/bridge/     localhost WebSocket → Studio 4000.exe
-studio-world/server/     HTTP stub → Phase 2 presence/economy
+studio-world/server/     HTTP + WebSocket (MP, building, shop, labels)
 studio-world/docs/       Blueprint + master prompt
 ```

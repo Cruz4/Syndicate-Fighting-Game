@@ -8,13 +8,20 @@ var _walk_speed := 240.0
 var movement_enabled := true
 
 @onready var _sprite: Sprite2D = $Sprite
+@onready var _char_vis: Node = $CharacterVisual
 
 func _ready() -> void:
-	var tex := load("res://assets/characters/host_male_a.png") as Texture2D
-	if tex and _sprite:
-		_sprite.texture = tex
-		_sprite.scale = Vector2(1.8, 1.8)
-		_sprite.offset = Vector2(0, -24)
+	var use_glb := _char_vis != null
+	if use_glb:
+		_char_vis.position = Vector2(-36, -72)
+		if _sprite:
+			_sprite.visible = false
+	else:
+		var tex := load("res://assets/characters/host_male_a.png") as Texture2D
+		if tex and _sprite:
+			_sprite.texture = tex
+			_sprite.scale = Vector2(1.8, 1.8)
+			_sprite.offset = Vector2(0, -24)
 	_snap()
 
 func grid() -> Vector2i:
@@ -56,6 +63,9 @@ func _build_path(from: Vector2i, to: Vector2i, blocked: Callable) -> Array[Vecto
 	return out
 
 func _process(delta: float) -> void:
+	var moving := not _path.is_empty()
+	if _char_vis and _char_vis.has_method("set_walking"):
+		_char_vis.set_walking(moving)
 	if _path.is_empty():
 		return
 	var target_grid: Vector2i = _path[0]

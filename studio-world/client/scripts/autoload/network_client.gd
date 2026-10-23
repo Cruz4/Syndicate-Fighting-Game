@@ -31,6 +31,12 @@ func _ready() -> void:
 
 func configure_join(room_id: String, player_name: String, as_owner: bool) -> void:
 	_pending_join = {"roomId": room_id, "name": player_name, "asOwner": as_owner}
+	GameConfig.display_name = player_name
+	var st := _ws.get_ready_state()
+	if st == WebSocketPeer.STATE_OPEN or st == WebSocketPeer.STATE_CONNECTING:
+		_ws.close()
+		_set_online(false)
+		_last_sent_grid = Vector2i(-999, -999)
 	connect_to_server()
 
 func connect_to_server() -> void:

@@ -1,15 +1,23 @@
 #!/usr/bin/env node
 /**
- * Studio World game server — HTTP + WebSocket presence (Phase 2).
+ * Studio World game server — HTTP + WebSocket (MVP complete on branch).
  */
 import { createServer } from 'node:http';
 import { randomUUID } from 'node:crypto';
 import { WebSocketServer } from 'ws';
 import { Room, publicPeer, canEnterWithoutKnock } from './room.mjs';
+import { loadState, saveState, getCoins, spend } from './persist.mjs';
+import { SHOP, findSku } from './catalog.mjs';
 
 const PORT = Number(process.env.STUDIOWORLD_SERVER_PORT || 4100);
 /** @type {Map<string, Room>} */
 const rooms = new Map();
+let state = loadState();
+
+/** Pre-created building units */
+for (const id of ['demo', 'unit-2', 'unit-3', 'unit-4']) {
+  getRoom(id);
+}
 
 function getRoom(id) {
   const key = id || 'demo';
@@ -28,6 +36,29 @@ function broadcast(room, msg, exceptId = null) {
   }
 }
 
+async function readBody(req) {
+  let body = '';
+  for await (const chunk of req) body += chunk;
+  try {
+    return JSON.parse(body || '{}');
+  } catch {
+    return null;
+  }
+}
+
+function buildingStatus() {
+  return ['demo', 'unit-2', 'unit-3', 'unit-4'].map((id) => {
+    const r = getRoom(id);
+    return {
+      id,
+      doorMode: r.doorMode,
+      peers: r.peers.size,
+      studioAudio: r.studioAudio,
+      ownerOnline: r.ownerId != null,
+    };
+  });
+}
+
 const httpServer = createServer(async (req, res) => {
   const url = new URL(req.url || '/', `http://${req.headers.host}`);
   res.setHeader('access-control-allow-origin', '*');
@@ -39,30 +70,82 @@ const httpServer = createServer(async (req, res) => {
     return;
   }
 
+  const json = (code, obj) => {
+    res.writeHead(code, { 'content-type': 'application/json' });
+    res.end(JSON.stringify(obj));
+  };
+
   if (url.pathname === '/health') {
-    res.writeHead(200, { 'content-type': 'application/json' });
-    res.end(
-      JSON.stringify({
-        ok: true,
-        service: 'studio-world-server',
-        phase: 2,
-        rooms: rooms.size,
-        peers: [...rooms.values()].reduce((n, r) => n + r.peers.size, 0),
-      }),
-    );
-    return;
+    return json(200, {
+      ok: true,
+      service: 'studio-world-server',
+      mvp: '1.0',
+      rooms: rooms.size,
+      peers: [...rooms.values()].reduce((n, r) => n + r.peers.size, 0),
+    });
+  }
+
+  if (url.pathname === '/v1/building/status' && req.method === 'GET') {
+    return json(200, { units: buildingStatus() });
+  }
+
+  if (url.pathname === '/v1/shop/catalog' && req.method === 'GET') {
+    return json(200, { items: SHOP });
+  }
+
+  if (url.pathname === '/v1/wallet' && req.method === 'GET') {
+    const key = url.searchParams.get('user') || 'guest';
+    return json(200, { coins: getCoins(state, key) });
+  }
+
+  if (url.pathname === '/v1/shop/buy' && req.method === 'POST') {
+    const data = await readBody(req);
+    if (!data) return json(400, { error: 'Invalid JSON' });
+    const userKey = String(data.userKey || data.name || 'guest').slice(0, 32);
+    const item = findSku(String(data.sku || ''));
+    if (!item) return json(404, { error: 'Unknown SKU' });
+    if (item.price > 0 && !spend(state, userKey, item.price)) {
+      return json(402, { error: 'Not enough coins' });
+    }
+    saveState(state);
+    return json(200, { ok: true, coins: getCoins(state, userKey), item });
+  }
+
+  if (url.pathname === '/v1/label/create' && req.method === 'POST') {
+    const data = await readBody(req);
+    if (!data) return json(400, { error: 'Invalid JSON' });
+    const label = {
+      id: randomUUID(),
+      name: String(data.name || 'Label').slice(0, 40),
+      founder: String(data.founder || 'Unknown').slice(0, 24),
+      createdAt: new Date().toISOString(),
+    };
+    state.labels.push(label);
+    saveState(state);
+    return json(200, { label });
+  }
+
+  if (url.pathname === '/v1/labels' && req.method === 'GET') {
+    return json(200, { labels: state.labels });
+  }
+
+  /** Stub — real Firebase custom token minting belongs in AKAsheet repo (see docs/UPSTREAM-PATCHES.md) */
+  if (url.pathname === '/v1/auth/akasheet-link-stub' && req.method === 'POST') {
+    const data = await readBody(req);
+    return json(501, {
+      error: 'Configure Firebase Admin in production',
+      hint: 'Implement in BAR repo; game passes displayName',
+      displayName: String(data?.displayName || ''),
+      embedUrl: 'https://akasheet.com/?ref=studioworld&embed=game',
+    });
   }
 
   const aptMatch = url.pathname.match(/^\/v1\/apartment\/([^/]+)$/);
   if (aptMatch && req.method === 'GET') {
-    const room = getRoom(aptMatch[1]);
-    res.writeHead(200, { 'content-type': 'application/json' });
-    res.end(JSON.stringify(room.snapshot()));
-    return;
+    return json(200, getRoom(aptMatch[1]).snapshot());
   }
 
-  res.writeHead(404, { 'content-type': 'application/json' });
-  res.end(JSON.stringify({ error: 'Not found' }));
+  return json(404, { error: 'Not found' });
 });
 
 const wss = new WebSocketServer({ server: httpServer, path: '/ws' });
@@ -90,17 +173,18 @@ wss.on('connection', (ws) => {
 
       const id = randomUUID();
       const isFirst = room.peers.size === 0;
-      const role = wantOwner || isFirst ? 'owner' : 'visitor';
-      const spawn = role === 'owner' ? { x: 4, y: 4 } : { x: 8, y: 3 };
+      const roleFinal = wantOwner || isFirst ? 'owner' : 'visitor';
+      const spawn = roleFinal === 'owner' ? { x: 4, y: 4 } : { x: 8, y: 3 };
 
       me = {
         id,
         name,
-        role,
+        role: roleFinal,
         x: spawn.x,
         y: spawn.y,
-        admitted: role === 'owner',
+        admitted: roleFinal === 'owner',
         ws,
+        userKey: name.toLowerCase().replace(/\W+/g, '').slice(0, 32) || 'guest',
       };
       room.addPeer(me);
 
@@ -110,7 +194,7 @@ wss.on('connection', (ws) => {
 
       send(ws, {
         type: 'welcome',
-        you: publicPeer(me),
+        you: { ...publicPeer(me), userKey: me.userKey, coins: getCoins(state, me.userKey) },
         room: {
           id: room.id,
           doorMode: room.doorMode,
@@ -118,6 +202,7 @@ wss.on('connection', (ws) => {
           studioAudio: room.studioAudio,
         },
         peers: [...room.peers.values()].map(publicPeer),
+        building: buildingStatus(),
       });
       broadcast(room, { type: 'peer_join', peer: publicPeer(me) }, me.id);
       return;
@@ -143,8 +228,7 @@ wss.on('connection', (ws) => {
           send(ws, { type: 'error', message: 'Knock or wait to be let in before chatting.' });
           break;
         }
-        const line = { type: 'chat', from: { id: me.id, name: me.name }, text, at: Date.now() };
-        broadcast(room, line);
+        broadcast(room, { type: 'chat', from: { id: me.id, name: me.name }, text, at: Date.now() });
         break;
       }
       case 'door': {
@@ -163,18 +247,19 @@ wss.on('connection', (ws) => {
         broadcast(room, { type: 'door', mode, ownerId: room.ownerId });
         break;
       }
-      case 'knock': {
+      case 'knock':
         if (me.role !== 'visitor' || me.admitted) break;
-        const knockId = randomUUID();
-        room.pendingKnocks.set(knockId, { fromId: me.id, fromName: me.name, at: Date.now() });
-        const owner = room.peers.get(room.ownerId);
-        const payload = { type: 'knock', knockId, from: { id: me.id, name: me.name }, at: Date.now() };
-        if (owner) send(owner.ws, payload);
-        else broadcast(room, payload);
-        send(ws, { type: 'knock_sent', knockId });
+        {
+          const knockId = randomUUID();
+          room.pendingKnocks.set(knockId, { fromId: me.id, fromName: me.name, at: Date.now() });
+          const owner = room.peers.get(room.ownerId);
+          const payload = { type: 'knock', knockId, from: { id: me.id, name: me.name }, at: Date.now() };
+          if (owner) send(owner.ws, payload);
+          else broadcast(room, payload);
+          send(ws, { type: 'knock_sent', knockId });
+        }
         break;
-      }
-      case 'studio_audio': {
+      case 'studio_audio':
         if (me.id !== room.ownerId) break;
         room.studioAudio = {
           playing: msg.playing === true,
@@ -183,30 +268,38 @@ wss.on('connection', (ws) => {
         };
         broadcast(room, { type: 'studio_audio', ...room.studioAudio });
         break;
-      }
-      case 'respond_knock': {
+      case 'video_state':
         if (me.id !== room.ownerId) break;
-        const knockId = String(msg.knockId || '');
-        const pending = room.pendingKnocks.get(knockId);
-        if (!pending) break;
-        room.pendingKnocks.delete(knockId);
-        const visitor = room.peers.get(pending.fromId);
-        if (!visitor) break;
-        if (msg.accept === true) {
-          visitor.admitted = true;
-          visitor.x = 5;
-          visitor.y = 4;
-          send(visitor.ws, { type: 'admitted', x: visitor.x, y: visitor.y });
-          broadcast(room, { type: 'peer_move', id: visitor.id, x: visitor.x, y: visitor.y });
-          broadcast(room, {
-            type: 'system',
-            text: `${visitor.name} entered the studio.`,
-          });
-        } else {
-          send(visitor.ws, { type: 'denied' });
+        broadcast(room, {
+          type: 'video_state',
+          live: msg.live === true,
+          hasScreen: msg.hasScreen === true,
+        });
+        break;
+      case 'respond_knock':
+        if (me.id !== room.ownerId) break;
+        {
+          const knockId = String(msg.knockId || '');
+          const pending = room.pendingKnocks.get(knockId);
+          if (!pending) break;
+          room.pendingKnocks.delete(knockId);
+          const visitor = room.peers.get(pending.fromId);
+          if (!visitor) break;
+          if (msg.accept === true) {
+            visitor.admitted = true;
+            visitor.x = 5;
+            visitor.y = 4;
+            send(visitor.ws, { type: 'admitted', x: visitor.x, y: visitor.y });
+            broadcast(room, { type: 'peer_move', id: visitor.id, x: visitor.x, y: visitor.y });
+            broadcast(room, { type: 'system', text: `${visitor.name} entered the studio.` });
+          } else {
+            send(visitor.ws, { type: 'denied' });
+          }
         }
         break;
-      }
+      case 'sit':
+        broadcast(room, { type: 'emote', id: me.id, emote: 'sit' });
+        break;
       default:
         break;
     }

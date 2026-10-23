@@ -20,8 +20,16 @@ func _join(as_owner: bool) -> void:
 	var player_name := _name_field.text.strip_edges()
 	if player_name.is_empty():
 		player_name = "Guest"
+	GameConfig.display_name = player_name
 	_status.text = "Connecting…"
 	NetworkClient.configure_join("demo", player_name, as_owner)
+
+func _on_building_pressed() -> void:
+	var player_name := _name_field.text.strip_edges()
+	if player_name.is_empty():
+		player_name = "Guest"
+	GameConfig.display_name = player_name
+	get_tree().change_scene_to_file("res://scenes/building_hall.tscn")
 
 func _on_connected(online: bool) -> void:
 	if online and _status.text == "Connecting…":

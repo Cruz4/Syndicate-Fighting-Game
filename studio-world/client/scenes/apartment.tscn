@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://studioworld_apartment"]
+[gd_scene load_steps=5 format=3 uid="uid://studioworld_apartment"]
 
 [ext_resource type="Script" path="res://scripts/apartment.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/player.gd" id="2"]
 [ext_resource type="Script" path="res://scripts/hud.gd" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/character_visual.tscn" id="4"]
 
 [node name="Apartment" type="Node2D"]
 position = Vector2(640, 200)
@@ -12,6 +13,8 @@ script = ExtResource("1")
 script = ExtResource("2")
 
 [node name="Sprite" type="Sprite2D" parent="Player"]
+
+[node name="CharacterVisual" parent="Player" instance=ExtResource("4")]
 
 [node name="Furni" type="Node2D" parent="."]
 
@@ -41,6 +44,12 @@ layout_mode = 2
 [node name="DoorLabel" type="Label" parent="HUD/Margin/VBox/DoorRow"]
 layout_mode = 2
 text = "Door: Open"
+
+[node name="CoinsLabel" type="Label" parent="HUD/Margin/VBox/DoorRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 2
+text = "Coins: —"
 
 [node name="Toast" type="Label" parent="HUD/Margin/VBox"]
 layout_mode = 2
@@ -124,7 +133,33 @@ text = "Open AKAsheet"
 layout_mode = 2
 text = "Close (P)"
 
+[node name="ShopPanel" type="PanelContainer" parent="HUD"]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -340.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = 320.0
+
+[node name="VBox" type="VBoxContainer" parent="HUD/ShopPanel"]
+layout_mode = 2
+
+[node name="ShopTitle" type="Label" parent="HUD/ShopPanel/VBox"]
+layout_mode = 2
+text = "Studio shop (S to close)"
+
+[node name="ShopList" type="VBoxContainer" parent="HUD/ShopPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CloseShop" type="Button" parent="HUD/ShopPanel/VBox"]
+layout_mode = 2
+text = "Close shop"
+
 [connection signal="pressed" from="HUD/PhonePanel/VBox/OpenAkasheet" to="HUD" method="_on_open_akasheet_pressed"]
 [connection signal="pressed" from="HUD/PhonePanel/VBox/ClosePhone" to="HUD" method="_on_close_phone_pressed"]
 [connection signal="pressed" from="HUD/KnockBanner/VBox/Buttons/Accept" to="HUD" method="_on_knock_accept_pressed"]
 [connection signal="pressed" from="HUD/KnockBanner/VBox/Buttons/Deny" to="HUD" method="_on_knock_deny_pressed"]
+[connection signal="pressed" from="HUD/ShopPanel/VBox/CloseShop" to="HUD" method="_on_close_shop_pressed"]
