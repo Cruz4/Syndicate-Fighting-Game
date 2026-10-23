@@ -16,6 +16,8 @@ This folder lives in **Syndicate-Fighting-Game** as documentation only. It does 
 | [docs/GDD.md](./docs/GDD.md) | Game design: world, economy, sessions |
 | [docs/PHASES.md](./docs/PHASES.md) | Build phases & acceptance tests |
 | [docs/MASTER-PROMPT.md](./docs/MASTER-PROMPT.md) | Copy-paste agent prompt with exact repo URLs |
+| [docs/ASSETS.md](./docs/ASSETS.md) | What art exists (placeholders) vs what you need to create |
+| [docs/REPO-STRATEGY.md](./docs/REPO-STRATEGY.md) | Studio World vs Syndicate fighter vs Studio 4000 / AKAsheet |
 | [contracts/](./contracts/) | Protocols for Bridge, door states, postMessage |
 
 ## Local upstream clones (optional)
@@ -38,7 +40,9 @@ Clones land in `vendor/` (gitignored).
 2. **Godot client** — open `studio-world/client/` in Godot 4.7 and press F5.
 
    - Click tiles to walk; click the **PC** to focus Studio 4000 (via Bridge).
-   - **P** — phone panel; **L** — cycle door light mode.
+   - **P** — phone; **L** — door; **B** — host simulates studio playback (Phase 3 bleed test).
+
+   Optional: `STUDIOWORLD_SIM_AUDIO=1 npm start` in `bridge/` keeps meter running without clicking PC.
 
 3. **Game server** (Phase 2 — required for multiplayer):
 

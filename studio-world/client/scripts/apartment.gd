@@ -74,6 +74,7 @@ func _sync_from_network() -> void:
 	_apply_door(String(NetworkClient.room.get("doorMode", _door_mode)))
 	player.set_grid(Vector2i(int(NetworkClient.you.get("x", 4)), int(NetworkClient.you.get("y", 4))))
 	_update_movement_lock()
+	_bind_studio_audio()
 	for id in NetworkClient.peers:
 		if id == NetworkClient.you.get("id", ""):
 			continue
@@ -81,6 +82,13 @@ func _sync_from_network() -> void:
 
 func _update_movement_lock() -> void:
 	player.movement_enabled = NetworkClient.is_admitted() or NetworkClient.is_owner()
+
+func _bind_studio_audio() -> void:
+	StudioAudio.bind_avatar(
+		player.grid() if player.has_method("grid") else Vector2i(4, 4),
+		NetworkClient.is_admitted(),
+		NetworkClient.is_owner(),
+	)
 
 func _spawn_remote(peer: Dictionary) -> void:
 	var id := String(peer.get("id", ""))
@@ -106,11 +114,13 @@ func _on_peer_move(id: String, x: int, y: int) -> void:
 
 func _on_player_grid_changed(g: Vector2i) -> void:
 	NetworkClient.send_move(g.x, g.y)
+	StudioAudio.update_grid(g)
 
 func _on_admitted(x: int, y: int) -> void:
 	NetworkClient.you.admitted = true
 	player.set_grid(Vector2i(x, y))
 	_update_movement_lock()
+	_bind_studio_audio()
 	if hud.has_method("toast"):
 		hud.toast("You're in — say hi in chat (T).")
 
@@ -195,6 +205,12 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 	if event.is_action_pressed("cycle_door"):
 		cycle_door()
+		get_viewport().set_input_as_handled()
+	if event.is_action_pressed("toggle_studio_sim"):
+		if NetworkClient.is_owner():
+			BridgeClient.set_sim_playback(true, _door_mode == "recording")
+			if hud.has_method("toast"):
+				hud.toast("Simulated studio playback ON (Bridge) — guests hear bleed")
 		get_viewport().set_input_as_handled()
 	if event.is_action_pressed("knock"):
 		if NetworkClient.online and not NetworkClient.is_admitted() and not NetworkClient.is_owner():

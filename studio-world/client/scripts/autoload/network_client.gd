@@ -12,6 +12,7 @@ signal knock_request(knock_id: String, from_name: String)
 signal admitted(x: int, y: int)
 signal denied()
 signal door_changed(mode: String)
+signal studio_audio(state: Dictionary)
 signal server_error(message: String)
 
 var online := false
@@ -23,6 +24,7 @@ var _ws: WebSocketPeer = WebSocketPeer.new()
 var _poll := 0.0
 var _pending_join: Dictionary = {}
 var _last_sent_grid := Vector2i(-999, -999)
+var _last_audio_sent_ms := 0
 
 func _ready() -> void:
 	set_process(true)
@@ -94,6 +96,20 @@ func send_knock() -> void:
 func respond_knock(knock_id: String, accept: bool) -> void:
 	_send({"type": "respond_knock", "knockId": knock_id, "accept": accept})
 
+func send_studio_audio(is_playing: bool, level_rms: float, is_recording: bool) -> void:
+	if not is_owner():
+		return
+	var now := Time.get_ticks_msec()
+	if now - _last_audio_sent_ms < 180:
+		return
+	_last_audio_sent_ms = now
+	_send({
+		"type": "studio_audio",
+		"playing": is_playing,
+		"rms": snappedf(level_rms, 0.001),
+		"recording": is_recording,
+	})
+
 func is_owner() -> bool:
 	return you.get("id", "") == room.get("ownerId", "") or you.get("role") == "owner"
 
@@ -112,6 +128,8 @@ func _handle_packet(raw: String) -> void:
 			for p in data.get("peers", []):
 				if p is Dictionary:
 					peers[p.id] = p
+			if room.get("studioAudio") is Dictionary:
+				studio_audio.emit(room.studioAudio)
 			welcome.emit(you, room, data.get("peers", []))
 		"peer_join":
 			var peer: Dictionary = data.get("peer", {})
@@ -143,5 +161,11 @@ func _handle_packet(raw: String) -> void:
 		"door":
 			room.doorMode = String(data.get("mode", room.get("doorMode", "open")))
 			door_changed.emit(room.doorMode)
+		"studio_audio":
+			studio_audio.emit({
+				"playing": bool(data.get("playing", false)),
+				"rms": float(data.get("rms", 0.0)),
+				"recording": bool(data.get("recording", false)),
+			})
 		"error":
 			server_error.emit(String(data.get("message", "Server error")))

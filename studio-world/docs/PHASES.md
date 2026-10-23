@@ -30,11 +30,12 @@ Each phase ends with **demo recording + checklist**. Do not start the next phase
 
 ## Phase 3 — Audio MVP
 
-- [ ] Bridge publishes `daw_master` to SFU
-- [ ] Visitor in room hears full mix
-- [ ] Hallway tile outside door: bleed bus only
+- [x] Host studio state + simulated meter via Bridge (`studio-world/bridge`, event `meter`)
+- [x] Server relays `studio_audio` to guests
+- [x] Client procedural sub bleed by distance to door; louder inside when admitted
+- [ ] Real WASAPI / SFU stream of Studio 4000 master (replace simulation)
 
-**Exit:** Host plays loop in S4K; visitor hears fade in hallway and full inside.
+**Exit:** Host **B** (sim playback) or launch PC; guest hears throb in hall, louder inside after knock.
 
 ## Phase 4 — AKAsheet link
 

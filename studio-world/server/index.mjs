@@ -111,7 +111,12 @@ wss.on('connection', (ws) => {
       send(ws, {
         type: 'welcome',
         you: publicPeer(me),
-        room: { id: room.id, doorMode: room.doorMode, ownerId: room.ownerId },
+        room: {
+          id: room.id,
+          doorMode: room.doorMode,
+          ownerId: room.ownerId,
+          studioAudio: room.studioAudio,
+        },
         peers: [...room.peers.values()].map(publicPeer),
       });
       broadcast(room, { type: 'peer_join', peer: publicPeer(me) }, me.id);
@@ -169,6 +174,16 @@ wss.on('connection', (ws) => {
         send(ws, { type: 'knock_sent', knockId });
         break;
       }
+      case 'studio_audio': {
+        if (me.id !== room.ownerId) break;
+        room.studioAudio = {
+          playing: msg.playing === true,
+          rms: clampFloat(msg.rms, 0, 1) ?? 0,
+          recording: msg.recording === true,
+        };
+        broadcast(room, { type: 'studio_audio', ...room.studioAudio });
+        break;
+      }
       case 'respond_knock': {
         if (me.id !== room.ownerId) break;
         const knockId = String(msg.knockId || '');
@@ -209,6 +224,12 @@ function clampInt(v, min, max) {
   const n = Number(v);
   if (!Number.isFinite(n)) return null;
   return Math.max(min, Math.min(max, Math.floor(n)));
+}
+
+function clampFloat(v, min, max) {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return null;
+  return Math.max(min, Math.min(max, n));
 }
 
 httpServer.listen(PORT, () => {

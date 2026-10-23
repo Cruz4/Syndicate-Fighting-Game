@@ -3,6 +3,7 @@ extends Node
 
 signal bridge_status(text: String)
 signal bridge_connected(connected: bool)
+signal studio_meter(state: Dictionary)
 
 var _ws: WebSocketPeer = WebSocketPeer.new()
 var _poll := 0.0
@@ -10,6 +11,8 @@ var _want_connect := false
 
 func _ready() -> void:
 	set_process(true)
+	# Host: keep Bridge connection warm for studio meter (Phase 3).
+	call_deferred("ensure_connected")
 
 func ensure_connected() -> void:
 	_want_connect = true
@@ -34,10 +37,29 @@ func _process(delta: float) -> void:
 	if st == WebSocketPeer.STATE_OPEN:
 		bridge_connected.emit(true)
 		while _ws.get_available_packet_count() > 0:
-			var raw := _ws.get_packet().get_string_from_utf8()
-			bridge_status.emit(raw)
+			_handle_raw(_ws.get_packet().get_string_from_utf8())
 	elif st == WebSocketPeer.STATE_CLOSED:
 		bridge_connected.emit(false)
+
+func _handle_raw(raw: String) -> void:
+	var data = JSON.parse_string(raw)
+	if data is Dictionary and data.has("event"):
+		if data.event == "meter" or data.event == "status":
+			studio_meter.emit({
+				"playing": bool(data.get("playing", false)),
+				"recording": bool(data.get("recording", false)),
+				"rms": float(data.get("rms", 0.0)),
+			})
+		if data.get("message"):
+			bridge_status.emit(String(data.message))
+		elif data.get("error"):
+			bridge_status.emit(String(data.error))
+		return
+	bridge_status.emit(raw)
+
+func set_sim_playback(is_playing: bool, is_recording: bool = false) -> void:
+	ensure_connected()
+	_send({"op": "set_sim_playback", "playing": is_playing, "recording": is_recording})
 
 func focus_studio_4000() -> void:
 	ensure_connected()

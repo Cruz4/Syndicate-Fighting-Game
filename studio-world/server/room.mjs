@@ -8,6 +8,7 @@ export class Room {
     this.id = id;
     this.doorMode = 'open';
     this.ownerId = null;
+    this.studioAudio = { playing: false, rms: 0, recording: false };
     /** @type {Map<string, Peer>} */
     this.peers = new Map();
     /** @type {Map<string, { fromId: string, fromName: string, at: number }>} */
@@ -27,6 +28,7 @@ export class Room {
       id: this.id,
       doorMode: this.doorMode,
       ownerId: this.ownerId,
+      studioAudio: this.studioAudio,
       peers: [...this.peers.values()].map(publicPeer),
     };
   }
