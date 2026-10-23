@@ -1,0 +1,80 @@
+# Implementation phases
+
+Each phase ends with **demo recording + checklist**. Do not start the next phase until the current one passes.
+
+## Phase 0 — Design lock
+
+- [ ] Art bible: tile size, avatar height, palette (grunge/neon studio)
+- [ ] Sign off [GAME-INTEGRATION.md](./GAME-INTEGRATION.md) and contracts
+- [ ] Choose SFU vendor (LiveKit recommended)
+
+**Exit:** Written sign-off in repo.
+
+## Phase 1 — Apartment slice (offline)
+
+- [ ] New Godot project: one 60-tile room, walk + sit
+- [ ] Place 10 furni from JSON catalog
+- [ ] PC interact → Bridge stub focuses Studio 4000 (Windows)
+- [ ] Phone WebView loads akasheet.com (no auth link yet)
+
+**Exit:** Video: walk room, click PC, S4K opens.
+
+## Phase 2 — Game server + presence
+
+- [ ] Auth, apartment save/load, door mode API
+- [ ] Two clients see each other in room (no AV yet)
+- [ ] Text chat + knock/accept flow
+
+**Exit:** Two accounts; B knocks; A accepts; B enters.
+
+## Phase 3 — Audio MVP
+
+- [ ] Bridge publishes `daw_master` to SFU
+- [ ] Visitor in room hears full mix
+- [ ] Hallway tile outside door: bleed bus only
+
+**Exit:** Host plays loop in S4K; visitor hears fade in hallway and full inside.
+
+## Phase 4 — AKAsheet link
+
+- [ ] Firebase custom token from game server
+- [ ] postMessage auth in WebView ([contract](../contracts/postmessage-game-akasheet.md))
+- [ ] Export handoff → `drop_audio` ticket flow (manual OK)
+
+**Exit:** Record → export → upload appears in vault.
+
+## Phase 5 — Video & screen
+
+- [ ] Webcam on avatar TV furni
+- [ ] Bridge screen track of Studio 4000 window
+- [ ] Owner visitor notifications with thumbnail
+
+**Exit:** Visitor sees DAW screen on in-world monitor.
+
+## Phase 6 — World scale
+
+- [ ] Shop + inventory + soft currency
+- [ ] Studio building hallway (4+ units)
+- [ ] Sponsor catalog placeholders
+- [ ] Release Room party mode hooks AKAsheet API
+
+**Exit:** 8+ users in building stress test.
+
+## Phase 7 — Labels & HQ
+
+- [ ] Label entity, roster, leased HQ unit
+- [ ] Navigator discovery for live sessions
+
+**Exit:** Label hosts listening party in HQ.
+
+---
+
+## Upstream PRs (parallel tracks)
+
+| Repo | Phase | Change |
+|------|-------|--------|
+| Studio-4000 | 1+ | Bridge docs, optional export event |
+| BAR-4-BAR | 4+ | embed=game, custom token API, TRUSTED_APP_ORIGINS |
+| Studio World | all | New codebase |
+
+None of these PRs are required to **read** this planning package.
