@@ -27,6 +27,15 @@ Coke uses **1-based** `(iRow, iCol)` on the floor map. Studio World uses **0-bas
 
 Feet position stays on our **64×32** diamond grid (Kenney iso art). Coke’s **34px** square size is kept as `COKE_SQ_SIZE_REF` for projection math and docs only.
 
+## Room walls (Kenney + Coke layout)
+
+- **Floor:** `floorFull` on **every** grid cell.
+- **Walls:** `wallHalf` only on the **two back edges** (`x == 0` or `y == 0`) — not on all four borders. Painting `wallHalf` on the camera-facing edges creates a “picket fence” and makes avatars look like they stand outside the room.
+- **Walk block:** same back edges only; front/side tiles stay walkable toward the camera.
+- **Door:** `doorwayOpen` on the front-east edge tile (see `apartment.gd`).
+
+Helpers: `iso_room_draw.gd`.
+
 ## Depth sweep (why it matters)
 
 Classic isometric rooms need a **consistent draw order** so avatars walk in front of or behind furni on neighboring tiles. Coke assigns each floor square a **base depth** by sweeping diagonals (`doDepthCalcs`), then adds **stack layers** (`Base`, `av`, …) from `aLayerMap`.

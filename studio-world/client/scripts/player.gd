@@ -2,7 +2,7 @@ extends Node2D
 
 signal grid_changed(g: Vector2i)
 
-@export var grid_pos := Vector2i(4, 4)
+@export var grid_pos := Vector2i(4, 3)
 var _path: Array[Vector2i] = []
 var _walk_speed := 220.0
 var movement_enabled := true

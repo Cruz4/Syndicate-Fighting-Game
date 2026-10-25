@@ -30,6 +30,7 @@ var _remotes: Dictionary = {}
 var _catalog: Dictionary = {}
 var _floor_tex: Texture2D
 var _wall_tex: Texture2D
+var _door_tex: Texture2D
 
 func _ready() -> void:
 	position = Vector2.ZERO
@@ -38,8 +39,13 @@ func _ready() -> void:
 		_setup_stardew_world()
 	else:
 		add_child(RoomBackdrop.new())
-		_floor_tex = _load_tex("res://assets/sbs_curated/floor_marble.png", IsoAssets.load_iso("floorFull"))
-		_wall_tex = _load_tex("res://assets/sbs_curated/wall_brick.png", IsoAssets.load_iso("wallHalf"))
+		_floor_tex = IsoAssets.load_iso("floorFull")
+		_wall_tex = IsoAssets.load_iso("wallHalf")
+		_door_tex = IsoAssets.load_iso("doorwayOpen")
+		if _floor_tex == null:
+			_floor_tex = _load_tex("res://assets/sbs_curated/floor_marble.png", null)
+		if _wall_tex == null:
+			_wall_tex = _load_tex("res://assets/sbs_curated/wall_brick.png", null)
 		_setup_iso_ysort()
 		_setup_iso_camera()
 	_draw_floor()
@@ -223,10 +229,12 @@ func _load_room() -> void:
 		_camera.map_size_pixels = Vector2(_grid_w * GameConfig.DISPLAY_TILE, _grid_h * GameConfig.DISPLAY_TILE)
 
 func _draw_floor() -> void:
+	_blocked.clear()
 	for x in _grid_w:
 		for y in _grid_h:
-			if x == 0 or y == 0 or x == _grid_w - 1 or y == _grid_h - 1:
-				_blocked[Vector2i(x, y)] = true
+			var c := Vector2i(x, y)
+			if IsoRoomDraw.is_walk_blocked(c, _grid_w, _grid_h):
+				_blocked[c] = true
 
 func _spawn_furni() -> void:
 	var f := FileAccess.open("res://data/furni_catalog.json", FileAccess.READ)
@@ -370,24 +378,36 @@ func _draw() -> void:
 		return
 	var tw := GameConfig.TILE_W
 	var th := GameConfig.TILE_H
+	var door_g := Vector2i(_grid_w - 1, int(_grid_h / 2))
 	for x in _grid_w:
 		for y in _grid_h:
 			var c := Vector2i(x, y)
-			var center := Iso.grid_to_screen(c)
-			var tex := _wall_tex if _blocked.has(c) else _floor_tex
-			if tex:
-				var sz := tex.get_size()
-				draw_texture(tex, center - Vector2(sz.x * 0.5, sz.y * 0.72))
+			var top := IsoRoomDraw.tile_top(c)
+			if _floor_tex:
+				draw_texture(_floor_tex, IsoRoomDraw.floor_sprite_origin(top, _floor_tex))
 			else:
 				var pts := PackedVector2Array([
-					center + Vector2(0, -th * 0.5),
-					center + Vector2(tw * 0.5, 0),
-					center + Vector2(0, th * 0.5),
-					center + Vector2(-tw * 0.5, 0),
+					top + Vector2(0, -th * 0.5),
+					top + Vector2(tw * 0.5, 0),
+					top + Vector2(0, th * 0.5),
+					top + Vector2(-tw * 0.5, 0),
 				])
-				draw_colored_polygon(pts, Color(0.14, 0.13, 0.18))
-	var door_g := Vector2i(_grid_w - 1, int(_grid_h / 2))
-	draw_circle(Iso.grid_to_screen(door_g) + Vector2(0, -24), 6.0, DOOR_COLORS.get(_door_mode, Color.WHITE))
+				draw_colored_polygon(pts, Color(0.22, 0.20, 0.28))
+	for x in _grid_w:
+		for y in _grid_h:
+			var c := Vector2i(x, y)
+			if not IsoRoomDraw.needs_back_wall(c):
+				continue
+			if c == door_g:
+				continue
+			var top := IsoRoomDraw.tile_top(c)
+			if _wall_tex:
+				draw_texture(_wall_tex, IsoRoomDraw.wall_sprite_origin(top, _wall_tex))
+	if _door_tex:
+		var dtop := IsoRoomDraw.tile_top(door_g)
+		draw_texture(_door_tex, IsoRoomDraw.doorway_sprite_origin(dtop, _door_tex))
+	else:
+		draw_circle(IsoRoomDraw.tile_top(door_g) + Vector2(0, th * 0.15), 6.0, DOOR_COLORS.get(_door_mode, Color.WHITE))
 
 func _draw_stardew() -> void:
 	var d := GameConfig.DISPLAY_TILE
