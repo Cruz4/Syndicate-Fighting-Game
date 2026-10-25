@@ -1,5 +1,12 @@
 # Art credits
 
+## Active look: Stardew-style top-down (default)
+
+- [Kenney RPG Urban Pack](https://opengameart.org/content/rpg-urban-pack) — `stardew/tilemap_packed.png` (16px tiles, 4× zoom)
+- Render model: `docs/STARDEW-RENDER-MODEL.md` (engine patterns from public reference code, not Stardew art)
+
+## Legacy / optional packs
+
 ## Screaming Brain Studios (CC0)
 
 Curated into `sbs_curated/`:

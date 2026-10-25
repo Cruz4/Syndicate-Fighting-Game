@@ -11,6 +11,7 @@ const DOOR_COLORS := {
 const RemotePeerScene := preload("res://scenes/remote_peer.tscn")
 const RoomBackdrop := preload("res://scripts/room_backdrop.gd")
 const WorldCameraScript := preload("res://scripts/world_camera.gd")
+const IsoCameraScript := preload("res://scripts/iso_camera.gd")
 
 @onready var player: Node2D = $Player
 var _camera: Camera2D
@@ -30,15 +31,16 @@ var _floor_tex: Texture2D
 var _wall_tex: Texture2D
 
 func _ready() -> void:
-	position = Vector2.ZERO
+	position = Vector2(640, 200)
 	_load_room()
 	if GameConfig.is_stardew():
+		position = Vector2.ZERO
 		_setup_stardew_world()
 	else:
 		add_child(RoomBackdrop.new())
 		_floor_tex = _load_tex("res://assets/sbs_curated/floor_marble.png", IsoAssets.load_iso("floorFull"))
 		_wall_tex = _load_tex("res://assets/sbs_curated/wall_brick.png", IsoAssets.load_iso("wallHalf"))
-		_spawn_cityscape()
+		_setup_iso_camera()
 	_draw_floor()
 	_spawn_furni()
 	if hud.has_method("setup"):
@@ -47,6 +49,13 @@ func _ready() -> void:
 	player.grid_changed.connect(_on_player_grid_changed)
 	_bind_network()
 	_sync_from_network()
+
+func _setup_iso_camera() -> void:
+	_camera = Camera2D.new()
+	_camera.set_script(IsoCameraScript)
+	add_child(_camera)
+	if _camera.has_method("bind_target"):
+		_camera.bind_target(player, _grid_w, _grid_h)
 
 func _setup_stardew_world() -> void:
 	_camera = Camera2D.new()

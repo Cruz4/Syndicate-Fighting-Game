@@ -1,22 +1,18 @@
 {
   "iso_suffix_default": "SW",
-  "visual_pack": "kenney_rpg_urban_stardew",
+  "visual_pack": "kenney_furni_iso",
   "items": {
-    "studio_pc": {
-      "label": "Studio PC",
-      "stardew_atlas": [20, 6],
-      "interact": "studio4000"
-    },
-    "desk": { "label": "City bench", "stardew_atlas": [12, 9] },
-    "couch": { "label": "Park tree", "stardew_atlas": [8, 3] },
-    "bed": { "label": "Kiosk", "stardew_atlas": [15, 7] },
-    "chair": { "label": "Street lamp", "stardew_atlas": [10, 5] }
+    "studio_pc": { "label": "Studio PC", "iso_base": "cabinetTelevision", "interact": "studio4000" },
+    "desk": { "label": "Desk", "iso_base": "desk" },
+    "couch": { "label": "Sofa", "iso_base": "loungeSofa" },
+    "bed": { "label": "Bed", "iso_base": "bedSingle" },
+    "chair": { "label": "Chair", "iso_base": "chairDesk" }
   },
   "starter_placements": [
-    { "id": "studio_pc", "x": 14, "y": 5 },
-    { "id": "desk", "x": 12, "y": 6 },
-    { "id": "couch", "x": 8, "y": 8 },
-    { "id": "chair", "x": 10, "y": 7 },
-    { "id": "bed", "x": 6, "y": 5 }
+    { "id": "studio_pc", "x": 7, "y": 2 },
+    { "id": "desk", "x": 6, "y": 2 },
+    { "id": "couch", "x": 3, "y": 4 },
+    { "id": "chair", "x": 5, "y": 3 },
+    { "id": "bed", "x": 2, "y": 2 }
   ]
 }

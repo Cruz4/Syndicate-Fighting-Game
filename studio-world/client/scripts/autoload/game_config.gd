@@ -6,12 +6,12 @@ const BRIDGE_WS := "ws://127.0.0.1:39200/bridge"
 const GAME_WS := "ws://127.0.0.1:4100/ws"
 const GAME_HTTP := "http://127.0.0.1:4100"
 
-## Legacy isometric (Habbo-style) — off by default.
+## Isometric diamond grid (Habbo / Coke Music style) — default.
 const TILE_W := 64
 const TILE_H := 32
 
-## Stardew-style (reference Game1: 16px art × 4 zoom = 64px world tiles).
-const WORLD_STYLE := "stardew" # "stardew" | "iso"
+## Optional top-down dev mode only — not Coke/Habbo camera.
+const WORLD_STYLE := "iso" # "iso" | "stardew"
 const SRC_TILE := 16
 const PIXEL_ZOOM := 4
 const DISPLAY_TILE := 64

@@ -35,7 +35,7 @@ layout_mode = 2
 
 [node name="Title" type="Label" parent="HUD/Margin/VBox"]
 layout_mode = 2
-text = "Studio World — Stardew-style map (Kenney Urban CC0, 16×4 px)"
+text = "Studio World — isometric studio (Coke / Habbo-style camera)"
 
 [node name="DoorRow" type="HBoxContainer" parent="HUD/Margin/VBox"]
 layout_mode = 2

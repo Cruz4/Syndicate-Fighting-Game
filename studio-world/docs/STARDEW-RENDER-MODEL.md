@@ -1,3 +1,7 @@
+# Stardew-style render model (optional dev mode)
+
+**Default game view is isometric (Coke Music / Habbo), not this.** Set `GameConfig.WORLD_STYLE = "stardew"` only for top-down experiments.
+
 # Stardew-style render model (reverse-engineered from reference)
 
 Reference: [WeDias/StardewValley](https://github.com/WeDias/StardewValley) decompiled `Game1.cs` (techniques only — **do not** ship Stardew copyrighted art).
