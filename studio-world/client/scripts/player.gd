@@ -2,7 +2,7 @@ extends Node2D
 
 signal grid_changed(g: Vector2i)
 
-@export var grid_pos := Vector2i(10, 8)
+@export var grid_pos := Vector2i(4, 4)
 var _path: Array[Vector2i] = []
 var _walk_speed := 220.0
 var movement_enabled := true
@@ -19,19 +19,16 @@ func _ready() -> void:
 	if GameConfig.is_stardew():
 		_setup_stardew_avatar()
 	else:
-		_load_dungeon_avatar()
-		var use_glb := _char_vis != null and not _use_dungeon
-		if use_glb:
-			_char_vis.position = Vector2(-44, -88)
-			if _sprite:
-				_sprite.visible = false
-		elif not _use_dungeon and _sprite:
+		if _char_vis:
+			_char_vis.visible = false
+		if _sprite:
 			var tex := load("res://assets/characters/host_male_a.png") as Texture2D
 			if tex:
 				_sprite.texture = tex
 				_sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
-				_sprite.scale = Vector2(2.0, 2.0)
-				_sprite.offset = Vector2(0, -28)
+				_sprite.scale = Vector2(1.65, 1.65)
+				_sprite.offset = Vector2(0, -36)
+				_sprite.visible = true
 	_snap()
 
 func _setup_stardew_avatar() -> void:
@@ -47,29 +44,6 @@ func _setup_stardew_avatar() -> void:
 	_sprite.scale = Vector2(GameConfig.PIXEL_ZOOM, GameConfig.PIXEL_ZOOM)
 	_sprite.offset = Vector2(0, -8)
 	_sprite.visible = true
-
-func _load_dungeon_avatar() -> void:
-	if GameConfig.is_stardew():
-		return
-	var idle_path := "res://assets/characters/dungeon_male/Male_0_Idle0.png"
-	if not ResourceLoader.exists(idle_path):
-		return
-	_idle_tex = load(idle_path) as Texture2D
-	for i in range(10):
-		var p := "res://assets/characters/dungeon_male/Male_0_Run%d.png" % i
-		if ResourceLoader.exists(p):
-			_run_frames.append(load(p) as Texture2D)
-	if _idle_tex == null or _run_frames.is_empty():
-		return
-	_use_dungeon = true
-	if _char_vis:
-		_char_vis.visible = false
-	if _sprite:
-		_sprite.visible = true
-		_sprite.texture = _idle_tex
-		_sprite.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
-		_sprite.scale = Vector2(0.22, 0.22)
-		_sprite.offset = Vector2(0, -110)
 
 func grid() -> Vector2i:
 	return grid_pos
@@ -146,13 +120,10 @@ func _process(delta: float) -> void:
 func _grid_to_world(g: Vector2i) -> Vector2:
 	if GameConfig.is_stardew():
 		return TopDown.tile_to_world(g) + Vector2(GameConfig.DISPLAY_TILE * 0.5, GameConfig.DISPLAY_TILE * 0.75)
-	return Iso.grid_to_screen(g)
+	return IsoDepth.feet_world(g)
 
 func _update_depth() -> void:
-	if GameConfig.is_stardew():
-		z_index = int(position.y)
-	else:
-		z_index = grid_pos.x + grid_pos.y
+	z_index = IsoDepth.sort_from_y(position.y)
 
 func _draw() -> void:
 	if not GameConfig.is_stardew():

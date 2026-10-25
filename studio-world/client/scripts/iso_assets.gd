@@ -13,13 +13,21 @@ static func load_iso(base: String, suffix: String = DEFAULT_SUFFIX) -> Texture2D
 		return load(fall) as Texture2D
 	return null
 
+static func suffix_for_grid(g: Vector2i) -> String:
+	# One consistent light dir; pick facing from tile quadrant (Coke/Habbo-style).
+	if g.x + g.y >= 8:
+		return "SE"
+	if g.x >= g.y:
+		return "SW"
+	return "NW"
+
 static func sprite_for(base: String, suffix: String = DEFAULT_SUFFIX) -> Sprite2D:
 	var s := Sprite2D.new()
 	s.texture = load_iso(base, suffix)
 	if s.texture:
-		s.offset = Vector2(0, -s.texture.get_height() * 0.35)
+		# Anchor: feet on tile origin (parent at IsoDepth.feet_world).
+		s.offset = Vector2(0, -s.texture.get_height() * 0.88)
 		s.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
-		# Slightly unify Kenney saturation so the room feels less like toy blocks.
-		s.modulate = Color(0.92, 0.88, 0.96, 1.0)
+		s.modulate = Color(0.95, 0.94, 0.98, 1.0)
 	s.centered = true
 	return s

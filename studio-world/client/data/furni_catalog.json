@@ -2,17 +2,22 @@
   "iso_suffix_default": "SW",
   "visual_pack": "kenney_furni_iso",
   "items": {
-    "studio_pc": { "label": "Studio PC", "iso_base": "cabinetTelevision", "interact": "studio4000" },
-    "desk": { "label": "Desk", "iso_base": "desk" },
-    "couch": { "label": "Sofa", "iso_base": "loungeSofa" },
-    "bed": { "label": "Bed", "iso_base": "bedSingle" },
-    "chair": { "label": "Chair", "iso_base": "chairDesk" }
+    "studio_pc": {
+      "label": "Studio PC",
+      "iso_base": "cabinetTelevision",
+      "footprint": [1, 1],
+      "interact": "studio4000"
+    },
+    "desk": { "label": "Desk", "iso_base": "desk", "footprint": [1, 1] },
+    "couch": { "label": "Sofa", "iso_base": "loungeSofa", "footprint": [2, 1] },
+    "bed": { "label": "Bed", "iso_base": "bedSingle", "footprint": [2, 1] },
+    "chair": { "label": "Chair", "iso_base": "chairDesk", "footprint": [1, 1] }
   },
   "starter_placements": [
-    { "id": "studio_pc", "x": 7, "y": 2 },
-    { "id": "desk", "x": 6, "y": 2 },
-    { "id": "couch", "x": 3, "y": 4 },
-    { "id": "chair", "x": 5, "y": 3 },
-    { "id": "bed", "x": 2, "y": 2 }
+    { "id": "bed", "x": 1, "y": 1 },
+    { "id": "couch", "x": 1, "y": 3 },
+    { "id": "chair", "x": 3, "y": 2 },
+    { "id": "desk", "x": 5, "y": 1 },
+    { "id": "studio_pc", "x": 6, "y": 1 }
   ]
 }

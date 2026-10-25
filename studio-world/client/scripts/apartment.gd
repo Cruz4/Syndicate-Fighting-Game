@@ -15,6 +15,7 @@ const IsoCameraScript := preload("res://scripts/iso_camera.gd")
 
 @onready var player: Node2D = $Player
 var _camera: Camera2D
+var _ysort: Node2D
 @onready var furni_root: Node2D = $Furni
 @onready var peers_root: Node2D = $Peers
 @onready var hud: CanvasLayer = $HUD
@@ -31,15 +32,15 @@ var _floor_tex: Texture2D
 var _wall_tex: Texture2D
 
 func _ready() -> void:
-	position = Vector2(640, 200)
+	position = Vector2.ZERO
 	_load_room()
 	if GameConfig.is_stardew():
-		position = Vector2.ZERO
 		_setup_stardew_world()
 	else:
 		add_child(RoomBackdrop.new())
 		_floor_tex = _load_tex("res://assets/sbs_curated/floor_marble.png", IsoAssets.load_iso("floorFull"))
 		_wall_tex = _load_tex("res://assets/sbs_curated/wall_brick.png", IsoAssets.load_iso("wallHalf"))
+		_setup_iso_ysort()
 		_setup_iso_camera()
 	_draw_floor()
 	_spawn_furni()
@@ -50,12 +51,20 @@ func _ready() -> void:
 	_bind_network()
 	_sync_from_network()
 
+func _setup_iso_ysort() -> void:
+	_ysort = Node2D.new()
+	_ysort.name = "YSort"
+	_ysort.y_sort_enabled = true
+	add_child(_ysort)
+	for n in [furni_root, peers_root, player]:
+		n.reparent(_ysort)
+
 func _setup_iso_camera() -> void:
 	_camera = Camera2D.new()
 	_camera.set_script(IsoCameraScript)
 	add_child(_camera)
-	if _camera.has_method("bind_target"):
-		_camera.bind_target(player, _grid_w, _grid_h)
+	if _camera.has_method("bind_room"):
+		_camera.bind_room(_grid_w, _grid_h)
 
 func _setup_stardew_world() -> void:
 	_camera = Camera2D.new()
@@ -230,10 +239,10 @@ func _spawn_furni() -> void:
 func _add_furni(p: Dictionary) -> void:
 	var id := String(p.get("id", "box"))
 	var g := Vector2i(int(p.get("x", 0)), int(p.get("y", 0)))
-	_blocked[g] = true
-	var node := Node2D.new()
-	node.position = _tile_center(g)
 	var item: Dictionary = _catalog.get(id, {})
+	_block_footprint(g, item)
+	var node := Node2D.new()
+	node.position = _tile_feet(g)
 	if GameConfig.is_stardew() and item.get("stardew_atlas") is Array:
 		var cr: Array = item.stardew_atlas
 		if cr.size() >= 2:
@@ -263,18 +272,26 @@ func _add_furni(p: Dictionary) -> void:
 		var iso_base := String(item.get("iso_base", ""))
 		if iso_base.is_empty() and id == "studio_pc":
 			iso_base = "cabinetTelevision"
-		var spr2 := IsoAssets.sprite_for(iso_base)
+		var suf := IsoAssets.suffix_for_grid(g)
+		var spr2 := IsoAssets.sprite_for(iso_base, suf)
 		if spr2.texture:
 			node.add_child(spr2)
-			node.z_index = g.x + g.y
 	furni_root.add_child(node)
 	_furni.append({"node": node, "id": id, "grid": g})
 	_wire_pc(node, id, item)
 
-func _tile_center(g: Vector2i) -> Vector2:
+func _tile_feet(g: Vector2i) -> Vector2:
 	if GameConfig.is_stardew():
 		return TopDown.tile_to_world(g) + Vector2(GameConfig.DISPLAY_TILE * 0.5, GameConfig.DISPLAY_TILE * 0.75)
-	return Iso.grid_to_screen(g)
+	return IsoDepth.feet_world(g)
+
+func _block_footprint(origin: Vector2i, item: Dictionary) -> void:
+	var fp: Array = item.get("footprint", [1, 1])
+	var w := int(fp[0]) if fp.size() > 0 else 1
+	var h := int(fp[1]) if fp.size() > 1 else 1
+	for dx in range(w):
+		for dy in range(h):
+			_blocked[Vector2i(origin.x + dx, origin.y + dy)] = true
 
 func _wire_pc(node: Node2D, id: String, item: Dictionary) -> void:
 	if id == "studio_pc" or String(item.get("interact", "")) == "studio4000":
