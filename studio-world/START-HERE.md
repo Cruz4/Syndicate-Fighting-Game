@@ -11,7 +11,7 @@
 
 There is **no** “send files first” step. All play assets are **already inside the repo** under `client/assets/`.
 
-**Look:** art pass v2 uses **CC0 Screaming Brain Stone Soup** floors/walls + **Kenney dungeon** avatar/props (committed under `client/assets/sbs_curated/`). Still not Habbo/Coke bespoke art — see [docs/ART-QUALITY.md](./docs/ART-QUALITY.md).
+**Look:** default **isometric** room (Habbo/Coke-style camera, not top-down). Art is CC0 **Kenney iso furni** + **Screaming Brain** walls/floors — not original Coke/Habbo sprites. Engine behavior is ported from [Coke-Studios-Source](https://github.com/jtieri/Coke-Studios-Source); see [docs/COKE-STUDIOS-ENGINE.md](./docs/COKE-STUDIOS-ENGINE.md) and [docs/ART-QUALITY.md](./docs/ART-QUALITY.md).
 
 ---
 

@@ -12,7 +12,7 @@ func bind_room(grid_w: int, grid_h: int) -> void:
 	var max_y := maxf(maxf(p0.y, p1.y), maxf(p2.y, p3.y)) + 48.0
 	var center := Vector2((min_x + max_x) * 0.5, (min_y + max_y) * 0.5)
 	var room_size := Vector2(max_x - min_x, max_y - min_y)
-	global_position = center
+	position = center
 	position_smoothing_enabled = false
 	var vp := get_viewport_rect().size
 	var zx := vp.x / room_size.x

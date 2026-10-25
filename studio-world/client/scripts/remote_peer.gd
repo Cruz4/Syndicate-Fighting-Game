@@ -33,4 +33,4 @@ func set_grid(x: int, y: int) -> void:
 		position = TopDown.tile_to_world(g) + Vector2(GameConfig.DISPLAY_TILE * 0.5, GameConfig.DISPLAY_TILE * 0.75)
 	else:
 		position = IsoDepth.feet_world(g)
-	z_index = IsoDepth.sort_from_y(position.y)
+	z_index = IsoDepth.sort_key(g, "av")

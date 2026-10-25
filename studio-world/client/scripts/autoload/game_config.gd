@@ -9,6 +9,12 @@ const GAME_HTTP := "http://127.0.0.1:4100"
 ## Isometric diamond grid (Habbo / Coke Music style) — default.
 const TILE_W := 64
 const TILE_H := 32
+## Coke Studios used 34px squares @ 760×520; we keep 64×32 diamonds for CC0 art scale.
+const COKE_SQ_SIZE_REF := 34
+
+## IsoGrid.doDepthCalcs + layer map (jtieri/Coke-Studios-Source).
+const USE_COKE_DEPTH := true
+const USE_COKE_ASTAR := true
 
 ## Optional top-down dev mode only — not Coke/Habbo camera.
 const WORLD_STYLE := "iso" # "iso" | "stardew"
@@ -22,3 +28,11 @@ var display_name := "Musician"
 
 func is_stardew() -> bool:
 	return WORLD_STYLE == "stardew"
+
+
+func use_coke_depth() -> bool:
+	return not is_stardew() and USE_COKE_DEPTH
+
+
+func use_coke_astar() -> bool:
+	return not is_stardew() and USE_COKE_ASTAR

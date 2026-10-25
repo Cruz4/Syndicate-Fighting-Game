@@ -1,23 +1,57 @@
 {
   "iso_suffix_default": "SW",
   "visual_pack": "kenney_furni_iso",
+  "coke_engine_ref": "https://github.com/jtieri/Coke-Studios-Source",
   "items": {
     "studio_pc": {
       "label": "Studio PC",
+      "coke_type": "Tv",
+      "coke_layer": "Base",
       "iso_base": "cabinetTelevision",
       "footprint": [1, 1],
+      "blocks_path": true,
       "interact": "studio4000"
     },
-    "desk": { "label": "Desk", "iso_base": "desk", "footprint": [1, 1] },
-    "couch": { "label": "Sofa", "iso_base": "loungeSofa", "footprint": [2, 1] },
-    "bed": { "label": "Bed", "iso_base": "bedSingle", "footprint": [2, 1] },
-    "chair": { "label": "Chair", "iso_base": "chairDesk", "footprint": [1, 1] }
+    "desk": {
+      "label": "Desk",
+      "coke_type": "Desk",
+      "coke_layer": "Base",
+      "iso_base": "desk",
+      "footprint": [1, 1],
+      "blocks_path": true
+    },
+    "couch": {
+      "label": "Sofa",
+      "coke_type": "Sofa",
+      "coke_layer": "Base",
+      "iso_base": "loungeSofa",
+      "footprint": [2, 1],
+      "blocks_path": true,
+      "seatable": true
+    },
+    "bed": {
+      "label": "Bed",
+      "coke_type": "Bed",
+      "coke_layer": "Base",
+      "iso_base": "bedSingle",
+      "footprint": [2, 1],
+      "blocks_path": true
+    },
+    "chair": {
+      "label": "Chair",
+      "coke_type": "Chair",
+      "coke_layer": "Base",
+      "iso_base": "chairDesk",
+      "footprint": [1, 1],
+      "blocks_path": false,
+      "seatable": true
+    }
   },
   "starter_placements": [
-    { "id": "bed", "x": 1, "y": 1 },
-    { "id": "couch", "x": 1, "y": 3 },
-    { "id": "chair", "x": 3, "y": 2 },
-    { "id": "desk", "x": 5, "y": 1 },
-    { "id": "studio_pc", "x": 6, "y": 1 }
+    { "id": "bed", "x": 1, "y": 1, "dir": "SE" },
+    { "id": "couch", "x": 1, "y": 3, "dir": "SE" },
+    { "id": "chair", "x": 3, "y": 2, "dir": "SE" },
+    { "id": "desk", "x": 5, "y": 1, "dir": "SE" },
+    { "id": "studio_pc", "x": 6, "y": 1, "dir": "SE" }
   ]
 }

@@ -215,6 +215,10 @@ func _load_room() -> void:
 	if data is Dictionary:
 		_grid_w = int(data.get("width", _grid_w))
 		_grid_h = int(data.get("height", _grid_h))
+	if GameConfig.use_coke_depth():
+		CokeStudiosEngine.build_depth_map(_grid_w, _grid_h)
+	if player.has_method("set_room_bounds"):
+		player.set_room_bounds(_grid_w, _grid_h)
 	if _camera:
 		_camera.map_size_pixels = Vector2(_grid_w * GameConfig.DISPLAY_TILE, _grid_h * GameConfig.DISPLAY_TILE)
 
@@ -267,7 +271,7 @@ func _add_furni(p: Dictionary) -> void:
 		spr.offset = Vector2(0, -spr.texture.get_height() * sc * 0.45)
 		spr.centered = true
 		node.add_child(spr)
-		node.z_index = g.x + g.y + (10 if item.get("y_sort") else 0)
+		IsoDepth.apply_sort(node, g, String(item.get("coke_layer", "Base")))
 	elif true:
 		var iso_base := String(item.get("iso_base", ""))
 		if iso_base.is_empty() and id == "studio_pc":

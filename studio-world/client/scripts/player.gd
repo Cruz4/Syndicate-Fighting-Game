@@ -6,6 +6,8 @@ signal grid_changed(g: Vector2i)
 var _path: Array[Vector2i] = []
 var _walk_speed := 220.0
 var movement_enabled := true
+var _room_cols := 8
+var _room_rows := 6
 
 @onready var _sprite: Sprite2D = $Sprite
 @onready var _char_vis: Node = $CharacterVisual
@@ -45,6 +47,11 @@ func _setup_stardew_avatar() -> void:
 	_sprite.offset = Vector2(0, -8)
 	_sprite.visible = true
 
+func set_room_bounds(cols: int, rows: int) -> void:
+	_room_cols = cols
+	_room_rows = rows
+
+
 func grid() -> Vector2i:
 	return grid_pos
 
@@ -58,7 +65,10 @@ func set_grid(g: Vector2i) -> void:
 func walk_to(target: Vector2i, blocked: Callable) -> void:
 	if not movement_enabled:
 		return
-	_path = _build_path(grid_pos, target, blocked)
+	if GameConfig.use_coke_astar():
+		_path = IsoAStar.find_path(grid_pos, target, _room_cols, _room_rows, blocked, true)
+	else:
+		_path = _build_path(grid_pos, target, blocked)
 	if _path.is_empty() and grid_pos != target:
 		return
 	if _path.is_empty():
@@ -123,7 +133,7 @@ func _grid_to_world(g: Vector2i) -> Vector2:
 	return IsoDepth.feet_world(g)
 
 func _update_depth() -> void:
-	z_index = IsoDepth.sort_from_y(position.y)
+	z_index = IsoDepth.sort_key(grid_pos, "av")
 
 func _draw() -> void:
 	if not GameConfig.is_stardew():
