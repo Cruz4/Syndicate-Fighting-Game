@@ -10,8 +10,10 @@ const DOOR_COLORS := {
 }
 const RemotePeerScene := preload("res://scenes/remote_peer.tscn")
 const RoomBackdrop := preload("res://scripts/room_backdrop.gd")
+const WorldCameraScript := preload("res://scripts/world_camera.gd")
 
 @onready var player: Node2D = $Player
+var _camera: Camera2D
 @onready var furni_root: Node2D = $Furni
 @onready var peers_root: Node2D = $Peers
 @onready var hud: CanvasLayer = $HUD
@@ -28,11 +30,15 @@ var _floor_tex: Texture2D
 var _wall_tex: Texture2D
 
 func _ready() -> void:
-	add_child(RoomBackdrop.new())
-	_floor_tex = _load_tex("res://assets/sbs_curated/floor_marble.png", IsoAssets.load_iso("floorFull"))
-	_wall_tex = _load_tex("res://assets/sbs_curated/wall_brick.png", IsoAssets.load_iso("wallHalf"))
-	_spawn_cityscape()
+	position = Vector2.ZERO
 	_load_room()
+	if GameConfig.is_stardew():
+		_setup_stardew_world()
+	else:
+		add_child(RoomBackdrop.new())
+		_floor_tex = _load_tex("res://assets/sbs_curated/floor_marble.png", IsoAssets.load_iso("floorFull"))
+		_wall_tex = _load_tex("res://assets/sbs_curated/wall_brick.png", IsoAssets.load_iso("wallHalf"))
+		_spawn_cityscape()
 	_draw_floor()
 	_spawn_furni()
 	if hud.has_method("setup"):
@@ -41,6 +47,16 @@ func _ready() -> void:
 	player.grid_changed.connect(_on_player_grid_changed)
 	_bind_network()
 	_sync_from_network()
+
+func _setup_stardew_world() -> void:
+	_camera = Camera2D.new()
+	_camera.set_script(WorldCameraScript)
+	_camera.map_size_pixels = Vector2(_grid_w * GameConfig.DISPLAY_TILE, _grid_h * GameConfig.DISPLAY_TILE)
+	add_child(_camera)
+	if _camera.has_method("bind_target"):
+		_camera.bind_target(player)
+	if hud:
+		hud.set_meta("stardew", true)
 
 func door_mode() -> String:
 	return _door_mode
@@ -181,6 +197,8 @@ func _load_room() -> void:
 	if data is Dictionary:
 		_grid_w = int(data.get("width", _grid_w))
 		_grid_h = int(data.get("height", _grid_h))
+	if _camera:
+		_camera.map_size_pixels = Vector2(_grid_w * GameConfig.DISPLAY_TILE, _grid_h * GameConfig.DISPLAY_TILE)
 
 func _draw_floor() -> void:
 	for x in _grid_w:
@@ -205,8 +223,22 @@ func _add_furni(p: Dictionary) -> void:
 	var g := Vector2i(int(p.get("x", 0)), int(p.get("y", 0)))
 	_blocked[g] = true
 	var node := Node2D.new()
-	node.position = Iso.grid_to_screen(g)
+	node.position = _tile_center(g)
 	var item: Dictionary = _catalog.get(id, {})
+	if GameConfig.is_stardew() and item.get("stardew_atlas") is Array:
+		var cr: Array = item.stardew_atlas
+		if cr.size() >= 2:
+			var spr0 := Sprite2D.new()
+			spr0.texture = StardewAtlas.tile_atlas(int(cr[0]), int(cr[1]))
+			spr0.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+			spr0.scale = Vector2(GameConfig.PIXEL_ZOOM, GameConfig.PIXEL_ZOOM)
+			spr0.offset = Vector2(0, -4)
+			node.add_child(spr0)
+			node.z_index = g.y * GameConfig.DISPLAY_TILE + g.x
+			furni_root.add_child(node)
+			_furni.append({"node": node, "id": id, "grid": g})
+			_wire_pc(node, id, item)
+			return
 	var tex_path := String(item.get("texture", ""))
 	if not tex_path.is_empty() and ResourceLoader.exists(tex_path):
 		var spr := Sprite2D.new()
@@ -228,15 +260,23 @@ func _add_furni(p: Dictionary) -> void:
 			node.z_index = g.x + g.y
 	furni_root.add_child(node)
 	_furni.append({"node": node, "id": id, "grid": g})
+	_wire_pc(node, id, item)
+
+func _tile_center(g: Vector2i) -> Vector2:
+	if GameConfig.is_stardew():
+		return TopDown.tile_to_world(g) + Vector2(GameConfig.DISPLAY_TILE * 0.5, GameConfig.DISPLAY_TILE * 0.75)
+	return Iso.grid_to_screen(g)
+
+func _wire_pc(node: Node2D, id: String, item: Dictionary) -> void:
 	if id == "studio_pc" or String(item.get("interact", "")) == "studio4000":
 		var area := Area2D.new()
 		var col := CollisionShape2D.new()
 		var shape := RectangleShape2D.new()
-		shape.size = Vector2(48, 48)
+		shape.size = Vector2(56, 56)
 		col.shape = shape
 		area.add_child(col)
 		area.input_pickable = true
-		area.position = Vector2(-24, -40)
+		area.position = Vector2(-28, -48)
 		area.input_event.connect(_on_pc_input_event)
 		node.add_child(area)
 
@@ -280,7 +320,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		if hud.has_method("is_chat_focused") and hud.is_chat_focused():
 			return
 		var mp := get_global_mouse_position()
-		var g := Iso.screen_to_grid(mp - global_position)
+		var g := TopDown.world_to_tile(mp) if GameConfig.is_stardew() else Iso.screen_to_grid(mp - global_position)
 		if g.x < 0 or g.y < 0 or g.x >= _grid_w or g.y >= _grid_h:
 			return
 		if player.has_method("walk_to"):
@@ -291,10 +331,13 @@ func _is_blocked(g: Vector2i) -> bool:
 	if _blocked.has(g):
 		return true
 	if NetworkClient.online and not NetworkClient.is_admitted() and not NetworkClient.is_owner():
-		return g.x < 7
+		return g.x < int(_grid_w * 0.55)
 	return false
 
 func _draw() -> void:
+	if GameConfig.is_stardew():
+		_draw_stardew()
+		return
 	var tw := GameConfig.TILE_W
 	var th := GameConfig.TILE_H
 	for x in _grid_w:
@@ -305,8 +348,6 @@ func _draw() -> void:
 			if tex:
 				var sz := tex.get_size()
 				draw_texture(tex, center - Vector2(sz.x * 0.5, sz.y * 0.72))
-				if not _blocked.has(c):
-					draw_ellipse(center + Vector2(0, 2), Vector2(tw * 0.22, th * 0.12), Color(0, 0, 0, 0.12))
 			else:
 				var pts := PackedVector2Array([
 					center + Vector2(0, -th * 0.5),
@@ -317,3 +358,25 @@ func _draw() -> void:
 				draw_colored_polygon(pts, Color(0.14, 0.13, 0.18))
 	var door_g := Vector2i(_grid_w - 1, int(_grid_h / 2))
 	draw_circle(Iso.grid_to_screen(door_g) + Vector2(0, -24), 6.0, DOOR_COLORS.get(_door_mode, Color.WHITE))
+
+func _draw_stardew() -> void:
+	var d := GameConfig.DISPLAY_TILE
+	var z := GameConfig.PIXEL_ZOOM
+	for x in _grid_w:
+		for y in _grid_h:
+			var c := Vector2i(x, y)
+			var origin := TopDown.tile_to_world(c)
+			var is_edge := x == 0 or y == 0 or x == _grid_w - 1 or y == _grid_h - 1
+			var is_path := (x == int(_grid_w / 2) or y == int(_grid_h / 2)) and not is_edge
+			var col := 1 if (x + y) % 2 == 0 else 5
+			var row := 1 if (x + y) % 2 == 0 else 0
+			if is_edge:
+				col = 18
+				row = 8
+			elif is_path:
+				col = 6
+				row = 1
+			StardewAtlas.draw_tile(self, col, row, origin, z)
+	var door_g := Vector2i(_grid_w - 1, int(_grid_h / 2))
+	var door_p := _tile_center(door_g)
+	draw_circle(door_p + Vector2(0, -20), 8.0, DOOR_COLORS.get(_door_mode, Color.WHITE))

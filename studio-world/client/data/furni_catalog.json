@@ -1,18 +1,22 @@
 {
   "iso_suffix_default": "SW",
-  "visual_pack": "sbs_stone_soup_and_kenney_dungeon",
+  "visual_pack": "kenney_rpg_urban_stardew",
   "items": {
-    "studio_pc": { "label": "Studio PC", "iso_base": "cabinetTelevision", "interact": "studio4000" },
-    "desk": { "label": "Round table", "texture": "res://assets/dungeon_curated/table_round_S.png", "scale": 0.2, "y_sort": true },
-    "couch": { "label": "Chair", "texture": "res://assets/dungeon_curated/chair_S.png", "scale": 0.2, "y_sort": true },
-    "bed": { "label": "Barrel", "texture": "res://assets/dungeon_curated/barrel_S.png", "scale": 0.18, "y_sort": true },
-    "chair": { "label": "Chair", "texture": "res://assets/dungeon_curated/chair_S.png", "scale": 0.2, "y_sort": true }
+    "studio_pc": {
+      "label": "Studio PC",
+      "stardew_atlas": [20, 6],
+      "interact": "studio4000"
+    },
+    "desk": { "label": "City bench", "stardew_atlas": [12, 9] },
+    "couch": { "label": "Park tree", "stardew_atlas": [8, 3] },
+    "bed": { "label": "Kiosk", "stardew_atlas": [15, 7] },
+    "chair": { "label": "Street lamp", "stardew_atlas": [10, 5] }
   },
   "starter_placements": [
-    { "id": "studio_pc", "x": 7, "y": 2 },
-    { "id": "desk", "x": 6, "y": 2 },
-    { "id": "couch", "x": 3, "y": 4 },
-    { "id": "chair", "x": 5, "y": 3 },
-    { "id": "bed", "x": 2, "y": 2 }
+    { "id": "studio_pc", "x": 14, "y": 5 },
+    { "id": "desk", "x": 12, "y": 6 },
+    { "id": "couch", "x": 8, "y": 8 },
+    { "id": "chair", "x": 10, "y": 7 },
+    { "id": "bed", "x": 6, "y": 5 }
   ]
 }

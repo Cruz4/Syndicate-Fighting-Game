@@ -1,6 +1,5 @@
 {
-  "name": "starter_suite",
-  "width": 10,
-  "height": 6,
-  "note": "Coke-style ~60 tile footprint (10x6)"
+  "width": 20,
+  "height": 15,
+  "style": "stardew"
 }
