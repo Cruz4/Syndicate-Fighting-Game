@@ -61,11 +61,93 @@ func column(p: Vector2, col: Color, height: float = 420.0) -> void:
 func burst_ring(p: Vector2, col: Color, size: float) -> void:
 	_add_fx({"t": "ring", "p": p, "age": 0.0, "life": 0.5, "col": col, "size": size})
 
+func bubble(p: Vector2, col: Color) -> void:
+	_add_fx({"t": "shield", "p": p, "age": 0.0, "life": 0.2, "col": col, "size": 210.0})
+	_add_fx({"t": "ring", "p": p, "age": 0.0, "life": 0.26, "col": col, "size": 230.0})
+
+## Chase balls from the first pass: a hot core on the body and wind streaks behind.
+## A short gust sits in front of the flight.
+func flight_aura(p: Vector2, dir: Vector2, col: Color, fit: float = 1.0) -> void:
+	var travel := dir
+	if travel.length() < 0.2:
+		travel = Vector2(1.0, 0.0)
+	travel = travel.normalized()
+	var back := -travel
+	var side := Vector2(-back.y, back.x)
+	var k := clampf(fit, 0.55, 2.4)
+	_add_fx({"t": "glow", "p": p, "age": 0.0, "life": 0.1, "col": col, "size": 96.0 * k, "op": 0.62})
+	_add_fx({"t": "glow", "p": p, "age": 0.0, "life": 0.08, "col": Color(3.0, 3.0, 3.0), "size": 42.0 * k, "op": 0.42})
+	for i in range(6):
+		var origin := p + side * rng.randf_range(-38.0, 38.0) * k + back * rng.randf_range(8.0, 36.0) * k
+		_add_fx({
+			"t": "streak", "p": origin, "age": 0.0,
+			"life": rng.randf_range(0.14, 0.24),
+			"col": col if i % 2 == 0 else Color(3.0, 3.0, 3.0),
+			"dir": back, "len": rng.randf_range(120.0, 280.0) * k,
+			"w": rng.randf_range(3.0, 8.0) * k,
+			"v": back * rng.randf_range(820.0, 1700.0) + side * rng.randf_range(-80.0, 80.0),
+		})
+	for i in range(3):
+		_add_fx({
+			"t": "chip", "p": p + side * rng.randf_range(-24.0, 24.0) * k,
+			"v": back * rng.randf_range(500.0, 1100.0),
+			"age": 0.0, "life": rng.randf_range(0.16, 0.28),
+			"col": col, "size": rng.randf_range(7.0, 14.0) * k, "float": true,
+		})
+	var nose := p + travel * 54.0 * k
+	for i in range(3):
+		var puff := nose + side * rng.randf_range(-16.0, 16.0) * k
+		_add_fx({
+			"t": "streak", "p": puff, "age": 0.0,
+			"life": rng.randf_range(0.1, 0.16),
+			"col": col, "dir": travel,
+			"len": rng.randf_range(40.0, 78.0) * k,
+			"w": rng.randf_range(1.6, 3.0) * k,
+			"v": travel * rng.randf_range(320.0, 560.0),
+		})
+
+## Horizontal shock from two flights hitting. Flat ring, then it tears left and right.
+func sonic_boom(p: Vector2) -> void:
+	var ice := Color(1.45, 2.0, 2.55)
+	var hot := Color(2.35, 2.45, 2.6)
+	_add_fx({"t": "boom", "p": p, "age": 0.0, "life": 0.16, "col": hot, "size": 36.0})
+	_add_fx({"t": "boom", "p": p, "age": 0.0, "life": 0.42, "col": ice, "size": 88.0})
+	for i in range(8):
+		var side := -1.0 if i < 4 else 1.0
+		var yoff := rng.randf_range(-22.0, 22.0)
+		_add_fx({
+			"t": "streak", "p": p + Vector2(side * 24.0, yoff), "age": 0.0,
+			"life": rng.randf_range(0.16, 0.26),
+			"col": ice if i % 2 == 0 else hot, "dir": Vector2(side, 0.0),
+			"len": rng.randf_range(180.0, 420.0),
+			"w": rng.randf_range(2.4, 5.5),
+			"v": Vector2(side * rng.randf_range(1100.0, 1900.0), 0.0),
+		})
+
 func speed_lines(center: Vector2, col: Color, life: float = 0.5) -> void:
 	for i in range(34):
 		var a := rng.randf() * TAU
 		_add_fx({"t": "line", "p": center, "age": 0.0, "life": life * rng.randf_range(0.6, 1.0), "col": col,
 			"ang": a, "r0": rng.randf_range(260.0, 520.0), "r1": rng.randf_range(900.0, 1700.0), "w": rng.randf_range(3.0, 9.0)})
+
+## Buff presence: a soft ellipse on the floor under a powered-up fighter.
+func buff_ring(p: Vector2, col: Color, ending: bool = false) -> void:
+	_add_fx({"t": "gring", "p": p, "age": 0.0, "life": 0.6, "col": col, "size": 90.0 if ending else 120.0, "op": 0.45 if ending else 1.0})
+
+## Buff wore off: a shrinking floor ring and a pale puff off the body.
+func buff_fade(p: Vector2, col: Color) -> void:
+	_add_fx({"t": "gring_in", "p": p, "age": 0.0, "life": 0.45, "col": col, "size": 170.0})
+	for i in range(10):
+		var dx := rng.randf_range(-1.0, 1.0)
+		_add_fx({"t": "dust", "p": p + Vector2(dx * 50.0, -rng.randf_range(40.0, 240.0)), "v": Vector2(dx * 90.0, rng.randf_range(-90.0, -20.0)),
+			"age": 0.0, "life": rng.randf_range(0.4, 0.7), "size": rng.randf_range(14.0, 26.0), "col": col * 0.7})
+
+func _ellipse(pos: Vector2, rx: float, ry: float, col: Color, w: float) -> void:
+	var pts := PackedVector2Array()
+	for i in range(33):
+		var ang := TAU * float(i) / 32.0
+		pts.append(pos + Vector2(cos(ang) * rx, sin(ang) * ry))
+	draw_polyline(pts, col, w)
 
 func aura(p: Vector2, col: Color) -> void:
 	for i in range(3):
@@ -303,7 +385,7 @@ func _process(delta: float) -> void:
 		p["age"] = float(p["age"]) + delta
 		if p.has("v"):
 			p["p"] = Vector2(p["p"]) + Vector2(p["v"]) * delta
-			if p["t"] == "dust":
+			if p["t"] == "dust" or p["t"] == "streak" or bool(p.get("float", false)):
 				p["v"] = Vector2(p["v"]) * 0.94
 			else:
 				p["v"] = Vector2(p["v"]) * 0.9 + Vector2(0.0, 500.0 * delta)
@@ -352,6 +434,13 @@ func _draw() -> void:
 				var col_a := Color(c.r, c.g, c.b, a * 0.8)
 				var col_b := Color(c.r, c.g, c.b, 0.0)
 				draw_polygon(pts2, PackedColorArray([col_a, col_a, col_b, col_b]))
+			"gring":
+				var gr := float(p["size"]) * (0.6 + 0.6 * t)
+				var gop := float(p.get("op", 1.0))
+				_ellipse(pos, gr, gr * 0.22, Color(c.r, c.g, c.b, a * 0.6 * gop), 4.0 * a + 1.0)
+			"gring_in":
+				var gi := float(p["size"]) * (1.0 - 0.75 * t)
+				_ellipse(pos, gi, gi * 0.22, Color(c.r, c.g, c.b, a * 0.85), 5.0 * a + 1.0)
 			"cfx":
 				_draw_cfx(pos, c, a, p)
 			"line":
@@ -360,3 +449,38 @@ func _draw() -> void:
 				var r1 := float(p["r1"]) + t * 600.0
 				var d := Vector2(cos(ang2), sin(ang2))
 				draw_line(pos + d * r0, pos + d * r1, Color(c.r, c.g, c.b, a * 0.8), float(p["w"]) * a + 1.0)
+			"boom":
+				var rx := float(p["size"]) * (0.35 + t * 8.5)
+				var ry := maxf(float(p["size"]) * 0.34 * (1.0 - t * 0.72), 5.0)
+				var ring := PackedVector2Array()
+				for i in range(32):
+					var ang := TAU * float(i) / 32.0
+					ring.append(pos + Vector2(cos(ang) * rx, sin(ang) * ry))
+				ring.append(ring[0])
+				draw_polyline(ring, Color(c.r, c.g, c.b, a * 0.9), 3.2 * a + 1.0)
+				draw_line(pos + Vector2(-rx, 0), pos + Vector2(rx, 0), Color(2.5, 2.55, 2.7, a * 0.85), 2.4 * a + 1.0)
+			"glow":
+				var gs := float(p["size"])
+				var op := float(p.get("op", 1.0))
+				draw_circle(pos, gs, Color(c.r, c.g, c.b, a * 0.22 * op))
+				draw_circle(pos, gs * 0.45, Color(c.r, c.g, c.b, a * 0.4 * op))
+			"wake":
+				var wd: Vector2 = p["dir"]
+				var ws := Vector2(-wd.y, wd.x)
+				var wlen := float(p["len"])
+				var wide := float(p["w"]) * (0.55 + 0.45 * t)
+				var tail := pos + wd * wlen
+				var neck := pos + wd * 28.0
+				draw_polygon(
+					PackedVector2Array([pos, neck + ws * 16.0, tail + ws * wide, tail - ws * wide, neck - ws * 16.0]),
+					PackedColorArray([
+						Color(c.r, c.g, c.b, a * 0.55),
+						Color(c.r, c.g, c.b, a * 0.28),
+						Color(c.r, c.g, c.b, 0.0),
+						Color(c.r, c.g, c.b, 0.0),
+						Color(c.r, c.g, c.b, a * 0.28),
+					]))
+			"streak":
+				var sd: Vector2 = p["dir"]
+				var length := float(p["len"]) * (0.65 + 0.35 * (1.0 - t))
+				draw_line(pos, pos + sd * length, Color(c.r, c.g, c.b, a * 0.9), float(p["w"]) * a + 1.2)

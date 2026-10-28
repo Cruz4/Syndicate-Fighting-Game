@@ -84,7 +84,7 @@ static func extra_rows(d: FighterDef, player: int) -> Array:
 	if d.blink_move != null:
 		rows.append(_row("4M", "Blink", Color(1, 1, 1, 0.9), BindLabels.command("4M", player)))
 	_sec(rows, "SPECIALS")
-	var order := {"regular": 0, "super": 1, "finisher": 2}
+	var order := {"regular": 0, "super": 1, "finisher": 2, "screen": 3}
 	var list := d.specials.duplicate()
 	list.sort_custom(func(a, b): return int(order.get(String(a.get("tier", "")), 9)) < int(order.get(String(b.get("tier", "")), 9)))
 	var last_tier := ""
@@ -96,7 +96,7 @@ static func extra_rows(d: FighterDef, player: int) -> Array:
 			continue
 		var tier := String(m2.get("tier", "regular"))
 		if tier != last_tier and tier != "regular":
-			_sec(rows, "SUPER" if tier == "super" else "FINISHER")
+			_sec(rows, "SUPER" if tier == "super" else ("SCREEN" if tier == "screen" else "FINISHER"))
 			last_tier = tier
 		var col := Color(1, 1, 1) if tier == "regular" else (Color(0.55, 0.88, 1.0) if tier == "super" else Color(1.0, 0.62, 0.92))
 		var chip := cmd

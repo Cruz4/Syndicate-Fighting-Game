@@ -66,6 +66,8 @@ func _unhandled_input(ev: InputEvent) -> void:
 		hit = true
 	elif ev is InputEventMouseButton and ev.pressed:
 		hit = true
+	elif ev is InputEventScreenTouch and ev.pressed:
+		hit = true
 	if not hit:
 		return
 	_finish()

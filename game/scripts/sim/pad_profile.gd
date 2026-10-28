@@ -31,9 +31,22 @@ var alt_up_button := JOY_BUTTON_Y
 var start_button := JOY_BUTTON_START
 var select_button := JOY_BUTTON_BACK
 var joy_con_only := ""
+var raw_name := ""        # what the driver calls it (Input.get_joy_name)
+var arcade := false       # fight stick / hitbox / zero-delay USB encoder
 
-static func family_of(name: String, guid: String = "") -> int:
-	return _family(name.to_lower(), guid.to_lower())
+## Device id -> family chosen on the select screen when Windows calls a Switch an Xbox.
+static var forced_family := {}
+
+static func family_of(name: String, guid: String = "", vendor: int = 0) -> int:
+	return _family(name.to_lower(), guid.to_lower(), vendor)
+
+static func cycle_family(device: int) -> int:
+	var order := [FAMILY_XBOX, FAMILY_NINTENDO, FAMILY_PLAYSTATION]
+	var cur := of_device(device).family
+	var at := order.find(cur)
+	var nxt: int = order[(at + 1) % order.size()] if at >= 0 else FAMILY_NINTENDO
+	forced_family[device] = nxt
+	return nxt
 
 static func of_device(device: int) -> PadProfile:
 	var p := PadProfile.new()
@@ -42,12 +55,42 @@ static func of_device(device: int) -> PadProfile:
 		p.title = "Keyboard"
 		p.short_name = "Keyboard"
 		return p
-	var raw := Input.get_joy_name(device)
-	var n := raw.to_lower()
+	var joy_name := Input.get_joy_name(device)
+	p.raw_name = joy_name
+	var names: PackedStringArray = PackedStringArray()
+	names.append(joy_name)
 	var guid := Input.get_joy_guid(device).to_lower()
-	p.family = _family(n, guid)
-	p.title = _pretty(raw, p.family)
-	p.short_name = _short(raw, p.family)
+	var vendor := 0
+	var info: Dictionary = Input.get_joy_info(device)
+	vendor = int(info.get("vendor_id", 0))
+	var raw_info := String(info.get("raw_name", "")).strip_edges()
+	if raw_info != "" and raw_info != joy_name:
+		names.append(raw_info)
+	var best_f := FAMILY_GENERIC
+	var best_name := joy_name
+	for nm in names:
+		var f := _family(String(nm).to_lower(), guid, vendor)
+		if _rank(f) > _rank(best_f):
+			best_f = f
+			best_name = String(nm)
+	var forced := forced_family.has(device)
+	if forced:
+		best_f = int(forced_family[device])
+	p.family = best_f
+	p.title = _pretty(best_name, p.family)
+	p.short_name = _short(best_name, p.family)
+	if forced:
+		p.title = String(FAMILY_TITLE.get(p.family, "Controller"))
+		p.short_name = _short("", p.family)
+		if p.family == FAMILY_NINTENDO:
+			p.title = "Nintendo Switch"
+			p.short_name = "Switch"
+		elif p.family == FAMILY_XBOX:
+			p.short_name = "Xbox"
+		elif p.family == FAMILY_PLAYSTATION:
+			p.short_name = "PlayStation"
+	var n := best_name.to_lower()
+	p.arcade = is_arcade_name(joy_name) or is_arcade_name(raw_info)
 	if p.family == FAMILY_NINTENDO:
 		# Printed Switch A is east, B is south — menus use the printed letters.
 		p.confirm_button = JOY_BUTTON_B
@@ -60,6 +103,38 @@ static func of_device(device: int) -> PadProfile:
 			p.joy_con_only = "R"
 	return p
 
+## Arcade sticks and hitboxes mostly report as XInput pads or a plain "USB Joystick".
+## The name is the only hint, so this only picks the select-screen icon, never the mapping.
+static func is_arcade_name(raw: String) -> bool:
+	var n := raw.to_lower()
+	if n == "":
+		return false
+	for k in ["arcade", "fightstick", "fight stick", "fighting stick", "fighting edge", "qanba", "victrix",
+			"hitbox", "hit box", "snackbox", "snack box", "panthera", "dragonrise", "zero delay",
+			"xinmotek", "mayflash f", "joystick", "tekken"]:
+		if n.find(String(k)) >= 0:
+			return true
+	return n.find("stick") >= 0 and n.find("fight") >= 0
+
+## Which little controller the select screen draws for this device.
+func icon_kind() -> String:
+	if family == FAMILY_KEY:
+		return "keys"
+	if arcade:
+		return "stick"
+	match family:
+		FAMILY_XBOX:
+			return "xbox"
+		FAMILY_PLAYSTATION:
+			return "ps"
+		FAMILY_NINTENDO:
+			if joy_con_only != "" or title.find("Joy-Con") >= 0:
+				return "joycon"
+			return "switch"
+		FAMILY_STEAM:
+			return "steam"
+	return "pad"
+
 static func of_player(hub: Object, player: int) -> PadProfile:
 	var device := -1
 	if hub != null and hub.get("assigned") != null:
@@ -68,17 +143,26 @@ static func of_player(hub: Object, player: int) -> PadProfile:
 			device = int(assigned[player])
 	return of_device(device)
 
-static func _family(n: String, guid: String) -> int:
-	if guid.find("057e") >= 0 or n.find("nintendo") >= 0 or n.find("switch") >= 0 \
+static func _rank(f: int) -> int:
+	if f == FAMILY_NINTENDO or f == FAMILY_PLAYSTATION or f == FAMILY_STEAM:
+		return 3
+	if f == FAMILY_XBOX:
+		return 2
+	if f == FAMILY_GENERIC:
+		return 1
+	return 0
+
+static func _family(n: String, guid: String, vendor: int = 0) -> int:
+	if vendor == 0x057e or guid.find("057e") >= 0 or n.find("nintendo") >= 0 or n.find("switch") >= 0 \
 			or n.find("joy-con") >= 0 or n.find("joycon") >= 0 or n.find("pro controller") >= 0:
 		return FAMILY_NINTENDO
-	if guid.find("054c") >= 0 or n.find("dualsense") >= 0 or n.find("dualshock") >= 0 \
+	if vendor == 0x054c or guid.find("054c") >= 0 or n.find("dualsense") >= 0 or n.find("dualshock") >= 0 \
 			or n.find("playstation") >= 0 or n.find("sony") >= 0 or n.find("ps5") >= 0 \
 			or n.find("ps4") >= 0 or n == "wireless controller":
 		return FAMILY_PLAYSTATION
 	if n.find("steam") >= 0 or n.find("deck") >= 0:
 		return FAMILY_STEAM
-	if guid.find("045e") >= 0 or n.find("xbox") >= 0 or n.find("xinput") >= 0 or n.find("360") >= 0:
+	if vendor == 0x045e or guid.find("045e") >= 0 or n.find("xbox") >= 0 or n.find("xinput") >= 0 or n.find("360") >= 0:
 		return FAMILY_XBOX
 	if n.find("8bitdo") >= 0:
 		return FAMILY_XBOX
@@ -143,13 +227,13 @@ func button_name(idx: int) -> String:
 				JOY_BUTTON_Y:
 					return "X"
 				JOY_BUTTON_LEFT_SHOULDER:
-					return "L"
+					return "SL" if joy_con_only != "" else "L"
 				JOY_BUTTON_RIGHT_SHOULDER:
-					return "R"
+					return "SR" if joy_con_only != "" else "R"
 				JOY_BUTTON_BACK:
 					return "−"
 				JOY_BUTTON_START:
-					return "+"
+					return "−" if joy_con_only == "L" else "+"
 				JOY_BUTTON_MISC1:
 					return "Capture"
 		FAMILY_PLAYSTATION:
@@ -260,7 +344,7 @@ func menu_hint() -> String:
 
 func note() -> String:
 	if joy_con_only == "L":
-		return "Left Joy-Con is stick / L. Pair the right Joy-Con or use a Pro Controller for attacks."
+		return "Sideways, like a Switch. Stick moves. The four buttons are the attacks. SL backdash, SR dash. − starts."
 	if joy_con_only == "R":
-		return "Right Joy-Con has the attack diamond. Pair the left Joy-Con for a stick, or use a Pro Controller."
+		return "Sideways, like a Switch. Stick moves. Y light, X medium, A heavy, B kick. SL backdash, SR dash. + starts."
 	return fight_legend()

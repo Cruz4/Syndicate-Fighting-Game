@@ -58,6 +58,11 @@ var cutin := {}
 var rank_slam := {}
 ## Last arcade fight. The win screen is the syndicate card instead of a plain name.
 var arcade_finale := false
+## Buff chip (Surge, Spark and every buff super). Same numbers the sim applies in match_sim / fighter.
+const BUFF_LINE := "+20% DMG  /  +25% SPD"
+const BUFF_BLINK := 45
+var buff_fade := [0.0, 0.0]
+var buff_last_src := ["", ""]
 
 func _ready() -> void:
 	layer = 10
@@ -147,7 +152,23 @@ func on_event(e: Dictionary) -> void:
 		"chase":
 			banner("CHASE", Color(1.0, 0.72, 0.28), 0.45, 60, 580.0)
 		"surge":
-			banner("SURGE BREAK" if bool(e["break"]) else "SURGE", Color(0.75, 0.45, 1.0), 0.7, 90, 600.0)
+			var brk := bool(e["break"])
+			if brk:
+				banner("SURGE BREAK", Color(0.75, 0.45, 1.0), 0.75, 90, 600.0)
+			else:
+				banner("SPARK", Color(1.0, 0.78, 0.3), 0.7, 80, 600.0)
+			banner(BUFF_LINE, Color(1.0, 0.92, 0.65), 0.9, 34, 655.0)
+		"buff":
+			if not super_banner.is_empty() and int(super_banner["idx"]) == int(e["idx"]):
+				super_banner["sub"] = BUFF_LINE
+				super_banner["life"] = maxf(float(super_banner["life"]), float(super_banner["age"]) + 0.9)
+			else:
+				banner(String(e.get("name", "POWER UP")), Color(1.0, 0.82, 0.35), 0.8, 60, 600.0)
+				banner(BUFF_LINE, Color(1.0, 0.92, 0.65), 0.9, 34, 655.0)
+		"buff_end":
+			var bi := int(e["idx"])
+			if bi >= 0 and bi < 2:
+				buff_fade[bi] = 1.0
 		"reflect":
 			banner("REFLECT", Color(0.45, 1.0, 0.75), 0.5, 60, 580.0)
 		"wall_bounce":
@@ -171,6 +192,13 @@ func _process(delta: float) -> void:
 	if sim == null:
 		return
 	t += delta
+	for i in range(2):
+		var bf: Fighter = sim.fighters[i]
+		if bf.buff > 0:
+			buff_last_src[i] = bf.buff_src
+			buff_fade[i] = 0.0
+		elif float(buff_fade[i]) > 0.0:
+			buff_fade[i] = maxf(0.0, float(buff_fade[i]) - delta * 1.4)
 	for i in range(2):
 		var r := sim.hp_ratio(i)
 		if lag[i] > r:
@@ -267,11 +295,13 @@ func paint(c: Control) -> void:
 	elif shown and mode_label != "":
 		UiKit.text(c, B, Vector2(W * 0.5, 190), mode_label, 24, UiKit.GOLD_HI, 1, 5)
 	if shown and show_help and not show_moves:
-		var help := "%s  pause   %s  move list   F3 reset   F4 inf meter   F5 training   F8 remap   F2 ghost" % [
+		var help := "%s  pause   %s  move list   LB+RB Ripple   F3 reset   F4 inf meter   F5 training   F8 remap   F2 ghost" % [
 			BindLabels.start_name(0), BindLabels.select_name(0)]
-		if mode_label.begins_with("P2: GHOST"):
+		if mode_label.begins_with("P2: GHOST") or mode_label.begins_with("P2: TRAINED"):
 			help += "   F7 forget"
 		UiKit.text(c, B, Vector2(W * 0.5, 1068), help, 18, Color(1, 1, 1, 0.42), 1, 4)
+	if shown and not show_moves:
+		_paint_live_pads(c)
 	if shown and BindLabels.show_overhead and not show_moves:
 		_paint_overhead(c)
 	if show_moves:
@@ -354,7 +384,11 @@ func _paint_bars(c: Control) -> void:
 		var tag := ("P%d" % (i + 1)) + ("  CPU" if cpu_flags[i] else "")
 		var cx0 := nx + nw + 16.0 if not mir else nx - nw - 16.0 - 96.0
 		var chip := Rect2(cx0, ny - 24.0, 96.0, 26.0)
-		UiKit.glass(c, UiKit.cut_plate(chip, 6.0), UiKit.mul(pc, 0.35), 0.9, pc, 1.5)
+		var other: Fighter = sim.fighters[1 - i]
+		var mark := pc
+		if other != null and other.def != null and other.def.id == f.def.id:
+			mark = Palettes.swatch(f.def.id, f.def.theme_color(), f.alt)
+		UiKit.glass(c, UiKit.cut_plate(chip, 6.0), UiKit.mul(mark, 0.55), 0.9, mark, 1.5)
 		UiKit.text(c, B, chip.get_center() + Vector2(0, 7), tag, 17, Color(1, 1, 1), 1, 3)
 		if f.alt > 0:
 			var an := Palettes.alt_name(f.def.id, f.alt)
@@ -368,6 +402,8 @@ func _paint_bars(c: Control) -> void:
 			if mir:
 				fill.position.x = bar.position.x + bar.size.x * (1.0 - fr)
 			c.draw_rect(fill, Color(1.0, 0.35, 0.12, 0.95))
+		if f.buff > 0 or float(buff_fade[i]) > 0.0:
+			_paint_buff_chip(c, f, i, bx, bw, ny, mir)
 		# round pips
 		for k in range(sim.rounds_to_win):
 			var px := (bx + bw - 34.0 - k * 38.0) if not mir else (bx + 34.0 + k * 38.0)
@@ -378,6 +414,49 @@ func _paint_bars(c: Control) -> void:
 			UiKit.diamond(c, Vector2(px, py), 14.0, Color(1.0, 0.85, 0.35) * (1.5 if won else 1.0) if won else Color(0.07, 0.08, 0.13), UiKit.GOLD if won else Color(0.35, 0.38, 0.5))
 			if won:
 				UiKit.diamond(c, Vector2(px, py - 2), 6.0, Color(1.0, 0.97, 0.8, 0.9), Color(0, 0, 0, 0))
+
+## Buff chip under the name plate: source, what it does, a bar that drains with the buff, a seconds
+## readout, and a blink for the last BUFF_BLINK ticks. After it runs out it fades as "ENDED".
+func _paint_buff_chip(c: Control, f: Fighter, i: int, bx: float, bw: float, ny: float, mir: bool) -> void:
+	var B := UiKit.body()
+	var live := f.buff > 0
+	var a := 1.0
+	var ending := live and f.buff <= BUFF_BLINK
+	if ending:
+		a = 0.4 + 0.6 * absf(sin(t * 12.0))
+	elif not live:
+		a = clampf(float(buff_fade[i]), 0.0, 1.0)
+	if a <= 0.01:
+		return
+	var th: Color = f.def.theme_color()
+	var src := f.buff_src if live else String(buff_last_src[i])
+	if src == "":
+		src = "POWER"
+	var label := ("%s   %s" % [src, BUFF_LINE]) if live else ("%s  ENDED" % src)
+	var fs := 17
+	var tw := B.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+	var cw := tw + 28.0
+	var cy := ny + (22.0 if (f.form_timer_on or f.pending_base_return) else 12.0)
+	var cx := bx if not mir else bx + bw - cw
+	var chip := Rect2(cx, cy, cw, 26.0)
+	var edge := th.lerp(Color(1, 1, 1), 0.35)
+	UiKit.glass(c, UiKit.cut_plate(chip, 6.0), UiKit.mul(th, 0.35), 0.88 * a, UiKit.alpha(edge, a), 1.5)
+	UiKit.text(c, B, Vector2(chip.position.x + 14.0, chip.position.y + 19.0), label, fs,
+		Color(1.0, 0.95, 0.82, a) if live else Color(0.75, 0.75, 0.8, a), 0, 3)
+	var bar := Rect2(chip.position.x, chip.end.y + 4.0, cw, 5.0)
+	c.draw_rect(bar, Color(0.05, 0.05, 0.08, 0.75 * a))
+	if live:
+		var fr := clampf(float(f.buff) / float(maxi(f.buff_total, f.buff)), 0.0, 1.0)
+		var fill := Rect2(bar.position, Vector2(bar.size.x * fr, bar.size.y))
+		if mir:
+			fill.position.x = bar.end.x - bar.size.x * fr
+		var bc := th.lerp(Color(1.0, 0.9, 0.5), 0.35)
+		if ending:
+			bc = bc.lerp(Color(1.0, 0.3, 0.2), 0.55)
+		c.draw_rect(fill, Color(bc.r, bc.g, bc.b, 0.95 * a))
+		var secs := "%.1fs" % (float(f.buff) / 60.0)
+		var sx := chip.end.x + 10.0 if not mir else chip.position.x - 10.0
+		UiKit.text(c, B, Vector2(sx, chip.position.y + 19.0), secs, 17, Color(1.0, 0.9, 0.6, a), 0 if not mir else 2, 3)
 
 func _paint_timer(c: Control) -> void:
 	var F := UiKit.display()
@@ -576,6 +655,8 @@ func _paint_super(c: Control) -> void:
 	UiKit.text(c, B, Vector2(86 - slide, yy - 68), "FINISHER" if fin else "SUPER ART", 26, UiKit.alpha(col, a), 0, 5)
 	var nm := String(super_banner["name"]).to_upper()
 	UiKit.slanted(c, F, Vector2(80 - slide, yy + 22), nm, 118 if fin else 104, Color(1, 1, 1, a), 0, 12, UiKit.alpha(col, 0.9 * a), 0.18)
+	if super_banner.has("sub"):
+		UiKit.text(c, B, Vector2(96 - slide, yy + 62), String(super_banner["sub"]), 30, Color(1.0, 0.92, 0.6, a), 0, 5, UiKit.alpha(col, 0.6 * a))
 
 func _paint_got_em(c: Control) -> void:
 	if got_em.is_empty():
@@ -777,6 +858,36 @@ func toggle_moves() -> void:
 		move_scroll = 0
 	if canvas:
 		canvas.queue_redraw()
+
+## Live buttons for the remote seated on this side. The host Xbox stays on the
+## left. The guest Switch stays on the right. A press on one pad does not light the other.
+func _paint_live_pads(c: Control) -> void:
+	var B := UiKit.body()
+	var pads := Input.get_connected_joypads()
+	for i in range(2):
+		var dev := -1
+		if i < BindLabels.devices.size():
+			dev = int(BindLabels.devices[i])
+		var who := "P%d  NO PAD" % (i + 1)
+		if i == 1 and dev < 0:
+			who = "P2  ONLY ONE CONTROLLER" if pads.size() < 2 else "P2  NO PAD"
+		elif dev >= 0:
+			var prof := PadProfile.of_device(dev)
+			who = "P%d  %s  #%d" % [i + 1, prof.short_name, dev]
+		var bits: PackedStringArray = PackedStringArray()
+		if dev >= 0:
+			var mask := Inp.sample_pad(i, dev, false)
+			for n in range(Inp.COUNT):
+				if mask & (1 << n):
+					bits.append(String(Inp.NAMES[n]).to_upper())
+		var pressed := "  ".join(bits) if bits.size() > 0 else "—"
+		var text := "%s    %s" % [who, pressed]
+		var tw := B.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, 16).x
+		var plate_w := maxf(320.0, tw + 28.0)
+		var x := 24.0 if i == 0 else W - 24.0 - plate_w
+		var y := 212.0
+		UiKit.glass(c, UiKit.cut_plate(Rect2(x, y - 22.0, plate_w, 34.0), 8.0), Color(0.02, 0.03, 0.07), 0.86, UiKit.player_color(i), 1.6)
+		UiKit.text(c, B, Vector2(x + 14.0, y), text, 16, Color(1, 1, 1, 0.96), 0, 3)
 
 func _paint_overhead(c: Control) -> void:
 	var F := UiKit.display()

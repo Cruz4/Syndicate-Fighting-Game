@@ -8,6 +8,8 @@ const ClassKit := preload("res://scripts/sim/class_kit.gd")
 static var _defs := {}
 static var _tex_cache := {}
 static var _tex_mtime := {}
+static var _tex_checked_ms := {}
+const TEX_RECHECK_MS := 1500
 
 # Moves whose clip hits low (must be blocked crouching).
 const LOW_MOVES := ["web_dash", "platter_slide", "slide_deck", "low_stance", "club_sweep", "grid_sweep",
@@ -43,6 +45,8 @@ var max_hp := 1000
 var dmg_mult := 1.0
 var walk_speed := 400        # subpx per tick
 var raw := {}
+var _chase_fit: Dictionary = {}
+var _chase_fit_ready := false
 
 static func load_by_id(fid: String) -> FighterDef:
 	if _defs.has(fid):
@@ -60,6 +64,7 @@ static func drop_textures(fid: String = "") -> void:
 	if fid == "":
 		_tex_cache.clear()
 		_tex_mtime.clear()
+		_tex_checked_ms.clear()
 		return
 	var needle := "/fighters/%s/" % fid
 	var drop: Array = []
@@ -69,6 +74,7 @@ static func drop_textures(fid: String = "") -> void:
 	for key in drop:
 		_tex_cache.erase(key)
 		_tex_mtime.erase(key)
+		_tex_checked_ms.erase(key)
 
 static func apply_studio_push(ids: Array = []) -> void:
 	if ids.is_empty():
@@ -574,6 +580,47 @@ func has_clip(n: String) -> bool:
 		return false
 	return (clips[n].get("frames", []) as Array).size() > 0
 
+## Where the chase ball sits, matched to how the fixed ball wraps Ill Mask.
+## x follows facing. y is pixels above the feet. radius is the glow.
+func chase_fit() -> Dictionary:
+	if _chase_fit_ready:
+		return _chase_fit
+	_chase_fit_ready = true
+	var sc := 1.0 if limb_hits() else scale
+	var bx := 0.0
+	var by := 110.0
+	var br := 96.0
+	if has_clip("chase"):
+		var n := clip_cels("chase")
+		var sw := 0.0
+		var sh := 0.0
+		var sx := 0.0
+		var sy := 0.0
+		var count := 0
+		for c in range(n):
+			var b = cel_box("chase", c, "bbox")
+			if b == null or not (b is Array) or (b as Array).size() < 4:
+				continue
+			var w := float(b[2]) - float(b[0])
+			var h := float(b[3]) - float(b[1])
+			if w < 8.0 or h < 8.0:
+				continue
+			sw += w
+			sh += h
+			sx += (float(b[0]) + float(b[2])) * 0.5
+			sy += (float(b[1]) + float(b[3])) * 0.5
+			count += 1
+		if count > 0:
+			var w := sw / float(count) * sc
+			var h := sh / float(count) * sc
+			var cx := sx / float(count) * sc
+			var cy := sy / float(count) * sc
+			bx = cx - 0.142 * w
+			by = cy + 0.212 * h
+			br = maxf(w, h) * 0.525
+	_chase_fit = {"x": bx, "y": by, "radius": br}
+	return _chase_fit
+
 func clip_total(n: String) -> int:
 	return int(clips[n]["total"]) if clips.has(n) else 1
 
@@ -779,8 +826,36 @@ func texture(n: String, cel: int) -> Texture2D:
 	if not clips.has(n):
 		return null
 	var fr: Array = clips[n]["frames"]
+	if fr.is_empty():
+		return null
 	cel = clampi(cel, 0, fr.size() - 1)
 	return load_tex(String(fr[cel]))
+
+func fx_plate_texture(clip_name: String, body_cel: int) -> Texture2D:
+	return fx_overlay_texture(clip_name, "_plate", body_cel)
+
+func fx_overlay_texture(clip_name: String, suffix: String, body_cel: int) -> Texture2D:
+	var key := clip_name + suffix
+	if not fx.has(key):
+		return null
+	var fr: Array = (fx[key] as Dictionary).get("frames", [])
+	if fr.is_empty():
+		return null
+	var body_n := 1
+	if clips.has(clip_name):
+		body_n = maxi(1, (clips[clip_name].get("frames", []) as Array).size())
+	var idx := int(float(body_cel) * float(fr.size()) / float(body_n))
+	idx = clampi(idx, 0, fr.size() - 1)
+	# Plates and signatures stay translucent. Solidifying them walks millions of
+	# pixels on the fight thread and turns a soft blast into a solid card.
+	return load_tex(String(fr[idx]), false)
+
+func fx_plate_origin(clip_name: String) -> Vector2:
+	var row: Dictionary = fx.get(clip_name + "_plate", {})
+	var org = row.get("origin", [])
+	if org is Array and org.size() >= 2:
+		return Vector2(float(org[0]), float(org[1]))
+	return Vector2(1200, 880)
 
 func texture_normal(n: String, cel: int) -> Texture2D:
 	if not clips.has(n):
@@ -831,9 +906,23 @@ static func tex_cached(path: String) -> bool:
 	return _tex_cache.has(path)
 
 static func load_tex(path: String, solidify: bool = true) -> Texture2D:
+	if _tex_cache.has(path):
+		# Cached: only stat the file every TEX_RECHECK_MS. Studio pushes call
+		# drop_textures() anyway; a per-frame disk stat for every visible cel is
+		# pure overhead on the fight thread.
+		var now := Time.get_ticks_msec()
+		if now - int(_tex_checked_ms.get(path, -TEX_RECHECK_MS)) < TEX_RECHECK_MS:
+			return _tex_cache[path]
+		_tex_checked_ms[path] = now
+		var mt := FileAccess.get_modified_time(path) if FileAccess.file_exists(path) else -1
+		if int(_tex_mtime.get(path, -2)) == mt:
+			return _tex_cache[path]
 	var mtime := FileAccess.get_modified_time(path) if FileAccess.file_exists(path) else -1
-	if _tex_cache.has(path) and int(_tex_mtime.get(path, -2)) == mtime:
-		return _tex_cache[path]
+	return store_decoded(path, decode_tex_image(path, solidify), mtime)
+
+## Decode (and optionally solidify) one cel. Touches no shared state, so it is
+## safe to run on a WorkerThreadPool thread while the loading screen animates.
+static func decode_tex_image(path: String, solidify: bool = true) -> Image:
 	# Prefer the PNG on disk so stale .import caches cannot keep ghost alpha.
 	var img: Image = Image.load_from_file(ProjectSettings.globalize_path(path))
 	if img == null and ResourceLoader.exists(path):
@@ -841,29 +930,35 @@ static func load_tex(path: String, solidify: bool = true) -> Texture2D:
 		if loaded != null:
 			img = loaded.get_image()
 	if img == null:
-		_tex_cache[path] = null
-		_tex_mtime[path] = mtime
 		return null
 	if img.is_compressed():
 		img.decompress()
 	if solidify:
 		_solidify_image(img)
-	var t := ImageTexture.create_from_image(img)
+	return img
+
+## Main thread: upload a decoded cel and remember it.
+static func store_decoded(path: String, img: Image, mtime: int = -2) -> Texture2D:
+	if mtime == -2:
+		mtime = FileAccess.get_modified_time(path) if FileAccess.file_exists(path) else -1
+	var t: Texture2D = null
+	if img != null:
+		t = ImageTexture.create_from_image(img)
 	_tex_cache[path] = t
 	_tex_mtime[path] = mtime
+	_tex_checked_ms[path] = Time.get_ticks_msec()
 	return t
 
 static func load_normal_tex(path: String) -> Texture2D:
 	if _tex_cache.has(path):
 		return _tex_cache[path]
-	if not FileAccess.file_exists(path) and not ResourceLoader.exists(path):
+	# Prefer the real PNG. Orphaned .import files make ResourceLoader.exists true
+	# after the _n.png was deleted, and Image.load_from_file then spams Error 7.
+	var abs := ProjectSettings.globalize_path(path)
+	if not FileAccess.file_exists(path) and not FileAccess.file_exists(abs):
 		_tex_cache[path] = null
 		return null
-	var img: Image = Image.load_from_file(ProjectSettings.globalize_path(path))
-	if img == null and ResourceLoader.exists(path):
-		var loaded: Texture2D = load(path)
-		if loaded != null:
-			img = loaded.get_image()
+	var img: Image = Image.load_from_file(abs)
 	if img == null:
 		_tex_cache[path] = null
 		return null
@@ -878,6 +973,25 @@ static func load_normal_tex(path: String) -> Texture2D:
 static func _solidify_image(img: Image) -> void:
 	if img.get_format() != Image.FORMAT_RGBA8:
 		img.convert(Image.FORMAT_RGBA8)
+	# Only walk the opaque bounding box (native get_used_rect); everything
+	# outside it is alpha 0 and becomes (0,0,0,0) exactly as before. Cels are
+	# mostly empty canvas, so this is several times faster with identical output.
+	var w := img.get_width()
+	var h := img.get_height()
+	var used := img.get_used_rect()
+	if used.size.x <= 0 or used.size.y <= 0:
+		img.fill(Color(0, 0, 0, 0))
+		return
+	if used.size.x < w or used.size.y < h:
+		var sub := img.get_region(used)
+		_solidify_rgba8(sub)
+		var out := Image.create_empty(w, h, false, Image.FORMAT_RGBA8)
+		out.blit_rect(sub, Rect2i(Vector2i.ZERO, used.size), used.position)
+		img.copy_from(out)
+		return
+	_solidify_rgba8(img)
+
+static func _solidify_rgba8(img: Image) -> void:
 	var data := img.get_data()
 	var n := data.size()
 	var i := 3
@@ -933,8 +1047,50 @@ func theme_color() -> Color:
 	return res
 
 func preload_all() -> void:
+	for it in warm_list():
+		load_tex(String(it[0]), bool(it[1]))
+
+## Every picture this fighter can put on screen in a match, with the solidify
+## flag the draw code uses for it: body cels (solid), move FX overlays
+## (_sig / _plate, translucent) and projectile / effect sheets (solid).
+## FX used to load lazily on the first frame a move showed them, which decoded
+## and solidified 512x512 PNGs on the fight thread (the Mass / ill Mask hitch).
+func warm_list() -> Array:
+	var out := []
 	for p in tex_paths():
-		load_tex(p)
+		out.append([String(p), true])
+	for k in fx.keys():
+		var row = fx[k]
+		if not row is Dictionary:
+			continue
+		var key := String(k)
+		var solid := not (key.ends_with("_plate") or key.ends_with("_sig"))
+		for p in (row as Dictionary).get("frames", []):
+			out.append([String(p), solid])
+	return out
+
+## Forms this fighter can switch into mid-match (transform / revert). Loading
+## them on the transform tick parsed JSON and decoded a whole second roster
+## entry on the fight thread.
+func related_defs() -> Array:
+	var ids := []
+	var base := String(raw.get("form_base", "")).strip_edges()
+	if base != "" and base != id:
+		ids.append(base)
+	for m in specials:
+		if m is Dictionary:
+			var t := String((m as Dictionary).get("transform", "")).strip_edges()
+			if t != "" and t != id and not ids.has(t):
+				ids.append(t)
+	var out := []
+	for fid in ids:
+		var fs := String(fid)
+		if not FileAccess.file_exists("res://data/fighters/%s.json" % fs) and not FileAccess.file_exists(forge_fighter_json_path(fs)):
+			continue
+		var d := load_by_id(fs)
+		if d != null and d.id != "":
+			out.append(d)
+	return out
 
 func tex_paths() -> Array:
 	var out := []
@@ -981,9 +1137,9 @@ func limb_hits() -> bool:
 
 ## Painted tip of the active cels. Boxes are already in world pixels.
 func _limb_hitbox(clip: String, lo: int, hi: int) -> Array:
-	var x2 := 48.0
-	var y1 := 24.0
-	var y2 := 170.0
+	var x2 := 0.0
+	var y1 := 400.0
+	var y2 := 0.0
 	var any := false
 	for c in range(lo, hi + 1):
 		var b = cel_box(clip, c, "front")
@@ -993,12 +1149,12 @@ func _limb_hitbox(clip: String, lo: int, hi: int) -> Array:
 			continue
 		any = true
 		x2 = maxf(x2, float(b[2]))
-		y1 = minf(y1, maxf(float(b[1]), 0.0))
+		y1 = minf(y1, float(b[1]))
 		y2 = maxf(y2, float(b[3]))
 	if not any:
 		return [8.0, 16.0, 120.0, 200.0]
 	# Chest through the painted tip, plus a short pad so a touch still meets the other body.
-	return [6.0, y1, x2 + 22.0, maxf(y2, y1 + 24.0)]
+	return [6.0, y1, maxf(x2 + 14.0, 36.0), maxf(y2, y1 + 24.0)]
 
 func _hitbox_for(clip: String, lo: int, hi: int, kind: String) -> Array:
 	var ax1 := 9999.0
@@ -1084,17 +1240,21 @@ func _make_move(clip: String, name: String, startup: int, active: int, recovery:
 		hb[0] = minf(float(hb[0]), 12.0)
 	if props.get("tier", "normal") != "normal" and active > 0 and not any_authored and kind in ["strike", "rising", "grab", "dash", "divekick", "chase"]:
 		# specials / supers / finishers must reach well past touching range (they also home in, see fighter.gd)
-		var mins := {"regular": 270.0, "style": 280.0, "super": 340.0, "finisher": 420.0}
+		var mins := {"regular": 270.0, "style": 280.0, "super": 340.0, "finisher": 420.0, "screen": 420.0}
 		var need: float = float(mins.get(String(props.get("tier", "regular")), 270.0))
 		hb[2] = maxf(float(hb[2]), need)
 		hb[0] = minf(float(hb[0]), 30.0)
-		if String(props.get("tier", "")) == "finisher":
+		if String(props.get("tier", "")) == "finisher" or String(props.get("tier", "")) == "screen":
 			hb[2] = maxf(float(hb[2]), 560.0)
 			hb[1] = minf(float(hb[1]), -20.0)
 			hb[3] = maxf(float(hb[3]), 380.0)
 		elif int(props.get("strikes", 1)) > 1:
 			hb[2] = maxf(float(hb[2]), 420.0)
 			hb[3] = maxf(float(hb[3]), 300.0)
+	if String(props.get("tier", "")) == "screen" and active > 0:
+		hb[2] = maxf(float(hb[2]), 560.0)
+		hb[1] = minf(float(hb[1]), -20.0)
+		hb[3] = maxf(float(hb[3]), 300.0)
 	var m := {
 		"name": name, "clip": clip, "startup": startup, "active": active, "recovery": recovery, "total": total,
 		"kind": kind, "tier": props.get("tier", "normal"), "level": props.get("level", "mid"),
@@ -1108,6 +1268,8 @@ func _make_move(clip: String, name: String, startup: int, active: int, recovery:
 		"hitbox": hb,
 		"rank": props.get("rank", 0), "piece": cels != null, "tele_at": props.get("tele_at", startup),
 		"toss_at": int(props.get("toss_at", 0)),
+		"rise_vy": int(props.get("rise_vy", 0)),
+		"rise_vx": int(props.get("rise_vx", 150)),
 		"next": null, "req_hit": false, "style": false,
 		"sound": clip_sound(clip),
 		"strikes": maxi(int(props.get("strikes", 1)), 1),
@@ -1190,6 +1352,10 @@ func _build_moves() -> void:
 		p["slot"] = slot
 		p["level"] = String(n.get("level", "mid" if not String(slot).begins_with("2") else "low"))
 		p["air"] = bool(n.get("air", String(slot).begins_with("j")))
+		if n.has("rise_vy"):
+			p["rise_vy"] = int(n["rise_vy"])
+		if n.has("rise_vx"):
+			p["rise_vx"] = int(n["rise_vx"])
 		var m := _make_move(String(n.get("clip", "")), slot, int(n.get("startup", 5)), int(n.get("active", 3)),
 			int(n.get("recovery", 10)), p, n.get("cels", [0, 1]))
 		normals[slot] = m
@@ -1291,6 +1457,10 @@ func _build_special(s: Dictionary) -> Dictionary:
 	var clip := String(s["clip"])
 	var p := {"kind": kind, "tier": tier, "command": String(s["command"]), "air_only": bool(s["air_only"]) or
 		AIR_ALWAYS.has(clip), "tele_at": int(s.get("tele_at", s["startup"]))}
+	if s.has("rise_vy"):
+		p["rise_vy"] = int(s["rise_vy"])
+	if s.has("rise_vx"):
+		p["rise_vx"] = int(s["rise_vx"])
 	if s.has("level") and String(s["level"]) != "":
 		p["level"] = String(s["level"])
 	else:
@@ -1332,7 +1502,7 @@ func _build_special(s: Dictionary) -> Dictionary:
 			p["adv_b"] = -8
 			if kind == "grab":
 				p["dmg"] = 260
-		"finisher":
+		"finisher", "screen":
 			p["dmg"] = 420
 			p["hs"] = 26
 			p["kd"] = true
@@ -1414,10 +1584,14 @@ func _build_style() -> void:
 func _pick_fx(clip: String, kind: String) -> String:
 	# Prefer an effect pack whose name mentions the move, else any 'projectile' effect.
 	for k in fx.keys():
+		if String(k).ends_with("_plate") or String(k).ends_with("_sig"):
+			continue
 		if clip.find(k) >= 0 or k.find(clip) >= 0:
 			return k
 	if kind == "projectile":
 		for k in fx.keys():
+			if String(k).ends_with("_plate") or String(k).ends_with("_sig"):
+				continue
 			if k.find("projectile") >= 0:
 				return k
 	return ""

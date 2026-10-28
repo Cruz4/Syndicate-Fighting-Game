@@ -8,6 +8,7 @@ const BrandIntroScript := preload("res://scripts/view/brand_intro.gd")
 const StageSelectScript := preload("res://scripts/stage_select_screen.gd")
 const StageCat := preload("res://scripts/sim/stage_catalog.gd")
 const PlayAccess := preload("res://scripts/play_access.gd")
+const Stats := preload("res://scripts/stats_book.gd")
 ##   --demo=<id0>,<id1>      CPU vs CPU
 ##   --shots=120,400,900     save screenshots at those sim ticks
 ##   --shotdir=<abs path>    where screenshots go
@@ -47,9 +48,11 @@ var forge_focus_id := ""
 var forge_http: HTTPRequest
 var forge_busy := false
 var forge_poll := 0.0
+var challenge_kind := "time"
 
 func _ready() -> void:
 	Gfx.ensure()
+	DevTune.apply()
 	Inp.setup()
 	hub = InputHub.new()
 	add_child(hub)
@@ -118,7 +121,7 @@ func _ready() -> void:
 		elif boot != "":
 			_on_menu_pick("join", {"ip": boot})
 		else:
-			_show_brand()
+			_show_gate()
 
 ## QA: every fighter x every alt, idle (and optionally a clip via --clip=<name>), saved as altsheet_<n>.png
 func _alt_sheet() -> void:
@@ -165,7 +168,7 @@ func _clear() -> void:
 		hub.hold_pause = false
 		hub.reclaim()
 	get_tree().paused = false
-	Engine.time_scale = 1.0
+	DevTune.apply()
 	if select != null:
 		select.queue_free()
 		select = null
@@ -245,6 +248,7 @@ func _show_forge() -> void:
 
 func _show_menu() -> void:
 	_clear()
+	SelectScreen.seat_memory = []   # a fresh Versus from the title starts with P1 only
 	arcade = false
 	if net:
 		net.close()
@@ -304,6 +308,17 @@ func _on_menu_pick(mode: String, extra: Dictionary) -> void:
 			_show_select("versus")
 		"training":
 			_show_select("training")
+		"survival":
+			_show_select("arcade")
+			last_select_mode = "survival"
+			if select:
+				select.banner = "SURVIVAL  ·  " + Stats.line("survival")
+		"challenge":
+			challenge_kind = String(extra.get("kind", "time"))
+			_show_select("arcade")
+			last_select_mode = "challenge"
+			if select:
+				select.banner = challenge_kind.to_upper() + "  ·  " + Stats.line(challenge_kind)
 		"remote":
 			var hint := PlayAccess.open_stream_host()
 			_show_select("remote")
@@ -420,12 +435,17 @@ func _show_stage_select() -> void:
 	sfx.play_music("select")
 	stage_select = StageSelectScript.new()
 	add_child(stage_select)
-	stage_select.setup(sfx, chosen_stage_id)
+	stage_select.setup(sfx, chosen_stage_id, last_select_mode)
 	stage_select.picked.connect(_on_stage_picked)
 	stage_select.cancelled.connect(_on_stage_cancelled)
 
 func _on_stage_cancelled() -> void:
-	_show_select(last_select_mode if last_select_mode != "" else "versus")
+	var mode := last_select_mode
+	if mode == "survival" or mode == "challenge":
+		_show_select("arcade")
+		last_select_mode = mode
+	else:
+		_show_select(mode if mode != "" else "versus")
 
 func _on_stage_picked(stage_id: String) -> void:
 	chosen_stage_id = stage_id
@@ -434,6 +454,10 @@ func _on_stage_picked(stage_id: String) -> void:
 	if stage_select != null:
 		stage_select.queue_free()
 		stage_select = null
+	if last_select_mode == "survival" or last_select_mode == "challenge":
+		var malt: Array = pf.get("alts", [0, 0])
+		_start_mode_fight(String(pf.get("id0", "")), int(malt[0]) if not malt.is_empty() else 0, stage_id)
+		return
 	if bool(pf.get("arcade", false)):
 		var alv: Array = pf.get("cpu_levels", [0.78, 0.78])
 		_begin_arcade(String(pf.get("id0", "")), int(pf.get("alts", [0])[0]), float(alv[1]) if alv.size() > 1 else 0.78)
@@ -495,7 +519,7 @@ func _start_fight(id0: String, id1: String, p2_cpu: bool, p1_cpu: bool, alts: Ar
 	booting = true
 	if get_tree() != null:
 		get_tree().paused = false
-	Engine.time_scale = 1.0
+	DevTune.apply()
 	var sid := arena_id if arena_id != "" else chosen_stage_id
 	chosen_stage_id = sid
 	var same_pair := String(last_cfg[0]) == id0 and String(last_cfg[1]) == id1
@@ -521,7 +545,7 @@ func _start_fight(id0: String, id1: String, p2_cpu: bool, p1_cpu: bool, alts: Ar
 	if fight != null:
 		fight.queue_free()
 		fight = null
-	Engine.time_scale = 1.0
+	DevTune.apply()
 	fight = FightScene.new()
 	if net != null and net.live and not p1_cpu and not p2_cpu:
 		fight.net = net
@@ -535,7 +559,6 @@ func _start_fight(id0: String, id1: String, p2_cpu: bool, p1_cpu: bool, alts: Ar
 		fight.p2_mode_idx = 2
 		fight._apply_p2_mode()
 		if fight.hud:
-			fight.hud.mode_label = "STAND DUMMY"
 			fight.hud.show_help = true
 			fight.hud.cpu_flags = [false, true]
 	if arcade and fight.hud:
@@ -557,27 +580,30 @@ func _start_fight(id0: String, id1: String, p2_cpu: bool, p1_cpu: bool, alts: Ar
 		fight.pause.character_select.connect(_on_pause_select)
 		fight.pause.rematch.connect(_on_pause_rematch)
 		fight.pause.main_menu.connect(_on_pause_menu)
+	# Warm every picture either fighter can show this match: body cels, move FX
+	# overlays, projectile sheets, and any form they transform into. Nothing is
+	# decoded on the fight thread the first time a move plays.
 	var need: Array = []
+	var warm_defs: Array = []
 	if fight.sim != null:
-		for p in fight.sim.fighters[0].def.tex_paths():
-			var path := String(p)
-			if not FighterDef.tex_cached(path):
-				need.append(path)
-		for p in fight.sim.fighters[1].def.tex_paths():
-			var path := String(p)
-			if not FighterDef.tex_cached(path):
-				need.append(path)
-	var i := 0
-	var n: int = maxi(need.size(), 1)
-	var per_frame := 8
-	while i < need.size():
-		var step := 0
-		while step < per_frame and i < need.size():
-			FighterDef.load_tex(String(need[i]))
-			i += 1
-			step += 1
-		load.set_progress(0.12 + 0.86 * float(i) / float(n))
-		await get_tree().process_frame
+		for fi in range(2):
+			var d0: FighterDef = fight.sim.fighters[fi].def
+			if d0 != null and not warm_defs.has(d0):
+				warm_defs.append(d0)
+				for d1 in d0.related_defs():
+					if not warm_defs.has(d1):
+						warm_defs.append(d1)
+	var seen := {}
+	for d in warm_defs:
+		for it in (d as FighterDef).warm_list():
+			var path := String(it[0])
+			if path == "" or seen.has(path) or FighterDef.tex_cached(path):
+				continue
+			seen[path] = true
+			need.append(it)
+	await _warm_textures(need, load)
+	for d in warm_defs:
+		(d as FighterDef).theme_color()
 	load.set_progress(1.0)
 	await load.play_out(same_pair and need.is_empty())
 	load.queue_free()
@@ -595,7 +621,7 @@ func _start_fight(id0: String, id1: String, p2_cpu: bool, p1_cpu: bool, alts: Ar
 			if sname == "meterbar":
 				fight.demo_p1_script = _meterbar_masks()
 				fight.demo_loop = true
-				Engine.time_scale = 0.4
+				Engine.time_scale = DevTune.scaled(0.4)
 			else:
 				fight.demo_p1_script = _demo_script(sname)
 			fight.brains[0] = null
@@ -616,7 +642,62 @@ func _start_fight(id0: String, id1: String, p2_cpu: bool, p1_cpu: bool, alts: Ar
 		if String(args.get("script", "")) == "meterbar" and fight.hud != null:
 			fight.hud.mode_label = "COMMODOUS  63 HIT KILL"
 
+func _note_fight_stats() -> void:
+	if fight == null or fight.sim == null:
+		return
+	var sim: MatchSim = fight.sim
+	var mode := "versus"
+	if arcade:
+		mode = "arcade"
+	elif sim.mode_kind != "":
+		mode = sim.mode_kind
+	elif last_select_mode == "training":
+		mode = "training"
+	elif net != null and net.live:
+		mode = "online"
+	var p: Fighter = sim.fighters[0]
+	var won := sim.match_winner == 0
+	var clear_time := 0
+	if won and (mode == "time" or mode == "damage" or mode == "super"):
+		clear_time = sim.tick
+	Stats.note_fight(mode, won, p.stat_dealt, p.stat_taken, p.stat_best_combo, p.stat_supers, p.stat_parries, sim.tick, sim.mode_wave, clear_time, 0)
+
+func _start_mode_fight(id0: String, alt: int, stage: String) -> void:
+	arcade = false
+	var foe := id0
+	for id in FighterDef.roster_ids():
+		if String(id) != id0:
+			foe = String(id)
+			break
+	await _start_fight(id0, foe, true, false, [alt, 0], 0.7, false, stage, [0.7, 0.7])
+	if fight == null or fight.sim == null or fight.hud == null:
+		return
+	var sim: MatchSim = fight.sim
+	sim.rounds_to_win = 1
+	if last_select_mode == "survival":
+		sim.mode_kind = "survival"
+		sim.infinite_time = true
+		fight.hud.mode_label = "SURVIVAL  ·  " + Stats.line("survival")
+	elif challenge_kind == "time":
+		sim.mode_kind = "time"
+		sim.mode_goal = 3
+		sim.infinite_time = true
+		fight.hud.mode_label = "TIME ATTACK  ·  " + Stats.line("time")
+	elif challenge_kind == "damage":
+		sim.mode_kind = "damage"
+		sim.mode_goal = 2500
+		sim.timer = 60 * 60
+		sim.infinite_time = false
+		fight.hud.mode_label = "DAMAGE RACE  ·  " + Stats.line("damage")
+	else:
+		sim.mode_kind = "super"
+		sim.mode_goal = 1
+		sim.timer = 45 * 60
+		sim.infinite_time = false
+		fight.hud.mode_label = "SUPER CLOCK  ·  " + Stats.line("super")
+
 func _on_fight_exit(rematch: bool) -> void:
+	_note_fight_stats()
 	if not arcade:
 		var versus_won := fight != null and fight.sim != null and fight.sim.match_winner == 0
 		var local := net == null or not net.live
@@ -640,9 +721,29 @@ func _on_fight_exit(rematch: bool) -> void:
 		var lv: Array = last_cfg[7] if last_cfg.size() > 7 else [0.55, 0.55]
 		if tr:
 			lv = [0.35, 0.35]
+		# Versus ROTATE: every rematch rolls a NEW arena (never the one just played when possible).
+		var net_live := net != null and net.live
+		if StageSelectScript.rotate_on and StageSelectScript.rotate_allowed(last_select_mode) and not tr and not net_live:
+			sid = _next_rotate_stage(sid)
 		_start_fight(last_cfg[0], last_cfg[1], last_cfg[2], bool(last_cfg[4]) if last_cfg.size() > 4 else false, last_cfg[3], float(lv[1]) if lv.size() > 1 else 0.55, tr, sid, lv)
 	else:
 		_show_menu()
+
+var _rotate_bag: Array = []
+
+## Shuffle-bag over the whole stage catalog so Rotate visits every arena before repeating,
+## and never hands back the stage that was just played.
+func _next_rotate_stage(current: String) -> String:
+	var all_ids: Array = StageCat.ids()
+	if all_ids.size() <= 1:
+		return current if current != "" else StageCat.DEFAULT_ID
+	_rotate_bag = _rotate_bag.filter(func(x): return all_ids.has(x) and String(x) != current)
+	if _rotate_bag.is_empty():
+		for x in all_ids:
+			if String(x) != current:
+				_rotate_bag.append(String(x))
+		_rotate_bag.shuffle()
+	return String(_rotate_bag.pop_back())
 
 func _on_pause_select() -> void:
 	_show_select(last_select_mode if last_select_mode != "" else "versus")
@@ -652,6 +753,28 @@ func _on_pause_rematch() -> void:
 
 func _on_pause_menu() -> void:
 	_show_menu()
+
+func _show_gate() -> void:
+	var url := ""
+	var f := FileAccess.open("res://data/release.json", FileAccess.READ)
+	if f != null:
+		var parsed = JSON.parse_string(f.get_as_text())
+		f.close()
+		if typeof(parsed) == TYPE_DICTIONARY:
+			url = str(parsed.get("status_url", "")).strip_edges()
+	if url == "":
+		_show_brand()
+		return
+	var gate := preload("res://scripts/view/release_gate.gd").new()
+	gate.name = "ReleaseGate"
+	gate.finished.connect(_on_gate_done)
+	add_child(gate)
+
+func _on_gate_done() -> void:
+	var gate := get_node_or_null("ReleaseGate")
+	if gate != null:
+		gate.queue_free()
+	_show_brand()
 
 func _show_brand() -> void:
 	_clear()
@@ -711,11 +834,11 @@ func _on_menu(act: String, player: int) -> void:
 				fight.hud.toggle_moves()
 			return
 		if over and act == "confirm":
-			Engine.time_scale = 1.0
+			DevTune.apply()
 			_on_fight_exit(true)
 			return
 		if over and act == "back":
-			Engine.time_scale = 1.0
+			DevTune.apply()
 			_on_fight_exit(false)
 			return
 		if act == "start":
@@ -792,3 +915,58 @@ func _demo_script(name: String) -> Array:
 					s[t + i * 2] = c[i]
 				t += 90
 	return s
+
+## Decode cels on worker threads (PNG decode + alpha solidify is the slow part),
+## upload them to the GPU on the main thread a batch per frame.
+func _warm_textures(need: Array, screen) -> void:
+	var n := need.size()
+	if n == 0:
+		return
+	var threaded := OS.get_processor_count() > 1 and not OS.has_feature("web") and not OS.has_feature("nothreads")
+	if not threaded:
+		var i := 0
+		while i < n:
+			var step := 0
+			while step < 8 and i < n:
+				FighterDef.load_tex(String(need[i][0]), bool(need[i][1]))
+				i += 1
+				step += 1
+			screen.set_progress(0.12 + 0.86 * float(i) / float(n))
+			await get_tree().process_frame
+		return
+	var decoded: Array = []
+	decoded.resize(n)
+	var mtx := Mutex.new()
+	var job := func(k: int) -> void:
+		var img: Image = FighterDef.decode_tex_image(String(need[k][0]), bool(need[k][1]))
+		mtx.lock()
+		if img != null:
+			decoded[k] = img
+		else:
+			decoded[k] = false
+		mtx.unlock()
+	var gid := WorkerThreadPool.add_group_task(job, n, -1, false, "warm fighter textures")
+	var up := 0
+	while up < n:
+		var t0 := Time.get_ticks_msec()
+		while up < n and Time.get_ticks_msec() - t0 < 12:
+			mtx.lock()
+			var got = decoded[up]
+			if got != null:
+				decoded[up] = null
+			mtx.unlock()
+			if got == null:
+				if not WorkerThreadPool.is_group_task_completed(gid):
+					break
+				# Worker finished without a result (script error): load it here.
+				FighterDef.load_tex(String(need[up][0]), bool(need[up][1]))
+				up += 1
+				continue
+			if got is Image:
+				FighterDef.store_decoded(String(need[up][0]), got)
+			else:
+				FighterDef.store_decoded(String(need[up][0]), null)
+			up += 1
+		screen.set_progress(0.12 + 0.86 * float(up) / float(n))
+		await get_tree().process_frame
+	WorkerThreadPool.wait_for_group_task_completion(gid)

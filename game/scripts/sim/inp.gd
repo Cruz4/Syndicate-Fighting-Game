@@ -17,6 +17,8 @@ const CHARGE := 2048    # hold to power up the super meter
 const BACKDASH := 4096  # LB / L / L1
 
 const COUNT := 13
+## Device id that matches no pad. -1 means every pad, so an empty P2 must not use it.
+const PAD_NONE := 30
 const NAMES := ["up", "down", "left", "right", "l", "m", "h", "k", "dash", "parry", "style", "charge", "backdash"]
 const BUTTON_BIT := {"L": 16, "M": 32, "H": 64, "K": 128, "Y": 1024}
 const BTN_STYLE := 10
@@ -66,10 +68,11 @@ static func setup() -> void:
 				ek.physical_keycode = keys[p][i]
 				InputMap.action_add_event(act, ek)
 	apply_pad(0, -1)
-	apply_pad(1, 1)
+	apply_pad(1, PAD_NONE)
 
 static func apply_pad(player: int, device: int = -1) -> void:
 	apply_xbox_pad(player, device)
+	add_switch_remote(player, device)
 
 static func clear_pad_events(act: String) -> void:
 	if not InputMap.has_action(act):
@@ -105,6 +108,57 @@ static func apply_xbox_pad(player: int, device: int = -1) -> void:
 		jm.axis_value = a[1]
 		InputMap.action_add_event(act2, jm)
 
+## A lone Joy-Con is a full remote held sideways, the way a Switch party game
+## uses it. The stick (left or right, depending on the driver) moves. SL / SR
+## are the bumpers. The four face buttons are already the attack diamond.
+static func add_switch_remote(player: int, device: int) -> void:
+	if not _joycon_seat(device):
+		return
+	var p := player + 1
+	var axes := [
+		[JOY_AXIS_RIGHT_Y, -1.0, "up"], [JOY_AXIS_RIGHT_Y, 1.0, "down"],
+		[JOY_AXIS_RIGHT_X, -1.0, "left"], [JOY_AXIS_RIGHT_X, 1.0, "right"],
+	]
+	for a in axes:
+		_add_axis(p, device, int(a[0]), float(a[1]), String(a[2]))
+	_add_button(p, device, JOY_BUTTON_PADDLE1, "backdash")
+	_add_button(p, device, JOY_BUTTON_PADDLE2, "dash")
+	_add_button(p, device, JOY_BUTTON_PADDLE3, "charge")
+	_add_button(p, device, JOY_BUTTON_PADDLE4, "style")
+
+static func _joycon_seat(device: int) -> bool:
+	if device >= 0:
+		return PadProfile.of_device(device).joy_con_only != ""
+	for d in Input.get_connected_joypads():
+		if PadProfile.of_device(int(d)).joy_con_only != "":
+			return true
+	return false
+
+static func _add_button(p: int, device: int, button: int, name: String) -> void:
+	var act := "p%d_%s" % [p, name]
+	if not InputMap.has_action(act):
+		return
+	for ev in InputMap.action_get_events(act):
+		if ev is InputEventJoypadButton and ev.button_index == button and int(ev.device) == device:
+			return
+	var jb := InputEventJoypadButton.new()
+	jb.device = device
+	jb.button_index = button
+	InputMap.action_add_event(act, jb)
+
+static func _add_axis(p: int, device: int, axis: int, value: float, name: String) -> void:
+	var act := "p%d_%s" % [p, name]
+	if not InputMap.has_action(act):
+		return
+	for ev in InputMap.action_get_events(act):
+		if ev is InputEventJoypadMotion and ev.axis == axis and int(ev.device) == device and absf(ev.axis_value - value) < 0.01:
+			return
+	var jm := InputEventJoypadMotion.new()
+	jm.device = device
+	jm.axis = axis
+	jm.axis_value = value
+	InputMap.action_add_event(act, jm)
+
 static func action_has_joy(act: String) -> bool:
 	if not InputMap.has_action(act):
 		return false
@@ -132,18 +186,100 @@ static func set_pad_device(player: int, device: int) -> void:
 			InputMap.action_add_event(act, copy2)
 
 static func sample(p: int) -> int:
+	return sample_pad(p - 1, -1, true)
+
+## Fight and menu reads. `device` is one joy slot. -1 means every slot (only a lone pad).
+## PAD_NONE means this side has no remote, so the other person's controller cannot leak in.
+static func sample_pad(player: int, device: int, keys: bool = true) -> int:
 	var m := 0
 	for i in range(COUNT):
-		if Input.is_action_pressed("p%d_%s" % [p, NAMES[i]]):
+		var name := String(NAMES[i])
+		if keys and _key_down(player + 1, name):
 			m |= (1 << i)
-	# SOCD: left+right = neutral, up+down = up
+		elif i < 4:
+			if pad_dir(device, name):
+				m |= (1 << i)
+		elif _pad_control(player, device, name):
+			m |= (1 << i)
 	if (m & LEFT) and (m & RIGHT):
 		m &= ~(LEFT | RIGHT)
 	if (m & UP) and (m & DOWN):
 		m &= ~DOWN
 	return m
 
+static func pad_dir(device: int, act: String, dead := 0.45) -> bool:
+	if device == PAD_NONE:
+		return false
+	var btn := -1
+	match act:
+		"up":
+			btn = JOY_BUTTON_DPAD_UP
+		"down":
+			btn = JOY_BUTTON_DPAD_DOWN
+		"left":
+			btn = JOY_BUTTON_DPAD_LEFT
+		"right":
+			btn = JOY_BUTTON_DPAD_RIGHT
+		_:
+			return false
+	if _joy_down(device, btn):
+		return true
+	var right := device < 0
+	if device >= 0 and PadProfile.of_device(device).family == PadProfile.FAMILY_NINTENDO:
+		right = true
+	for d in _pad_ids(device):
+		var id := int(d)
+		var x := Input.get_joy_axis(id, JOY_AXIS_LEFT_X)
+		var y := Input.get_joy_axis(id, JOY_AXIS_LEFT_Y)
+		var rx := 0.0
+		var ry := 0.0
+		if right or (device < 0 and PadProfile.of_device(id).family == PadProfile.FAMILY_NINTENDO):
+			rx = Input.get_joy_axis(id, JOY_AXIS_RIGHT_X)
+			ry = Input.get_joy_axis(id, JOY_AXIS_RIGHT_Y)
+		match act:
+			"left":
+				if x < -dead or rx < -dead:
+					return true
+			"right":
+				if x > dead or rx > dead:
+					return true
+			"up":
+				if y < -dead or ry < -dead:
+					return true
+			"down":
+				if y > dead or ry > dead:
+					return true
+	return false
+
+static func _pad_control(player: int, device: int, name: String) -> bool:
+	if device == PAD_NONE:
+		return false
+	var act := "p%d_%s" % [player + 1, name]
+	if not InputMap.has_action(act):
+		return false
+	for ev in InputMap.action_get_events(act):
+		if ev is InputEventJoypadButton:
+			if _joy_down(device, int(ev.button_index)):
+				return true
+		elif ev is InputEventJoypadMotion:
+			for d in _pad_ids(device):
+				var v := Input.get_joy_axis(int(d), int(ev.axis))
+				if float(ev.axis_value) < 0.0 and v < -0.45:
+					return true
+				if float(ev.axis_value) > 0.0 and v > 0.45:
+					return true
+	return false
+
+static func _pad_ids(device: int) -> Array:
+	if device == PAD_NONE:
+		return []
+	if device >= 0:
+		return [device]
+	return Array(Input.get_connected_joypads())
+
 static func _joy_down(device: int, button: int) -> bool:
+	if device == PAD_NONE or button < 0:
+		return false
 	if device >= 0:
 		return Input.is_joy_button_pressed(device, button)
 	for d in Input.get_connected_joypads():

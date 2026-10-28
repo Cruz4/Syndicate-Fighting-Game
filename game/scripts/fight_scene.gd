@@ -115,10 +115,14 @@ func start(id0: String, id1: String, p2_cpu: bool, sound: Sfx, p1_cpu: bool = fa
 	if p1_cpu:
 		brains[0] = CpuBrain.new(randi())
 		brains[0].level = lv0
+		if CpuBrain.is_trained(lv0):
+			_arm_trained(brains[0])
 	if p2_cpu:
 		brains[1] = CpuBrain.new(randi())
 		brains[1].level = lv1
 		p2_mode_idx = 1
+		if CpuBrain.is_trained(lv1):
+			_arm_trained(brains[1])
 	else:
 		p2_mode_idx = 0
 
@@ -273,8 +277,11 @@ class DebugLayer extends Node2D:
 					draw_rect(Rect2(ar.position.x, -(ar.position.y + ar.size.y), ar.size.x, ar.size.y), Color(1.0, 0.2, 0.2, 0.18), true)
 			draw_line(Vector2(f.px() - 38, 0), Vector2(f.px() + 38, 0), Color(0.3, 1.0, 0.3), 4.0)
 			var names := ["IDLE", "WALK", "CROUCH", "PREJUMP", "AIR", "LAND", "DASH", "BDASH", "ATTACK", "HIT", "BLOCK",
-				"FALL", "DOWN", "WAKE", "KO", "WIN", "INTRO", "RUN", "CHARGE"]
-			var label := "%s  %s  hs%d st%d" % [names[f.state], String(f.move["name"]) if f.move != null else "-", f.hitstop,
+				"FALL", "DOWN", "WAKE", "KO", "WIN", "INTRO", "RUN", "CHARGE", "SWAP", "ADAIR"]
+			var st_name: String = str(f.state)
+			if f.state >= 0 and f.state < names.size():
+				st_name = String(names[f.state])
+			var label := "%s  %s  hs%d st%d" % [st_name, String(f.move["name"]) if f.move != null else "-", f.hitstop,
 				f.hitstun if f.state == Fighter.S_HIT else f.blockstun]
 			draw_string(ThemeDB.fallback_font, Vector2(f.px() - 100, 40), label, HORIZONTAL_ALIGNMENT_LEFT, 400, 22, Color(1, 1, 0.6))
 		for p in scene.sim.projs:
@@ -295,7 +302,20 @@ func _human_mask(fighter_i: int, pad_player: int) -> int:
 	var f: Fighter = sim.fighters[fighter_i]
 	var o: Fighter = sim.fighters[1 - fighter_i]
 	var opp_left := o.x < f.x or (o.x == f.x and f.facing < 0)
-	return Inp.orient_shoulders(Inp.sample(pad_player), pad_player, opp_left, _pad_device(pad_player - 1))
+	var dev := _fight_device(pad_player - 1)
+	return Inp.orient_shoulders(Inp.sample_pad(pad_player - 1, dev, true), pad_player, opp_left, dev)
+
+## P1 and P2 each read only their own joy slot. An empty side reads nobody,
+## so a guest Switch cannot move the host's Xbox fighter.
+func _fight_device(i: int) -> int:
+	var dev := _pad_device(i)
+	if dev >= 0:
+		return dev
+	if i == 0:
+		var pads := Input.get_connected_joypads()
+		# A lone pad that belongs to P2 (keyboard P1) must not also drive P1.
+		return -1 if pads.size() <= 1 and _pad_device(1) < 0 else Inp.PAD_NONE
+	return Inp.PAD_NONE
 
 func _input_for(i: int) -> int:
 	var f: Fighter = sim.fighters[i]
@@ -347,12 +367,12 @@ func _physics_process(delta: float) -> void:
 		if f.heavy_cocked and f.combo_charge:
 			charging_combo = true
 	if charging_combo:
-		if Engine.time_scale > 0.7:
-			Engine.time_scale = 0.55
+		if Engine.time_scale > DevTune.speed * 0.7:
+			Engine.time_scale = DevTune.scaled(0.55)
 		combo_slow = true
 	elif combo_slow:
-		if Engine.time_scale >= 0.5 and Engine.time_scale < 0.7:
-			Engine.time_scale = 1.0
+		if Engine.time_scale >= DevTune.speed * 0.5 and Engine.time_scale < DevTune.speed * 0.7:
+			DevTune.apply()
 		combo_slow = false
 	frame += 1
 	if voice != null and not menu_backdrop:
@@ -372,22 +392,35 @@ func _physics_process(delta: float) -> void:
 	# aura for buffed fighters / effects
 	for i in range(2):
 		var f: Fighter = sim.fighters[i]
-		if f.buff > 0 and frame % 4 == 0:
-			fx.aura(Vector2(f.px(), -f.py() - 40.0), f.def.theme_color() * 1.8)
+		if f.buff > 0:
+			var thb: Color = f.def.theme_color() * 2.0
+			if frame % 3 == 0:
+				fx.aura(Vector2(f.px(), -f.py() - 40.0), thb)
+			if frame % 12 == 0:
+				fx.buff_ring(Vector2(f.px(), -f.py()), thb, f.buff <= 45)
 		elif sim.in_heat(f) and frame % 3 == 0:
 			fx.aura(Vector2(f.px(), -f.py() - 50.0), f.def.theme_color() * 2.5)
+		if f.state == Fighter.S_ATTACK and f.move != null and String(f.move.get("kind", "")) == "chase":
+			var other: Fighter = sim.fighters[1 - i]
+			var aim := Vector2(other.px() - f.px(), -(other.py() - f.py()))
+			if aim.length() < 12.0:
+				aim = Vector2(float(f.facing), -0.2)
+			var fit: Dictionary = f.def.chase_fit()
+			fx.flight_aura(_chase_ball(f, fit), aim, f.def.theme_color() * 2.6, float(fit["radius"]) / 96.0)
+		if f.state == Fighter.S_ATTACK and f.move != null and String(f.move.get("kind", "")) == "ripple" and frame % 4 == 0:
+			fx.bubble(Vector2(f.px(), -f.py() - 120.0), f.def.theme_color() * 2.4)
 		if f.heavy_cocked and frame % 2 == 0:
 			var lv := clampf(float(f.heavy_charge) / float(Fighter.HEAVY_FULL), 0.0, 1.0)
 			fx.charge_hold(Vector2(f.px(), -f.py()), f.def.theme_color() * 2.3, lv, ChargeFx.shape_for(f.def.id))
 		_maybe_ghost(f)
 	if slowmo_until > 0 and Time.get_ticks_msec() > slowmo_until:
-		Engine.time_scale = 1.0
+		DevTune.apply()
 		slowmo_until = 0
 	if demo:
 		if shot_ticks.has(sim.tick):
 			pending_shot = "shot_%04d" % sim.tick
 		if quit_tick >= 0 and sim.tick >= quit_tick:
-			Engine.time_scale = 1.0
+			DevTune.apply()
 			get_tree().quit()
 
 func _maybe_ghost(f: Fighter) -> void:
@@ -429,7 +462,9 @@ func _process(delta: float) -> void:
 	# screen flash / dim overlay for supers
 	var ov := 0.0
 	if super_timer > 0:
-		ov = 0.6 * clampf(float(super_timer) / float(super_total) * 1.4, 0.0, 1.0)
+		var charge := float(super_timer) / float(maxi(super_total, 1))
+		# Lights down while the power gathers, then the blast is the picture.
+		ov = 0.78 if charge > 0.55 else 0.16
 	hud.overlay_alpha = maxf(ov, flash_alpha)
 	hud.overlay_color = Color(1, 1, 1) if flash_alpha > ov else Color(0, 0, 0)
 	flash_alpha = maxf(0.0, flash_alpha - delta * 3.0)
@@ -451,8 +486,20 @@ func _update_camera(delta: float) -> void:
 	var h := maxf(f0.py(), f1.py())
 	if super_timer > 0:
 		var sf: Fighter = sim.fighters[super_idx]
-		zt = 1.45 * cam_zoom_mul
-		focus.x = lerpf(mid, sf.px(), 0.7)
+		var charge := float(super_timer) / float(maxi(super_total, 1))
+		var has_plate := sf.def.fx_plate_texture(sf.anim_clip, 0) != null
+		if charge > 0.55:
+			zt = lerpf(1.2, 1.62, (charge - 0.55) / 0.45) * cam_zoom_mul
+			focus.x = lerpf(mid, sf.px(), 0.84)
+			shake = maxf(shake, 5.0 + (charge - 0.55) * 16.0)
+		elif has_plate:
+			zt = 0.84 * cam_zoom_mul
+			focus.x = lerpf(mid, sf.px() + float(sf.facing) * 260.0, 0.7)
+			shake = maxf(shake, 16.0)
+		else:
+			zt = 1.18 * cam_zoom_mul
+			focus.x = lerpf(mid, sf.px() + float(sf.facing) * 80.0, 0.75)
+			shake = maxf(shake, 11.0)
 	elif throw_cam_timer > 0:
 		var tf: Fighter = sim.fighters[throw_cam_idx]
 		var blend := clampf(float(throw_cam_timer) / float(maxi(throw_cam_total, 1)), 0.0, 1.0)
@@ -624,13 +671,16 @@ func _drama(kind: String, who: int, ticks: int, aim: int, dirn: int) -> void:
 	drama_dir = dirn if dirn != 0 else 1
 
 func _punch_time(scale: float, ms: int) -> void:
-	if Engine.time_scale < 0.5:
+	if Engine.time_scale < DevTune.speed * 0.5:
 		return
-	Engine.time_scale = scale
+	Engine.time_scale = DevTune.scaled(scale)
 	slowmo_until = Time.get_ticks_msec() + int(float(ms) / maxf(scale, 0.2))
 
 func _wp(e: Dictionary) -> Vector2:
 	return Vector2(float(e.get("x", 0.0)), -float(e.get("y", 0.0)))
+
+func _chase_ball(f: Fighter, fit: Dictionary) -> Vector2:
+	return Vector2(f.px() + float(fit["x"]) * float(f.facing), -f.py() - float(fit["y"]))
 
 func _play_clip_sound(e: Dictionary, clip: String) -> void:
 	var path := String(e.get("sound", ""))
@@ -674,7 +724,7 @@ func _on_event(e: Dictionary) -> void:
 				zoom_punch = maxf(zoom_punch, 0.04)
 				flash_alpha = maxf(flash_alpha, 0.12)
 				sfx.play("style", -6.0, 1.05)
-			if String(e["tier"]) == "super" or String(e["tier"]) == "finisher":
+			if String(e["tier"]) == "super" or String(e["tier"]) == "finisher" or String(e["tier"]) == "screen":
 				col = Color(2.8, 0.8, 3.0)
 			fx.spark(_wp(e), big, col, int(e["dir"]))
 			if blood != null:
@@ -692,7 +742,7 @@ func _on_event(e: Dictionary) -> void:
 					hit_sfx = "hit_kick"
 				"special":
 					hit_sfx = "hit_special"
-				"super", "finisher":
+				"super", "finisher", "screen":
 					hit_sfx = "hit_super"
 				_:
 					hit_sfx = "hit_light"
@@ -702,10 +752,10 @@ func _on_event(e: Dictionary) -> void:
 			shake = maxf(shake, 14.0 if big else 5.0)
 			if big:
 				zoom_punch = maxf(zoom_punch, 0.05)
-			if String(e["tier"]) == "finisher":
+			if String(e["tier"]) == "finisher" or String(e["tier"]) == "screen":
 				shake = 36.0
 				flash_alpha = 0.5
-			if String(e["tier"]) == "super" or String(e["tier"]) == "finisher":
+			if String(e["tier"]) == "super" or String(e["tier"]) == "finisher" or String(e["tier"]) == "screen":
 				var thh: Color = sim.fighters[int(e["attacker"])].def.theme_color() * 2.2
 				_stage_punch(thh, 0.7)
 			var hclip := String(e.get("clip", ""))
@@ -747,7 +797,7 @@ func _on_event(e: Dictionary) -> void:
 			throw_cam_total = maxi(int(e.get("ticks", 40)), 24)
 			throw_cam_timer = throw_cam_total
 			throw_cam_idx = int(e.get("idx", 0))
-			Engine.time_scale = 0.62
+			Engine.time_scale = DevTune.scaled(0.62)
 			slowmo_until = Time.get_ticks_msec() + int(320.0 / maxf(Engine.time_scale, 0.01))
 			var thc: Color = sim.fighters[throw_cam_idx].def.theme_color() * 2.0
 			fx.burst_ring(_wp(e) + Vector2(0, -90), thc, 160.0)
@@ -777,11 +827,19 @@ func _on_event(e: Dictionary) -> void:
 			sfx.play("teleport", 0.0, 1.25)
 			shake = maxf(shake, 7.0)
 		"chase":
-			var thch: Color = sim.fighters[int(e["idx"])].def.theme_color() * 2.2
-			fx.speed_lines(_wp(e) + Vector2(0, -120), thch, 0.45)
-			fx.dust(Vector2(float(e["x"]), 0.0), 8)
-			sfx.play("whoosh", -2.0, 1.35)
-			shake = maxf(shake, 5.0)
+			var chaser: Fighter = sim.fighters[int(e["idx"])]
+			var chased: Fighter = sim.fighters[1 - int(e["idx"])]
+			var chase_aim := Vector2(chased.px() - chaser.px(), -(chased.py() - chaser.py()))
+			if chase_aim.length() < 12.0:
+				chase_aim = Vector2(float(chaser.facing), -0.2)
+			var thch: Color = chaser.def.theme_color() * 2.6
+			var cfit: Dictionary = chaser.def.chase_fit()
+			var cball := _chase_ball(chaser, cfit)
+			var cscale := float(cfit["radius"]) / 96.0
+			fx.flight_aura(cball, chase_aim, thch, cscale)
+			fx.flight_aura(cball, chase_aim, Color(3, 3, 3), cscale)
+			sfx.play("whoosh", -6.0, 1.05)
+			shake = maxf(shake, 3.0)
 		"air_dash":
 			fx.dust(Vector2(float(e["x"]), 0.0), 5)
 			sfx.play("whoosh", -6.0, 1.15)
@@ -794,6 +852,12 @@ func _on_event(e: Dictionary) -> void:
 			fx.dust(Vector2(float(e["x"]), 0.0), 10, true)
 			sfx.play("slam", -4.0)
 			shake = maxf(shake, 10.0)
+		"ripple":
+			var thr: Color = sim.fighters[int(e["idx"])].def.theme_color() * 2.6
+			fx.bubble(_wp(e) + Vector2(0, -120), thr)
+			fx.burst_ring(_wp(e) + Vector2(0, -120), thr, 280.0)
+			sfx.play("whoosh", -4.0, 0.85)
+			shake = maxf(shake, 4.0)
 		"surge":
 			var thsu: Color = sim.fighters[int(e["idx"])].def.theme_color() * 2.6
 			fx.burst_ring(_wp(e) + Vector2(0, -140), thsu, 320.0)
@@ -815,7 +879,7 @@ func _on_event(e: Dictionary) -> void:
 			_play_clip_sound(e, "")
 			shake = 10.0
 			if hud != null:
-				var tag := "FINISHER" if String(e["tier"]) == "finisher" else "SUPER"
+				var tag := "SCREEN" if String(e["tier"]) == "screen" else ("FINISHER" if String(e["tier"]) == "finisher" else "SUPER")
 				hud.begin_cutin(int(e["idx"]), tag, String(e.get("name", "")), th2, 0.65)
 			_stage_punch(th2, 0.55)
 		"identity_super":
@@ -831,7 +895,12 @@ func _on_event(e: Dictionary) -> void:
 		"buff":
 			var th3: Color = sim.fighters[int(e["idx"])].def.theme_color() * 2.2
 			fx.burst_ring(_wp(e) + Vector2(0, -140), th3, 260.0)
+			fx.column(_wp(e), th3, 380.0)
 			sfx.play("super", -6.0, 1.3)
+		"buff_end":
+			var thx: Color = sim.fighters[int(e["idx"])].def.theme_color() * 1.8
+			fx.buff_fade(_wp(e), thx)
+			sfx.play("whoosh", -12.0, 0.7)
 		"form":
 			var fi := int(e["idx"])
 			if fi >= 0 and fi < views.size() and views[fi] != null:
@@ -851,13 +920,23 @@ func _on_event(e: Dictionary) -> void:
 				else:
 					fx.spark(_wp(e), true, th5, 1)
 		"clash":
-			fx.spark(_wp(e), true, Color(2.6, 2.6, 3.0), 1)
-			fx.burst_ring(_wp(e), Color(2.4, 2.5, 3.0), 280.0)
-			sfx.play("super", -4.0, 0.9)
-			shake = maxf(shake, 8.0)
-			zoom_punch = maxf(zoom_punch, 0.05)
-			flash_alpha = maxf(flash_alpha, 0.14)
-			_stage_punch(Color(1.6, 1.7, 2.2), 0.35)
+			if bool(e.get("chase", false)):
+				fx.sonic_boom(_wp(e))
+				fx.spark(_wp(e), true, Color(2.2, 2.45, 2.7), 1)
+				sfx.play("slam", 3.0, 0.62)
+				sfx.play("whoosh", 2.0, 0.42)
+				shake = maxf(shake, 18.0)
+				zoom_punch = maxf(zoom_punch, 0.09)
+				flash_alpha = maxf(flash_alpha, 0.28)
+				_stage_punch(Color(1.7, 1.9, 2.3), 0.7)
+			else:
+				fx.spark(_wp(e), true, Color(2.6, 2.6, 3.0), 1)
+				fx.burst_ring(_wp(e), Color(2.4, 2.5, 3.0), 280.0)
+				sfx.play("super", -4.0, 0.9)
+				shake = maxf(shake, 8.0)
+				zoom_punch = maxf(zoom_punch, 0.05)
+				flash_alpha = maxf(flash_alpha, 0.14)
+				_stage_punch(Color(1.6, 1.7, 2.2), 0.35)
 		"round_intro":
 			if blood != null:
 				blood.reset()
@@ -866,10 +945,16 @@ func _on_event(e: Dictionary) -> void:
 			_play_clip_sound(e, "intro")
 		"fight":
 			sfx.play("fight", -2.0)
+		"mode_next":
+			if hud != null:
+				var wave := int(e.get("wave", 0))
+				var who := String(e.get("name", "next"))
+				hud.mode_label = "WAVE %d  ·  %s" % [wave + 1, who.to_upper()]
+				hud.banner(who.to_upper(), Color(1.0, 0.86, 0.45), 1.1, 90, 220.0)
 		"ko_hit":
 			if blood != null:
 				blood.on_ko(e)
-			Engine.time_scale = 0.28
+			Engine.time_scale = DevTune.scaled(0.28)
 			slowmo_until = Time.get_ticks_msec() + 1500
 			sfx.play("ko", 0.0)
 			flash_alpha = 0.7
@@ -892,7 +977,7 @@ func _on_event(e: Dictionary) -> void:
 			shake = 12.0
 			flash_alpha = 0.4
 			if hud != null:
-				hud.begin_cutin(bi, "BOSS", bf.def.display, thb, 0.85, CpuBrain.name_for(CpuBrain.DIFF_NAMES.size() - 1))
+				hud.begin_cutin(bi, "BOSS", bf.def.display, thb, 0.85, CpuBrain.name_for(CpuBrain.GOD_INDEX))
 				hud.banner("BOSS", thb, 1.2, 160, 430.0)
 			_stage_punch(thb, 0.55)
 			_punch_time(0.72, 280)
@@ -1049,13 +1134,17 @@ func _apply_p2_mode() -> void:
 	brains[1].ghost_wait = 0
 	brains[1].ghost_link = false
 	brains[1].ghost_burst = false
+	brains[1].ghost_prev = ""
 	match m:
 		"CPU":
-			brains[1].mode = 1
-			hud.mode_label = "P2: CPU"
+			if CpuBrain.is_trained(brains[1].level):
+				_arm_trained(brains[1])
+				_label_ghost()
+			else:
+				brains[1].mode = 1
+				hud.mode_label = "P2: CPU"
 		"GHOST":
-			brains[1].mode = 5
-			brains[1].ghost = StyleGhost.for_fighter(sim.fighters[1])
+			_arm_trained(brains[1])
 			_label_ghost()
 		"STAND":
 			brains[1].mode = 2
@@ -1067,28 +1156,40 @@ func _apply_p2_mode() -> void:
 			brains[1].mode = 4
 			hud.mode_label = "P2: BLOCK"
 
-func _label_ghost() -> void:
-	if hud == null or sim == null:
+func _arm_trained(brain: CpuBrain) -> void:
+	if brain == null:
 		return
-	var who := String(sim.fighters[1].def.display)
-	var n := 0
-	if brains[1] != null and brains[1].ghost != null:
-		n = brains[1].ghost.samples
-	if n < StyleGhost.MIN_BIN:
-		hud.mode_label = "P2: GHOST  teach %s" % who
-	else:
-		hud.mode_label = "P2: GHOST  %s  %d" % [who, n]
+	brain.mode = 5
+	brain.ghost = StyleGhost.for_player()
+	brain.ghost_wait = 0
+	brain.ghost_link = false
+	brain.ghost_burst = false
+	brain.ghost_prev = ""
+	brain.ghost_pulse = false
+	brain.ghost_air_n = 0
+	brain.queue.clear()
+	brain.plan.clear()
+
+func _label_ghost() -> void:
+	if hud == null:
+		return
+	var trained := brains[1] != null and CpuBrain.is_trained(brains[1].level)
+	hud.mode_label = "P2: %s  SPARRING" % ("TRAINED" if trained else "GHOST")
 
 func _forget_ghost() -> void:
-	if sim == null or String(p2_modes[p2_mode_idx]) != "GHOST":
+	if sim == null:
 		return
-	var g := StyleGhost.for_fighter(sim.fighters[1])
+	var m := String(p2_modes[p2_mode_idx])
+	if m != "GHOST" and not (brains[1] != null and (brains[1].mode == 5 or CpuBrain.is_trained(brains[1].level))):
+		return
+	var g := StyleGhost.for_player()
 	if g != null:
 		g.wipe()
 	if brains[1] != null:
 		brains[1].ghost = g
 		brains[1].queue.clear()
 		brains[1].ghost_wait = 0
+		brains[1].ghost_prev = ""
 	_label_ghost()
 
 ## Human commits land in that character's habit file. The ghost reads its own character.
@@ -1116,10 +1217,10 @@ func _watch_style() -> void:
 			if String(e.get("type", "")) == "surge" and int(e.get("idx", -1)) == i and bool(e.get("break", false)):
 				surged = true
 		if surged:
-			profile.note(StyleGhost.situation(f, o, Fighter.S_HIT), "surge", StyleGhost.weight_of("surge"))
+			StyleGhost.record(f, StyleGhost.situation(f, o, Fighter.S_HIT), "surge", StyleGhost.weight_of("surge"))
 			style_eating[i] = false
 		elif style_eating[i] and (prev == Fighter.S_HIT or prev == Fighter.S_FALL) and f.state != Fighter.S_HIT and f.state != Fighter.S_FALL:
-			profile.note(StyleGhost.situation(f, o, Fighter.S_HIT), "eat", StyleGhost.weight_of("eat"))
+			StyleGhost.record(f, StyleGhost.situation(f, o, Fighter.S_HIT), "eat", StyleGhost.weight_of("eat"))
 			style_eating[i] = false
 		if (f.state == Fighter.S_HIT or f.state == Fighter.S_FALL) and prev != Fighter.S_HIT and prev != Fighter.S_FALL:
 			style_eating[i] = true
@@ -1133,22 +1234,25 @@ func _watch_style() -> void:
 			if style_arm[i] == "":
 				continue
 			var held := bool(e.get("full", false)) or float(e.get("ratio", 0.0)) >= 0.18
-			var act := ("h:" if held else "n:") + style_arm[i]
-			profile.note(style_arm_key[i], act, 8 if held else 4)
+			var prefix := "n:"
+			if held:
+				prefix = "h:"
+			var act: String = prefix + String(style_arm[i])
+			StyleGhost.record(f, style_arm_key[i], act, 8 if held else 4)
 			style_arm[i] = ""
 			style_arm_key[i] = ""
 		if style_arm[i] != "" and f.state != Fighter.S_ATTACK:
-			profile.note(style_arm_key[i], "n:" + style_arm[i], 4)
+			StyleGhost.record(f, style_arm_key[i], "n:" + style_arm[i], 4)
 			style_arm[i] = ""
 			style_arm_key[i] = ""
 		# One pause per time you settle, so standing in training does not drown the buttons.
 		# Holding a walk keeps counting, because approach is the habit.
 		if f.state == Fighter.S_IDLE and f.state_tick == 18:
-			profile.note(StyleGhost.situation(f, o, f.state), "wait", 1)
+			StyleGhost.record(f, StyleGhost.situation(f, o, f.state), "wait", 1)
 		elif f.state == Fighter.S_WALK and f.state_tick > 0 and f.state_tick % 20 == 0:
-			profile.note(StyleGhost.situation(f, o, f.state), StyleGhost.action_of(f), 1)
+			StyleGhost.record(f, StyleGhost.situation(f, o, f.state), StyleGhost.action_of(f), 1)
 		style_prev[i] = f.state
-	if String(p2_modes[p2_mode_idx]) == "GHOST" and sim.tick % 30 == 0:
+	if sim.tick % 30 == 0 and (String(p2_modes[p2_mode_idx]) == "GHOST" or (brains[1] != null and brains[1].mode == 5)):
 		_label_ghost()
 
 func _exit_tree() -> void:

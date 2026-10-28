@@ -9,9 +9,11 @@ var queue: Array = []
 var plan: Array = []       # follow-up button masks pressed as the string connects
 var cool := 0
 var cancel_cool := 0
-const DIFF_NAMES := ["EASY", "NORM", "HARD", "HARDCODE", "GOD"]
-const DIFF_LEVELS := [0.32, 0.55, 0.78, 1.85, 2.85]
-const DIFF_CHIPS := ["EASY", "NORM", "HARD", "H.CODE", "GOD"]
+const DIFF_NAMES := ["EASY", "NORM", "HARD", "HARDCODE", "GOD", "TRAINED"]
+const DIFF_LEVELS := [0.32, 0.55, 0.78, 1.85, 2.85, -1.0]
+const DIFF_CHIPS := ["EASY", "NORM", "HARD", "H.CODE", "GOD", "TRAIN"]
+const GOD_INDEX := 4
+const TRAINED_LEVEL := -1.0
 
 static func clamp_diff(i: int) -> int:
 	return clampi(i, 0, DIFF_NAMES.size() - 1)
@@ -26,14 +28,21 @@ static func chip_for(i: int) -> String:
 	return String(DIFF_CHIPS[clamp_diff(i)])
 
 static func name_for_level(lv: float) -> String:
+	if is_trained(lv):
+		return "TRAINED"
 	var best := 0
 	var dist := 99.0
 	for i in range(DIFF_LEVELS.size()):
+		if is_trained(float(DIFF_LEVELS[i])):
+			continue
 		var d := absf(lv - float(DIFF_LEVELS[i]))
 		if d < dist:
 			dist = d
 			best = i
 	return name_for(best)
+
+static func is_trained(lv: float) -> bool:
+	return lv < 0.0
 
 var level := 0.55          # 0..1: reaction / aggression
 var showcase := false      # title-menu demo: throw specials, not just pokes
@@ -47,6 +56,11 @@ var ghost: StyleGhost = null
 var ghost_wait := 0
 var ghost_link := false
 var ghost_burst := false
+var ghost_prev := ""
+var ghost_pulse := false
+var ghost_air_n := 0
+var ghost_jc := false
+var ghost_last_sp := ""
 
 const POKES := ["5H", "5K", "2K", "5L", "2L", "2H"]
 
@@ -106,6 +120,7 @@ func normal_masks(slot: String) -> Array:
 		"2L": return [Inp.DOWN, Inp.DOWN | Inp.BL, Inp.DOWN]
 		"2K": return [Inp.DOWN, Inp.DOWN | Inp.BK, Inp.DOWN]
 		"2H": return [Inp.DOWN, Inp.DOWN | Inp.BH, Inp.DOWN]
+		"2M": return [Inp.DOWN, Inp.DOWN | Inp.BM, Inp.DOWN]
 	return [0]
 
 # ----------------------------------------------------------------------------------------------
@@ -151,16 +166,17 @@ func _best_poke(me: Fighter, opp: Fighter) -> String:
 	return String(ok[rng.randi() % ok.size()])
 
 func _god() -> bool:
-	return level >= 1.12
+	return mode == 5 or level >= 1.12
 
 ## Hardcode. Same walk, dash, jump, and charge as everyone else. Harder because the
 ## choices are earlier and meaner, not because a movement got turned off.
 func _brutal() -> bool:
-	return level >= 1.55
+	return mode == 5 or level >= 1.55
 
 ## GOD. Confirms every hit, spends meter, and does not hand the turn back.
+## Sparring (mode 5) fights at this pace. Its own difficulty chip is left alone.
 func _apex() -> bool:
-	return level >= 2.4
+	return mode == 5 or level >= 2.4
 
 ## 0 at the old versus pace, 1 when the CPU is trying to win.
 func _agg() -> float:
@@ -190,7 +206,7 @@ func next_input(me: Fighter, opp: Fighter, sim: MatchSim) -> int:
 		var cock := _answer_cocked_heavy(me, opp)
 		if cock >= 0:
 			return cock
-	if mode == 5:
+	if mode == 5 or is_trained(level):
 		var ghost_in := _ghost_input(me, opp, sim)
 		if ghost_in >= 0:
 			return ghost_in
@@ -592,11 +608,28 @@ func _start_attack(me: Fighter, opp: Fighter, f: int, best: String) -> int:
 func _followup(me: Fighter, opp: Fighter, dist: float, f: int) -> int:
 	if me.move == null:
 		return 0
+	if me.move_hit and mode == 5 and String(me.move["tier"]) == "normal":
+		var depth := maxi(opp.combo_hits, me.chain_depth)
+		if depth >= 8 and me.meter >= 1000:
+			var dump := ""
+			if depth >= 14 and me.meter >= 3000:
+				var fin := _pick_finisher(me)
+				if fin != "" and _ghost_kind(me, fin) != "teleport" and _ghost_kind(me, fin) != "grab":
+					dump = fin
+			if dump == "":
+				dump = _pick_super(me)
+			if dump == "" or _ghost_kind(me, dump) == "teleport" or _ghost_kind(me, dump) == "grab":
+				dump = _pick_special(me, dist, "close")
+			if dump != "":
+				ghost_last_sp = dump
+				plan.clear()
+				_push(macro(dump, f))
+				return 0
 	if me.move_hit and String(me.move["tier"]) == "style":
 		var since := me.move_tick - me.move_confirm
 		if since == Fighter.STYLE_FOLLOW_FROM + 2 and me.move.get("next") != null and rng.randf() < (1.0 if _apex() else (0.72 if showcase else lerpf(0.45, 0.94, _agg()))):
 			return Inp.STYLE
-		if since == Fighter.STYLE_FOLLOW_FROM + 4 and me.y > 0 and rng.randf() < 0.22:
+		if since == Fighter.STYLE_FOLLOW_FROM + 4 and me.y > 0 and mode != 5 and rng.randf() < 0.22:
 			return Inp.BL | Inp.BK
 		return 0
 	if me.move_hit and String(me.move["tier"]) == "normal":
@@ -626,9 +659,21 @@ func _followup(me: Fighter, opp: Fighter, dist: float, f: int) -> int:
 func _pick_special(me: Fighter, dist: float, where: String) -> String:
 	var cand := []
 	for m in me.def.specials:
-		if String(m["tier"]) != "regular" or bool(m["air_only"]):
+		if String(m["tier"]) != "regular":
+			continue
+		var air_only := bool(m.get("air_only", false))
+		if air_only and where != "air":
+			continue
+		if not air_only and where == "air":
+			if not bool(m.get("air", false)) and String(m.get("kind", "")) != "divekick":
+				continue
+		var cmd := String(m.get("command", ""))
+		if not _special_ready(me, cmd):
 			continue
 		var k := String(m["kind"])
+		# Sparring was living on teleport into an air grab. Those are off the autopilot.
+		if mode == 5 and (k == "teleport" or k == "grab"):
+			continue
 		var ok := false
 		match where:
 			"close":
@@ -638,106 +683,260 @@ func _pick_special(me: Fighter, dist: float, where: String) -> String:
 			"far":
 				ok = k == "projectile" or k == "teleport" or k == "buff"
 			"air":
-				ok = k == "divekick" or bool(m["air"]) or bool(m["air_only"])
+				ok = k == "divekick" or bool(m.get("air", false)) or air_only
 		if not ok:
 			continue
 		if where == "close" and (k == "strike" or k == "rising" or k == "grab") and not showcase \
 				and not me.would_hit(m, me.sim.fighters[1 - me.idx]):
 			continue
-		cand.append(String(m["command"]))
+		cand.append(cmd)
 	if cand.is_empty():
 		return ""
 	return cand[rng.randi() % cand.size()]
+
+func _ghost_kind(me: Fighter, cmd: String) -> String:
+	for m in me.def.specials:
+		if String(m.get("command", "")) == cmd:
+			return String(m.get("kind", ""))
+	return ""
+
+## Combo dump. Strike / rising / dash only — teleport is an approach, not an ender.
+func _ghost_pick(me: Fighter, where: String, allow_tp: bool) -> String:
+	var cand: Array = []
+	var reuse: Array = []
+	for m in me.def.specials:
+		if String(m["tier"]) != "regular":
+			continue
+		var air_only := bool(m.get("air_only", false))
+		if air_only and where != "air":
+			continue
+		if not air_only and where == "air":
+			if not bool(m.get("air", false)) and String(m.get("kind", "")) != "divekick":
+				continue
+		var cmd := String(m.get("command", ""))
+		if not _special_ready(me, cmd):
+			continue
+		var k := String(m["kind"])
+		if k == "teleport" and not allow_tp:
+			continue
+		var ok := false
+		match where:
+			"close":
+				ok = k == "strike" or k == "rising" or k == "dash" or k == "divekick"
+			"mid":
+				ok = k == "projectile" or k == "dash" or k == "strike"
+			"far":
+				ok = k == "projectile" or k == "dash" or (k == "teleport" and allow_tp)
+			"air":
+				ok = k == "divekick" or bool(m.get("air", false)) or air_only
+		if not ok:
+			continue
+		if cmd == ghost_last_sp:
+			reuse.append(cmd)
+			continue
+		cand.append(cmd)
+	if cand.is_empty():
+		cand = reuse
+	if cand.is_empty():
+		return ""
+	return String(cand[rng.randi() % cand.size()])
+
+func _ghost_fire(me: Fighter, cmd: String) -> int:
+	if cmd == "":
+		return -1
+	ghost_last_sp = cmd
+	_push(macro(cmd, me.facing))
+	if queue.size() > 0:
+		return int(queue.pop_front())
+	return 0
+
+func _ghost_bar(me: Fighter, need: int) -> bool:
+	if me.sim != null and me.sim.infinite_meter:
+		return true
+	return me.meter >= need
 
 func _pick_super(me: Fighter) -> String:
 	var cand := []
 	for m in me.def.specials:
 		var sk := String(m["kind"])
-		if String(m["tier"]) == "super" and me.meter >= 1000 and sk != "buff" and sk != "copy":
+		if not _ghost_bar(me, 1000):
+			break
+		if String(m["tier"]) == "super" and sk != "buff" and sk != "copy":
 			cand.append(String(m["command"]))
-		elif sk == "copy" and me.meter >= 1000 and me.def.id == me.form_base_id:
+		elif sk == "copy" and me.def.id == me.form_base_id:
 			cand.append(String(m["command"]))
 	if cand.is_empty():
 		return ""
 	return cand[rng.randi() % cand.size()]
 
-## -1 lets the normal CPU play this frame (not enough of a habit yet).
+## Human sparring partner. Long confirms, meter dumps, and it actually defends.
 func _ghost_input(me: Fighter, opp: Fighter, sim: MatchSim) -> int:
-	if ghost == null:
-		ghost = StyleGhost.for_fighter(me)
-	if ghost == null:
-		return -1
 	if queue.size() > 0:
 		return int(queue.pop_front())
 	if sim.phase != MatchSim.PH_FIGHT:
 		return 0
 	var st := me.state
+	var dist := absf(opp.px() - me.px())
 	if st != Fighter.S_HIT and st != Fighter.S_FALL:
 		ghost_burst = false
-	if st != Fighter.S_ATTACK:
-		ghost_link = false
 	if st == Fighter.S_HIT or st == Fighter.S_FALL:
-		if not ghost_burst and me.hit_tick == 4:
-			ghost_burst = true
-			var burst := ghost.pick(StyleGhost.situation(me, opp, Fighter.S_HIT), rng)
-			if burst == "surge" and me.surge_ready and me.meter >= 2000:
+		if not ghost_burst and me.hit_tick >= 4 and me.hit_tick <= 12 and me.combo_hits >= 3:
+			if me.surge_ready and _ghost_bar(me, 2000):
+				ghost_burst = true
 				return Inp.PARRY
+			if _ghost_bar(me, 1000):
+				ghost_burst = true
+				return Inp.DASH | Inp.BACKDASH
 		return 0
 	if st == Fighter.S_BLOCK:
 		return me.back_bit() | (Inp.DOWN if me.block_crouch else 0)
 	if st == Fighter.S_DOWN or st == Fighter.S_KO or st == Fighter.S_WIN or st == Fighter.S_INTRO:
 		return 0
-	if st == Fighter.S_ATTACK:
-		return _ghost_cancel(me, opp)
-	if st == Fighter.S_CHARGE or st == Fighter.S_DASH or st == Fighter.S_BACKDASH or st == Fighter.S_RUN or st == Fighter.S_PREJUMP:
-		return 0
-	if ghost_wait > 0:
-		ghost_wait -= 1
-		if _threat(me, opp, sim, absf(opp.px() - me.px())) == 0:
-			return 0
-		ghost_wait = 0
+	# Confirms, air, and neutral belong to the god brain. The old script was one route:
+	# lights, teleport, jump, air grab.
+	if st == Fighter.S_ATTACK or st == Fighter.S_PREJUMP or st == Fighter.S_AIR or st == Fighter.S_AIR_DASH:
+		block_until = 0
+		return -1
+	if st == Fighter.S_DASH or st == Fighter.S_BACKDASH or st == Fighter.S_RUN or st == Fighter.S_CHARGE:
+		return -1
 	if st == Fighter.S_WAKE and me.state_tick < me.wake_invuln_frames:
 		return 0
-	if st == Fighter.S_AIR and me.state_tick % 12 != 0:
+	if not me.is_neutral() and st != Fighter.S_WAKE and st != Fighter.S_LAND:
 		return 0
-	if not me.is_neutral() and st != Fighter.S_WAKE and st != Fighter.S_AIR and st != Fighter.S_LAND:
-		return 0
-	var key := StyleGhost.situation(me, opp, st)
-	var reject: Array = []
-	for _try in range(4):
-		var act := ghost.pick(key, rng, reject)
-		if act == "":
-			break
-		if _passive_habit(act):
-			reject.append(act)
-			continue
-		if _queue_habit(me, opp, act):
-			if ghost_wait < 4:
-				ghost_wait = 4
-			if queue.size() > 0:
-				return int(queue.pop_front())
-			return 0
-		reject.append(act)
-	# No usable button yet. The normal CPU keeps fighting instead of standing there.
+	var guard := _ghost_guard(me, opp, sim, dist)
+	if guard >= 0:
+		return guard
 	return -1
 
-func _ghost_cancel(me: Fighter, opp: Fighter) -> int:
-	if me.move == null or not me.move_hit or ghost_link:
+func _ghost_threat(me: Fighter, opp: Fighter, sim: MatchSim, dist: float) -> int:
+	if opp.heavy_cocked:
 		return 0
-	ghost_link = true
-	var key := StyleGhost.situation(me, opp, Fighter.S_ATTACK)
-	var reject: Array = []
-	for _try in range(3):
-		var act := ghost.pick(key, rng, reject)
-		if act == "":
+	if opp.state == Fighter.S_ATTACK and opp.move != null and bool(opp.move.get("guard_break", false)):
+		return 0
+	if opp.state == Fighter.S_ATTACK and opp.move != null:
+		var mv: Dictionary = opp.move
+		if String(mv.get("kind", "")) == "parry":
 			return 0
-		if act.begins_with("n:") or act.begins_with("s:") or act == "style" or act == "throw":
-			if _queue_habit(me, opp, act):
-				if queue.size() > 0:
-					return int(queue.pop_front())
-				return 0
-		reject.append(act)
+		var s := int(mv["startup"])
+		var a := int(mv["active"])
+		if opp.move_tick < s + a:
+			if opp.y > 0 or bool(mv.get("air", false)):
+				return 3
+			return 2 if String(mv.get("level", "")) == "low" else 1
+	for p in sim.projs:
+		if int(p["owner"]) != me.idx:
+			var pdx := float(p["x"]) / 100.0 - me.px()
+			if absf(pdx) < 640.0 and signf(pdx) == signf(float(me.facing)):
+				return 1
+	if opp.y > 0 and dist < 420.0 and opp.vy < 0.0:
+		return 3
 	return 0
+
+func _ghost_guard(me: Fighter, opp: Fighter, sim: MatchSim, dist: float) -> int:
+	var thr := _ghost_threat(me, opp, sim, dist)
+	if thr == 0:
+		if sim.tick < block_until and me.can_guard():
+			return me.back_bit() | (Inp.DOWN if block_low else 0)
+		return -1
+	block_until = sim.tick + 14
+	block_low = thr == 2 and me.y <= 0
+	if not me.can_guard():
+		if me.is_neutral() or me.state == Fighter.S_LAND:
+			return me.back_bit() | Inp.DASH
+		return -1
+	var imminent := false
+	if opp.state == Fighter.S_ATTACK and opp.move != null:
+		imminent = opp.move_tick >= int(opp.move["startup"]) - 4
+	var can_parry := me.def.parry_move != null and me._parry_meter_ok()
+	if imminent and can_parry:
+		if thr != 2 and rng.randf() < 0.70:
+			return Inp.PARRY
+		if thr == 2 and rng.randf() < 0.32:
+			return Inp.PARRY
+	return me.back_bit() | (Inp.DOWN if block_low else 0)
+
+func _ghost_mash(me: Fighter, sim: MatchSim, hits: int) -> int:
+	var bits: Array = [Inp.BL, Inp.BL, Inp.DOWN | Inp.BL, Inp.BK, Inp.BM, Inp.BH, Inp.DOWN | Inp.BM]
+	var i := posmod(hits + me.chain_depth + int(sim.tick / 3), bits.size())
+	return _ghost_tap(int(bits[i]), sim.tick)
+
+func _ghost_string(me: Fighter, opp: Fighter, sim: MatchSim) -> int:
+	if me.move == null:
+		return 0
+	if me.y > 0:
+		return _ghost_air(me, opp, sim)
+	if me.move_blocked:
+		ghost_jc = false
+		return 0
+	var hits := maxi(opp.combo_hits, me.chain_depth)
+	var tier := String(me.move.get("tier", ""))
+	var kind := String(me.move.get("kind", ""))
+	var slot := String(me.move.get("slot", ""))
+	var launched := int(me.move.get("launch", 0)) > 800 or kind == "rising" or slot == "2M"
+	var hung := opp.state == Fighter.S_HIT or opp.state == Fighter.S_FALL or opp.juggle_open()
+	if not me.move_hit:
+		return _ghost_mash(me, sim, hits)
+	if tier == "super" or tier == "finisher":
+		if hits >= 20 and tier == "super":
+			var fin := _ghost_fire(me, _pick_finisher(me))
+			if fin >= 0:
+				return fin
+		return 0
+	if tier == "regular":
+		if hits >= 18:
+			var fin := _ghost_fire(me, _pick_finisher(me))
+			if fin >= 0:
+				return fin
+		var sup := _ghost_fire(me, _pick_super(me))
+		if sup >= 0:
+			return sup
+		return 0
+	if hits >= 20:
+		var fin2 := _ghost_fire(me, _pick_finisher(me))
+		if fin2 >= 0:
+			return fin2
+	if hits >= 14:
+		var ender := _ghost_fire(me, _ghost_pick(me, "close", false))
+		if ender >= 0:
+			return ender
+		var sup2 := _ghost_fire(me, _pick_super(me))
+		if sup2 >= 0:
+			return sup2
+	if hung and launched and hits >= 8 and hits < 12 and rng.randf() < 0.12:
+		return Inp.UP | me.fwd_bit()
+	if _ghost_bar(me, 9) and me.def.style_move != null and hits >= 6 and hits < 10 and rng.randf() < 0.16:
+		return Inp.STYLE
+	return _ghost_mash(me, sim, hits)
+
+func _ghost_air(me: Fighter, opp: Fighter, sim: MatchSim) -> int:
+	if me.air_actions >= Fighter.MAX_AIR_ACTIONS and me.state == Fighter.S_AIR:
+		return me.fwd_bit() if absf(opp.px() - me.px()) > 160.0 else 0
+	var hung := opp.state == Fighter.S_HIT or opp.state == Fighter.S_FALL or opp.juggle_open()
+	var hits := opp.combo_hits
+	if hung or absf(opp.px() - me.px()) < 320.0:
+		if hung and hits >= 10:
+			var air_sp := _ghost_fire(me, _ghost_pick(me, "air", false))
+			if air_sp >= 0 and _ghost_kind(me, ghost_last_sp) != "grab":
+				return air_sp
+		return Inp.BH | me.fwd_bit()
+	if not me.air_dash_used and absf(opp.px() - me.px()) > 260.0:
+		return Inp.DASH
+	return me.fwd_bit()
+
+func _ghost_dp(me: Fighter) -> String:
+	for m in me.def.specials:
+		if String(m.get("kind", "")) != "rising" or String(m.get("tier", "")) != "regular":
+			continue
+		var cmd := String(m.get("command", ""))
+		if _special_ready(me, cmd):
+			return cmd
+	return ""
+
+func _ghost_tap(bit: int, tick: int) -> int:
+	return bit if (tick % 2) == 0 else 0
+
+func _ghost_cancel(me: Fighter, opp: Fighter) -> int:
+	return _ghost_string(me, opp, me.sim)
 
 func _queue_habit(me: Fighter, opp: Fighter, act: String) -> bool:
 	var fw := me.fwd_bit()
@@ -826,9 +1025,10 @@ func _queue_habit(me: Fighter, opp: Fighter, act: String) -> bool:
 		_push(masks)
 		return true
 	if act.begins_with("s:"):
-		if not _special_ready(me, act.substr(2)):
+		var cmd := _resolve_special(me, act.substr(2))
+		if cmd == "":
 			return false
-		_push(macro(act.substr(2), f))
+		_push(macro(cmd, f))
 		return true
 	return false
 
@@ -923,6 +1123,24 @@ func _masks_for_normal(slot: String, me: Fighter, opp: Fighter) -> Array:
 		return [bk, bk | bit, bit]
 	return [bit]
 
+func _resolve_special(me: Fighter, cmd: String) -> String:
+	if _special_ready(me, cmd):
+		return cmd
+	var mot := ""
+	for i in cmd.length():
+		var c := cmd.substr(i, 1)
+		if c in "123456789":
+			mot += c
+		else:
+			break
+	if mot == "":
+		return ""
+	for m in me.def.specials:
+		var other := String(m.get("command", ""))
+		if other.begins_with(mot) and _special_ready(me, other):
+			return other
+	return ""
+
 func _special_ready(me: Fighter, cmd: String) -> bool:
 	var air := me.y > 0
 	for m in me.def.specials:
@@ -938,7 +1156,9 @@ func _special_ready(me: Fighter, cmd: String) -> bool:
 	return false
 
 func _pick_finisher(me: Fighter) -> String:
+	if not _ghost_bar(me, 3000):
+		return ""
 	for m in me.def.specials:
-		if String(m["tier"]) == "finisher" and me.meter >= 3000:
+		if String(m["tier"]) == "finisher":
 			return String(m["command"])
 	return ""

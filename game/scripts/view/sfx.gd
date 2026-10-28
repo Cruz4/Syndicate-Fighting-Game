@@ -28,6 +28,15 @@ var music_player: AudioStreamPlayer
 var rng := RandomNumberGenerator.new()
 var music_kind := ""
 var battle_i := -1
+## 0..1, smoothed off the music bus. Stages read these so lights hit with the track.
+var music_low := 0.0
+var music_mid := 0.0
+var music_high := 0.0
+var music_beat := 0.0
+var _music_peak := 0.12
+var _music_avg := 0.25
+var _beat_cd := 0.0
+var _spec_bus := -1
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -44,6 +53,74 @@ func _ready() -> void:
 	music_player.volume_db = Mix.music_db(-7.0)
 	music_player.finished.connect(_on_music_finished)
 	add_child(music_player)
+	_arm_music_bus()
+	add_to_group("music_tap")
+
+func _process(delta: float) -> void:
+	_tap_music(delta)
+
+func _arm_music_bus() -> void:
+	var idx := AudioServer.get_bus_index("Music")
+	if idx < 0:
+		idx = AudioServer.bus_count
+		AudioServer.add_bus(idx)
+		AudioServer.set_bus_name(idx, "Music")
+		AudioServer.set_bus_send(idx, "Master")
+	var has := false
+	for i in range(AudioServer.get_bus_effect_count(idx)):
+		if AudioServer.get_bus_effect(idx, i) is AudioEffectSpectrumAnalyzer:
+			has = true
+			break
+	if not has:
+		var spec := AudioEffectSpectrumAnalyzer.new()
+		spec.buffer_length = 0.12
+		spec.fft_size = AudioEffectSpectrumAnalyzer.FFT_SIZE_512
+		AudioServer.add_bus_effect(idx, spec)
+	_spec_bus = idx
+	if music_player != null:
+		music_player.bus = "Music"
+
+func _spectrum() -> AudioEffectSpectrumAnalyzerInstance:
+	if _spec_bus < 0:
+		return null
+	for i in range(AudioServer.get_bus_effect_count(_spec_bus)):
+		var inst: Object = AudioServer.get_bus_effect_instance(_spec_bus, i)
+		if inst is AudioEffectSpectrumAnalyzerInstance:
+			return inst
+	return null
+
+func _band_energy(inst: AudioEffectSpectrumAnalyzerInstance, lo: float, hi: float) -> float:
+	var v := inst.get_magnitude_for_frequency_range(lo, hi, AudioEffectSpectrumAnalyzerInstance.MAGNITUDE_MAX)
+	var m := maxf((v.x + v.y) * 0.5, 0.0000001)
+	return clampf((linear_to_db(m) + 48.0) / 34.0, 0.0, 1.0)
+
+func _follow(cur: float, target: float, delta: float) -> float:
+	var rate := 24.0 if target > cur else 5.5
+	return lerpf(cur, target, 1.0 - exp(-rate * delta))
+
+func _tap_music(delta: float) -> void:
+	var raw_l := 0.0
+	var raw_m := 0.0
+	var raw_h := 0.0
+	var inst := _spectrum()
+	if inst != null and music_player != null and music_player.playing:
+		raw_l = _band_energy(inst, 40.0, 140.0)
+		raw_m = _band_energy(inst, 180.0, 1400.0)
+		raw_h = _band_energy(inst, 1800.0, 7000.0)
+	var raw := maxf(raw_l, maxf(raw_m, raw_h))
+	_music_peak = maxf(raw, maxf(0.05, _music_peak * exp(-delta * 0.35)))
+	var n := 1.0 / _music_peak
+	music_low = _follow(music_low, clampf(raw_l * n, 0.0, 1.0), delta)
+	music_mid = _follow(music_mid, clampf(raw_m * n, 0.0, 1.0), delta)
+	music_high = _follow(music_high, clampf(raw_h * n, 0.0, 1.0), delta)
+	var nb := clampf(raw_l * n, 0.0, 1.0)
+	_music_avg = lerpf(_music_avg, nb, 1.0 - exp(-2.2 * delta))
+	_beat_cd = maxf(0.0, _beat_cd - delta)
+	if nb > _music_avg + 0.14 and nb > 0.42 and _beat_cd <= 0.0:
+		music_beat = 1.0
+		_beat_cd = 0.2
+	else:
+		music_beat = maxf(0.0, music_beat - delta * 3.6)
 
 func apply_music_mix() -> void:
 	if music_player:

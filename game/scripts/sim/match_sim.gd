@@ -25,6 +25,13 @@ var combo := [{"hits": 0, "dmg": 0}, {"hits": 0, "dmg": 0}]
 var round_winner := -1
 var match_winner := -1
 var rounds_to_win := 2
+var mode_kind := ""
+var mode_wave := 0
+var mode_hold := 0
+var mode_damage := 0
+var mode_goal := 0
+var mode_won := false
+var mode_cursor := 0
 var infinite_meter := false
 var infinite_time := false
 var training := false
@@ -87,6 +94,45 @@ func reset_positions() -> void:
 
 func add_event(e: Dictionary) -> void:
 	events.append(e)
+
+func _mode_clear() -> void:
+	if mode_won:
+		return
+	mode_won = true
+	phase = PH_OVER
+	phase_tick = 0
+	round_winner = 0
+	match_winner = 0
+	add_event({"type": "match_over", "winner": 0, "mode": mode_kind, "wave": mode_wave, "time": tick, "damage": mode_damage})
+
+func _mode_next_id() -> String:
+	var ids := FighterDef.roster_ids()
+	if ids.is_empty():
+		return fighters[1].def.id
+	var mine := String(fighters[0].def.id)
+	for _n in range(ids.size()):
+		mode_cursor = (mode_cursor + 1) % ids.size()
+		var fid := String(ids[mode_cursor])
+		if fid != mine:
+			return fid
+	return fighters[1].def.id
+
+func _mode_next() -> void:
+	mode_wave += 1
+	if mode_kind == "time" and mode_wave >= mode_goal:
+		_mode_clear()
+		return
+	var p: Fighter = fighters[0]
+	var keep := p.hp
+	var heal := int(p.locked_max_hp / 8)
+	var nxt := _mode_next_id()
+	var foe: Fighter = fighters[1]
+	foe.setup(FighterDef.load_by_id(nxt), 1, self)
+	foe.reset_round(420, -1)
+	foe.set_state(Fighter.S_IDLE)
+	p.hp = mini(p.locked_max_hp, keep + heal)
+	p.is_ko = false
+	add_event({"type": "mode_next", "wave": mode_wave, "name": foe.def.display, "heal": heal})
 
 func _emit_intro(idx: int) -> void:
 	if idx < 0 or idx >= fighters.size():
@@ -157,36 +203,49 @@ func _phase_logic() -> void:
 		PH_FIGHT:
 			if not infinite_time:
 				timer -= 1
-			var k0: bool = fighters[0].is_ko
-			var k1: bool = fighters[1].is_ko
-			var over := false
-			if k0 or k1:
-				over = true
-				if k0 and k1:
-					round_winner = -2
+			if mode_kind == "damage" and mode_goal > 0 and mode_damage >= mode_goal and not mode_won:
+				_mode_clear()
+			if not mode_won:
+				var chain := mode_kind == "survival" or mode_kind == "time" or mode_kind == "damage" or mode_kind == "super"
+				var k0: bool = fighters[0].is_ko
+				var k1: bool = fighters[1].is_ko
+				if chain and k1 and not k0:
+					mode_hold += 1
+					if mode_hold >= 36:
+						mode_hold = 0
+						_mode_next()
 				else:
-					round_winner = 1 if k0 else 0
-			elif timer <= 0 and not infinite_time:
-				over = true
-				var h0: int = fighters[0].hp
-				var h1: int = fighters[1].hp
-				round_winner = -2 if h0 == h1 else (0 if h0 > h1 else 1)
-			if over and not training:
-				phase = PH_KO
-				phase_tick = 0
-				var perfect := false
-				if round_winner >= 0:
-					perfect = fighters[round_winner].round_hurt <= 0
-				add_event({
-					"type": "ko", "winner": round_winner, "time_out": timer <= 0, "perfect": perfect,
-				})
-			elif over and training:
-				for f in fighters:
-					if f.is_ko:
-						f.hp = f.def.max_hp
-						f.is_ko = false
-						f.set_state(Fighter.S_WAKE)
-						f.invuln = 20
+					var over := false
+					if k0 or k1:
+						over = true
+						if k0 and k1:
+							round_winner = -2
+						else:
+							round_winner = 1 if k0 else 0
+					elif timer <= 0 and not infinite_time:
+						over = true
+						if mode_kind == "damage" or mode_kind == "super":
+							round_winner = 1
+						else:
+							var h0: int = fighters[0].hp
+							var h1: int = fighters[1].hp
+							round_winner = -2 if h0 == h1 else (0 if h0 > h1 else 1)
+					if over and not training:
+						phase = PH_KO
+						phase_tick = 0
+						var perfect := false
+						if round_winner >= 0:
+							perfect = fighters[round_winner].round_hurt <= 0
+						add_event({
+							"type": "ko", "winner": round_winner, "time_out": timer <= 0, "perfect": perfect,
+						})
+					elif over and training:
+						for f in fighters:
+							if f.is_ko:
+								f.hp = f.def.max_hp
+								f.is_ko = false
+								f.set_state(Fighter.S_WAKE)
+								f.invuln = 20
 		PH_KO:
 			if phase_tick == 70 and round_winner >= 0:
 				var w: Fighter = fighters[round_winner]
@@ -221,6 +280,8 @@ func _separate() -> void:
 	# A throw pins the victim in the hands. Do not shove them out to stance lockout.
 	if a.is_throw_hold() or b.is_throw_hold() or a.grab_hold > 0 or b.grab_hold > 0:
 		pass
+	elif a.body_bump > 0 or b.body_bump > 0:
+		pass
 	elif not (skip_states.has(a.state) or skip_states.has(b.state)):
 		if a.y < 140 * FP and b.y < 140 * FP:
 			var min_d := _pair_gap(a, b)
@@ -245,7 +306,8 @@ func _separate() -> void:
 		b.x = lim
 		cb = true
 	# If a wall clamp re-created overlap, push the free fighter out.
-	if not (a.is_throw_hold() or b.is_throw_hold() or a.grab_hold > 0 or b.grab_hold > 0) \
+	if a.body_bump <= 0 and b.body_bump <= 0 \
+			and not (a.is_throw_hold() or b.is_throw_hold() or a.grab_hold > 0 or b.grab_hold > 0) \
 			and not (skip_states.has(a.state) or skip_states.has(b.state)) and a.y < 140 * FP and b.y < 140 * FP:
 		var min2 := _pair_gap(a, b)
 		var dx2 := b.x - a.x
@@ -306,9 +368,49 @@ func _plant_strike(a: Fighter, d: Fighter) -> void:
 # ----------------------------------------------------------------------------------------------
 # Hit resolution
 # ----------------------------------------------------------------------------------------------
+func _is_chase(mv: Dictionary) -> bool:
+	return String(mv.get("kind", "")) == "chase" or String(mv.get("slot", "")) == "chase"
+
+func _chasing(f: Fighter) -> bool:
+	return f.state == Fighter.S_ATTACK and f.move != null and String(f.move.get("kind", "")) == "chase"
+
+func _chase_close(a: Fighter, b: Fighter) -> bool:
+	if absi(a.y - b.y) > int(150.0 * FP):
+		return false
+	var reach := int((a.push_half() + b.push_half() + 36.0) * float(FP))
+	return absi(a.x - b.x) <= reach
+
+## Two flights meet. Bodies cross, then they are thrown apart along the horizon.
+func _chase_bump(a: Fighter, b: Fighter) -> void:
+	var dirn := 1 if b.x >= a.x else -1
+	if absi(b.x - a.x) < 4 * FP:
+		dirn = a.facing if a.facing != 0 else 1
+	var mid := (a.x + b.x) / 2
+	var bite := int(34.0 * float(FP))
+	a.x = mid - dirn * bite
+	b.x = mid + dirn * bite
+	a.facing = dirn
+	b.facing = -dirn
+	var kick := 3600
+	a.vx = -dirn * kick
+	b.vx = dirn * kick
+	a.vy = 0
+	b.vy = 0
+	a.body_bump = 12
+	b.body_bump = 12
+	a.hitstop = 8
+	b.hitstop = 8
+	a.enter_clash(18, true)
+	b.enter_clash(18, true)
+	var hy := maxf(a.py(), b.py()) + 110.0
+	add_event({"type": "clash", "x": float(mid) / float(FP), "y": hy, "chase": true})
+
 func _resolve_hits() -> void:
 	var f0: Fighter = fighters[0]
 	var f1: Fighter = fighters[1]
+	if _chasing(f0) and _chasing(f1) and _chase_close(f0, f1):
+		_chase_bump(f0, f1)
+		return
 	if f0.hit_active() and f1.hit_active() and f0.move != null and f1.move != null:
 		var k0 := String(f0.move["kind"])
 		var k1 := String(f1.move["kind"])
@@ -318,11 +420,14 @@ func _resolve_hits() -> void:
 				or f1.attack_rect().intersects(f0.hurt_rect())):
 			f0.hit_done = true
 			f1.hit_done = true
-			f0.enter_clash(10)
-			f1.enter_clash(10)
-			f0.vx = -f0.facing * 820
-			f1.vx = -f1.facing * 820
-			add_event({"type": "clash", "x": (f0.px() + f1.px()) * 0.5, "y": maxf(f0.py(), f1.py()) + 90.0})
+			if k0 == "chase" or k1 == "chase":
+				_chase_bump(f0, f1)
+			else:
+				f0.enter_clash(10)
+				f1.enter_clash(10)
+				f0.vx = -f0.facing * 820
+				f1.vx = -f1.facing * 820
+				add_event({"type": "clash", "x": (f0.px() + f1.px()) * 0.5, "y": maxf(f0.py(), f1.py()) + 90.0})
 			return
 	var queue := []
 	for i in range(2):
@@ -408,6 +513,7 @@ func _apply_hit(a: Fighter, d: Fighter, mv: Dictionary, proj, pt: Vector2 = Vect
 		var pay := 600 if perfect else 250
 		pay = int(round(float(pay) * d._kitf("parry_meter")))
 		grant_meter(d, pay)
+		d.stat_parries += 1
 		if not is_proj:
 			a.hit_done = true
 			a.enter_hit(48 if perfect else 34, false, "parry_stun")
@@ -455,8 +561,9 @@ func _apply_hit(a: Fighter, d: Fighter, mv: Dictionary, proj, pt: Vector2 = Vect
 			a.move_hit = true
 			a.move_blocked = true
 			a.move_confirm = a.move_tick
-		grant_meter(a, int(round(float(10 + int(mv["dmg"]) / 3) * a._kitf("block_meter"))))
-		grant_meter(d, 6)
+		if not _is_chase(mv):
+			grant_meter(a, int(round(float(10 + int(mv["dmg"]) / 3) * a._kitf("block_meter"))))
+			grant_meter(d, 6)
 		add_event({"type": "block", "x": hx, "y": hy, "idx": d.idx, "heavy": bool(mv["heavy"]) or tier != "normal",
 			"feel": _hit_feel(mv)})
 		return
@@ -477,6 +584,17 @@ func _apply_hit(a: Fighter, d: Fighter, mv: Dictionary, proj, pt: Vector2 = Vect
 	var last_strike := strikes <= 1 or a.strike_landed >= strikes
 	d.hp -= dmg_i
 	d.round_hurt += dmg_i
+	a.stat_dealt += dmg_i
+	d.stat_taken += dmg_i
+	if a.idx == 0:
+		mode_damage += dmg_i
+	if a.combo_hits + 1 > a.stat_best_combo:
+		a.stat_best_combo = a.combo_hits + 1
+	var show_tier := String(mv.get("tier", ""))
+	if show_tier == "super" or show_tier == "finisher" or show_tier == "screen":
+		a.stat_supers += 1
+		if a.idx == 0 and mode_kind == "super":
+			_mode_clear()
 	if d.hp <= 0:
 		d.hp = 0
 		d.is_ko = true
@@ -493,9 +611,12 @@ func _apply_hit(a: Fighter, d: Fighter, mv: Dictionary, proj, pt: Vector2 = Vect
 	if not is_proj:
 		a.move_hit = true
 		a.move_confirm = a.move_tick
-	if tier == "normal" or tier == "regular" or tier == "style":
-		grant_meter(a, dmg_i * 3 + 8)
-	grant_meter(d, dmg_i * 3 / 2)
+	if not _is_chase(mv):
+		# Style (R) spends meter to use — landing it must not refill the bar.
+		if tier != "style":
+			grant_meter(a, dmg_i * 3 / 2)
+		if tier == "normal" or tier == "regular" or tier == "style":
+			grant_meter(d, dmg_i * 3 + 8)
 	combo[a.idx]["hits"] += 1
 	combo[a.idx]["dmg"] += dmg_i
 
@@ -563,6 +684,10 @@ func _apply_hit(a: Fighter, d: Fighter, mv: Dictionary, proj, pt: Vector2 = Vect
 		elif broke and aim > 0:
 			vy = 1320
 			vxk = 1100
+		if String(mv.get("kind", "")) == "ripple":
+			var away := _ripple_away(a, d)
+			vxk = away.x
+			vy = away.y
 		d.enter_fall(vy, vxk)
 	else:
 		# a jump-in on a grounded target gets extra stun so the landing normal links (j.H > 5L)
@@ -593,6 +718,20 @@ func _apply_hit(a: Fighter, d: Fighter, mv: Dictionary, proj, pt: Vector2 = Vect
 		"guard_break": broke, "aim": aim})
 	if d.is_ko:
 		_emit_ko_hit(a, d, hx, hy, tier)
+
+## Away from the attacker, along the line between the two bodies. Right of them flies right.
+## Above them flies up that angle. A side hit still gets enough lift to leave the floor.
+func _ripple_away(a: Fighter, d: Fighter) -> Vector2i:
+	var ac := a.hurt_rect().get_center()
+	var dc := d.hurt_rect().get_center()
+	var dir := Vector2(dc.x - ac.x, dc.y - ac.y)
+	if dir.length() < 12.0:
+		dir = Vector2(float(a.facing), 0.85)
+	if dir.y < absf(dir.x) * 0.85:
+		dir.y = absf(dir.x) * 0.85
+	dir = dir.normalized()
+	return Vector2i(int(dir.x * float(Fighter.RIPPLE_SPEED)), int(dir.y * float(Fighter.RIPPLE_SPEED)))
+
 
 func _emit_ko_hit(a: Fighter, d: Fighter, hx: float, hy: float, tier: String) -> void:
 	add_event({
@@ -725,8 +864,8 @@ func _step_projectiles() -> void:
 
 func _hit_feel(mv: Dictionary) -> String:
 	var tier := String(mv.get("tier", "normal"))
-	if tier == "super" or tier == "finisher":
-		return tier
+	if tier == "super" or tier == "finisher" or tier == "screen":
+		return "finisher" if tier == "screen" else tier
 	if tier == "regular" or tier == "style":
 		return "special"
 	var slot := String(mv.get("slot", mv.get("name", "")))

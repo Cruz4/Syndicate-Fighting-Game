@@ -11,10 +11,15 @@ const HINTS := ["W", "S", "A", "D", "J", "K", "L", ";", "U", "I", "O", "P", "Shi
 signal remap_closed
 signal menu_action(act: String, player: int)
 
+## menu_action source: the joy device id that fired it, or SRC_KEYS for keyboard / touch / mouse.
+## Read `last_src` inside a menu_action handler to know WHICH remote pressed it.
+const SRC_KEYS := -2
+
 var overlay: TouchOverlay
 var mapper: RemapPrompt
 var known: Array = []            # connected joy device ids
 var assigned := [-1, -1]         # player -> joy device, -1 = none
+var manual_sides := false        # select screen: a remote joins a side only when it pushes left or right
 var toast := ""
 var toast_t := 0.0
 var last_menu := {}              # action -> last tick we fired it (debounce)
@@ -23,8 +28,11 @@ var force_touch := false         # F9 on desktop; phones always get the overlay 
 var pad_enabled := true          # fight sampling; Start / menu buttons stay live
 var hold_pause := false          # pause menu is open — remapper must not unpause
 var joy_held := {}               # "dev:btn" -> was pressed last poll
+var second_hits := {}            # device -> presses that were not an echo of P1
 var pad_snapshot: Array = []     # joy events parked while controller is off
 var reclaim_clock := 0.0
+var last_src := SRC_KEYS         # device behind the menu_action being emitted right now
+var last_pad := -1               # last joy device that pressed a button (who drove the menus)
 
 func _ready() -> void:
 	layer = 80
@@ -74,9 +82,10 @@ func _notification(what: int) -> void:
 func _input(ev: InputEvent) -> void:
 	BindLabels.notice(ev)
 	if ev is InputEventJoypadButton and ev.pressed:
-		_claim_from_event(int(ev.device))
+		last_pad = int(ev.device)
+		_claim_from_event(int(ev.device), ev)
 	elif ev is InputEventJoypadMotion and absf(ev.axis_value) > 0.55:
-		_claim_from_event(int(ev.device))
+		_claim_from_event(int(ev.device), ev)
 
 func _unhandled_input(ev: InputEvent) -> void:
 	if mapper.visible:
@@ -102,7 +111,9 @@ func _unhandled_input(ev: InputEvent) -> void:
 			get_viewport().set_input_as_handled()
 			return
 	elif ev is InputEventJoypadButton and ev.pressed and ev.button_index == JOY_BUTTON_BACK:
-		_fire_raw("tab", _player_of(ev.device))
+		var who_tab := _player_of(ev.device)
+		if who_tab >= 0:
+			_fire_raw("tab", who_tab, false, int(ev.device))
 		get_viewport().set_input_as_handled()
 
 func _menu_poll() -> void:
@@ -116,6 +127,8 @@ func _menu_poll() -> void:
 		_hold_dir(pre + "down", "down", p)
 	for d in Input.get_connected_joypads():
 		var who := _player_of(d)
+		if who < 0:
+			continue
 		var prof := PadProfile.of_device(d)
 		_joy_edge(d, prof.start_button, "start", who)
 		_joy_edge(d, prof.confirm_button, "confirm", who)
@@ -131,7 +144,7 @@ func _joy_edge(device: int, button: int, act: String, who: int) -> void:
 	var was := bool(joy_held.get(key, false))
 	joy_held[key] = on
 	if on and not was:
-		_fire_raw(act, who)
+		_fire_raw(act, who, false, device)
 
 func _fire_edge(action: String, act: String, p: int) -> void:
 	if not InputMap.has_action(action):
@@ -144,24 +157,54 @@ func _hold_dir(action: String, act: String, p: int) -> void:
 		return
 	var key := "%s:%d" % [act, p]
 	var now := Time.get_ticks_msec()
-	if Input.is_action_pressed(action):
+	var dev := int(assigned[p]) if p >= 0 and p < assigned.size() else -1
+	if dev < 0:
+		var solo := p == 0 and not manual_sides and int(assigned[1]) < 0 and Input.get_connected_joypads().size() <= 1
+		dev = -1 if solo else Inp.PAD_NONE
+	# First nudge fires immediately. A short release latch is what stops the skip,
+	# not a big delay on the press itself.
+	var by_key := Inp._key_down(p + 1, act)
+	var on := by_key or Inp.pad_dir(dev, act, 0.5)
+	var src := SRC_KEYS if by_key else dev
+	if on:
 		if not dir_hold.has(key):
-			dir_hold[key] = [now, now]
-			_fire_raw(act, p, true)
-		elif now - int(dir_hold[key][0]) > 280 and now - int(dir_hold[key][1]) > 140:
-			dir_hold[key][1] = now
-			_fire_raw(act, p, true)
-	else:
-		dir_hold.erase(key)
+			# [first, last, release_at] — release_at stays 0 while held
+			dir_hold[key] = [now, now, 0]
+			_fire_raw(act, p, false, src)
+		else:
+			dir_hold[key][2] = 0
+			if now - int(dir_hold[key][0]) > 240 and now - int(dir_hold[key][1]) > 90:
+				dir_hold[key][1] = now
+				_fire_raw(act, p, true, src)
+	elif dir_hold.has(key):
+		# Stick axes chatter across the deadzone. Wait before treating it as a new press.
+		if int(dir_hold[key][2]) == 0:
+			dir_hold[key][2] = now
+		elif now - int(dir_hold[key][2]) > 45:
+			dir_hold.erase(key)
 
-func _fire_raw(act: String, p: int, repeat := false) -> void:
+func _fire_raw(act: String, p: int, repeat := false, src := SRC_KEYS) -> void:
 	var key := "%s:%d" % [act, p]
 	var now := Time.get_ticks_msec()
-	var gap := 80 if repeat else 180
+	var gap := 85 if repeat else 70
 	if int(last_menu.get(key, 0)) + gap > now:
 		return
+	# One stick nudge must not move the cursor twice when both seats somehow hear it.
+	# With manual sides every seat is pinned to its own device, so two people pushing
+	# the same way at the same moment are two real presses, not an echo.
+	var shared := "nav:%s" % act
+	if act in ["up", "down", "left", "right"] and not manual_sides:
+		if int(last_menu.get(shared, 0)) + 55 > now:
+			return
+		last_menu[shared] = now
 	last_menu[key] = now
+	emit_menu(act, p, src)
+
+## Every menu_action goes through here so `last_src` names the device that pressed it.
+func emit_menu(act: String, p: int, src := SRC_KEYS) -> void:
+	last_src = src
 	menu_action.emit(act, p)
+	last_src = SRC_KEYS
 
 func _on_joy(device: int, connected: bool) -> void:
 	if connected:
@@ -183,6 +226,7 @@ func _on_joy(device: int, connected: bool) -> void:
 		for p in range(2):
 			if assigned[p] == device:
 				assigned[p] = -1
+		second_hits.erase(device)
 		_scan(false)
 		_toast("Controller disconnected")
 		_save()
@@ -192,15 +236,27 @@ func _scan(silent: bool) -> void:
 	for p in range(2):
 		if assigned[p] >= 0 and not known.has(assigned[p]):
 			assigned[p] = -1
-	# One remote often appears as two Godot ids (XInput + DirectInput).
-	# Never auto-seat that twin as P2 — it pins P1 to a dead id after a menu hop.
-	_collapse_duplicate_pads()
-	if assigned[0] < 0:
-		for d in known:
-			if int(d) != int(assigned[1]):
-				assigned[0] = int(d)
+	if assigned[0] >= 0 and assigned[0] == assigned[1]:
+		assigned[1] = -1
+	# On the select screen each person pushes their own remote left or right.
+	# Auto-seating here is what made one stick take the other character.
+	if not manual_sides:
+		if assigned[0] < 0:
+			for d in known:
+				if int(d) != int(assigned[1]):
+					assigned[0] = int(d)
+					break
+		if assigned[1] < 0 and assigned[0] >= 0:
+			for d in known:
+				var id := int(d)
+				if id == int(assigned[0]):
+					continue
+				assigned[1] = id
+				if not silent:
+					_toast(_hello(PadProfile.of_device(id), 1))
 				break
-	_flush_held()
+	if not manual_sides:
+		_flush_held()
 	_apply_assigned()
 	heal_pads()
 	if overlay:
@@ -226,26 +282,6 @@ func _same_physical(a: int, b: int) -> bool:
 	var nb := Input.get_joy_name(b).to_lower()
 	return na != "" and na == nb
 
-func _collapse_duplicate_pads() -> void:
-	if assigned[0] >= 0 and assigned[1] >= 0 and _same_physical(int(assigned[0]), int(assigned[1])):
-		assigned[1] = -1
-	if assigned[0] < 0 or known.size() < 2:
-		return
-	# If only twins are plugged in, keep a single seat.
-	var distinct := 0
-	var seen: Array = []
-	for d in known:
-		var twin := false
-		for s in seen:
-			if _same_physical(int(d), int(s)):
-				twin = true
-				break
-		if not twin:
-			seen.append(int(d))
-			distinct += 1
-	if distinct <= 1 and assigned[1] >= 0:
-		assigned[1] = -1
-
 func _assignment_stale() -> bool:
 	var pads := Input.get_connected_joypads()
 	if pads.is_empty():
@@ -254,14 +290,44 @@ func _assignment_stale() -> bool:
 		return true
 	if assigned[1] >= 0 and not pads.has(assigned[1]):
 		return true
+	if manual_sides:
+		return false
 	if assigned[0] < 0:
 		return true
-	if assigned[0] >= 0 and assigned[1] >= 0 and _same_physical(int(assigned[0]), int(assigned[1])):
+	if int(assigned[1]) < 0 and pads.size() >= 2:
 		return true
 	return false
 
-func _claim_from_event(device: int) -> void:
-	if device < 0:
+func begin_side_pick() -> void:
+	manual_sides = true
+	assigned[0] = -1
+	assigned[1] = -1
+	_apply_assigned()
+
+func claim_side(device: int, side: int) -> bool:
+	if device < 0 or side < 0 or side > 1:
+		return false
+	manual_sides = true
+	for p in range(2):
+		if int(assigned[p]) == device and p != side:
+			assigned[p] = -1
+	if int(assigned[side]) >= 0 and int(assigned[side]) != device:
+		return false
+	assigned[side] = device
+	_apply_assigned()
+	var now := Time.get_ticks_msec()
+	for act in ["left", "right", "up", "down"]:
+		dir_hold["%s:%d" % [act, side]] = [now, now, 0]
+	return true
+
+func release_side(side: int) -> void:
+	if side < 0 or side > 1:
+		return
+	assigned[side] = -1
+	_apply_assigned()
+
+func _claim_from_event(device: int, ev: InputEvent = null) -> void:
+	if device < 0 or manual_sides:
 		return
 	if not known.has(device):
 		known = Input.get_connected_joypads()
@@ -271,35 +337,64 @@ func _claim_from_event(device: int) -> void:
 		return
 	if assigned[0] == device or assigned[1] == device:
 		return
-	if _same_physical(int(assigned[0]), device):
-		# Twin id of the same remote. Keep P1 listening on every device.
-		_apply_assigned()
+	if assigned[1] >= 0:
 		return
-	if assigned[1] < 0:
-		assigned[1] = device
-		_apply_assigned()
-		_save()
+	# Same product name can be a second person's remote, or one remote seen
+	# twice by Windows. An echo is the same control already held on P1.
+	# A real second remote has to be played twice before it takes the seat.
+	if _same_physical(int(assigned[0]), device):
+		if _echo_of(int(assigned[0]), ev):
+			return
+		var hits := int(second_hits.get(device, 0)) + 1
+		second_hits[device] = hits
+		if hits < 2:
+			return
+	assigned[1] = device
+	_apply_assigned()
+	_save()
+	_toast(_hello(PadProfile.of_device(device), 1))
+
+func _echo_of(other: int, ev: InputEvent) -> bool:
+	if other < 0 or ev == null:
+		return false
+	if ev is InputEventJoypadButton:
+		return Input.is_joy_button_pressed(other, ev.button_index)
+	if ev is InputEventJoypadMotion:
+		var v := Input.get_joy_axis(other, ev.axis)
+		return absf(v) > 0.5 and signf(v) == signf(ev.axis_value)
+	return false
 
 func _player_of(device: int) -> int:
-	if assigned[1] == device:
+	if int(assigned[1]) >= 0 and device == int(assigned[1]):
 		return 1
-	return 0
+	if int(assigned[0]) >= 0 and device == int(assigned[0]):
+		return 0
+	# Nobody seated: any remote may drive the menus as P1. The select screen's side pick
+	# (manual_sides) seats remotes itself, so an unseated remote there drives nothing.
+	if int(assigned[0]) < 0 and int(assigned[1]) < 0 and not manual_sides:
+		return 0
+	return -1
 
 func _apply_assigned() -> void:
 	# One pad: P1 listens on every device so a stale assigned id cannot eat the stick.
-	# Two pads: pin each action set so P1 and P2 do not steal each other.
+	# Two pads: pin each player to one device. P1 must not use "all devices" or the
+	# second Parsec remote moves both fighters. An empty P2 listens to nobody,
+	# not to device 1, which is the other person's remote.
 	BindLabels.devices[0] = assigned[0]
 	BindLabels.devices[1] = assigned[1]
 	if not pad_enabled:
 		return
-	var two: bool = int(assigned[0]) >= 0 and int(assigned[1]) >= 0
+	var pads := Input.get_connected_joypads()
 	for p in range(2):
-		var want: int = -1
-		if p == 0:
-			want = int(assigned[0]) if two else -1
-		else:
-			want = int(assigned[1]) if int(assigned[1]) >= 0 else 1
+		var want := Inp.PAD_NONE
+		if int(assigned[p]) >= 0:
+			want = int(assigned[p])
+		elif p == 0 and not manual_sides and int(assigned[1]) < 0 and pads.size() <= 1:
+			# Lone pad, nobody on P2: P1 hears every slot. If P2 owns the only pad
+			# (keyboard P1), P1 must not hear it or P2 would drive both fighters.
+			want = -1
 		Inp.set_pad_device(p, want)
+		Inp.add_switch_remote(p, want)
 
 func heal_pads() -> void:
 	# Saved maps from before backdash / a dead joy id can strip every pad event.
@@ -310,6 +405,8 @@ func heal_pads() -> void:
 		return
 	var dirty := false
 	for p in range(2):
+		if manual_sides and int(assigned[p]) < 0:
+			continue
 		if p == 1 and int(assigned[1]) < 0:
 			continue
 		if Inp.action_has_joy("p%d_l" % (p + 1)) and Inp.action_has_joy("p%d_backdash" % (p + 1)) \
@@ -317,9 +414,9 @@ func heal_pads() -> void:
 			continue
 		var dev := -1
 		if p == 0:
-			dev = -1
+			dev = int(assigned[0]) if int(assigned[0]) >= 0 and int(assigned[1]) >= 0 else -1
 		else:
-			dev = int(assigned[1]) if int(assigned[1]) >= 0 else 1
+			dev = int(assigned[1]) if int(assigned[1]) >= 0 else Inp.PAD_NONE
 		Inp.apply_pad(p, dev)
 		dirty = true
 	_apply_assigned()
@@ -332,8 +429,8 @@ func apply_pad_enabled() -> void:
 		if not pad_snapshot.is_empty():
 			_restore_pad_snapshot()
 		else:
-			Inp.apply_pad(0, assigned[0] if assigned[0] >= 0 else -1)
-			Inp.apply_pad(1, assigned[1] if assigned[1] >= 0 else 1)
+			Inp.apply_pad(0, assigned[0] if assigned[0] >= 0 and assigned[1] >= 0 else -1)
+			Inp.apply_pad(1, assigned[1] if assigned[1] >= 0 else Inp.PAD_NONE)
 		_apply_assigned()
 		_toast("Controller  ON")
 	else:
@@ -561,22 +658,50 @@ class TouchOverlay extends Control:
 			return false
 		return true
 
+	func _edge() -> Vector2:
+		# Phones steal taps along the bottom and the right edge (gesture bar, camera).
+		var right := 0.0
+		var bottom := 0.0
+		var phone := OS.has_feature("mobile") or OS.has_feature("android") or OS.has_feature("ios")
+		if phone:
+			right = 72.0
+			bottom = 120.0
+			var safe := DisplayServer.get_display_safe_area()
+			var screen := DisplayServer.screen_get_size()
+			var win := get_window().size if get_window() != null else screen
+			if screen.x > 0 and screen.y > 0 and win.x > 0 and win.y > 0 and size.x > 0.0 and size.y > 0.0:
+				var inset_r := float(screen.x - safe.position.x - safe.size.x)
+				var inset_b := float(screen.y - safe.position.y - safe.size.y)
+				right = maxf(right, inset_r * (size.x / float(win.x)) + 16.0)
+				bottom = maxf(bottom, inset_b * (size.y / float(win.y)) + 24.0)
+		return Vector2(right, bottom)
+
+	func _fight_live() -> bool:
+		if hub == null:
+			return false
+		var main := hub.get_parent()
+		if main == null:
+			return false
+		var fight = main.get("fight")
+		return fight != null and is_instance_valid(fight)
+
 	func _layout() -> Dictionary:
 		var s := size
+		var edge := _edge()
 		var m := 36.0
-		var r := 52.0
-		var stick := Vector2(m + 150.0, s.y - m - 150.0)
-		var ax := s.x - m - r
-		var ay := s.y - m - r
+		var r := 58.0
+		var stick := Vector2(m + 170.0, s.y - edge.y - m - 170.0)
+		var ax := s.x - edge.x - m - r
+		var ay := s.y - edge.y - m - r
 		return {
 			"stick": stick,
-			"l": Vector2(ax - 250, ay - 70), "m": Vector2(ax - 130, ay - 150),
-			"h": Vector2(ax, ay - 70), "k": Vector2(ax - 130, ay + 20),
-			"dash": Vector2(ax - 370, ay + 20), "parry": Vector2(ax - 370, ay - 90),
-			"backdash": Vector2(ax - 490, ay - 90),
-			"style": Vector2(ax - 250, ay - 190), "charge": Vector2(m + 150.0, s.y - m - 330.0),
-			"start": Vector2(s.x * 0.5 + 80, s.y - m - 36),
-			"back": Vector2(s.x * 0.5 - 80, s.y - m - 36),
+			"l": Vector2(ax - 250, ay - 80), "m": Vector2(ax - 130, ay - 170),
+			"h": Vector2(ax, ay - 80), "k": Vector2(ax - 130, ay + 10),
+			"dash": Vector2(ax - 390, ay + 10), "parry": Vector2(ax - 390, ay - 110),
+			"backdash": Vector2(ax - 510, ay - 110),
+			"style": Vector2(ax - 250, ay - 230), "charge": Vector2(m + 170.0, s.y - edge.y - m - 360.0),
+			"start": Vector2(s.x * 0.5 + 110, s.y - edge.y - m - 48),
+			"back": Vector2(s.x * 0.5 - 110, s.y - edge.y - m - 48),
 			"r": r,
 		}
 
@@ -627,31 +752,32 @@ class TouchOverlay extends Control:
 		if pos.distance_to(L["stick"]) < 150.0:
 			return true
 		for k in ["l", "m", "h", "k", "dash", "parry", "style", "charge", "backdash"]:
-			if pos.distance_to(L[k]) < 60.0:
+			if pos.distance_to(L[k]) < 78.0:
 				return true
-		return pos.distance_to(L["start"]) < 80.0 or pos.distance_to(L["back"]) < 80.0
+		return pos.distance_to(L["start"]) < 96.0 or pos.distance_to(L["back"]) < 96.0
 
 	func _input(ev: InputEvent) -> void:
 		if not wanted() or (hub != null and hub.mapper.visible):
 			return
+		var at := Pointer.pos(self, ev)
 		if ev is InputEventScreenTouch:
 			if ev.pressed:
-				if not _hit_any(ev.position):
+				if not _hit_any(at):
 					return
-				_down(ev.index, ev.position)
+				_down(ev.index, at)
 			else:
 				_up(ev.index)
 			get_viewport().set_input_as_handled()
 		elif ev is InputEventScreenDrag:
 			if ev.index != stick_id and not held.has(ev.index):
 				return
-			_drag(ev.index, ev.position)
+			_drag(ev.index, at)
 			get_viewport().set_input_as_handled()
 		elif ev is InputEventMouseButton and ev.button_index == MOUSE_BUTTON_LEFT:
 			if ev.pressed:
-				if not _hit_any(ev.position):
+				if not _hit_any(at):
 					return
-				_down(0, ev.position)
+				_down(0, at)
 			else:
 				_up(0)
 			get_viewport().set_input_as_handled()
@@ -670,17 +796,20 @@ class TouchOverlay extends Control:
 			["dash", "p1_dash"], ["parry", "p1_parry"], ["style", "p1_style"], ["charge", "p1_charge"],
 			["backdash", "p1_backdash"]]
 		for h in hits:
-			if pos.distance_to(L[h[0]]) < 60.0:
+			if pos.distance_to(L[h[0]]) < 78.0:
 				_press(String(h[1]), true)
 				held[id] = h[1]
+				# Menus move with the stick. A face button is the confirm those screens were missing.
+				if not _fight_live() and hub != null and str(h[0]) in ["l", "m", "h", "k"]:
+					hub.emit_menu("confirm", 0)
 				return
-		if pos.distance_to(L["start"]) < 80.0:
+		if pos.distance_to(L["start"]) < 96.0:
 			if hub != null:
-				hub.menu_action.emit("start", 0)
+				hub.emit_menu("start", 0)
 			return
-		if pos.distance_to(L["back"]) < 80.0:
+		if pos.distance_to(L["back"]) < 96.0:
 			if hub != null:
-				hub.menu_action.emit("back", 0)
+				hub.emit_menu("back", 0)
 
 	func _drag(id: int, pos: Vector2) -> void:
 		if id == stick_id:
@@ -779,7 +908,7 @@ class RemapPrompt extends Control:
 		if Time.get_ticks_msec() < skip_until:
 			return
 		if ev is InputEventScreenTouch and ev.pressed:
-			if _tap_chips(ev.position):
+			if _tap_chips(Pointer.pos(self, ev)):
 				return
 		elif ev is InputEventMouseButton and ev.pressed and ev.button_index == MOUSE_BUTTON_LEFT:
 			if _tap_chips(ev.position):

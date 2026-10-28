@@ -6,6 +6,7 @@ extends Control
 ## Sealed fighters: type UNLOCK. Session or kept, from that page.
 
 const Mix := preload("res://scripts/view/audio_mix.gd")
+const Stats := preload("res://scripts/stats_book.gd")
 const MoveSheet := preload("res://scripts/view/move_sheet.gd")
 const PlayAccess := preload("res://scripts/play_access.gd")
 
@@ -15,17 +16,21 @@ const VERSION := "v0.0.2"
 const W := 1920.0
 const H := 1080.0
 const MENU_ROW := 56.0
-const ITEMS := ["ARCADE", "VERSUS", "TRAINING", "ONLINE", "MOVE LIST", "SETTINGS", "QUIT"]
-const TAGS := ["SOLO", "LOCAL", "LAB", "NET", "KIT", "SYSTEM", "EXIT"]
+const ITEMS := ["ARCADE", "VERSUS", "TRAINING", "CHALLENGE", "SURVIVAL", "ONLINE", "MOVE LIST", "SETTINGS", "QUIT"]
+const TAGS := ["SOLO", "LOCAL", "LAB", "CLOCK", "ENDLESS", "NET", "KIT", "SYSTEM", "EXIT"]
 const ROW_X := 96.0
-const ROW_Y := 456.0
+const ROW_Y := 436.0
 const ROW_W := 820.0
 const ROW_H := 48.0
-const ROW_GAP := 54.0
+const ROW_GAP := 50.0
 const SHEAR := -0.16
-const MODES := ["arcade", "versus", "training", "online", "moves", "settings", "quit"]
+const MODES := ["arcade", "versus", "training", "challenge", "survival", "online", "moves", "settings", "quit"]
+const CHALLENGE_I := 3
+const ONLINE_I := 5
+const MOVES_I := 6
+const SETTINGS_I := 7
 const ON_ITEMS := ["HOST PUBLIC MATCH", "HOST LAN MATCH", "COPY JOIN LINK", "REMOTE PLAY  (STREAM)", "JOIN WITH LINK", "STOP HOST", "BACK"]
-const SET_ITEMS := ["AUDIO", "GRAPHICS", "CONTROLS", "MOVE LIST", "PROMPTS", "BUTTON OVERHEAD", "ONLINE", "FORGED FIGHTERS", "HUD", "BACK"]
+const SET_ITEMS := ["AUDIO", "GRAPHICS", "CONTROLS", "MOVE LIST", "PROMPTS", "BUTTON OVERHEAD", "ONLINE", "FORGED FIGHTERS", "HUD", "GAME SPEED", "GRAVITY", "RECORDS", "BACK"]
 const GFX_VIS := 9
 const SOUND := ["MASTER", "MUSIC", "VOICES", "FX"]
 const SOUND_KEY := ["master", "music", "voices", "fx"]
@@ -145,7 +150,7 @@ func handle_menu(act: String, player: int) -> void:
 		_nav_list(act, ON_ITEMS.size(), func(): _pick_online())
 		if act == "back":
 			page = "root"
-			cursor = 3
+			cursor = ONLINE_I
 			_blip()
 		queue_redraw()
 		return
@@ -153,7 +158,7 @@ func handle_menu(act: String, player: int) -> void:
 		_nav_list(act, SET_ITEMS.size(), func(): _pick_settings())
 		if act == "back":
 			page = "root"
-			cursor = 5
+			cursor = SETTINGS_I
 			_blip()
 		elif act == "left" or act == "right":
 			if cursor == 4:
@@ -174,6 +179,53 @@ func handle_menu(act: String, player: int) -> void:
 				flash("HUD  " + ("ON" if hud_on else "OFF"))
 				_blip()
 				return
+			elif cursor == 9:
+				DevTune.cycle_speed(-1 if act == "left" else 1)
+				_blip()
+			elif cursor == 10:
+				DevTune.cycle_gravity(-1 if act == "left" else 1)
+				_blip()
+		queue_redraw()
+		return
+	if page == "challenge":
+		_nav_list(act, 4, func(): _pick_challenge())
+		if act == "back":
+			page = "root"
+			cursor = CHALLENGE_I
+			_blip()
+		queue_redraw()
+		return
+	if page == "records":
+		_nav_list(act, Stats.page_lines().size() + 1, func():
+			page = "settings"
+			cursor = 11
+			_blip()
+		)
+		if act == "back":
+			page = "settings"
+			cursor = 11
+			_blip()
+		queue_redraw()
+		return
+	if page == "dev":
+		_nav_list(act, 3, func():
+			if cursor == 2:
+				page = "settings"
+				cursor = 9
+				_blip()
+		)
+		if act == "left" or act == "right":
+			var step := -1 if act == "left" else 1
+			if cursor == 0:
+				DevTune.cycle_speed(step)
+				_blip()
+			elif cursor == 1:
+				DevTune.cycle_gravity(step)
+				_blip()
+		elif act == "back":
+			page = "settings"
+			cursor = 9
+			_blip()
 		queue_redraw()
 		return
 	if page == "graphics":
@@ -234,7 +286,7 @@ func handle_menu(act: String, player: int) -> void:
 				_blip()
 		elif act == "back" or act == "start" or act == "tab":
 			page = "root"
-			cursor = 4
+			cursor = MOVES_I
 			_blip()
 		queue_redraw()
 		return
@@ -308,8 +360,15 @@ func _pick_settings() -> void:
 			queue_redraw()
 			return
 		9:
+			DevTune.cycle_speed(1)
+		10:
+			DevTune.cycle_gravity(1)
+		11:
+			page = "records"
+			cursor = 0
+		12:
 			page = "root"
-			cursor = 5
+			cursor = SETTINGS_I
 	_blip()
 
 func _controls(act: String, _player: int) -> void:
@@ -392,6 +451,13 @@ func _confirm() -> void:
 	if m == "online":
 		_open_online()
 		return
+	if m == "challenge":
+		page = "challenge"
+		cursor = 0
+		if sfx:
+			sfx.play("confirm", -4.0)
+		queue_redraw()
+		return
 	if sfx:
 		sfx.play("confirm", -4.0)
 	picked.emit(m, {})
@@ -453,6 +519,17 @@ func _pick_gfx() -> void:
 	_blip()
 
 
+func _pick_challenge() -> void:
+	if cursor == 3:
+		page = "root"
+		cursor = CHALLENGE_I
+		_blip()
+		return
+	var kind: String = ["time", "damage", "super"][cursor]
+	flash(Stats.line(kind))
+	_blip()
+	picked.emit("challenge", {"kind": kind})
+
 func _open_online() -> void:
 	page = "online"
 	cursor = 0
@@ -500,7 +577,7 @@ func _pick_online() -> void:
 			return
 		6:
 			page = "root"
-			cursor = 3
+			cursor = ONLINE_I
 	_blip()
 
 
@@ -703,14 +780,14 @@ func _unhandled_input(ev: InputEvent) -> void:
 	elif ev is InputEventMouseButton and ev.pressed and ev.button_index == MOUSE_BUTTON_LEFT:
 		_click(ev.position)
 	elif ev is InputEventScreenTouch and ev.pressed:
-		_click(ev.position)
+		_click(Pointer.pos(self, ev))
 
 func _gui_input(ev: InputEvent) -> void:
 	if ev is InputEventMouseButton and ev.pressed and ev.button_index == MOUSE_BUTTON_LEFT:
 		_click(ev.position)
 		accept_event()
 	elif ev is InputEventScreenTouch and ev.pressed:
-		_click(ev.position)
+		_click(Pointer.pos(self, ev))
 		accept_event()
 	elif ev is InputEventMouseButton and ev.pressed and page == "graphics":
 		if ev.button_index == MOUSE_BUTTON_WHEEL_UP:
@@ -753,6 +830,34 @@ func _click(pos: Vector2) -> void:
 			if _list_rect(i).has_point(pos):
 				cursor = i
 				_pick_settings()
+				accept_event()
+				return
+	elif page == "challenge":
+		for i in range(4):
+			if _list_rect(i).has_point(pos):
+				cursor = i
+				_pick_challenge()
+				accept_event()
+				return
+	elif page == "records":
+		if _list_rect(Stats.page_lines().size()).has_point(pos):
+			page = "settings"
+			cursor = 11
+			_blip()
+			accept_event()
+			return
+	elif page == "dev":
+		for i in range(3):
+			if _list_rect(i).has_point(pos):
+				cursor = i
+				if i == 0:
+					DevTune.cycle_speed(1)
+				elif i == 1:
+					DevTune.cycle_gravity(1)
+				else:
+					page = "settings"
+					cursor = 9
+				_blip()
 				accept_event()
 				return
 	elif page == "graphics":
@@ -960,9 +1065,32 @@ func _draw() -> void:
 				"ONLINE    " + PlayAccess.status_label(),
 				"FORGED FIGHTERS    " + ("ON" if FighterDef.show_forged else "OFF"),
 				"HUD    " + ("ON" if Hud.shown else "OFF"),
+				"GAME SPEED    " + DevTune.speed_label(),
+				"GRAVITY    " + DevTune.gravity_label(),
+				"RECORDS",
 				"BACK",
 			]
 			_list(F, B, set_rows, cursor, BindLabels.menu_pair(0))
+		"challenge":
+			_list(F, B, [
+				"TIME ATTACK    KO 3    " + Stats.line("time"),
+				"DAMAGE RACE    2500    " + Stats.line("damage"),
+				"SUPER CLOCK    45s    " + Stats.line("super"),
+				"BACK",
+			], cursor, "ESC  back")
+		"records":
+			var lines: PackedStringArray = Stats.page_lines()
+			var rows: Array = []
+			for line in lines:
+				rows.append(line)
+			rows.append("BACK")
+			_list(F, B, rows, cursor, "ESC  back")
+		"dev":
+			_list(F, B, [
+				"GAME SPEED    " + DevTune.speed_label(),
+				"GRAVITY    " + DevTune.gravity_label(),
+				"BACK",
+			], cursor, "LEFT / RIGHT  change     ESC  back")
 		"graphics":
 			var gfx_rows: Array = []
 			var vis := mini(GFX_VIS, Gfx.menu_len())

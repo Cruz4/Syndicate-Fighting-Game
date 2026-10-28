@@ -253,6 +253,7 @@ static func tex_poly(c: CanvasItem, tex: Texture2D, pts: PackedVector2Array, dst
 ## Layers: backdrop (self) -> face (palette shader) -> rim (frame, dimming).
 class Portrait extends Control:
 	var def: FighterDef
+	var pal := 0
 	var flip := false
 	var frame_col := Color(1, 1, 1)
 	var shape := 0           # 0 = parallelogram, 1 = cut plate
@@ -277,9 +278,11 @@ class Portrait extends Control:
 		add_child(rim)
 
 	func set_fighter(d: FighterDef, alt: int) -> void:
+		if def == d and pal == alt and face.material != null:
+			return
 		def = d
-		var shot := d.portrait_texture() if d != null else null
-		if shot != null:
+		pal = alt
+		if d == null:
 			face.material = null
 		else:
 			face.material = Palettes.make_material(alt, d.id)

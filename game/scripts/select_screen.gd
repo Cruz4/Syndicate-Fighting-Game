@@ -47,6 +47,29 @@ var last_idx := [-1, -1]
 var last_alt := [-1, -1]
 var launching := false
 var show_t := [0.0, 0.0]
+## "?" RANDOM slot: it sits after the last fighter (index == ids.size()). While a cursor rests on it the
+## big figure shuffles through silhouettes; locking it in rolls a real, open fighter.
+var _roll := [0, 0]
+var _roll_t := [0.0, 0.0]
+## Versus seats. A "slot" is a person (P1 = slot 0, P2 = slot 1); a "side" is a half of the
+## screen and the fighter that stands there. Each person drives only the side they took.
+const KEYS := -2                       # keyboard / mouse / touch seat (== InputHub.SRC_KEYS)
+const NOBODY := -9                     # empty seat
+## Survives select -> stage -> fight -> "character select" so both players stay joined.
+## main.gd clears it when the title menu opens, so a fresh Versus starts with P1 only.
+static var seat_memory: Array = []
+var _seat := [NOBODY, NOBODY]          # slot -> joy device id, KEYS, or NOBODY
+var _seat_side := [-1, -1]             # slot -> side taken (0 left, 1 right, -1 still in the middle)
+var _pad_was := {}                     # "dev:key" -> held last frame (raw edge detect)
+var _seat_note := ["", ""]             # short flash under a player's controller
+var _note_t := [0.0, 0.0]
+var _icon_at := [Vector2.ZERO, Vector2.ZERO]
+var _icon_k := [1.0, 1.0]
+var _icon_set := [false, false]
+var _pad_tex := {}
+var _sides_ready := false
+var _remote := false
+var _leaving := false
 
 class Fg extends Control:
 	var s: SelectScreen
@@ -57,6 +80,7 @@ class Fg extends Control:
 func setup(sound: Sfx, mode: String = "versus") -> void:
 	sfx = sound
 	var remote := mode == "remote"
+	_remote = remote
 	play_mode = "versus" if remote else mode
 	p2_cpu = true
 	p1_cpu = false
@@ -178,13 +202,13 @@ func _rebuild_tiles() -> void:
 		move_child(fg, -1)
 
 func roster_cols() -> int:
-	return 7 if ids.size() > 20 else 5
+	return 7 if _slot_count() > 20 else 5
 
 func tile_size() -> float:
-	return 118.0 if ids.size() <= 20 else 96.0
+	return 118.0 if _slot_count() <= 20 else 96.0
 
 func tile_gap() -> float:
-	return 14.0 if ids.size() <= 20 else 10.0
+	return 14.0 if _slot_count() <= 20 else 10.0
 
 func name_h() -> float:
 	return 22.0
@@ -198,7 +222,7 @@ func tile_pos(i: int) -> Vector2:
 	var gap := tile_gap()
 	var row := i / cols
 	var col := i % cols
-	var in_row := mini(cols, ids.size() - row * cols)
+	var in_row := mini(cols, _slot_count() - row * cols)
 	var total := in_row * tw + (in_row - 1) * gap
 	var x0 := (W - total) * 0.5
 	return Vector2(x0 + col * (tw + gap), 198.0 + row * row_pitch())
@@ -277,7 +301,46 @@ func eff_alt(p: int) -> int:
 	return a
 
 func _idx(p: int) -> int:
-	return locked[p] if locked[p] >= 0 else cursor[p]
+	if locked[p] >= 0:
+		return locked[p]
+	if _on_random(p):
+		return clampi(int(_roll[p]), 0, ids.size() - 1)
+	return cursor[p]
+
+func _rand_slot() -> int:
+	return ids.size()
+
+func _slot_count() -> int:
+	return ids.size() + 1 if not ids.is_empty() else 0
+
+func _on_random(p: int) -> bool:
+	return not ids.is_empty() and locked[p] < 0 and int(cursor[p]) == ids.size()
+
+## Indices a random roll may land on: listed, open (not sealed / locked / unreleased) fighters only.
+func _open_indices() -> Array:
+	var out: Array = []
+	for i in range(ids.size()):
+		if not _sealed(i):
+			out.append(i)
+	return out
+
+## Swap the RANDOM cursor for a real fighter. Returns false when nobody is open to pick.
+func _resolve_random(p: int) -> bool:
+	var pool := _open_indices()
+	if pool.is_empty():
+		banner = "NO OPEN FIGHTERS"
+		sfx.play("blip", -2.0)
+		return false
+	var pick := int(pool[rng.randi() % pool.size()])
+	cursor[p] = pick
+	alt[p] = rng.randi() % Palettes.COUNT
+	return true
+
+func _random_note(p: int) -> String:
+	var i := _idx(p)
+	if i < 0 or i >= defs.size():
+		return ""
+	return "%s RANDOM   ·   %s" % [_chip_tag(p), String(defs[i].display).to_upper()]
 
 func swatch(i: int, a: int) -> Color:
 	return Palettes.swatch(String(ids[i]), themes[i], a)
@@ -285,6 +348,7 @@ func swatch(i: int, a: int) -> Color:
 # ---------------------------------------------------------------------------------------------
 func _process(delta: float) -> void:
 	t += delta
+	_poll_join(delta)
 	if ids.is_empty():
 		queue_redraw()
 		if fg:
@@ -293,13 +357,24 @@ func _process(delta: float) -> void:
 	for p in range(2):
 		swap_t[p] = minf(1.0, float(swap_t[p]) + delta * 4.5)
 		lock_t[p] = maxf(0.0, float(lock_t[p]) - delta * 2.5)
+		var rnd := _on_random(p)
+		if rnd:
+			_roll_t[p] = float(_roll_t[p]) - delta
+			if float(_roll_t[p]) <= 0.0:
+				_roll_t[p] = 0.14
+				var pool := _open_indices()
+				if not pool.is_empty():
+					var nxt := int(pool[rng.randi() % pool.size()])
+					if nxt == int(_roll[p]) and pool.size() > 1:
+						nxt = int(pool[(pool.find(nxt) + 1) % pool.size()])
+					_roll[p] = nxt
 		var idx := _idx(p)
 		var a := eff_alt(p)
 		var d: FighterDef = defs[idx]
 		var sp: Sprite2D = figs[p]
-		var sealed := _sealed(idx)
+		var sealed := _sealed(idx) or rnd
 		if idx != last_idx[p] or a != last_alt[p]:
-			if idx != last_idx[p]:
+			if idx != last_idx[p] and not (rnd and last_idx[p] >= 0 and float(swap_t[p]) >= 1.0):
 				swap_t[p] = 0.0
 				show_t[p] = 0.0
 			last_idx[p] = idx
@@ -343,10 +418,31 @@ func _process(delta: float) -> void:
 func _target(p: int) -> int:
 	if play_mode == "arcade" or play_mode == "online":
 		return 0
+	# Two remotes each keep the side they locked. A stick never jumps to the other character.
+	if Input.get_connected_joypads().size() >= 2:
+		return p
 	return 1 if (p2_cpu and locked[0] >= 0 and locked[1] < 0) else p
 
 func handle_menu(act: String, player: int) -> void:
+	if player < 0:
+		return
 	var tgt := _target(player)
+	if _join_flow():
+		# Route by the remote that pressed it, not by seat number, so nobody steers the other side.
+		var slot := _slot_of_src(_src(), player)
+		if slot < 0:
+			return
+		var side := int(_seat_side[slot])
+		if side < 0:
+			_middle_action(slot, act)
+			return
+		tgt = side if _two_joined() else _solo_target(side)
+		if act == "back":
+			_back_slot(slot)
+			return
+		if act == "diff_down" or act == "diff_up":
+			_nudge_diff_for(tgt, -1 if act == "diff_down" else 1)
+			return
 	match act:
 		"left":
 			if _diff_nudge(tgt, -1):
@@ -374,11 +470,12 @@ func handle_menu(act: String, player: int) -> void:
 			_cycle_alt(tgt, -1)
 		"confirm":
 			if locked[tgt] >= 0:
-				_start()
+				if p1_cpu or p2_cpu or (locked[0] >= 0 and locked[1] >= 0):
+					_start()
 			else:
 				_lock(tgt)
 		"back":
-			_unlock_or_leave()
+			_back_for(player)
 		"tab":
 			if play_mode == "versus" or play_mode == "training":
 				_cycle_versus()
@@ -393,15 +490,17 @@ func _gui_input(ev: InputEvent) -> void:
 	var pos := Vector2.ZERO
 	var tap := false
 	if ev is InputEventScreenTouch and ev.pressed:
-		pos = ev.position
+		pos = Pointer.pos(self, ev)
 		tap = true
 	elif ev is InputEventMouseButton and ev.pressed and ev.button_index == MOUSE_BUTTON_LEFT:
 		pos = ev.position
 		tap = true
 	if not tap:
 		return
-	var tgt := _target(0)
-	for i in range(ids.size()):
+	var tgt := _key_side()
+	for i in range(_slot_count()):
+		if tgt < 0:
+			break
 		if tile_hit(i).has_point(pos):
 			if cursor[tgt] == i and locked[tgt] < 0:
 				_lock(tgt)
@@ -434,7 +533,17 @@ func _gui_input(ev: InputEvent) -> void:
 			return
 
 func _cycle_versus() -> void:
-	versus_mode = (versus_mode + 1) % 3
+	if _join_flow():
+		if _two_joined():
+			banner = "2 PLAYERS IN   ·   P2 BACKS OUT FROM THE MIDDLE TO PLAY THE CPU"
+			sfx.play("blip", -2.0)
+			return
+		# Alone: you vs CPU <-> CPU vs CPU. "vs PLAYER" comes from P2 pressing Start.
+		var order := [1, 0, 2] if _remote else [0, 2]
+		var at := order.find(versus_mode)
+		versus_mode = int(order[(at + 1) % order.size()])
+	else:
+		versus_mode = (versus_mode + 1) % 3
 	p1_cpu = versus_mode == 2
 	p2_cpu = versus_mode != 1
 	sfx.play("blip")
@@ -517,15 +626,20 @@ func _versus_chip() -> String:
 func _unhandled_input(ev: InputEvent) -> void:
 	if not (ev is InputEventKey) or not ev.pressed or ev.echo:
 		return
-	var tgt: int = _target(0)
-	# Directions come from InputHub (WASD / arrows / stick / D-pad) so they are not repeated here.
+	var tgt: int = _key_side()
+	# Two people in: P2's keyboard shortcuts must not reach a side a remote owns.
+	var p2_keys := (play_mode == "versus" or play_mode == "training") and not (_join_flow() and _two_joined())
+	# Directions, Enter and Esc come from InputHub (WASD / arrows / stick / D-pad) so they are not repeated here.
 	match ev.keycode:
 		KEY_Q:
-			_cycle_alt(tgt, -1)
+			if tgt >= 0:
+				_cycle_alt(tgt, -1)
 		KEY_E:
-			_cycle_alt(tgt, 1)
+			if tgt >= 0:
+				_cycle_alt(tgt, 1)
 		KEY_J:
-			_lock(tgt)
+			if tgt >= 0:
+				_lock(tgt)
 		KEY_R:
 			if p2_cpu and locked[1] < 0:
 				cursor[1] = rng.randi() % ids.size()
@@ -533,19 +647,24 @@ func _unhandled_input(ev: InputEvent) -> void:
 				if not ids.is_empty():
 					alt_mem[1][String(ids[clampi(int(cursor[1]), 0, ids.size() - 1)])] = int(alt[1])
 				sfx.play("blip", -6.0)
-		KEY_K, KEY_ESCAPE:
-			_unlock_or_leave()
+		KEY_K:
+			if _join_flow():
+				var kslot := _slot_of_src(KEYS, 0)
+				if kslot >= 0:
+					_back_slot(kslot)
+			else:
+				_back_for(0)
 		KEY_COMMA:
-			if play_mode == "versus" or play_mode == "training":
+			if p2_keys:
 				_cycle_alt(1, -1)
 		KEY_PERIOD:
-			if play_mode == "versus" or play_mode == "training":
+			if p2_keys:
 				_cycle_alt(1, 1)
 		KEY_KP_1, KEY_SLASH:
-			if play_mode == "versus" or play_mode == "training":
+			if p2_keys:
 				_lock(1)
 		KEY_KP_2:
-			if play_mode == "versus" or play_mode == "training":
+			if p2_keys:
 				locked[1] = -1
 		KEY_TAB:
 			if play_mode == "versus" or play_mode == "training":
@@ -554,15 +673,13 @@ func _unhandled_input(ev: InputEvent) -> void:
 			_nudge_diff_for(0, -1)
 		KEY_BRACKETRIGHT, KEY_EQUAL:
 			_nudge_diff_for(0, 1)
-		KEY_ENTER, KEY_KP_ENTER:
-			_start()
 		KEY_F8:
 			pass
 
 func _nudge(p: int, dx: int, dy: int) -> void:
 	if locked[p] >= 0:
 		return
-	var n: int = ids.size()
+	var n: int = _slot_count()
 	if n <= 0:
 		return
 	var cols := roster_cols()
@@ -585,7 +702,7 @@ func _nudge(p: int, dx: int, dy: int) -> void:
 	sfx.play("blip", -6.0)
 
 func _apply_cursor_alt(p: int) -> void:
-	if ids.is_empty():
+	if ids.is_empty() or int(cursor[p]) >= ids.size():
 		return
 	var fid := String(ids[clampi(int(cursor[p]), 0, ids.size() - 1)])
 	alt[p] = int(alt_mem[p].get(fid, 0))
@@ -599,15 +716,492 @@ func _cycle_alt(p: int, d: int) -> void:
 	alt_mem[p][String(ids[int(cursor[p])])] = int(alt[p])
 	sfx.play("blip", -9.0)
 
-func _unlock_or_leave() -> void:
+func _back_for(player: int) -> void:
 	launching = false
 	banner = ""
-	if locked[1] >= 0:
-		locked[1] = -1
-	elif locked[0] >= 0:
-		locked[0] = -1
-	else:
+	if player < 0 or player > 1:
+		player = 0
+	if locked[player] >= 0:
+		locked[player] = -1
+		sfx.play("blip", -8.0)
+		return
+	if player == 0 and locked[1] < 0:
+		_leaving = true
 		cancelled.emit()
+
+func _unlock_or_leave() -> void:
+	if _join_flow():
+		_back_slot(0)
+	else:
+		_back_for(0)
+
+func _hub() -> InputHub:
+	var n: Node = self
+	while n != null:
+		if n.get("hub") != null:
+			return n.hub
+		n = n.get_parent()
+	return null
+
+func _exit_tree() -> void:
+	if _join_flow() and _sides_ready:
+		seat_memory = [] if _leaving else [int(_seat[0]), int(_seat[1]), int(_seat_side[0]), int(_seat_side[1])]
+	var hub := _hub()
+	if hub != null and hub.manual_sides:
+		hub.manual_sides = false
+		hub.reclaim()
+
+# ---------------------------------------------------------------------------------------------
+# Versus seats: P1 is in from the start, P2 joins with Start on their own remote, then each
+# person pushes THEIR stick left or right to take a side. A remote only ever drives its side.
+func _join_flow() -> bool:
+	return play_mode == "versus"
+
+func _two_joined() -> bool:
+	return int(_seat[1]) != NOBODY
+
+func _src() -> int:
+	var hub := _hub()
+	return int(hub.last_src) if hub != null else KEYS
+
+func _slot_of_dev(dev: int) -> int:
+	if dev == NOBODY:
+		return -1
+	for s in range(2):
+		if int(_seat[s]) == dev:
+			return s
+	return -1
+
+## Which person a menu press belongs to. -1 means nobody, so it is ignored.
+func _slot_of_src(src: int, player: int) -> int:
+	if src >= 0:
+		return _slot_of_dev(src)
+	var kb := _slot_of_dev(KEYS)
+	if kb >= 0:
+		return kb
+	# A keyboard nobody sits at helps P1 while P1 plays alone, never once two people are in.
+	if player == 0 and not _two_joined() and int(_seat[0]) != NOBODY:
+		return 0
+	return -1
+
+func _side_slot(side: int) -> int:
+	for s in range(2):
+		if int(_seat[s]) != NOBODY and int(_seat_side[s]) == side:
+			return s
+	return -1
+
+## Alone vs the CPU: after P1 locks, P1's stick picks the CPU's fighter.
+func _solo_target(side: int) -> int:
+	return 1 if (p2_cpu and locked[0] >= 0 and locked[1] < 0) else side
+
+## Side the keyboard / mouse speaks for right now, or -1.
+func _key_side() -> int:
+	if not _join_flow():
+		return _target(0)
+	var slot := _slot_of_src(KEYS, 0)
+	if slot < 0:
+		return -1
+	var side := int(_seat_side[slot])
+	if side < 0:
+		return -1
+	return side if _two_joined() else _solo_target(side)
+
+func _seat_alive(dev: int, pads: Array) -> bool:
+	return dev == NOBODY or dev == KEYS or pads.has(dev)
+
+func _pick_p1(hub: InputHub, pads: Array) -> int:
+	if pads.is_empty():
+		return KEYS
+	if BindLabels.live_seen and not BindLabels.live_pad:
+		return KEYS
+	if pads.has(int(hub.last_pad)):
+		return int(hub.last_pad)
+	if pads.has(int(hub.assigned[0])):
+		return int(hub.assigned[0])
+	return int(pads[0])
+
+func _init_seats(hub: InputHub) -> void:
+	var pads: Array = Array(Input.get_connected_joypads())
+	var mem: Array = seat_memory.duplicate()
+	seat_memory = []
+	var p1 := _pick_p1(hub, pads)
+	hub.begin_side_pick()
+	if mem.size() == 4 and int(mem[0]) != NOBODY and _seat_alive(int(mem[0]), pads) and _seat_alive(int(mem[1]), pads):
+		_seat = [int(mem[0]), int(mem[1])]
+		_seat_side = [-1, -1]
+		if _two_joined():
+			versus_mode = 1
+			p1_cpu = false
+			p2_cpu = false
+			for s in range(2):
+				if int(mem[2 + s]) >= 0:
+					_take_side(s, int(mem[2 + s]), true)
+			return
+	else:
+		_seat = [p1, NOBODY]
+	_seat_side = [-1, -1]
+	_take_side(0, 0, true)
+
+func _pad_edge(dev: int, key: String, on: bool) -> bool:
+	var k := "%d:%s" % [dev, key]
+	var was := bool(_pad_was.get(k, true))   # held when first seen = not a fresh press
+	_pad_was[k] = on
+	return on and not was
+
+func _poll_join(delta: float) -> void:
+	if not _join_flow():
+		return
+	var hub := _hub()
+	if hub == null:
+		return
+	if not _sides_ready:
+		_sides_ready = true
+		_init_seats(hub)
+	for s in range(2):
+		_note_t[s] = maxf(0.0, float(_note_t[s]) - delta)
+	var pads: Array = Array(Input.get_connected_joypads())
+	for s in [1, 0]:
+		var dev := int(_seat[s])
+		if dev >= 0 and not pads.has(dev):
+			_seat_lost(s)
+	for d in pads:
+		var id := int(d)
+		var prof := PadProfile.of_device(id)
+		var start := _pad_edge(id, "start", _join_press(id, prof))
+		var back := _pad_edge(id, "back", Input.is_joy_button_pressed(id, prof.back_button))
+		var left := _pad_edge(id, "left", Inp.pad_dir(id, "left", 0.5))
+		var right := _pad_edge(id, "right", Inp.pad_dir(id, "right", 0.5))
+		var north := _pad_edge(id, "y", Input.is_joy_button_pressed(id, JOY_BUTTON_Y))
+		var slot := _slot_of_dev(id)
+		if slot < 0:
+			if start and not _p1_echo(id):
+				_join(id)
+			continue
+		if int(_seat_side[slot]) >= 0:
+			continue   # a seated remote talks through InputHub, pinned to its own side
+		if left:
+			_take_side(slot, 0)
+		elif right:
+			_take_side(slot, 1)
+		elif back:
+			_back_slot(slot)
+		elif north:
+			# Windows sometimes calls a Switch or PlayStation pad an Xbox one.
+			PadProfile.cycle_family(id)
+			sfx.play("blip", -6.0)
+	for s in range(2):
+		var goal := _seat_goal(s)
+		var gk := 1.0 if int(_seat_side[s]) < 0 else 0.62
+		if not bool(_icon_set[s]):
+			_icon_at[s] = goal
+			_icon_k[s] = gk
+			_icon_set[s] = true
+		else:
+			var a := minf(1.0, delta * 11.0)
+			_icon_at[s] = (_icon_at[s] as Vector2).lerp(goal, a)
+			_icon_k[s] = lerpf(float(_icon_k[s]), gk, a)
+
+## Start joins. A USB encoder / stick Godot has no mapping for may put Start on any index,
+## so for those any button press joins.
+func _join_press(id: int, prof: PadProfile) -> bool:
+	if Input.is_joy_button_pressed(id, prof.start_button):
+		return true
+	if Input.is_joy_known(id):
+		return false
+	for b in range(16):
+		if Input.is_joy_button_pressed(id, b):
+			return true
+	return false
+
+## One remote seen twice by Windows: its echo presses at the same instant as P1.
+func _p1_echo(id: int) -> bool:
+	var d0 := int(_seat[0])
+	if d0 < 0:
+		return false
+	if Input.is_joy_button_pressed(d0, PadProfile.of_device(d0).start_button):
+		return true
+	var hub := _hub()
+	return hub != null and hub._same_physical(d0, id) and Inp.sample_pad(0, d0, false) != 0
+
+const LANE_Y := 880.0
+
+func _seat_goal(s: int) -> Vector2:
+	var side := int(_seat_side[s])
+	if side >= 0:
+		var y := PANEL_Y + (116.0 if _cpu_side(side) else 82.0)
+		return Vector2(_panel_x(side) + 54.0, y)
+	return Vector2(W * 0.5 + (-160.0 if s == 0 else 160.0), LANE_Y)
+
+func _flash(s: int, msg: String) -> void:
+	_seat_note[s] = msg
+	_note_t[s] = 1.6
+
+func _join(dev: int) -> void:
+	var nm := PadProfile.of_device(dev).title
+	if int(_seat[1]) == NOBODY:
+		_seat[1] = dev
+		_seat_side[1] = -1
+		_icon_set[1] = false
+		versus_mode = 1
+		p1_cpu = false
+		p2_cpu = false
+		launching = false
+		banner = ""
+		# Both pick a side from the middle. A P1 already locked in keeps their side, and a
+		# keyboard P1 keeps the left (its keys are the left fighter's keys in the fight).
+		var s0 := int(_seat_side[0])
+		if s0 >= 0 and locked[s0] < 0 and int(_seat[0]) != KEYS:
+			_to_middle(0)
+		for side in range(2):
+			if _side_slot(side) < 0:
+				locked[side] = -1
+		_flash(1, "JOINED")
+		sfx.play("confirm", -4.0)
+		return
+	if int(_seat[0]) == KEYS:
+		# Keyboard was holding P1. A remote pressing Start takes that seat over.
+		_seat[0] = dev
+		var side0 := int(_seat_side[0])
+		if side0 >= 0:
+			var hub := _hub()
+			if hub != null:
+				hub.claim_side(dev, side0)
+		_flash(0, "JOINED")
+		sfx.play("confirm", -4.0)
+		return
+	banner = "%s   ·   2 PLAYERS ARE ALREADY IN" % nm.to_upper()
+	sfx.play("blip", -2.0)
+
+func _take_side(slot: int, side: int, quiet := false) -> bool:
+	var other := _side_slot(side)
+	if other >= 0 and other != slot:
+		_flash(slot, "%s SIDE IS TAKEN" % ("LEFT" if side == 0 else "RIGHT"))
+		if not quiet:
+			sfx.play("blip", -2.0)
+		return false
+	var dev := int(_seat[slot])
+	# The keyboard's fight keys belong to the left fighter (WASD) so, with two people in,
+	# the keyboard plays left and the controller plays right. Otherwise WASD would move P2.
+	if _two_joined() and _slot_of_dev(KEYS) >= 0 and side != (0 if dev == KEYS else 1):
+		_flash(slot, "KEYBOARD PLAYS LEFT   ·   CONTROLLER PLAYS RIGHT")
+		if not quiet:
+			sfx.play("blip", -2.0)
+		return false
+	var hub := _hub()
+	if hub != null:
+		hub.release_side(side)   # nobody sits there; clear any stale pin first
+		if dev >= 0 and not hub.claim_side(dev, side):
+			_flash(slot, "SIDE IS TAKEN")
+			return false
+	_seat_side[slot] = side
+	_seat_note[slot] = ""
+	banner = ""
+	if not quiet:
+		sfx.play("confirm", -6.0)
+	return true
+
+func _to_middle(slot: int) -> void:
+	var side := int(_seat_side[slot])
+	if side < 0:
+		return
+	_seat_side[slot] = -1
+	locked[side] = -1
+	var hub := _hub()
+	if hub != null:
+		hub.release_side(side)
+
+func _leave_p2() -> void:
+	_to_middle(1)
+	_seat[1] = NOBODY
+	_seat_side[1] = -1
+	_icon_set[1] = false
+	versus_mode = 1 if _remote else 0
+	p1_cpu = false
+	p2_cpu = not _remote
+	launching = false
+	# Alone again: P1 plays from the left and the right is the CPU.
+	var s0 := int(_seat_side[0])
+	if s0 == 1:
+		var c := int(cursor[1])
+		var a := int(alt[1])
+		var l := int(locked[1])
+		_to_middle(0)
+		cursor[0] = c
+		alt[0] = a
+		locked[0] = l
+	if int(_seat_side[0]) < 0:
+		_take_side(0, 0, true)
+	locked[1] = -1
+	sfx.play("blip", -8.0)
+
+func _seat_lost(s: int) -> void:
+	if s == 1:
+		_leave_p2()
+		banner = "P2 CONTROLLER UNPLUGGED"
+		return
+	# P1's remote went away: the keyboard holds P1's seat and side until a remote presses Start.
+	_seat[0] = KEYS
+	var side := int(_seat_side[0])
+	var hub := _hub()
+	if side >= 0 and hub != null:
+		hub.release_side(side)
+	banner = "P1 CONTROLLER UNPLUGGED   ·   PRESS START ON A CONTROLLER TO TAKE P1"
+
+func _middle_action(slot: int, act: String) -> void:
+	match act:
+		"left":
+			_take_side(slot, 0)
+		"right":
+			_take_side(slot, 1)
+		"back":
+			_back_slot(slot)
+
+func _back_slot(slot: int) -> void:
+	launching = false
+	banner = ""
+	var side := int(_seat_side[slot])
+	if side >= 0:
+		if not _two_joined():
+			var o := 1 - side
+			if locked[o] >= 0:
+				locked[o] = -1
+				sfx.play("blip", -8.0)
+				return
+			if locked[side] >= 0:
+				locked[side] = -1
+				sfx.play("blip", -8.0)
+				return
+			_leaving = true
+			cancelled.emit()
+			return
+		if locked[side] >= 0:
+			locked[side] = -1
+			sfx.play("blip", -8.0)
+			return
+		_to_middle(slot)
+		sfx.play("blip", -8.0)
+		return
+	if slot == 1:
+		_leave_p2()
+		return
+	_leaving = true
+	cancelled.emit()
+
+# ---------------------------------------------------------------------------------------------
+# Versus seats on screen: each joined person is a little controller of THEIR device with its
+# name under it. It waits in the middle, then slides onto the side that person took.
+func _panel_tag(p: int) -> String:
+	if not _join_flow():
+		var tag := "PLAYER %d" % (p + 1)
+		if (p == 1 and p2_cpu) or (p == 0 and p1_cpu):
+			tag += "    CPU"
+		return tag
+	var who := _side_slot(p)
+	if _two_joined():
+		return "PLAYER %d" % (who + 1) if who >= 0 else "OPEN SIDE"
+	if _cpu_side(p):
+		return "PLAYER %d    CPU" % (p + 1) if who < 0 else "PLAYER 1    CPU"
+	if who >= 0:
+		return "PLAYER %d" % (who + 1)
+	return "PLAYER 2"
+
+func _chip_tag(p: int) -> String:
+	if _join_flow():
+		var who := _side_slot(p)
+		if who >= 0:
+			return "P%d" % (who + 1)
+	return "P%d" % (p + 1)
+
+func _paint_seats(c: Control) -> void:
+	if not _join_flow() or not _sides_ready:
+		return
+	var B := UiKit.body()
+	var F := UiKit.display()
+	# Empty P2 seat: a ghost controller that says how to join. Not shown once P2 is in.
+	if not _two_joined():
+		var ghost := Vector2(W * 0.5 + 160.0, LANE_Y)
+		var pulse := 0.55 + 0.45 * sin(t * 4.0)
+		_draw_controller(c, ghost, null, 1.05, false, 1.0)
+		UiKit.text(c, F, ghost + Vector2(0, -36), "P2", 22, UiKit.alpha(UiKit.player_color(1), 0.8), 1, 4)
+		UiKit.text(c, B, ghost + Vector2(0, 46), "PRESS  START  TO  JOIN", 15, Color(1.0, 0.9, 0.5, pulse), 1, 3)
+	for s in range(2):
+		var dev := int(_seat[s])
+		if dev == NOBODY:
+			continue
+		var prof := PadProfile.of_device(-1 if dev == KEYS else dev)
+		var at: Vector2 = _icon_at[s]
+		var k: float = float(_icon_k[s])
+		var side := int(_seat_side[s])
+		var pc := UiKit.player_color(s)
+		var live := dev >= 0 and Inp.sample_pad(0, dev, false) != 0
+		var nm := prof.title.to_upper()
+		if dev == KEYS and side == 1:
+			nm = "KEYBOARD   ·   ARROWS + NUMPAD"
+		var note := String(_seat_note[s]) if float(_note_t[s]) > 0.0 else ""
+		var arrived := side >= 0 and at.distance_to(_seat_goal(s)) < 10.0
+		if arrived:
+			# Sits in that side's panel header: controller, then the device name.
+			_draw_controller(c, at, prof, k, live, 1.0)
+			var room := PANEL_W - 130.0
+			var fit := _fit_label(B, note if note != "" else nm, room, 15, 10)
+			UiKit.text(c, B, at + Vector2(42, 6), String(fit["text"]), int(fit["size"]), UiKit.GOLD_HI if note == "" else UiKit.HOT, 0, 3)
+			continue
+		_draw_controller(c, at, prof, k, live, 1.0)
+		UiKit.text(c, F, at + Vector2(0, -36.0 * k), "P%d" % (s + 1), int(22.0 * k), pc, 1, 4)
+		var fit2 := _fit_label(B, nm, 270.0, 15, 10)
+		UiKit.text(c, B, at + Vector2(0, 46.0 * k), String(fit2["text"]), int(fit2["size"]), Color(1, 1, 1, 0.92), 1, 3)
+		if side < 0:
+			var pulse2 := 0.5 + 0.5 * sin(t * 6.0 + float(s))
+			_arrow(c, at + Vector2(-62.0, 0), -1, UiKit.alpha(pc, 0.5 + 0.5 * pulse2))
+			_arrow(c, at + Vector2(62.0, 0), 1, UiKit.alpha(pc, 0.5 + 0.5 * pulse2))
+			if note != "":
+				UiKit.text(c, B, at + Vector2(0, 64.0), note, 13, UiKit.HOT, 1, 3)
+
+func _arrow(c: Control, at: Vector2, dir: int, col: Color) -> void:
+	var d := float(dir)
+	c.draw_colored_polygon(PackedVector2Array([at + Vector2(9.0 * d, 0), at + Vector2(-5.0 * d, -9.0), at + Vector2(-5.0 * d, 9.0)]), col)
+
+## Controller badge from pad silhouettes in assets/ui/pads (Xbox / DualSense / Switch / stick / keys).
+## prof == null draws the empty P2 "press start" ghost pad.
+func _pad_tex_for(kind: String, live: bool, ghost: bool) -> Texture2D:
+	var key := "ghost" if ghost else ("%s_live" % kind if live else kind)
+	if _pad_tex.has(key):
+		return _pad_tex[key]
+	var path := "res://assets/ui/pads/%s.png" % key
+	var tex: Texture2D = null
+	if ResourceLoader.exists(path):
+		tex = load(path) as Texture2D
+	if tex == null:
+		var img := Image.new()
+		var err := img.load(ProjectSettings.globalize_path(path))
+		if err != OK:
+			path = "res://assets/ui/pads/ghost.png" if ghost else "res://assets/ui/pads/pad.png"
+			err = img.load(ProjectSettings.globalize_path(path))
+		if err == OK:
+			tex = ImageTexture.create_from_image(img)
+	_pad_tex[key] = tex
+	return tex
+
+
+func _draw_controller(c: Control, at: Vector2, prof: PadProfile, k: float, live: bool, fade: float) -> void:
+	var ghost := prof == null
+	var kind := "pad"
+	if not ghost:
+		kind = String(prof.icon_kind())
+		if kind == "joycon":
+			kind = "switch"
+	var tex := _pad_tex_for(kind, live and not ghost, ghost)
+	if tex == null:
+		return
+	var tw := 100.0 * k
+	var th := 62.0 * k
+	var r := Rect2(at.x - tw * 0.5, at.y - th * 0.5, tw, th)
+	var col := Color(1, 1, 1, fade)
+	if ghost:
+		var pulse := 0.55 + 0.45 * sin(t * 4.0)
+		col = Color(1, 1, 1, 0.38 + 0.42 * pulse)
+	c.draw_texture_rect(tex, r, false, col)
+
 
 func _listed_open(fid: String) -> bool:
 	if RosterLock.is_open(fid):
@@ -622,13 +1216,16 @@ func _sealed(i: int) -> bool:
 func _lock(p: int) -> void:
 	if locked[p] >= 0:
 		return
+	var was_random := _on_random(p)
+	if was_random and not _resolve_random(p):
+		return
 	if _sealed(cursor[p]):
 		banner = "SEALED"
 		sfx.play("blip", -2.0)
 		return
 	locked[p] = cursor[p]
 	lock_t[p] = 1.0
-	banner = ""
+	banner = _random_note(p) if was_random else ""
 	sfx.play("confirm", -4.0)
 	if play_mode == "arcade" and p == 0:
 		return
@@ -644,11 +1241,29 @@ func _start() -> void:
 	var tree := get_tree()
 	if tree != null:
 		tree.paused = false
-	Engine.time_scale = 1.0
+	DevTune.apply()
 	if play_mode == "arcade" and locked[0] < 0:
 		_lock(0)
 		return
+	if _join_flow():
+		if _two_joined():
+			for side in range(2):
+				var who := _side_slot(side)
+				if who < 0:
+					banner = "PICK A SIDE   ·   PUSH YOUR STICK LEFT OR RIGHT"
+					sfx.play("blip", -2.0)
+					return
+				if locked[side] < 0:
+					banner = "P%d STILL PICKING" % (who + 1)
+					sfx.play("blip", -2.0)
+					return
+		elif not p2_cpu:
+			banner = "WAITING FOR P2   ·   PRESS START ON THE SECOND CONTROLLER"
+			sfx.play("blip", -2.0)
+			return
 	if locked[0] < 0:
+		if _on_random(0) and not _resolve_random(0):
+			return
 		if _sealed(cursor[0]):
 			banner = "SEALED"
 			sfx.play("blip", -2.0)
@@ -656,6 +1271,8 @@ func _start() -> void:
 		locked[0] = cursor[0]
 		lock_t[0] = 1.0
 	if (play_mode == "versus" or play_mode == "training") and locked[1] < 0:
+		if _on_random(1) and not _resolve_random(1):
+			return
 		if _sealed(cursor[1]):
 			banner = "SEALED"
 			sfx.play("blip", -2.0)
@@ -778,7 +1395,11 @@ func paint_fg(c: Control) -> void:
 				continue
 			if cursor[p] != i and locked[p] != i:
 				continue
+			if _join_flow() and _two_joined() and _side_slot(p) < 0:
+				continue   # nobody has taken this side yet, so it has no cursor
 			var pc := UiKit.player_color(p)
+			var shared := _idx(0) == _idx(1)
+			var mark := swatch(i, eff_alt(p)) if shared else pc
 			var pulse := 0.65 + 0.35 * sin(t * 8.0 + p * 1.7)
 			var grow := 5.0 + p * 5.0
 			var rr := Rect2(tp.x - grow, tp.y - grow, tw + grow * 2.0, tw + nh + 2.0 + grow * 2.0)
@@ -791,8 +1412,9 @@ func paint_fg(c: Control) -> void:
 				UiKit.outline(c, pl, UiKit.mul(pc, 0.8 + 0.5 * pulse), 3.0)
 			var chip_w := 44.0
 			var chip := Rect2(tp.x + (3.0 if p == 0 else tw - chip_w - 3.0), tp.y + 4.0, chip_w, 20.0)
-			UiKit.glass(c, UiKit.cut_plate(chip, 6.0), UiKit.mul(pc, 0.35), 0.95, pc, 1.5)
-			UiKit.text(c, F, chip.get_center() + Vector2(0, 8), "P%d" % (p + 1), 22, Color(1, 1, 1), 1, 3)
+			UiKit.glass(c, UiKit.cut_plate(chip, 6.0), UiKit.mul(mark, 0.55), 0.95, mark, 1.5)
+			UiKit.text(c, F, chip.get_center() + Vector2(0, 8), _chip_tag(p), 22, Color(1, 1, 1), 1, 3)
+	_paint_random_tile(c, F, B)
 	# VS emblem (versus only — 20-tile grid needs the center)
 	if play_mode == "versus" or play_mode == "training":
 		var vs := 0.9 + 0.1 * sin(t * 3.0)
@@ -846,8 +1468,52 @@ func paint_fg(c: Control) -> void:
 	if play_mode == "arcade" and locked[0] >= 0 and not launching:
 		var ap := 0.7 + 0.3 * sin(t * 7.0)
 		UiKit.text(c, F, Vector2(W * 0.5, 1004), "%s  %s     START" % [BindLabels.diff_names(0), CpuBrain.name_for(int(diff[1]))], 32, Color(1.0, 0.9, 0.45, ap), 1, 6, Color(1.0, 0.65, 0.2, 0.5 * ap))
+	if _join_flow() and _two_joined() and (int(_seat_side[0]) < 0 or int(_seat_side[1]) < 0):
+		foot = "each player:  push YOUR stick or d-pad left / right to take a side          lock in a fighter on that side          back returns to the middle"
 	UiKit.text(c, B, Vector2(W * 0.5, 1044), foot, 18, Color(1, 1, 1, 0.5), 1, 4)
+	_paint_seats(c)
 	UiKit.text(c, B, Vector2(W * 0.5, 1070), StartMenu.CREDIT, 16, Color(1, 1, 1, 0.32), 1, 3)
+
+## The "?" RANDOM tile, drawn in the roster grid's next free slot in the same cut-plate style.
+func _paint_random_tile(c: Control, F: Font, B: Font) -> void:
+	var i := _rand_slot()
+	var tp := tile_pos(i)
+	var tw := tile_size()
+	var nh := name_h()
+	var two := play_mode == "versus" or play_mode == "training"
+	var hot: bool = int(cursor[0]) == i or (two and int(cursor[1]) == i)
+	var face := Rect2(tp, Vector2(tw, tw))
+	var plate_pts := UiKit.cut_plate(face, 12.0)
+	UiKit.glass(c, plate_pts, Color(0.05, 0.05, 0.10) if hot else Color(0.03, 0.035, 0.07), 0.96, UiKit.alpha(UiKit.GOLD, 0.9 if hot else 0.4), 2.0 if hot else 1.4)
+	# soft diagonal stripes so it reads as a slot, not an empty hole
+	for k in range(5):
+		var sx := face.position.x + face.size.x * (float(k) / 5.0)
+		var stripe := UiKit.alpha(UiKit.HOT if k % 2 == 0 else UiKit.CYAN, 0.05 if not hot else 0.09)
+		c.draw_line(Vector2(sx, face.end.y - 6.0), Vector2(sx + face.size.x * 0.35, face.position.y + 6.0), stripe, 6.0)
+	var pulse := 0.8 + 0.2 * sin(t * 5.0)
+	var qsz := int(tw * (0.62 if hot else 0.56) * (pulse if hot else 1.0))
+	UiKit.text(c, F, face.get_center() + Vector2(0, float(qsz) * 0.36), "?", qsz, Color(1.0, 0.88, 0.42, 1.0 if hot else 0.7), 1, 6, Color(1.0, 0.6, 0.2, 0.7 if hot else 0.35))
+	var plate := Rect2(tp.x, tp.y + tw + 2.0, tw, nh)
+	UiKit.glass(c, UiKit.cut_plate(plate, 6.0), Color(0.04, 0.05, 0.1), 0.92, UiKit.alpha(UiKit.GOLD, 0.8 if hot else 0.35), 1.5)
+	UiKit.text(c, B, plate.get_center() + Vector2(0, 5), "RANDOM", 13, Color(1, 1, 1, 1.0 if hot else 0.6), 1, 3)
+	for p in range(2):
+		if not two and p == 1:
+			continue
+		if int(cursor[p]) != i or locked[p] >= 0:
+			continue
+		if _join_flow() and _two_joined() and _side_slot(p) < 0:
+			continue
+		var pc := UiKit.player_color(p)
+		var pl_pulse := 0.65 + 0.35 * sin(t * 8.0 + p * 1.7)
+		var grow := 5.0 + p * 5.0
+		var rr := Rect2(tp.x - grow, tp.y - grow, tw + grow * 2.0, tw + nh + 2.0 + grow * 2.0)
+		var pl := UiKit.cut_plate(rr, 12.0)
+		UiKit.outline(c, pl, UiKit.alpha(pc, 0.25 * pl_pulse), 12.0)
+		UiKit.outline(c, pl, UiKit.mul(pc, 0.8 + 0.5 * pl_pulse), 3.0)
+		var chip_w := 44.0
+		var chip := Rect2(tp.x + (3.0 if p == 0 else tw - chip_w - 3.0), tp.y + 4.0, chip_w, 20.0)
+		UiKit.glass(c, UiKit.cut_plate(chip, 6.0), UiKit.mul(pc, 0.55), 0.95, pc, 1.5)
+		UiKit.text(c, F, chip.get_center() + Vector2(0, 8), _chip_tag(p), 22, Color(1, 1, 1), 1, 3)
 
 func _paint_panel(c: Control, p: int) -> void:
 	var F := UiKit.display()
@@ -858,11 +1524,7 @@ func _paint_panel(c: Control, p: int) -> void:
 	var panel := _panel_rect(p)
 	var x := panel.position.x
 	var e := 1.0 - pow(1.0 - float(swap_t[p]), 3.0)
-	var tag := "PLAYER %d" % (p + 1)
-	if p == 1 and p2_cpu:
-		tag += "    CPU"
-	if p == 0 and p1_cpu:
-		tag += "    CPU"
+	var tag := _panel_tag(p)
 	UiKit.text(c, B, Vector2(x + 22, panel.position.y + 36), tag, 22, pc, 0, 4)
 	if _cpu_side(p):
 		_paint_diff(c, p, pc)
@@ -872,6 +1534,14 @@ func _paint_panel(c: Control, p: int) -> void:
 		UiKit.text(c, F, Vector2(x + panel.size.x - 24, panel.position.y + 36), "LOCKED", int(24.0 * lk), UiKit.GOLD_HI, 2, 4, Color(1, 0.7, 0.2, 0.7))
 	var card := _card_rect(p)
 	UiKit.glass(c, UiKit.cut_plate(card, 14.0), Color(0.025, 0.03, 0.06), 0.92, UiKit.alpha(pc, 0.55 * e), 1.6)
+	if _on_random(p):
+		var rl := card.position.x + 16.0
+		UiKit.slanted(c, F, Vector2(rl, card.position.y + 52), "? RANDOM", 40, Color(1, 1, 1), 0, 5, UiKit.alpha(pc, 0.55), 0.08)
+		UiKit.text(c, B, Vector2(rl, card.position.y + 92), "Lock in to roll a random fighter from the open roster.", 16, Color(1, 1, 1, 0.78), 0, 2)
+		UiKit.text(c, B, Vector2(rl, card.position.y + 120), "Colour is rolled too. Undo to pick again.", 15, Color(1, 1, 1, 0.55), 0, 2)
+		var qp := 0.6 + 0.4 * sin(t * 6.0)
+		UiKit.text(c, F, Vector2(card.end.x - 24.0, card.position.y + 170), "? ? ?", 30, Color(1.0, 0.86, 0.4, qp), 2, 4)
+		return
 	if sealed:
 		UiKit.text(c, F, card.get_center() + Vector2(0, 8), "SEALED", 36, Color(1, 1, 1, 0.45 * e), 1, 5)
 		return

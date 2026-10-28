@@ -28,9 +28,11 @@ const MAX_AIR_MOBILITY := 1     # double jump XOR air dash, not both
 const MAX_CHAIN := 80
 const EXCHANGE_COST := 1000     # L+M side-swap (1 bar)
 const SURGE_COST := 2000        # burst out of hitstun (2 bars, once per round)
+const RIPPLE_COST := 1000       # LB+RB out of block or hitstun (1 bar)
+const RIPPLE_SPEED := 2600
 const SPARK_COST := 1000        # Charge+Parry buff from neutral
 const DASH_METER := 200         # forward dash / air dash
-const BACKDASH_METER := 120     # back step — cheaper than a dash
+const BACKDASH_METER := 120     # back step â€” cheaper than a dash
 const SURGE_BUFF := 180
 const AIR_DASH_TICKS := 12
 const THROW_FWD := 0
@@ -133,8 +135,10 @@ var heavy_charge := 0
 var heavy_hold := 0
 var combo_charge := false
 var style_gate := -9999
+var tele_gate := -9999
 var chase_move = null
 var crash_move = null
+var ripple_move = null
 var throw_move = null
 var air_throw_move = null
 var throw_rush := false
@@ -162,11 +166,22 @@ var crash_taken := false
 var reflect_ticks := 0
 var surge_anim := 0
 var clash_open := false
+## Frames two bodies are allowed to overlap after a chase slam.
+var body_bump := 0
 
 var combo_hits := 0
+var stat_dealt := 0
+var stat_taken := 0
+var stat_best_combo := 0
+var stat_supers := 0
+var stat_parries := 0
 var juggle := 0
 var air_locked := false
 var buff := 0
+## Ticks the current buff started with (Surge/Spark 180, buff supers 300). The HUD bar drains against it.
+var buff_total := 0
+## What granted the buff, for the HUD chip: "SURGE", "SPARK" or the buff super's name.
+var buff_src := ""
 var slow := 0
 var flash := 0
 
@@ -202,6 +217,11 @@ func setup(d: FighterDef, index: int, simulation) -> void:
 	_build_system_moves()
 	reset_round(0, 1)
 	meter = 0
+	stat_dealt = 0
+	stat_taken = 0
+	stat_best_combo = 0
+	stat_supers = 0
+	stat_parries = 0
 
 func reset_round(px: int, face: int) -> void:
 	x = px * FP
@@ -248,6 +268,8 @@ func reset_round(px: int, face: int) -> void:
 	juggle = 0
 	air_locked = false
 	buff = 0
+	buff_total = 0
+	buff_src = ""
 	slow = 0
 	air_actions = 0
 	air_dash_used = false
@@ -271,6 +293,7 @@ func reset_round(px: int, face: int) -> void:
 	crash_taken = false
 	chase_taken = 0
 	clash_open = false
+	body_bump = 0
 	reflect_ticks = 0
 	surge_anim = 0
 	buf.clear()
@@ -354,6 +377,8 @@ func step(inp: int, opp: Fighter) -> void:
 	buf.push(inp, facing)
 	if flash > 0:
 		flash -= 1
+	if body_bump > 0:
+		body_bump -= 1
 	if hitstop > 0:
 		hitstop -= 1
 		_update_anim()
@@ -364,6 +389,8 @@ func step(inp: int, opp: Fighter) -> void:
 		invuln -= 1
 	if buff > 0:
 		buff -= 1
+		if buff == 0 and sim != null:
+			sim.add_event({"type": "buff_end", "idx": idx, "x": px(), "y": py()})
 	if slow > 0:
 		slow -= 1
 	if reflect_ticks > 0:
@@ -411,6 +438,8 @@ func step(inp: int, opp: Fighter) -> void:
 			elif _try_throw(opp):
 				pass
 			elif _try_double_jump(inp):
+				pass
+			elif _try_ripple(false):
 				pass
 			elif _try_air_dash(inp):
 				pass
@@ -492,6 +521,8 @@ func step(inp: int, opp: Fighter) -> void:
 				_hold_grabbed(opp)
 			elif hit_pose.begins_with("thrown"):
 				_tick_thrown(opp)
+			elif _try_ripple(true):
+				pass
 			elif _try_surge(opp):
 				pass
 			elif clash_open and hit_tick >= 3 and y <= 0 and _try_start_move(M_ALL):
@@ -532,6 +563,8 @@ func step(inp: int, opp: Fighter) -> void:
 			if _try_exchange(opp):
 				pass
 			elif _try_reflect():
+				pass
+			elif _try_ripple(true):
 				pass
 			elif block_tick >= 3 and y <= 0 and _try_start_move(M_ALL):
 				pass
@@ -646,7 +679,8 @@ func _land() -> void:
 
 func _physics() -> void:
 	if y > 0 or vy > 0:
-		vy -= GRAV
+		DevTune.ensure()
+		vy -= maxi(1, int(round(float(GRAV) * DevTune.gravity)))
 		y += vy
 		if y < 0:
 			y = 0
@@ -692,7 +726,9 @@ func _tick_neutral(inp: int, opp: Fighter) -> void:
 		set_state(S_CHARGE)
 		vx = 0
 		return
-	# dashes — the shoulder toward the opponent. Stick 44 is stricter so walk-back doesn't fire it.
+	if _try_ripple(false):
+		return
+	# dashes â€” the shoulder toward the opponent. Stick 44 is stricter so walk-back doesn't fire it.
 	if buf.pressed(Inp.BTN_BACKDASH, BUFFER):
 		buf.consume(Inp.BTN_BACKDASH)
 		_start_dash(true)
@@ -742,6 +778,38 @@ func _tick_neutral(inp: int, opp: Fighter) -> void:
 		if state != S_IDLE:
 			set_state(S_IDLE)
 
+## Both shoulders. From neutral or the air it is free. From block or hitstun it spends a bar
+## and blows their string off along the angle the bubble touched them.
+func _try_ripple(paid: bool) -> bool:
+	var mask := buf.masks[buf.head]
+	if (mask & Inp.DASH) == 0 or (mask & Inp.BACKDASH) == 0:
+		return false
+	if not buf.pressed(8, BUFFER) and not buf.pressed(Inp.BTN_BACKDASH, BUFFER):
+		return false
+	if ripple_move == null:
+		return false
+	if paid and meter < RIPPLE_COST:
+		if sim != null and (buf.pressed(8, BUFFER) or buf.pressed(Inp.BTN_BACKDASH, BUFFER)):
+			sim.add_event({"type": "nometer", "idx": idx, "x": px(), "y": py()})
+		return false
+	if paid:
+		meter -= RIPPLE_COST
+	buf.consume(8)
+	buf.consume(Inp.BTN_BACKDASH)
+	hitstun = 0
+	hitstop = 0
+	start_move(ripple_move, false)
+	if paid:
+		invuln = maxi(invuln, int(ripple_move["startup"]) + int(ripple_move["active"]))
+	return true
+
+
+func _ripple_rect() -> Rect2:
+	var reach := 210.0
+	var top := maxf(def.idle_top, 180.0) + 150.0
+	return Rect2(px() - reach, py() - 36.0, reach * 2.0, top + 36.0)
+
+
 func _build_system_moves() -> void:
 	var clip := "chase" if def.has_clip("chase") else ("dash" if def.has_clip("dash") else "idle")
 	chase_move = def._make_move(clip, "Chase", 10, 18, 12, {
@@ -766,6 +834,13 @@ func _build_system_moves() -> void:
 	air_throw_move = throw_move.duplicate()
 	air_throw_move["air"] = true
 	air_throw_move["name"] = "Air Throw"
+	var rip_clip := "idle"
+	if def.normals.has("5M"):
+		rip_clip = String(def.normals["5M"].get("clip", "idle"))
+	ripple_move = def._make_move(rip_clip, "Ripple", 5, 6, 16, {
+		"kind": "ripple", "tier": "regular", "dmg": 78, "hs": 12, "push": 6,
+		"launch": 1800, "kd": true, "level": "mid", "slot": "ripple", "air": true
+	})
 
 func juggle_open() -> bool:
 	if hit_pose == "grabbed":
@@ -1054,10 +1129,12 @@ func _try_spark() -> bool:
 	buf.consume(9)
 	meter -= SPARK_COST
 	buff = SURGE_BUFF
+	buff_total = SURGE_BUFF
+	buff_src = "SPARK"
 	if def.has_clip("surge"):
 		surge_anim = def.clip_total("surge")
 	if sim != null:
-		sim.add_event({"type": "surge", "idx": idx, "x": px(), "y": py(), "break": false})
+		sim.add_event({"type": "surge", "idx": idx, "x": px(), "y": py(), "break": false, "spark": true})
 	return true
 
 func _try_surge(opp: Fighter) -> bool:
@@ -1071,6 +1148,8 @@ func _try_surge(opp: Fighter) -> bool:
 	surge_ready = false
 	invuln = 22
 	buff = SURGE_BUFF
+	buff_total = SURGE_BUFF
+	buff_src = "SURGE"
 	if def.has_clip("surge"):
 		surge_anim = def.clip_total("surge")
 	hitstun = 0
@@ -1140,13 +1219,12 @@ func _try_air_dash(inp: int) -> bool:
 		return false
 	return _start_air_dash(back)
 
-## One ninth of the meter you have this moment. 3000 (100%) costs 333. An empty bar cannot pay.
+## Fixed ninth of a full bar. The bar is 3 sections; each R costs 1/3 of one section
+## so a full bar (MAX_METER=3000) pays 333 and yields 9 presses. Same cost every press.
 func _ninth_cost() -> int:
 	if sim != null and sim.infinite_meter:
 		return 0
-	if meter <= 0:
-		return 1
-	return maxi(1, meter / 9)
+	return maxi(1, MatchSim.MAX_METER / 9)
 
 
 func _can_pay_ninth() -> bool:
@@ -1292,7 +1370,7 @@ func _try_start_move(mode: int) -> bool:
 			ok = buf.motion(mot, 14 + 8 * mot.size())
 		if not ok:
 			continue
-		if meter < int(m["cost"]):
+		if meter < int(m["cost"]) and (sim == null or not sim.infinite_meter):
 			_denied(bi)
 			continue
 		if pending_base_return:
@@ -1310,7 +1388,7 @@ func _try_start_move(mode: int) -> bool:
 		start_move(m, cancel)
 		return true
 	# Signature (style / Y). Each later press is its own follow-up, on the ground or in the air.
-	# Opener costs one ninth of the bar you have now. A full bar (100%) pays one ninth of full.
+	# Every R press (opener and continuous follow-ups) costs a fixed ninth of a full bar.
 	if def.style_move != null and buf.pressed(Inp.BTN_STYLE, BUFFER):
 		if air and air_actions >= MAX_AIR_ACTIONS:
 			pass
@@ -1519,6 +1597,8 @@ func start_move(m: Dictionary, cancel: bool, chained: bool = false) -> void:
 	combo_charge = chain_link and _is_heavy_normal(m) and buf.held(Inp.BH)
 	clip_owner = def
 	move_tick = 0
+	if String(m.get("kind", "")) == "teleport":
+		tele_gate = buf.now()
 	move_hit = false
 	move_blocked = false
 	whiff_pad = 0
@@ -1561,8 +1641,10 @@ func start_move(m: Dictionary, cancel: bool, chained: bool = false) -> void:
 			tgt.hitstun = maxi(tgt.hitstun, int(m["startup"]) + 3)
 	if kind == "rising" or kind == "teleport":
 		invuln = maxi(invuln, int(m["tele_at"]) + (4 if kind == "rising" else 3))
+	if kind == "ripple":
+		invuln = maxi(invuln, int(m["startup"]) + 2)
 	var tier := String(m["tier"])
-	if tier == "super" or tier == "finisher":
+	if tier == "super" or tier == "finisher" or tier == "screen":
 		if sim != null:
 			sim.add_event({"type": "super", "idx": idx, "x": px(), "y": py(), "name": m["name"], "tier": tier,
 				"clip": String(m.get("clip", "")), "sound": String(m.get("sound", ""))})
@@ -1570,7 +1652,7 @@ func start_move(m: Dictionary, cancel: bool, chained: bool = false) -> void:
 			# Keep the victim locked through the windup so a 3-bar cinematic actually lands.
 			var tgt2: Fighter = sim.fighters[1 - idx]
 			if tgt2 != null and tgt2.state != S_KO and tgt2.state != S_DOWN:
-				var lock := int(m["startup"]) + (52 if tier == "finisher" else 34)
+				var lock := int(m["startup"]) + (52 if tier != "super" else 34)
 				tgt2.hitstop = maxi(tgt2.hitstop, lock)
 			invuln = maxi(invuln, int(m["startup"]) + 4)
 			var clipn := String(m.get("clip", ""))
@@ -1580,10 +1662,56 @@ func start_move(m: Dictionary, cancel: bool, chained: bool = false) -> void:
 	elif bool(m["style"]) and not chained and sim != null:
 		sim.add_event({"type": "style", "idx": idx, "x": px(), "y": py(), "name": m["name"],
 			"clip": String(m.get("clip", "")), "sound": String(m.get("sound", ""))})
-	if sim != null and tier != "super" and tier != "finisher" and not bool(m.get("style", false)):
+	if sim != null and tier != "super" and tier != "finisher" and tier != "screen" and not bool(m.get("style", false)):
 		sim.add_event({"type": "vo_attack", "idx": idx, "name": String(m["name"]), "tier": tier,
 			"slot": String(m.get("slot", "")), "kind": kind, "clip": String(m.get("clip", "")),
 			"sound": String(m.get("sound", ""))})
+
+## Once the warp has happened, a combo can continue on the next press. The button that
+## started the teleport does not count, so the move does not replay itself.
+func _try_teleport_follow(opp: Fighter) -> bool:
+	if opp == null or (opp.state != S_HIT and not opp.juggle_open()):
+		return false
+	if _try_chase(opp):
+		return true
+	var air := y > 0
+	for spec in def.specials:
+		if bool(spec["air_only"]) != air:
+			continue
+		var bi := int(spec["btn"])
+		if buf.press_tick[bi] <= tele_gate or not buf.pressed(bi, BUFFER):
+			continue
+		var mot: PackedInt32Array = spec["mot"]
+		var ok := false
+		if mot.size() == 2 and mot[0] == mot[1] and (mot[0] == 6 or mot[0] == 4 or mot[0] == 2):
+			ok = buf.double_tap(mot[0], 18)
+		else:
+			ok = buf.motion(mot, 14 + 8 * mot.size())
+		if not ok:
+			continue
+		if meter < int(spec["cost"]) and (sim == null or not sim.infinite_meter):
+			continue
+		buf.consume(bi)
+		start_move(spec, true)
+		_pad_combo_stun(opp)
+		return true
+	var b := _pressed_button()
+	if b < 0 or buf.press_tick[b] <= tele_gate:
+		return false
+	var slot := _slot_for(b, air, "")
+	if not def.normals.has(slot):
+		return false
+	buf.consume(b)
+	start_move(def.normals[slot], true)
+	_pad_combo_stun(opp)
+	return true
+
+
+func _pad_combo_stun(opp: Fighter) -> void:
+	if opp == null or opp.state != S_HIT or move == null:
+		return
+	opp.hitstun = maxi(opp.hitstun, int(move.get("startup", 4)) + 6)
+
 
 ## Grounded normals jump-cancel on hit only. Blocked attacks stay stuck in recovery.
 func _try_jump_cancel() -> bool:
@@ -1622,6 +1750,46 @@ func parry_active() -> bool:
 
 func perfect_parry() -> bool:
 	return parry_active() and move_tick < int(move["startup"]) + 3 + int(kit().get("parry_window", 0))
+
+## True when a parry button this frame would actually come out.
+func parry_ready() -> bool:
+	if not _parry_meter_ok():
+		return false
+	if y > 0:
+		return state == S_AIR and def.air_parry_move != null and air_actions < MAX_AIR_ACTIONS
+	if def.parry_move == null:
+		return false
+	return state == S_IDLE or state == S_WALK or state == S_CROUCH
+
+## 0..1 while a special is in the gap a parry press still catches. -1 outside that gap.
+## The ring finishes growing on the last frame the button still works.
+func parry_tell() -> float:
+	if state != S_ATTACK or move == null:
+		return -1.0
+	var tier := String(move.get("tier", ""))
+	if tier != "regular" and tier != "style" and tier != "super" and tier != "finisher" and tier != "screen":
+		return -1.0
+	var kind := String(move.get("kind", ""))
+	if kind != "strike" and kind != "rising" and kind != "dash" and kind != "divekick" and kind != "chase":
+		return -1.0
+	if bool(move.get("unblockable", false)) or int(move.get("active", 0)) <= 0:
+		return -1.0
+	var span := 12
+	var startup := int(move["startup"])
+	var strikes := maxi(int(move.get("strikes", 1)), 1)
+	var gap := maxi(int(move.get("strike_gap", 8)), 3)
+	for n in range(strikes):
+		var hit := startup + (n * gap if strikes > 1 else 0)
+		if move_tick >= hit:
+			continue
+		if n > 0 and move_tick <= startup + (n - 1) * gap:
+			continue
+		var open := hit - span
+		if move_tick < open:
+			return -1.0
+		var close := hit - 1
+		return clampf(float(move_tick - open) / float(maxi(close - open, 1)), 0.0, 1.0)
+	return -1.0
 
 func _is_heavy_normal(m: Dictionary) -> bool:
 	if String(m.get("tier", "")) != "normal" or y > 0:
@@ -1740,11 +1908,14 @@ func _try_style_next() -> bool:
 	var pt := buf.press_tick[Inp.BTN_STYLE]
 	if pt <= style_gate or buf.consumed[Inp.BTN_STYLE] >= pt:
 		return false
+	if not _can_pay_ninth():
+		_denied(Inp.BTN_STYLE)
+		return false
 	buf.consume(Inp.BTN_STYLE)
 	var step := int(move.get("style_step", 0)) + 1
 	var follow: Dictionary = (nx as Dictionary).duplicate(true)
 	follow["style_step"] = step
-	start_move(follow, true, true)
+	start_move(_priced_ninth(follow), true, true)
 	if sim != null:
 		sim.add_event({"type": "style_follow", "idx": idx, "x": px(), "y": py(),
 			"name": String(move["name"]) if move != null else "", "step": step, "dir": facing})
@@ -1862,6 +2033,10 @@ func _tick_attack(opp: Fighter) -> void:
 	if kind == "chase" and opp != null and _throw_chord() and _try_throw(opp):
 		return
 	match kind:
+		"ripple":
+			vx = 0
+			if t == 0 and sim != null:
+				sim.add_event({"type": "ripple", "idx": idx, "x": px(), "y": py()})
 		"chase":
 			if opp != null:
 				var tx := opp.x
@@ -1880,8 +2055,11 @@ func _tick_attack(opp: Fighter) -> void:
 				vx = vx * 70 / 100
 		"rising":
 			if t == s:
-				vy = 1700
-				vx = facing * 150
+				var hop := int(m.get("rise_vy", 0))
+				if hop <= 0:
+					hop = 1700
+				vy = hop
+				vx = facing * int(m.get("rise_vx", 150))
 				if sim != null:
 					sim.add_event({"type": "launch_fx", "x": px(), "y": 0.0, "idx": idx})
 			elif t > s:
@@ -1894,8 +2072,13 @@ func _tick_attack(opp: Fighter) -> void:
 				vy = -1500
 				vx = facing * 950
 		"teleport":
-			if t == int(m["tele_at"]):
+			var arrived := int(m.get("tele_at", s))
+			if t == arrived:
 				_do_teleport(opp, String(m["tier"]) == "blink")
+				if opp != null and opp.state == S_HIT:
+					opp.hitstun = maxi(opp.hitstun, 18)
+			if t >= arrived and _try_teleport_follow(opp):
+				return
 		"projectile":
 			if t == s and sim != null:
 				sim.spawn_projectile(self, m)
@@ -1936,8 +2119,10 @@ func _tick_attack(opp: Fighter) -> void:
 		"buff":
 			if t == s:
 				buff = 300
+				buff_total = 300
+				buff_src = String(m.get("name", "POWER")).to_upper()
 				if sim != null:
-					sim.add_event({"type": "buff", "idx": idx, "x": px(), "y": py()})
+					sim.add_event({"type": "buff", "idx": idx, "x": px(), "y": py(), "name": buff_src, "ticks": buff_total})
 		"copy":
 			pass
 		_:
@@ -1954,7 +2139,7 @@ func _tick_attack(opp: Fighter) -> void:
 				cap = 2600
 			else:
 				cap = 1400
-		elif tier == "finisher":
+		elif tier == "finisher" or tier == "screen":
 			cap = 3400
 		elif tier == "super":
 			cap = 2600
@@ -2060,14 +2245,14 @@ func _do_teleport(opp: Fighter, is_blink: bool) -> void:
 # ----------------------------------------------------------------------------------------------
 func hurt_rect() -> Rect2:
 	var r := Rect2()
-	if def.cel_authored(anim_clip, anim_cel):
-		var authored = def.cel_box(anim_clip, anim_cel, "core")
-		if authored != null:
-			r = rect_from_local(authored)
+	var core = def.cel_box(anim_clip, anim_cel, "core")
+	if def.limb_hits() and core != null:
+		return rect_from_local(core).grow(4.0)
+	if def.cel_authored(anim_clip, anim_cel) and core != null:
+		r = rect_from_local(core)
 	if r.size.x < 8.0:
 		var top := def.idle_top * 0.94
 		var bottom := 0.0
-		var core = def.cel_box(anim_clip, anim_cel, "core")
 		if core != null:
 			top = clampf(float(core[3]) - 12.0, 70.0, def.idle_top)
 			bottom = maxf(float(core[1]) - anim_lift, 0.0)
@@ -2089,6 +2274,20 @@ func _box_scale() -> float:
 	if def.limb_hits():
 		return 1.0
 	return maxf(def.scale, 0.85)
+
+const HIT_REACH := 28.0
+
+func _extend_hit(r: Rect2) -> Rect2:
+	if r.size.x <= 0.0:
+		return r
+	if facing > 0:
+		r.size.x += HIT_REACH
+	else:
+		r.position.x -= HIT_REACH
+		r.size.x += HIT_REACH
+	r.position.y -= 6.0
+	r.size.y += 12.0
+	return r
 
 func rect_from_local(b: Array) -> Rect2:
 	var sc := _box_scale()
@@ -2121,15 +2320,19 @@ func rect_for(m: Dictionary) -> Rect2:
 func attack_rect() -> Rect2:
 	if move == null:
 		return Rect2()
+	if String(move.get("kind", "")) == "ripple":
+		return _ripple_rect()
 	if not hit_active():
-		return rect_for(move)
+		return _extend_hit(rect_for(move))
 	var clip := String(move.get("clip", ""))
-	if bool(move.get("chain_visual", false)) and def.cel_authored(clip, anim_cel):
+	# The picture's own front box is the hit. A fitted body does not keep the
+	# old full-size reach, and it does not grow past the drawing.
+	if def.limb_hits() or (bool(move.get("chain_visual", false)) and def.cel_authored(clip, anim_cel)):
 		var hb = def.cel_box(clip, anim_cel, "front")
 		if hb == null:
 			hb = def.cel_box(clip, anim_cel, "bbox")
 		if hb != null:
-			return rect_from_local(hb).grow(10.0)
+			return _extend_hit(rect_from_local(hb))
 	# Body-to-fist range (so a jab still reaches at stance lockout). Authored
 	# glove boxes can grow that, but they must not shrink it back to the fist.
 	var r := rect_for(move)
@@ -2137,30 +2340,26 @@ func attack_rect() -> Rect2:
 		var hb2 = def.cel_box(clip, anim_cel, "front")
 		if hb2 != null:
 			r = r.merge(rect_from_local(hb2))
-	return r
+	return _extend_hit(r)
 
 ## Would move `m`, started right now, overlap the opponent's current hurtbox?
 func would_hit(m: Dictionary, opp: Fighter) -> bool:
 	if int(m["active"]) <= 0:
 		return false
-	return rect_for(m).grow(-4.0).intersects(opp.hurt_rect())
+	return _extend_hit(rect_for(m)).intersects(opp.hurt_rect())
 
 func push_half() -> float:
 	if def.limb_hits():
-		# Boxes are already world-sized. Don't inflate the gap past the smaller body.
-		var half := 68.0
+		# Stand at the current body, not the old full-size lockout.
+		var half := 48.0
 		var core = def.cel_box(anim_clip, anim_cel, "core")
 		if core != null:
-			half = maxf(half, maxf(absf(float(core[0])), absf(float(core[2]))) * 1.12)
-		var bbox = def.cel_box(anim_clip, anim_cel, "bbox")
-		if bbox != null:
-			var stance := maxf(absf(float(bbox[0])), absf(float(bbox[2])))
-			half = maxf(half, minf(stance, 120.0) * 0.62)
+			half = maxf(absf(float(core[0])), absf(float(core[2])))
 		if state == S_ATTACK:
-			half *= 0.9
-		return clampf(half, 62.0, 96.0)
+			half *= 0.92
+		return clampf(half, 28.0, 120.0)
 	# Lockout is the current stance, not a skinny torso. Idle feet on these
-	# 512 canvases run ~80–110 px from origin, then the sprite is scaled up.
+	# 512 canvases run ~80â€“110 px from origin, then the sprite is scaled up.
 	var sc := maxf(def.scale, 0.9)
 	var half := 90.0 * sc
 	var core = def.cel_box(anim_clip, anim_cel, "core")
@@ -2367,12 +2566,12 @@ func snap_thrown_past(thrower: Fighter, dir: int) -> void:
 	facing = -side
 	vx = side * (160 if dir == THROW_DOWN else 820)
 
-func enter_clash(ticks: int) -> void:
+func enter_clash(ticks: int, heavy: bool = false) -> void:
 	clash_open = true
 	hitstun = ticks
 	hitstun_total = maxi(ticks, 1)
 	hit_tick = 0
-	hit_light = true
+	hit_light = not heavy
 	move = null
 	heavy_cocked = false
 	heavy_charge = 0

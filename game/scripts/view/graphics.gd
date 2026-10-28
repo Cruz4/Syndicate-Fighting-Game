@@ -8,7 +8,7 @@ const PRESETS := ["LOW", "MEDIUM", "HIGH", "ULTRA", "CUSTOM"]
 const MODES := ["WINDOWED", "BORDERLESS", "FULLSCREEN"]
 const VSYNCS := ["OFF", "ON", "ADAPTIVE", "MAILBOX"]
 const FPS_CAPS := [30, 60, 120, 144, 240, 0]
-const AA_NAMES := ["OFF", "FXAA", "MSAA 2X", "MSAA 4X", "MSAA 8X"]
+const AA_NAMES := ["OFF", "FXAA"]
 const ASPECTS := ["FIT", "FILL", "STRETCH"]
 const GLOW_NAMES := ["OFF", "LOW", "HIGH"]
 const AMOUNT := ["OFF", "LOW", "FULL"]
@@ -331,7 +331,7 @@ static func _apply_preset(p: int) -> void:
 		2:
 			vsync = 1
 			fps_i = 2
-			aa = 2
+			aa = 1
 			filter_linear = true
 			hdr = true
 			glow = 2
@@ -343,7 +343,7 @@ static func _apply_preset(p: int) -> void:
 		_:
 			vsync = 3
 			fps_i = 5
-			aa = 3
+			aa = 1
 			filter_linear = true
 			hdr = true
 			glow = 2
@@ -468,15 +468,8 @@ static func _apply_viewport() -> void:
 	)
 	win.msaa_2d = Viewport.MSAA_DISABLED
 	win.screen_space_aa = Viewport.SCREEN_SPACE_AA_DISABLED
-	match clampi(aa, 0, 4):
-		1:
-			win.screen_space_aa = Viewport.SCREEN_SPACE_AA_FXAA
-		2:
-			win.msaa_2d = Viewport.MSAA_2X
-		3:
-			win.msaa_2d = Viewport.MSAA_4X
-		4:
-			win.msaa_2d = Viewport.MSAA_8X
+	if clampi(aa, 0, AA_NAMES.size() - 1) >= 1:
+		win.screen_space_aa = Viewport.SCREEN_SPACE_AA_FXAA
 
 
 static func _apply_world() -> void:
@@ -565,7 +558,9 @@ static func _read() -> void:
 	fps_i = clampi(int(c.get_value("gfx", "fps_i", 1)), 0, FPS_CAPS.size() - 1)
 	aspect = clampi(int(c.get_value("gfx", "aspect", 0)), 0, 2)
 	integer_scale = bool(c.get_value("gfx", "integer", false))
-	aa = clampi(int(c.get_value("gfx", "aa", 1)), 0, 4)
+	aa = clampi(int(c.get_value("gfx", "aa", 1)), 0, AA_NAMES.size() - 1)
+	if aa > 1:
+		aa = 1
 	filter_linear = bool(c.get_value("gfx", "filter", true))
 	hdr = bool(c.get_value("gfx", "hdr", true))
 	glow = clampi(int(c.get_value("gfx", "glow", 2)), 0, 2)

@@ -196,6 +196,7 @@ func _ready() -> void:
 	vp.disable_3d = true
 	vp.transparent_bg = false
 	vp.use_hdr_2d = true
+	vp.msaa_2d = Viewport.MSAA_DISABLED
 	vp.handle_input_locally = false
 	vp.gui_disable_input = true
 	vp.render_target_update_mode = SubViewport.UPDATE_DISABLED

@@ -34,6 +34,7 @@ const PROFILES := {
 	"ill_mask_fire": "flame",
 	"slipnote": "mist",
 	"memo_the_stick": "static",
+	"agent_404": "glyph",
 }
 
 static func shape_for(fid: String) -> String:

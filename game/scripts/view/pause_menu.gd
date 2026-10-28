@@ -104,6 +104,8 @@ func handle_menu(act: String, _player: int) -> void:
 			_root(act)
 		"settings":
 			_settings(act)
+		"dev":
+			_dev(act)
 		"graphics":
 			_graphics(act)
 		"sound":
@@ -153,7 +155,7 @@ func _root(act: String) -> void:
 				_leave(func(): main_menu.emit())
 
 func _settings(act: String) -> void:
-	var n := 7
+	var n := 9
 	if act == "up":
 		cursor = posmod(cursor - 1, n)
 		_blip()
@@ -172,6 +174,12 @@ func _settings(act: String) -> void:
 			_blip()
 		elif cursor == 5:
 			BloodFx.cycle()
+			_blip()
+		elif cursor == 6:
+			DevTune.cycle_speed(-1 if act == "left" else 1)
+			_blip()
+		elif cursor == 7:
+			DevTune.cycle_gravity(-1 if act == "left" else 1)
 			_blip()
 	elif act == "confirm" or act == "start":
 		if cursor == 0:
@@ -195,9 +203,46 @@ func _settings(act: String) -> void:
 		elif cursor == 5:
 			BloodFx.cycle()
 			_blip()
+		elif cursor == 6:
+			DevTune.cycle_speed(1)
+			_blip()
+		elif cursor == 7:
+			DevTune.cycle_gravity(1)
+			_blip()
 		else:
 			page = "root"
 			cursor = 1
+
+
+func _dev(act: String) -> void:
+	var n := 3
+	if act == "up":
+		cursor = posmod(cursor - 1, n)
+		_blip()
+	elif act == "down":
+		cursor = posmod(cursor + 1, n)
+		_blip()
+	elif act == "back":
+		page = "settings"
+		cursor = 6
+	elif act == "left" or act == "right":
+		var step := -1 if act == "left" else 1
+		if cursor == 0:
+			DevTune.cycle_speed(step)
+			_blip()
+		elif cursor == 1:
+			DevTune.cycle_gravity(step)
+			_blip()
+	elif act == "confirm" or act == "start":
+		if cursor == 0:
+			DevTune.cycle_speed(1)
+			_blip()
+		elif cursor == 1:
+			DevTune.cycle_gravity(1)
+			_blip()
+		else:
+			page = "settings"
+			cursor = 6
 
 
 func _graphics(act: String) -> void:
@@ -351,7 +396,7 @@ func _leave(cb: Callable) -> void:
 	if hub:
 		hub.hold_pause = false
 	get_tree().paused = false
-	Engine.time_scale = 1.0
+	DevTune.apply()
 	cb.call()
 
 func _mix_val(k: String) -> float:
@@ -395,7 +440,13 @@ func _click(pos: Vector2) -> void:
 				handle_menu("confirm", 0)
 				return
 	elif page == "settings":
-		for i in range(7):
+		for i in range(9):
+			if Rect2(W * 0.5 - 340.0, 214.0 + float(i) * 50.0, 680.0, 42.0).has_point(pos):
+				cursor = i
+				handle_menu("confirm", 0)
+				return
+	elif page == "dev":
+		for i in range(3):
 			if Rect2(W * 0.5 - 340.0, 280.0 + float(i) * 70.0, 680.0, 58.0).has_point(pos):
 				cursor = i
 				handle_menu("confirm", 0)
@@ -463,10 +514,18 @@ func paint(c: Control) -> void:
 				"PROMPTS    " + BindLabels.mode_name(),
 				"BUTTON OVERHEAD    " + ("ON" if BindLabels.show_overhead else "OFF"),
 				"BLOOD    " + BloodFx.level_name(),
+				"GAME SPEED    " + DevTune.speed_label(),
+				"GRAVITY    " + DevTune.gravity_label(),
 				"BACK",
 			], cursor, "%s confirm     LEFT / RIGHT toggle     %s back" % [
-				BindLabels.confirm_name(0), BindLabels.back_name(0)])
-			_paint_overhead_card(c, F, B2, 780.0)
+				BindLabels.confirm_name(0), BindLabels.back_name(0)], 680.0, 50.0, 214.0)
+			_paint_overhead_card(c, F, B2, 700.0)
+		"dev":
+			_list(c, F, B2, [
+				"GAME SPEED    " + DevTune.speed_label(),
+				"GRAVITY    " + DevTune.gravity_label(),
+				"BACK",
+			], cursor, "LEFT / RIGHT  change     %s back" % BindLabels.back_name(0))
 		"graphics":
 			var gfx_rows: Array = []
 			gfx_scroll = Gfx.clamp_scroll(cursor, gfx_scroll, GFX_VIS)
