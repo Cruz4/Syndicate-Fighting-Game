@@ -1,4 +1,5 @@
-# Studio World — one-shot Windows setup + play
+# Studio World - one-shot Windows setup + play
+# ASCII-only so Windows PowerShell 5.1 parses without UTF-8 BOM issues.
 $ErrorActionPreference = "Stop"
 $Root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 Set-Location $Root
@@ -9,12 +10,20 @@ Write-Host "Root: $Root"
 Write-Host ""
 
 function Test-Node {
+  $ok = $false
   try {
-    $v = node -v 2>$null
-    if ($v) { Write-Host "Node $v OK"; return $true }
-  } catch {}
-  Write-Host "ERROR: Install Node.js LTS from https://nodejs.org/ then run PLAY.bat again." -ForegroundColor Red
-  return $false
+    $v = & node -v 2>$null
+    if ($v) {
+      Write-Host "Node $v OK"
+      $ok = $true
+    }
+  } catch {
+    $ok = $false
+  }
+  if (-not $ok) {
+    Write-Host "ERROR: Install Node.js LTS from https://nodejs.org/ then run PLAY.bat again." -ForegroundColor Red
+  }
+  return $ok
 }
 
 function Install-Npm($dir) {
@@ -25,22 +34,31 @@ function Install-Npm($dir) {
   Pop-Location
 }
 
+function Test-PortInUse([int]$port) {
+  try {
+    $conn = Get-NetTCPConnection -LocalPort $port -ErrorAction SilentlyContinue | Select-Object -First 1
+    if ($conn) { return $true }
+  } catch {
+    # Get-NetTCPConnection may be unavailable; treat as free.
+  }
+  return $false
+}
+
 function Start-GameServer {
   $serverDir = Join-Path $Root "server"
   $port = 4100
-  try {
-    $existing = Get-NetTCPConnection -LocalPort $port -ErrorAction SilentlyContinue | Select-Object -First 1
-    if ($existing) {
-      Write-Host "Game server already listening on port $port — skipping start." -ForegroundColor Yellow
-      return
-    }
-  } catch {}
+  if (Test-PortInUse $port) {
+    Write-Host "Game server already listening on port $port - skipping start." -ForegroundColor Yellow
+    return
+  }
   Write-Host "Starting game server on http://127.0.0.1:$port ..."
   Start-Process -FilePath "node" -ArgumentList "index.mjs" -WorkingDirectory $serverDir -WindowStyle Minimized
   Start-Sleep -Seconds 1
   try {
     $r = Invoke-WebRequest -Uri "http://127.0.0.1:$port/health" -UseBasicParsing -TimeoutSec 5
-    if ($r.StatusCode -eq 200) { Write-Host "Server health OK" -ForegroundColor Green }
+    if ($r.StatusCode -eq 200) {
+      Write-Host "Server health OK" -ForegroundColor Green
+    }
   } catch {
     Write-Host "WARN: Server may still be starting. Wait a few seconds and press F5 in Godot." -ForegroundColor Yellow
   }
@@ -62,9 +80,16 @@ function Get-GodotExe {
   foreach ($c in $candidates) {
     if (Test-Path $c) { return $c }
   }
-  $found = Get-ChildItem -Path "$env:ProgramFiles", "$env:LOCALAPPDATA\Programs" -Filter "Godot*.exe" -Recurse -ErrorAction SilentlyContinue |
-    Where-Object { $_.Name -match "4\.7|Godot_v4" } | Select-Object -First 1
-  if ($found) { return $found.FullName }
+  $searchRoots = @()
+  if ($env:ProgramFiles) { $searchRoots += $env:ProgramFiles }
+  if ($env:LOCALAPPDATA) { $searchRoots += (Join-Path $env:LOCALAPPDATA "Programs") }
+  foreach ($root in $searchRoots) {
+    if (-not (Test-Path $root)) { continue }
+    $found = Get-ChildItem -Path $root -Filter "Godot*.exe" -Recurse -ErrorAction SilentlyContinue |
+      Where-Object { $_.Name -match "4\.7|Godot_v4" } |
+      Select-Object -First 1
+    if ($found) { return $found.FullName }
+  }
   return $null
 }
 
@@ -90,28 +115,33 @@ function Open-GodotProject {
   Write-Host "In Godot press F5 to play." -ForegroundColor Green
 }
 
+function Start-Bridge {
+  $bridgeDir = Join-Path $Root "bridge"
+  $port = 39200
+  if (Test-PortInUse $port) { return }
+  Write-Host "Starting game bridge on ws://127.0.0.1:$port/bridge (Studio 4000 optional) ..."
+  Start-Process -FilePath "node" -ArgumentList "index.mjs" -WorkingDirectory $bridgeDir -WindowStyle Minimized
+}
+
 if (-not (Test-Node)) { exit 1 }
 
 $curated = Join-Path $Root "client\assets\sbs_curated\floor_marble.png"
 if (-not (Test-Path $curated)) {
   Write-Host "Fetching CC0 isometric art packs (first run)..."
-  bash (Join-Path $Root "scripts\fetch-cc0-iso-packs.sh") 2>&1 | Out-Host
-  python3 (Join-Path $Root "scripts\import-external-assets.py") 2>&1 | Out-Host
+  $fetch = Join-Path $Root "scripts\fetch-cc0-iso-packs.sh"
+  $import = Join-Path $Root "scripts\import-external-assets.py"
+  if (Get-Command bash -ErrorAction SilentlyContinue) {
+    & bash $fetch 2>&1 | Out-Host
+  }
+  if (Get-Command python -ErrorAction SilentlyContinue) {
+    & python $import 2>&1 | Out-Host
+  } elseif (Get-Command python3 -ErrorAction SilentlyContinue) {
+    & python3 $import 2>&1 | Out-Host
+  }
 }
 
 Install-Npm (Join-Path $Root "server")
 Install-Npm (Join-Path $Root "bridge")
-
-function Start-Bridge {
-  $bridgeDir = Join-Path $Root "bridge"
-  $port = 39200
-  try {
-    $existing = Get-NetTCPConnection -LocalPort $port -ErrorAction SilentlyContinue | Select-Object -First 1
-    if ($existing) { return }
-  } catch {}
-  Write-Host "Starting game bridge on ws://127.0.0.1:$port/bridge (Studio 4000 optional) ..."
-  Start-Process -FilePath "node" -ArgumentList "index.mjs" -WorkingDirectory $bridgeDir -WindowStyle Minimized
-}
 
 Start-GameServer
 Start-Bridge
