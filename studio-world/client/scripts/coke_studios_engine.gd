@@ -100,7 +100,6 @@ static func calc_view_point(p3: Vector3, x_off: float = 377.0, y_off: float = -1
 	var x_rad := deg_to_rad(X_ROT_DEG)
 	var sin_y := sin(y_rad)
 	var cos_y := cos(y_rad)
-	var sin_x := sin(x_rad)
 	var cos_x := cos(x_rad)
 	var vx := x_off + (p3.z * sin_y) + (p3.x * cos_y)
 	var vy := y_off + (p3.y * cos_x) - (((p3.z * cos_y) - (p3.x * sin_y)) / 2.0)

@@ -9,12 +9,13 @@ var _anim: AnimationPlayer
 var _walking := false
 
 func _ready() -> void:
+	# stretch=true owns SubViewport size — do not set size manually.
 	stretch = true
 	custom_minimum_size = Vector2(88, 112)
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
 	if _viewport:
 		_viewport.transparent_bg = true
-		_viewport.size = Vector2i(176, 224)
+		_viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 	if _cam:
 		_cam.projection = Camera3D.PROJECTION_ORTHOGONAL
 		_cam.size = 1.15
@@ -51,17 +52,17 @@ func set_walking(on: bool) -> void:
 func _play_idle() -> void:
 	if _anim == null:
 		return
-	for name in ["idle", "Idle", "character_idle"]:
-		if _anim.has_animation(name):
-			_anim.play(name)
+	for anim_name in ["idle", "Idle", "character_idle"]:
+		if _anim.has_animation(anim_name):
+			_anim.play(anim_name)
 			return
 
 func _play_walk() -> void:
 	if _anim == null:
 		return
-	for name in ["walk", "Walk", "character_walk", "run"]:
-		if _anim.has_animation(name):
-			_anim.play(name)
+	for anim_name in ["walk", "Walk", "character_walk", "run"]:
+		if _anim.has_animation(anim_name):
+			_anim.play(anim_name)
 			return
 
 func _setup_lighting() -> void:

@@ -410,14 +410,15 @@ func _draw() -> void:
 		draw_circle(IsoRoomDraw.tile_top(door_g) + Vector2(0, th * 0.15), 6.0, DOOR_COLORS.get(_door_mode, Color.WHITE))
 
 func _draw_stardew() -> void:
-	var d := GameConfig.DISPLAY_TILE
 	var z := GameConfig.PIXEL_ZOOM
+	var mid_x := int(floor(float(_grid_w) * 0.5))
+	var mid_y := int(floor(float(_grid_h) * 0.5))
 	for x in _grid_w:
 		for y in _grid_h:
 			var c := Vector2i(x, y)
 			var origin := TopDown.tile_to_world(c)
 			var is_edge := x == 0 or y == 0 or x == _grid_w - 1 or y == _grid_h - 1
-			var is_path := (x == int(_grid_w / 2) or y == int(_grid_h / 2)) and not is_edge
+			var is_path := (x == mid_x or y == mid_y) and not is_edge
 			var col := 1 if (x + y) % 2 == 0 else 5
 			var row := 1 if (x + y) % 2 == 0 else 0
 			if is_edge:
@@ -427,6 +428,6 @@ func _draw_stardew() -> void:
 				col = 6
 				row = 1
 			StardewAtlas.draw_tile(self, col, row, origin, z)
-	var door_g := Vector2i(_grid_w - 1, int(_grid_h / 2))
+	var door_g := Vector2i(_grid_w - 1, mid_y)
 	var door_p: Vector2 = TopDown.tile_to_world(door_g) + Vector2(GameConfig.DISPLAY_TILE * 0.5, GameConfig.DISPLAY_TILE * 0.5)
 	draw_circle(door_p + Vector2(0, -20), 8.0, DOOR_COLORS.get(_door_mode, Color.WHITE))
