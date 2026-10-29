@@ -428,5 +428,5 @@ func _draw_stardew() -> void:
 				row = 1
 			StardewAtlas.draw_tile(self, col, row, origin, z)
 	var door_g := Vector2i(_grid_w - 1, int(_grid_h / 2))
-	var door_p := _tile_center(door_g)
+	var door_p: Vector2 = TopDown.tile_to_world(door_g) + Vector2(GameConfig.DISPLAY_TILE * 0.5, GameConfig.DISPLAY_TILE * 0.5)
 	draw_circle(door_p + Vector2(0, -20), 8.0, DOOR_COLORS.get(_door_mode, Color.WHITE))

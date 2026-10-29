@@ -137,7 +137,7 @@ func _update_depth() -> void:
 
 func _draw() -> void:
 	if not GameConfig.is_stardew():
-		draw_ellipse(Vector2(0, -4), Vector2(18, 7), Color(0, 0, 0, 0.4))
+		draw_ellipse(Vector2(0, -4), 18.0, 7.0, Color(0, 0, 0, 0.4))
 
 func _snap() -> void:
 	position = _grid_to_world(grid_pos)

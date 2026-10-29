@@ -2,7 +2,7 @@ class_name IsoAStar
 extends RefCounted
 ## Grid A* aligned with Coke isoengine AStarBU (8-way, optional diagonals).
 
-const DIRS_8 := [
+const DIRS_8: Array[Vector2i] = [
 	Vector2i(0, -1),
 	Vector2i(1, -1),
 	Vector2i(1, 0),
@@ -13,7 +13,7 @@ const DIRS_8 := [
 	Vector2i(-1, -1),
 ]
 
-const DIRS_4 := [
+const DIRS_4: Array[Vector2i] = [
 	Vector2i(0, -1),
 	Vector2i(1, 0),
 	Vector2i(0, 1),
@@ -33,20 +33,20 @@ static func find_path(
 		return []
 	if not _in_bounds(to, cols, rows) or blocked.call(to):
 		return []
-	var dirs := DIRS_8 if use_diagonals else DIRS_4
-	var open_list: Array = []
+	var dirs: Array[Vector2i] = DIRS_8 if use_diagonals else DIRS_4
+	var open_list: Array[Vector2i] = []
 	var came_from: Dictionary = {}
-	var g_score: Dictionary = {from: 0}
+	var g_score: Dictionary = {from: 0.0}
 	var f_score: Dictionary = {from: _heuristic(from, to)}
 	open_list.append(from)
 	while not open_list.is_empty():
-		open_list.sort_custom(func(a: Vector2i, b: Vector2i) -> bool: return f_score.get(a, 1 << 30) < f_score.get(b, 1 << 30))
+		open_list.sort_custom(func(a: Vector2i, b: Vector2i) -> bool: return float(f_score.get(a, 1e30)) < float(f_score.get(b, 1e30)))
 		var current: Vector2i = open_list[0]
 		open_list.remove_at(0)
 		if current == to:
 			return _reconstruct(came_from, current)
-		for d in dirs:
-			var n := current + d
+		for d: Vector2i in dirs:
+			var n: Vector2i = current + d
 			if not _in_bounds(n, cols, rows):
 				continue
 			if blocked.call(n):
@@ -54,9 +54,9 @@ static func find_path(
 			if use_diagonals and d.x != 0 and d.y != 0:
 				if blocked.call(Vector2i(current.x + d.x, current.y)) or blocked.call(Vector2i(current.x, current.y + d.y)):
 					continue
-			var step_cost := 1.414 if (d.x != 0 and d.y != 0) else 1.0
-			var tentative: float = float(g_score.get(current, 1 << 30)) + step_cost
-			if tentative >= float(g_score.get(n, 1 << 30)):
+			var step_cost: float = 1.414 if (d.x != 0 and d.y != 0) else 1.0
+			var tentative: float = float(g_score.get(current, 1e30)) + step_cost
+			if tentative >= float(g_score.get(n, 1e30)):
 				continue
 			came_from[n] = current
 			g_score[n] = tentative
