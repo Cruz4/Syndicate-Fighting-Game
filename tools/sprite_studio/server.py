@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import json
 import mimetypes
+import threading
+import time
 import re
 import sys
 import traceback
@@ -31,6 +33,7 @@ from backend import (  # noqa: E402
     set_password,
 )
 from catalog import ROOT, build_catalog, build_fighter, live_status, load_session, save_session  # noqa: E402
+from catalog import load_push_exclude, set_push_exclude  # noqa: E402  PUSH-EXCLUDE
 from audio import (  # noqa: E402
     assign_voice,
     clear_sound,
@@ -42,12 +45,17 @@ from audio import (  # noqa: E402
     write_source,
 )
 from sound_lib import library_index, library_path  # noqa: E402
+from regen import clear_marks, export_brief, load_marks, toggle_mark  # noqa: E402  REGEN-PATCH
+from fx_pin import fx_pin_info, save_fx_pin  # noqa: E402  FX-PIN (FX on body overlay)
+from build_export import cancel_export, export_progress, start_export  # noqa: E402  STUDIO-EXPORT
 from engine import (  # noqa: E402
     add_frames,
     apply_hue,
     apply_move,
     apply_rotate,
     apply_scale,
+    apply_xform,
+    apply_xform_many,
     apply_warp,
     apply_size_lock,
     apply_size_lock_fighter,
@@ -66,11 +74,16 @@ from engine import (  # noqa: E402
     portrait_file,
     roster_thumb_bytes,
     push_clip,
+    push_clip_with_fx,
     push_fighter,
     push_all,
+    push_progress,
     reorder_frames,
     resolve_cel_path,
+    resolve_cel_by_id,
+    warm_undo_store,
     checkpoint_fighter,
+    checkpoint_slice,
     restore_checkpoint,
     restore_frames,
     revert_clip,
@@ -84,6 +97,10 @@ from engine import (  # noqa: E402
     save_palettes,
     save_portrait,
     reset_clip_boxes,
+    reset_fighter_boxes,
+    sync_fx_hit,
+    sync_fx_hit_all,
+    preview_cel_box,
     set_clip_boxes,
     set_ticks,
     smart_ticks,
@@ -106,7 +123,13 @@ def _json(handler: BaseHTTPRequestHandler, code: int, payload) -> None:
 def _bytes(handler: BaseHTTPRequestHandler, code: int, data: bytes, mime: str, cache=False) -> None:
     handler.send_response(code)
     handler.send_header("Content-Type", mime)
-    handler.send_header("Cache-Control", "no-store" if not cache else "public, max-age=30")
+    # PERF: versioned cel URLs (?v=<frame id>-<mtime_ns>) never change content,
+    # so the browser keeps them forever - refresh / move switch / undo no longer
+    # re-download every PNG (was Cache-Control: no-store + a fresh ?r= each time).
+    if cache == "immutable":
+        handler.send_header("Cache-Control", "private, max-age=31536000, immutable")
+    else:
+        handler.send_header("Cache-Control", "no-store" if not cache else "public, max-age=30")
     cors_headers(handler)
     handler.send_header("Content-Length", str(len(data)))
     handler.end_headers()
@@ -181,8 +204,23 @@ def parse_multipart(body: bytes, content_type: str) -> tuple[dict, list]:
 class Handler(BaseHTTPRequestHandler):
     server_version = "SyndicateSpriteStudio/1.0"
 
+    _QUIET = ("/cel/", "/api/areas/", "/portrait/", "/static/", "/app.js", "/styles.css", "/apply_scope.js", "/review.js", "/favicon")
+
     def log_message(self, fmt, *args):
         sys.stderr.write("%s - %s\n" % (self.address_string(), fmt % args))
+
+    def log_request(self, code="-", size="-"):
+        # PERF: one line per API call WITH server time; cel/static hits are silent
+        # unless slow or failing (the log was 1 MB/hour of cel GETs).
+        try:
+            path = urlparse(self.path).path
+        except Exception:
+            path = self.path
+        ms = (time.perf_counter() - getattr(self, "_t0", time.perf_counter())) * 1000.0
+        quiet = path.startswith(self._QUIET) or path == "/"
+        if quiet and str(code) in ("200", "304") and ms < 250:
+            return
+        sys.stderr.write("%s %s %s %s %.0fms\n" % (time.strftime("%H:%M:%S"), self.command, path, code, ms))
 
     def do_OPTIONS(self):
         self.send_response(204)
@@ -196,22 +234,34 @@ class Handler(BaseHTTPRequestHandler):
         return True
 
     def do_GET(self):
+        self._t0 = time.perf_counter()
         try:
             self._get()
+        except (ConnectionAbortedError, ConnectionResetError, BrokenPipeError):
+            return
         except Exception as e:
             traceback.print_exc()
-            _json(self, 500, {"error": str(e)})
+            try:
+                _json(self, 500, {"error": str(e)})
+            except OSError:
+                pass
 
     def do_POST(self):
+        self._t0 = time.perf_counter()
         try:
             path = unquote(urlparse(self.path).path)
             if path == "/api/session/import":
                 self._import_session()
                 return
             self._post()
+        except (ConnectionAbortedError, ConnectionResetError, BrokenPipeError):
+            return
         except Exception as e:
             traceback.print_exc()
-            _json(self, 500, {"error": str(e)})
+            try:
+                _json(self, 500, {"error": str(e)})
+            except OSError:
+                pass
 
     def _import_session(self):
         path = unquote(urlparse(self.path).path)
@@ -288,7 +338,7 @@ class Handler(BaseHTTPRequestHandler):
             return self._static(WEB / "index.html")
         if path.startswith("/static/"):
             return self._static(WEB / path[len("/static/"):])
-        if path in ("/app.js", "/styles.css", "/apply_scope.js"):
+        if path in ("/app.js", "/styles.css", "/apply_scope.js", "/review.js"):
             return self._static(WEB / path.lstrip("/"))
 
         if path == "/api/catalog":
@@ -296,6 +346,15 @@ class Handler(BaseHTTPRequestHandler):
 
         if path == "/api/sound/library":
             return _json(self, 200, {"library": library_index()})
+
+        if path == "/api/push-exclude":  # PUSH-EXCLUDE
+            return _json(self, 200, {"ok": True, "excluded": load_push_exclude()})
+
+        if path == "/api/build-progress":  # STUDIO-EXPORT (exe/apk update progress + ETA)
+            return _json(self, 200, export_progress())
+
+        if path == "/api/push-progress":  # PUSH-PROGRESS
+            return _json(self, 200, push_progress())
 
         if path == "/api/session":
             return _json(self, 200, load_session())
@@ -311,14 +370,53 @@ class Handler(BaseHTTPRequestHandler):
             self.wfile.write(data)
             return
 
+        if path == "/api/regen":
+            return _json(self, 200, load_marks())
+
+        if path == "/api/regen/export":
+            text, _count = export_brief()
+            data = text.encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "text/markdown; charset=utf-8")
+            self.send_header("Content-Disposition", 'attachment; filename="syndicate-regen-request.md"')
+            self.send_header("Cache-Control", "no-store")
+            cors_headers(self)
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+            return
+
         m = re.fullmatch(r"/api/fighter/([A-Za-z0-9_\-]+)", path)
         if m:
-            return _json(self, 200, build_fighter(m.group(1)))
+            data = build_fighter(m.group(1))
+            try:
+                warm_undo_store(m.group(1))  # background: first big undo step is instant
+            except Exception:
+                pass
+            return _json(self, 200, data)
 
         m = re.fullmatch(r"/api/clip/([A-Za-z0-9_\-]+)/([A-Za-z0-9_\-]+)", path)
         if m:
             kind = q.get("kind", ["clip"])[0]
             return _json(self, 200, clip_payload(m.group(1), m.group(2), kind))
+
+        # Live areas (studio_live_areas_20261029): cheap poll so Studio keeps blue YOU +
+        # red HIT (+ FX reach) current on its own - no Range toggle needed.
+        m = re.fullmatch(r"/api/areas/([A-Za-z0-9_\-]+)/([A-Za-z0-9_\-]+)", path)
+        if m:
+            kind = q.get("kind", ["clip"])[0]
+            d = clip_payload(m.group(1), m.group(2), kind)
+            return _json(self, 200, {
+                "fx_sig": d.get("fx_sig", ""),
+                "draft": bool(d.get("draft")),
+                "frames": [{"id": f.get("id"), "url": f.get("url"), "box": f.get("box")}
+                           for f in (d.get("frames") or [])],
+            })
+
+        # FX on body: where <clip>_sig / _plate sits on the body (game convention, see fx_pin.py).
+        m = re.fullmatch(r"/api/fx-pin/([A-Za-z0-9_\-]+)/([A-Za-z0-9_\-]+)", path)
+        if m:
+            return _json(self, 200, fx_pin_info(m.group(1), m.group(2)))
 
         m = re.fullmatch(r"/api/unique/([A-Za-z0-9_\-]+)", path)
         if m:
@@ -346,12 +444,27 @@ class Handler(BaseHTTPRequestHandler):
         if m:
             kind = q.get("kind", ["clip"])[0]
             src = q.get("src", ["auto"])[0]
-            p = resolve_cel_path(m.group(1), m.group(2), int(m.group(3)), kind, src)
+            ver = q.get("v", [""])[0]
+            p = None
+            want_stamp = None
+            if ver and "-" in ver:
+                vid, _, vstamp = ver.rpartition("-")
+                want_stamp = vstamp
+                if src == "draft":
+                    p = resolve_cel_by_id(m.group(1), m.group(2), vid, kind)
+            if p is None:
+                p = resolve_cel_path(m.group(1), m.group(2), int(m.group(3)), kind, src)
             if p is None or not p.is_file():
                 self.send_error(404, "cel not found")
                 return
             data = p.read_bytes()
-            return _bytes(self, 200, data, "image/png", cache=False)
+            cache = False
+            try:
+                if want_stamp is not None and str(p.stat().st_mtime_ns) == want_stamp:
+                    cache = "immutable"
+            except OSError:
+                pass
+            return _bytes(self, 200, data, "image/png", cache=cache)
 
         m = re.fullmatch(r"/sound/([A-Za-z0-9_\-]+)/([A-Za-z0-9_\-]+)/(source|mix|record|import|library)\.wav", path)
         if m:
@@ -469,6 +582,26 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/session":
             return _json(self, 200, save_session(payload))
 
+        if path == "/api/push-exclude":  # PUSH-EXCLUDE
+            if isinstance(payload.get("excluded"), list):
+                ids = set_push_exclude(ids=payload["excluded"])
+            else:
+                on = payload.get("on")
+                ids = set_push_exclude(payload.get("fighter"), None if on is None else bool(on))
+            return _json(self, 200, {"ok": True, "excluded": ids})
+
+        if path == "/api/regen/toggle":
+            try:
+                return _json(self, 200, toggle_mark(
+                    payload.get("fighter"), payload.get("clip"), payload.get("kind") or "clip",
+                    str(payload.get("label") or ""), str(payload.get("note") or ""), payload.get("on"),
+                ))
+            except ValueError as e:
+                return _json(self, 400, {"error": str(e)})
+
+        if path == "/api/regen/clear":
+            return _json(self, 200, clear_marks(str(payload.get("fighter") or "")))
+
         if path == "/api/session/snapshot":
             return _json(self, 200, snapshot_session(str(payload.get("name") or "")))
 
@@ -486,13 +619,37 @@ class Handler(BaseHTTPRequestHandler):
             return _json(self, 200, data)
 
         if path == "/api/boxes/reset":
+            try:
+                pad = float(payload.get("pad") or 0)
+            except (TypeError, ValueError):
+                pad = 0.0
+            soft = bool(payload.get("soft"))
+            if payload.get("scope") == "fighter":
+                info = reset_fighter_boxes(payload["fighter"], pad, soft=soft, skip=payload.get("skip"))
+                data = clip_payload(payload["fighter"], payload["clip"], payload.get("kind", "clip")) if payload.get("clip") else {}
+                data["refreshed"] = info["clips"]
+                return _json(self, 200, data)
             data = reset_clip_boxes(
                 payload["fighter"],
                 payload["clip"],
                 payload.get("indexes"),
                 payload.get("kind", "clip"),
+                pad,
+                soft=soft,
+                dry=bool(payload.get("dry")),
             )
             return _json(self, 200, data)
+
+        if path == "/api/boxes/preview":
+            try:
+                pad = float(payload.get("pad") or 0)
+            except (TypeError, ValueError):
+                pad = 0.0
+            box = preview_cel_box(
+                payload["fighter"], payload["clip"], int(payload.get("index") or 0),
+                payload.get("kind", "clip"), pad,
+            )
+            return _json(self, 200, {"box": box})
 
         if path == "/api/ticks":
             set_ticks(
@@ -652,6 +809,46 @@ class Handler(BaseHTTPRequestHandler):
                 out["clip"] = clip_payload(fid, clip, kind)
             return _json(self, 200, out)
 
+        if path == "/api/xform":
+            fid = payload["fighter"]
+            kind = payload.get("kind", "clip")
+            scope = payload.get("scope", "selected")
+            ids = payload.get("ids")
+            if scope == "clip":
+                ids = None
+            sx = float(payload.get("sx", payload.get("factor", 1)) or 1)
+            sy = float(payload.get("sy", sx) or sx)
+            degrees = float(payload.get("degrees", 0) or 0)
+            dx = float(payload.get("x", 0) or 0)
+            dy = float(payload.get("y", 0) or 0)
+            warp = payload.get("warp")
+            flatten_live = bool(payload.get("flatten") or payload.get("live") or payload.get("flatten_live"))
+            try:
+                fit_pad = float(payload["pad"]) if payload.get("pad") is not None else None
+            except (TypeError, ValueError):
+                fit_pad = None
+            clips = payload.get("clips")
+            if isinstance(clips, list) and clips:
+                apply_xform_many(
+                    fid, clips, sx=sx, sy=sy, degrees=degrees, dx=dx, dy=dy, warp=warp,
+                    flatten_live=flatten_live, pad=fit_pad,
+                )
+            else:
+                apply_xform(
+                    fid, payload["clip"], ids, kind,
+                    sx=sx, sy=sy, degrees=degrees, dx=dx, dy=dy, warp=warp,
+                    flatten_live=flatten_live, pad=fit_pad,
+                )
+            open_clip = payload.get("clip") or (clips[0].get("id") if isinstance(clips, list) and clips and isinstance(clips[0], dict) else None)
+            open_kind = kind
+            if isinstance(clips, list) and clips and isinstance(clips[0], dict) and not payload.get("clip"):
+                open_kind = str(clips[0].get("kind") or "clip")
+            out = clip_payload(fid, open_clip, open_kind) if open_clip else {"ok": True}
+            # The engine already re-fitted You + HIT on every baked cel (fxrange3).
+            out["boxes_refit"] = True
+            out["boxes_pad"] = fit_pad
+            return _json(self, 200, out)
+
         if path == "/api/scale":
             scope = payload.get("scope", "selected")
             fid = payload["fighter"]
@@ -671,6 +868,9 @@ class Handler(BaseHTTPRequestHandler):
 
         if path == "/api/checkpoint":
             fid = payload["fighter"]
+            clips = payload.get("clips")
+            if isinstance(clips, list) and clips:
+                return _json(self, 200, checkpoint_slice(fid, clips))
             return _json(self, 200, checkpoint_fighter(fid, bool(payload.get("game"))))
 
         if path == "/api/checkpoint/restore":
@@ -762,17 +962,61 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/clear-moves":
             return _json(self, 200, clear_fighter_moves(payload["fighter"]))
 
+        if path == "/api/build":  # STUDIO-EXPORT: {targets:["exe","apk"], push, dry_run}
+            try:
+                return _json(self, 200, start_export(
+                    payload.get("targets") or [],
+                    push=bool(payload.get("push")),
+                    include_excluded=bool(payload.get("include_excluded")),
+                    dry_run=bool(payload.get("dry_run")),
+                ))
+            except ValueError as err:
+                return _json(self, 400, {"error": str(err)})
+            except RuntimeError as err:
+                return _json(self, 409, {"error": str(err), "busy": True, "progress": export_progress()})
+
+        if path == "/api/build/cancel":  # STUDIO-EXPORT
+            return _json(self, 200, cancel_export())
+
         if path == "/api/push":
             if payload.get("roster") or payload.get("all_game"):
-                return _json(self, 200, push_all())
+                try:
+                    return _json(self, 200, push_all(include_excluded=bool(payload.get("include_excluded"))))
+                except RuntimeError as err:  # PUSH-PROGRESS: second click while running
+                    return _json(self, 409, {"error": str(err), "busy": True, "progress": push_progress()})
             if payload.get("all"):
                 return _json(self, 200, push_fighter(payload["fighter"]))
-            return _json(self, 200, push_clip(
+            return _json(self, 200, push_clip_with_fx(  # pushfix_20261030: move + its _sig/_plate
                 payload["fighter"],
                 payload["clip"],
                 payload.get("kind", "clip"),
                 skip=payload.get("skip"),
             ))
+
+        if path == "/api/fx-pin":
+            return _json(self, 200, save_fx_pin(
+                payload["fighter"],
+                payload["clip"],
+                payload.get("origin"),
+                reset=bool(payload.get("reset")),
+                pad=payload.get("pad"),
+                xf=payload.get("xf"),  # fx_scale_move_20261031: {"scale", "frames"}
+            ))
+
+        if path == "/api/fx-hit-sync":
+            # FX size / placement -> body move hit area (draft + game), soft.
+            fid = payload["fighter"]
+            pad = payload.get("pad")
+            if payload.get("scope") == "fighter":
+                info = sync_fx_hit_all(fid, pad, skip=payload.get("skip"))
+                data = clip_payload(fid, payload["clip"], "clip") if payload.get("clip") else {}
+                data["hit_sync"] = info
+                return _json(self, 200, data)
+            info = sync_fx_hit(fid, payload["clip"], pad)
+            data = clip_payload(fid, info.get("body_clip") or payload["clip"], "clip")
+            data["hit_sync"] = info
+            data["fit_changed"] = int(info.get("draft_changed") or 0) + int(info.get("game_changed") or 0)
+            return _json(self, 200, data)
 
         if path == "/api/create-character":
             return _json(self, 200, create_character(payload))
@@ -811,7 +1055,27 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(404)
             return
         mime = mimetypes.guess_type(str(path))[0] or "application/octet-stream"
-        _bytes(self, 200, path.read_bytes(), mime)
+        st = path.stat()
+        etag = f'"{st.st_mtime_ns:x}-{st.st_size:x}"'
+        if path.name != "index.html" and self.headers.get("If-None-Match") == etag:
+            self.send_response(304)
+            self.send_header("ETag", etag)
+            self.send_header("Cache-Control", "no-cache")
+            cors_headers(self)
+            self.end_headers()
+            return
+        data = path.read_bytes()
+        self.send_response(200)
+        self.send_header("Content-Type", mime)
+        if path.name == "index.html":
+            self.send_header("Cache-Control", "no-store")
+        else:
+            self.send_header("Cache-Control", "no-cache")
+            self.send_header("ETag", etag)
+        cors_headers(self)
+        self.send_header("Content-Length", str(len(data)))
+        self.end_headers()
+        self.wfile.write(data)
 
 
 def main():
@@ -844,6 +1108,9 @@ def main():
         webbrowser.open(local_urls[0])
     except Exception:
         pass
+    # PERF: build the roster once in the background so the first refresh is warm.
+    threading.Thread(target=lambda: build_catalog(), daemon=True).start()
+    httpd.daemon_threads = True
     httpd.serve_forever()
 
 

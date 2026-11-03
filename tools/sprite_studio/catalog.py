@@ -29,6 +29,10 @@ WORK = HERE / "workspace"
 CUSTOM = WORK / "_custom"
 SESSION_PATH = WORK / "session.json"
 LIVE_PATH = GAME / "data" / "studio_live.json"
+# PUSH-EXCLUDE (push_exclude_20261029): fighters that bulk "Push all" skips.
+# Per-fighter Push to game / Push clip are NOT affected.
+PUSH_EXCLUDE_PATH = WORK / "push_exclude.json"
+PUSH_EXCLUDE_DEFAULT = ("carat_capo", "gelonaut")
 ALLOWED_CANVAS = (256, 384, 512, 640, 768, 1024)
 
 # [name, hue_shift, sat_mul, val_mul, neutral_hue, neutral_amt] — mirrors game/scripts/view/palettes.gd
@@ -57,6 +61,7 @@ PALETTES = {
     "slipnote": [["CLASSIC", 0.0, 1.0, 1.0, 0.0, 0.0], ["INK", 0.66, 0.35, 0.75, 0.62, 0.45], ["GOLD LEAF", 0.12, 1.05, 1.12, 0.12, 0.32], ["CYAN PAGE", 0.52, 1.1, 1.08, 0.52, 0.28]],
     "ill_mask_fire": [["CLASSIC", 0.0, 1.0, 1.0, 0.0, 0.0], ["CYAN EDGE", 0.52, 1.1, 1.05, 0.52, 0.28], ["SOOT", 0.0, 0.55, 0.7, 0.0, 0.45], ["GOLD CROWN", 0.10, 1.05, 1.12, 0.12, 0.35]],
     "memo_the_stick": [["CLASSIC", 0.0, 1.0, 1.0, 0.0, 0.0], ["MAGENTA TRACE", 0.86, 1.1, 1.05, 0.86, 0.28], ["TOXIC BUS", 0.32, 1.15, 1.05, 0.32, 0.25], ["VOID DIMM", 0.72, 0.55, 0.7, 0.72, 0.40]],
+    "agent_404": [["CLASSIC", 0.0, 1.0, 1.0, 0.0, 0.0], ["PAPER", 0.08, 1.05, 1.1, 0.08, 0.25], ["TERMINAL", 0.33, 1.1, 1.05, 0.33, 0.20], ["NIGHT", 0.72, 0.55, 0.75, 0.72, 0.35]],
 }
 DEFAULT_PALETTE = [
     ["CLASSIC", 0.0, 1.0, 1.0, 0.0, 0.0],
@@ -398,12 +403,91 @@ def manifest_path(fid: str) -> Path:
     return WORK / fid / "manifest.json"
 
 
+_MANIFEST_RO: dict = {}
+
+
+def load_manifest_ro(fid: str) -> dict:
+    """Parsed manifest for READ-ONLY callers (do not mutate the result).
+    Cached on size+mtime so /cel requests do not re-parse 600 KB of JSON each."""
+    p = manifest_path(fid)
+    try:
+        st = p.stat()
+        sig = (st.st_size, st.st_mtime_ns)
+    except OSError:
+        return load_manifest(fid)
+    try:  # fx_pin_fix_20261030: pins live in a sidecar too; refresh when it changes
+        ps = fx_pins_path(fid).stat()
+        sig = sig + (ps.st_size, ps.st_mtime_ns)
+    except OSError:
+        pass
+    hit = _MANIFEST_RO.get(fid)
+    if hit and hit[0] == sig:
+        return hit[1]
+    m = load_manifest(fid)
+    _MANIFEST_RO[fid] = (sig, m)
+    return m
+
+
 def load_manifest(fid: str) -> dict:
     with fighter_io(fid):
         m = load_json(manifest_path(fid), {}) or {}
     m.setdefault("clips", {})
     m.setdefault("fx", {})
     m.setdefault("params", {})
+    overlay_fx_pins(fid, m)
+    return m
+
+
+# ---- FX pin sidecar (fx_pin_fix_20261030) ------------------------------------
+# A saved FX pin used to live ONLY in manifest.json (fx.<clip>.fx_origin). Every
+# Studio Undo restores the whole manifest.json from its snapshot, and any edit that
+# read the manifest before a pin save and wrote it after put the OLD pin back.
+# Push then sent that old pin to the game ("pins revert"). Pins are now also kept in
+# workspace/<fid>/.fx_pins.json (dotfile => never in undo snapshots) and re-applied
+# on every manifest load and save, so nothing but a new pin save / reset changes them.
+FX_PINS_NAME = ".fx_pins.json"
+
+
+def fx_pins_path(fid: str) -> Path:
+    return WORK / fid / FX_PINS_NAME
+
+
+def load_fx_pins(fid: str) -> dict:
+    got = load_json(fx_pins_path(fid), {}) or {}
+    return got if isinstance(got, dict) else {}
+
+
+def set_fx_pin_record(fid: str, clip: str, origin=None) -> None:
+    """origin [x, y] (Studio draft px) = locked pin; None = pin was reset (unlocked)."""
+    with fighter_io(fid):
+        pins = load_fx_pins(fid)
+        if isinstance(origin, (list, tuple)) and len(origin) >= 2:
+            pins[str(clip)] = {"origin": [int(round(float(origin[0]))), int(round(float(origin[1])))], "at": time.time()}
+        else:
+            pins[str(clip)] = {"reset": True, "at": time.time()}
+        fx_pins_path(fid).parent.mkdir(parents=True, exist_ok=True)
+        save_json(fx_pins_path(fid), pins)
+
+
+def overlay_fx_pins(fid: str, m: dict) -> dict:
+    try:
+        pins = load_fx_pins(fid)
+    except Exception:
+        return m
+    fx = m.get("fx") if isinstance(m, dict) else None
+    if not pins or not isinstance(fx, dict):
+        return m
+    for clip, rec in pins.items():
+        ent = fx.get(clip)
+        if not isinstance(ent, dict) or not isinstance(rec, dict):
+            continue
+        org = rec.get("origin")
+        if isinstance(org, list) and len(org) >= 2:
+            ent["fx_origin"] = [int(org[0]), int(org[1])]
+            ent["fx_origin_locked"] = True
+        elif rec.get("reset"):
+            ent.pop("fx_origin", None)
+            ent.pop("fx_origin_locked", None)
     return m
 
 
@@ -510,6 +594,7 @@ def save_manifest(fid: str, data: dict) -> None:
         file_rev = int(prev.get("rev") or 0)
         incoming_rev = int(data.get("rev") or 0)
         data["rev"] = max(file_rev, incoming_rev) + 1
+        overlay_fx_pins(fid, data)  # fx_pin_fix_20261030: a stale dict can't drop a pin
         save_json(manifest_path(fid), data)
     if repaired:
         from engine import recompose_restored
@@ -595,6 +680,45 @@ def save_session(data) -> dict:
     sess = normalize_session({**load_session(), **(data or {})})
     save_json(SESSION_PATH, sess)
     return sess
+
+
+def load_push_exclude() -> list[str]:
+    """PUSH-EXCLUDE: ids skipped by Push all. Defaults until the file is first saved."""
+    raw = load_json(PUSH_EXCLUDE_PATH, None)
+    if not isinstance(raw, dict):
+        return list(PUSH_EXCLUDE_DEFAULT)
+    out = []
+    for x in raw.get("excluded") or []:
+        s = str(x or "").strip()
+        if s and s not in out:
+            out.append(s)
+    return out
+
+
+def set_push_exclude(fid: str | None = None, on: bool | None = None, ids=None) -> list[str]:
+    """PUSH-EXCLUDE: set one fighter (fid/on) or replace the whole list (ids)."""
+    if ids is not None:
+        cur = []
+        for x in ids:
+            s = str(x or "").strip()
+            if s and s not in cur:
+                cur.append(s)
+    else:
+        fid = str(fid or "").strip()
+        if not fid:
+            raise ValueError("fighter is required")
+        cur = load_push_exclude()
+        want = (fid not in cur) if on is None else bool(on)
+        if want and fid not in cur:
+            cur.append(fid)
+        if not want:
+            cur = [x for x in cur if x != fid]
+    cur = sorted(cur)
+    save_json(PUSH_EXCLUDE_PATH, {
+        "excluded": cur,
+        "note": "Sprite Studio: fighters skipped by Push all. Push to game / Push clip still work.",
+    })
+    return cur
 
 
 def session_canvas() -> int:
@@ -710,6 +834,57 @@ def _brief_notes(fid: str) -> dict[str, str]:
     for m in re.finditer(r"\|\s*\*\*[^*]+\*\*\s*\|\s*`([a-z0-9_]+)`\s*\|[^|\n]+\|[^|\n]+\|[^|\n]*\|\s*([^|\n]+)", text):
         notes[m.group(1)] = m.group(2).strip()
     return notes
+
+
+# Move roles (moves UI 2026-10-29): the same parry / buff / teleport / movement / form / cancel tags and
+# one-line player descriptions the in-game move list shows. Source: game/data/move_notes.json
+# (tools/build_move_notes.py), then the special's kind, then the shared system clip id.
+MOVE_NOTES_PATH = GAME / "data" / "move_notes.json"
+SYSTEM_ROLES = {
+    "counter_parry": ("parry", "Parry: time it as a hit lands to stop it and punish."),
+    "air_parry": ("parry", "Air parry: the same parry while airborne."),
+    "teleport": ("teleport", "Blink: short teleport (back + M)."),
+    "dash": ("movement", "Dash forward."),
+    "backdash": ("movement", "Backdash."),
+    "run": ("movement", "Run."),
+    "chase": ("movement", "Chase: dash after a launched opponent."),
+    "surge": ("buff", "Surge: combo breaker, shoves them off and buffs you 8 s."),
+    "ripple": ("cancel", "Ripple (LB+RB): on-demand cancel mid-combo, in the air or after a teleport. 1 bar. Blockable and parriable."),
+}
+KIND_ROLE = {"parry": "parry", "buff": "buff", "teleport": "teleport", "movement": "movement",
+             "transform": "form", "copy": "form", "cashout": "form"}
+
+
+def _attach_move_roles(fid: str, groups: list) -> None:
+    try:
+        book = (load_json(MOVE_NOTES_PATH, {}) or {}).get("fighters", {}).get(fid) or {}
+    except Exception:
+        book = {}
+    by_clip = {str(v.get("clip") or ""): v for v in book.values() if isinstance(v, dict)}
+    for g in groups:
+        for s in g.get("slots") or []:
+            if s.get("kind", "clip") != "clip":
+                continue
+            note = by_clip.get(s["id"]) or book.get(str(s.get("command") or "")) or {}
+            roles = list(note.get("tags") or [])
+            desc = str(note.get("desc") or "")
+            mk = str(s.get("move_kind") or "")
+            if not roles:
+                r = KIND_ROLE.get(mk, "")
+                if not r and mk == "dash" and str(s.get("tier") or "regular") == "regular":
+                    r = "movement"
+                if not r and "self buff" in str(s.get("label") or "").lower():
+                    r = "buff"
+                if not r:
+                    sid = s["id"]
+                    if "ripple" in sid or "ripple" in str(s.get("label") or "").lower():
+                        sid = "ripple"
+                    r, sdesc = SYSTEM_ROLES.get(sid, ("", ""))
+                    desc = desc or sdesc
+                if r:
+                    roles = [r]
+            s["roles"] = roles
+            s["role_desc"] = desc
 
 
 def _slot_base(slot: dict, tmpl: dict) -> dict:
@@ -1060,7 +1235,7 @@ def build_fighter(fid: str) -> dict:
         if fid == "ill_mask" and clip == "uppercut":
             slot["label"] = "Hot Mic Rise"
         tier = str(s.get("tier") or "regular")
-        cls = "super" if tier in ("super", "finisher") else "long"
+        cls = "super" if tier in ("super", "finisher", "screen") else "long"
         slot = _slot_base({
             "id": clip,
             "label": s.get("name") or clip.replace("_", " ").title(),
@@ -1159,6 +1334,8 @@ def build_fighter(fid: str) -> dict:
         gmap[dest]["slots"].append(slot)
         claimed.add(clip)
 
+    _attach_move_roles(fid, groups)
+
     filled = 0
     total = 0
     dirty = 0
@@ -1211,15 +1388,54 @@ def build_fighter(fid: str) -> dict:
     }
 
 
-def build_catalog() -> dict:
-    tmpl = templates()
-    roster = []
-    for row in load_roster():
-        fid = str(row.get("id") or "")
-        if not fid:
+def fighter_touched(fid: str) -> float:
+    """Newest save time for this fighter. Studio manifest, then the game file."""
+    stamps = []
+    for path in (manifest_path(fid), fighter_json_path(fid)):
+        try:
+            if path.is_file():
+                stamps.append(path.stat().st_mtime)
+        except OSError:
             continue
+    return max(stamps) if stamps else 0.0
+
+
+# PERF (studio_perf_20261028): /api/catalog rebuilt EVERY fighter in full
+# (34 x build_fighter, ~12k file stats) on each page refresh: 1-1.5 s before the
+# studio could even start loading, and it blocked behind any fighter lock.
+# Roster rows are now memoised per fighter on the files that feed them and the
+# misses are built in parallel.
+_ROSTER_MEMO: dict = {}
+_ROSTER_TTL = 600.0
+
+
+def _roster_sig(fid: str):
+    out = []
+    try:
+        ar = assets_root(fid)
+    except Exception:
+        ar = None
+    paths = [manifest_path(fid), fighter_json_path(fid), WORK / fid / "portrait.png", SCHEMA]
+    if ar is not None:
+        paths += [ar / "portrait.png", ar]
+    for p in paths:
+        try:
+            st = p.stat()
+            out.append((st.st_size, st.st_mtime_ns))
+        except OSError:
+            out.append(None)
+    return tuple(out)
+
+
+def _roster_row(fid: str) -> dict:
+    sig = _roster_sig(fid)
+    hit = _ROSTER_MEMO.get(fid)
+    now = time.time()
+    if hit and hit[0] == sig and now - hit[1] < _ROSTER_TTL:
+        row = dict(hit[2])
+    else:
         info = build_fighter(fid)
-        roster.append({
+        row = {
             "id": info["id"],
             "name": info["name"],
             "archetype": info["archetype"] or info["identity"] or "Fighter",
@@ -1227,7 +1443,19 @@ def build_catalog() -> dict:
             "custom": info["custom"],
             "progress": info["progress"],
             "portrait": (info.get("portrait") or {}).get("url") or "",
-        })
+        }
+        _ROSTER_MEMO[fid] = (sig, now, dict(row))
+    row["touched"] = fighter_touched(fid)
+    return row
+
+
+def build_catalog() -> dict:
+    from concurrent.futures import ThreadPoolExecutor
+    tmpl = templates()
+    fids = [str(row.get("id") or "") for row in load_roster()]
+    fids = [f for f in fids if f]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        roster = list(pool.map(_roster_row, fids))
     return {
         "version": tmpl.get("version", 1),
         "canvas": tmpl.get("canvas") or [512, 512],
@@ -1236,6 +1464,7 @@ def build_catalog() -> dict:
         "tick_rate": tmpl.get("tick_rate", 60),
         "fighters": roster,
         "session": load_session(),
+        "push_excluded": load_push_exclude(),  # PUSH-EXCLUDE
         "open_fields": tmpl.get("open_fields") or [],
         "schema": {
             "kinds": tmpl.get("kinds") or [],

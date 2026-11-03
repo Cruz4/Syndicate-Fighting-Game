@@ -1,0 +1,6 @@
+workspace/
+saves/
+_recovery_hold/
+__pycache__/
+*.pyc
+*.tmp

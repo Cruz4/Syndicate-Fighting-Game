@@ -1,0 +1,220 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#07080c" />
+  <title>Syndicate Sprite Studio</title>
+  <link rel="stylesheet" href="/styles.css?v=hitrefresh1" />
+</head>
+<body data-tab="stage">
+  <div id="gate" hidden>
+    <div class="gate-card">
+      <h2>Syndicate Sprite Studio</h2>
+      <p>Admin only. Enter the studio password from the game: Title â†’ Sprite Studio. Same wifi as the game PC.</p>
+      <input id="gate-token" type="password" autocomplete="current-password" spellcheck="false" placeholder="Studio password" />
+      <button type="button" id="gate-go" class="gold solid">Unlock</button>
+      <p id="gate-err"></p>
+    </div>
+  </div>
+  <div id="app">
+    <header class="top">
+      <div class="brand" title="Edits write into this Syndicate game">
+        <span class="mark">S</span>
+        <div>
+          <h1>Sprite Studio</h1>
+          <p class="sub" id="studio-sub">Edits write into this Syndicate game</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <label class="search">
+          <input id="search" type="search" placeholder="Find a fighter or clip" enterkeyhint="search" />
+        </label>
+        <button type="button" id="btn-more" class="ghost phone-only" aria-expanded="false">More</button>
+        <div class="more-sheet" id="more-sheet">
+          <span class="session-size">Canvas <b>512Ã—512</b></span>
+          <span class="backend-chip" id="backend-chip" title="">Backend</span>
+          <button id="btn-review" class="ghost" type="button" title="Look at flashier pairs. Does not write to the game.">Review</button>
+          <button id="btn-undo" class="ghost" title="Undo (Ctrl+Z)" disabled>Undo</button>
+          <button id="btn-redo" class="ghost" title="Redo (Ctrl+Y)" disabled>Redo</button>
+          <button id="btn-session-save" class="ghost">Save session</button>
+          <button id="btn-session-export" class="ghost">Export</button>
+          <button id="btn-session-import" class="ghost">Import</button>
+          <button id="btn-regen-export" class="ghost regen-export" title="Download one brief listing every move marked for regen, on every fighter">Export regen <b id="regen-count" class="regen-count">0</b></button>
+          <button id="btn-regen-clear" class="ghost danger" title="Remove every regen mark (asks first)">Clear regen</button>
+          <button id="btn-new-fighter" class="ghost">New fighter</button>
+          <button id="btn-new-clip" class="ghost">New clip</button>
+          <button id="btn-revert" class="ghost danger">Revert clip</button>
+          <button id="btn-clear-moves" class="ghost danger" title="Remove every picture on this fighter. Action names stay.">Clear all moves</button>
+          <button id="btn-push-clip" class="gold" title="Write this clip into the game">Push clip</button>
+          <button id="btn-push-fighter" class="gold solid" title="Write this fighter into the game">Push to game</button>
+          <button id="btn-push-list" class="ghost" type="button" title="PUSH-EXCLUDE: choose which fighters Push all skips">Push all list</button>
+          <button id="btn-push-all" class="gold solid" title="Write every fighter draft into the game">Push all</button>
+        </div>
+      </div>
+    </header>
+
+    <aside class="roster" id="roster">
+      <div class="roster-row" id="roster-row"></div>
+      <label class="roster-sort" title="Order the fighter row. This control stays on the row and does not resize the rest of the studio.">
+        <select id="roster-sort-mode" aria-label="Sort fighters">
+          <option value="recent">Last worked</option>
+          <option value="done">Most finished</option>
+        </select>
+      </label>
+    </aside>
+
+    <section class="moves" id="moves"></section>
+
+    <main class="stage-wrap">
+      <div class="stage-bar">
+        <div>
+          <div class="kicker" id="stage-kicker">Select a clip</div>
+          <h2 id="stage-title">No clip</h2>
+        </div>
+        <div class="stage-tools">
+          <button type="button" id="btn-view" class="ghost phone-only" aria-expanded="false">View</button>
+          <button type="button" id="btn-regen" class="ghost regen-btn" title="Mark this whole move for regen (M)" disabled>Mark regen</button><!-- REGEN-PATCH -->
+          <button id="btn-cam" class="ghost">Portrait cam</button>
+          <button type="button" id="btn-add-sprites" class="gold solid phone-only">Add sprites</button>
+          <div id="view-panel" class="view-panel">
+            <label class="chk"><input type="checkbox" id="show-ground" checked /> Ground</label>
+            <label class="chk"><input type="checkbox" id="show-origin" checked /> Origin</label>
+            <label class="chk" title="Height ticks from the ground and this pictureâ€™s head. Click the left ticks to add gold marks. Right-click a mark to delete it."><input type="checkbox" id="show-ruler" checked /> Ruler</label>
+            <label class="chk"><input type="checkbox" id="show-onion" /> Onion</label>
+            <label class="chk" title="Show / hide blue You + red hit (+ FX reach) and the opponent. On by default; the areas update live by themselves either way - no need to toggle this to refresh."><input type="checkbox" id="show-boxes" checked /> Range</label>
+            <label class="chk" title="Stand the opponent next to you. Drag them closer or farther to see which pictures hit."><input type="checkbox" id="show-dummy" checked /> Opponent</label>
+            <label class="ghost-cmp">Ghost
+              <select id="ghost-fighter" title="Overlay another fighter on this canvas"></select>
+              <select id="ghost-clip" title="Ghost clip" disabled></select>
+            </label>
+            <label class="chk"><input type="checkbox" id="ghost-sil" checked /> Silhouette</label>
+            <label class="chk"><input type="checkbox" id="flip" /> Flip</label>
+            <div class="alts" id="alts"></div>
+          </div>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <canvas id="view" width="512" height="512"></canvas>
+        <div class="drop-veil" id="drop-veil">
+          <strong>Drop sprites</strong>
+          <span>One frame or a whole clip. Names like <em>5L_00</em> or <em>light_quick_03</em> route themselves.</span>
+        </div>
+        <div class="empty-stage" id="empty-stage">Tap Add sprites, or open Cels and tap a tile.</div>
+        <button type="button" id="range-pill" class="range-pill" title="Open range tools" hidden aria-label="Range">R</button>
+        <div class="range-hud" id="range-hud" hidden>
+          <div class="range-head">
+            <b id="range-status">Range</b>
+            <button type="button" id="range-min" class="ghost" title="Collapse to R button">âˆ’</button>
+          </div>
+          <div class="range-full">
+            <div class="range-keys">
+              <div><i class="lg-blue"></i><span>You â€” body that can get hit</span></div>
+              <div><i class="lg-red"></i><span>This picture â€” where the move hits</span></div>
+              <div><i class="lg-them"></i><span>Opponent â€” drag them to test HIT / MISS</span></div>
+            </div>
+            <label class="range-dist" title="Opponent spacing for the HIT / MISS test only. It does NOT change your range - Extend does.">Opp. distance
+              <input id="dummy-gap" type="range" min="80" max="480" value="220" />
+              <b id="dummy-gap-v">220</b>
+            </label>
+            <p id="range-coach">Drag the opponent. The game will play this after Push.</p>
+            <p id="range-frames"></p>
+            <div class="range-refresh" id="range-refresh">
+              <label class="range-dist range-extend" title="Reach padding for You + hit: how far blue + red grow past the pixels. Higher = reach a little further, 0 = tight. Applies when you let go and after every Scale / Move / Rotate.">Extend
+                <input id="hit-extend" type="range" min="0" max="40" step="1" value="10" />
+                <b id="hit-extend-v">10%</b>
+              </label>
+              <div class="range-scope" role="group" aria-label="Refresh hit area for">
+                <button type="button" data-hit-scope="cel" title="Only the picture you are on (or every cel you multi-selected on the timeline).">This cel</button>
+                <button type="button" data-hit-scope="move" class="on" title="Every picture in this move.">This move</button>
+                <button type="button" data-hit-scope="character" title="Every picture on every move of this fighter.">All moves</button>
+              </div>
+              <button type="button" id="hit-refresh" class="gold range-refresh-btn" title="One-tap redo: re-fit blue (You) and red (where the move hits) from the art as it sits now, plus Extend. Happens on its own after Scale / Move / Rotate.">Auto-fit You + hit</button>
+              <p class="range-refresh-help"><b>AUTO:</b> blue You + red hit re-fit from the art by themselves after every Scale / Move / Rotate, and when you let go of Extend. <b>Extend</b> = reach padding (0 = tight, higher = reach a little further). <b>Opp. distance</b> above only moves the opponent for the HIT / MISS test - it is not your range. Gold button = redo the fit for This cel / This move / All moves.</p>
+            </div>
+          </div>
+          <div class="range-phases range-phases-bar">
+            <button type="button" data-range-phase="startup" title="Startup â€” wind-up. Cannot hit yet.">Start</button>
+            <button type="button" data-range-phase="active" title="Active â€” this picture can hit.">Hit</button>
+            <button type="button" data-range-phase="recovery" title="Recovery â€” too late to hit.">End</button>
+          </div>
+        </div>
+        <div class="xform-hud" id="xform-hud" hidden title="Drag a corner to scale evenly. Hold Ctrl and drag a corner to stretch freely.">
+          <button type="button" id="btn-xform-clip" class="gold" title="This cel only. CLIP stays on when you pick another cel; that cel starts from its own picture.">Clip</button>
+          <span class="xform-clip-tag" id="xform-clip-label" hidden>CLIP</span>
+          <button type="button" id="btn-xform-reset" class="ghost">Reset</button>
+        </div>
+        <div class="cam-hud" id="cam-hud" hidden>
+          <div class="tile-wrap">
+            <canvas id="tile-preview" width="118" height="118"></canvas>
+            <span>Select tile</span>
+          </div>
+          <label>Zoom
+            <input id="cam-zoom" type="range" min="48" max="400" value="170" />
+          </label>
+          <button id="btn-snap" class="gold solid">Snap picture</button>
+        </div>
+      </div>
+      <div class="transport">
+        <div class="transport-main">
+          <button id="btn-prev" class="icon" title="Previous cel">â€¹</button>
+          <button id="btn-play" class="icon play" title="Play / pause">â–¶</button>
+          <button id="btn-next" class="icon" title="Next cel">â€º</button>
+          <label class="chk loop-chk"><input type="checkbox" id="play-loop" checked /> Loop</label>
+          <label class="chk loop-chk" title="Start playing when you pick another move in the list"><input type="checkbox" id="play-autoplay" /> Auto play</label>
+          <label class="chk loop-chk" title="Play last cel to first. Push writes this into the game."><input type="checkbox" id="play-reverse" /> Reverse</label>
+          <label class="chk loop-chk" title="Keep the highlighted cel in view while playing"><input type="checkbox" id="play-follow" checked /> Follow</label>
+          <div class="meter">
+            <div class="phase-bar" id="phase-bar"></div>
+            <input id="scrub" type="range" min="0" max="0" value="0" />
+          </div>
+          <div class="readout" id="readout">0 / 0</div>
+        </div>
+        <label class="speed" title="This moveâ€™s play rate. Changing it saves on this move. Come back later and Watch is still here. Push to Game writes the same rate into Versus.">
+          Watch
+          <input id="speed" type="range" min="0" max="100" value="50" />
+          <b id="speed-val">1.00Ã—</b>
+        </label>
+      </div>
+      <div class="warn" id="warn"></div>
+    </main>
+
+    <aside class="inspect" id="inspect"></aside>
+
+    <section class="timeline" id="timeline"></section>
+    <div class="split v" id="split-moves" data-split="moves" title="Drag to widen Moves. Double-click to reset."></div>
+    <div class="split v" id="split-inspect" data-split="inspect" title="Drag to widen Edit. Double-click to reset."></div>
+    <div class="split h" id="split-roster" data-split="roster" title="Drag to grow the fighter row. Double-click to reset."></div>
+    <div class="split h" id="split-timeline" data-split="timeline" title="Drag to grow the timeline. Double-click to reset."></div>
+    <nav class="phone-tabs" id="phone-tabs" aria-label="Studio sections">
+      <button type="button" data-tab="roster">Fighters</button>
+      <button type="button" data-tab="moves">Moves</button>
+      <button type="button" data-tab="stage">Stage</button>
+      <button type="button" data-tab="inspect">Edit</button>
+      <button type="button" data-tab="timeline">Cels</button>
+    </nav>
+  </div>
+  <div id="review-pane" hidden>
+    <div class="review-bar">
+      <strong>Review</strong>
+      <span>Live game clips. Look only.</span>
+      <button id="review-close" type="button" class="ghost">Close</button>
+    </div>
+    <div id="review-body"></div>
+  </div>
+  <div id="more-backdrop" hidden></div>
+
+  <div id="cel-menu" class="ctx-menu" hidden></div>
+  <dialog id="modal"></dialog>
+  <input id="file-pick" type="file" accept="image/png,image/webp,image/jpeg" multiple hidden />
+  <input id="sound-pick" type="file" accept="audio/*,.wav,.mp3,.ogg,.m4a,.flac" hidden />
+  <input id="session-pick" type="file" accept=".zip,.sfsess,application/zip" hidden />
+  <script src="/apply_scope.js?v=celkeep1"></script>
+  <script src="/app.js?v=pushexcl1"></script>
+  <script src="/review.js?v=flashier2"></script>
+  <script src="/static/fx_pin.js?v=fxscale20261031"></script><!-- FX on body overlay (fx_pin.js) -->
+  <script src="/static/build_export.js?v=studioexport1"></script><!-- STUDIO-EXPORT: Update exe / apk -->
+</body>
+</html>

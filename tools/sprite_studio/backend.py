@@ -158,7 +158,7 @@ def tokens_match(got: str, expected: str) -> bool:
 
 
 def is_public_path(path: str) -> bool:
-    if path in ("/", "/index.html", "/app.js", "/styles.css", "/apply_scope.js", "/favicon.ico"):
+    if path in ("/", "/index.html", "/app.js", "/styles.css", "/apply_scope.js", "/review.js", "/favicon.ico"):
         return True
     return path.startswith("/static/")
 
