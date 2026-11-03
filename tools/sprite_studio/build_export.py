@@ -245,7 +245,10 @@ def _promote(target: str, stamp: str) -> dict:
     for new, final in pairs:
         src, dst = BUILD / new, BUILD / final
         if not src.is_file():
-            continue
+            raise RuntimeError(f"Godot export did not write build/{new} — build\\{final} was not replaced.")
+        src_stat = src.stat()
+        if src_stat.st_size < 1_000_000:
+            raise RuntimeError(f"build/{new} looks too small ({src_stat.st_size} bytes) — export may have failed.")
         bak = None
         if dst.exists():
             bak = BUILD / f"{final}.bak_{stamp}"
@@ -256,7 +259,19 @@ def _promote(target: str, stamp: str) -> dict:
             if bak and not dst.exists():
                 bak.rename(dst)
             raise
-        moved.append({"file": final, "backup": bak.name if bak else None})
+        if not dst.is_file():
+            raise RuntimeError(f"Failed to promote build/{new} -> build/{final}.")
+        dst_stat = dst.stat()
+        if dst_stat.st_size != src_stat.st_size:
+            raise RuntimeError(f"Promoted build/{final} size mismatch (copy incomplete).")
+        moved.append({
+            "file": final,
+            "backup": bak.name if bak else None,
+            "size": dst_stat.st_size,
+            "mtime": dst_stat.st_mtime,
+        })
+    if not moved:
+        raise RuntimeError("Nothing was promoted into build\\ — syndicate.exe / .apk unchanged.")
     st["frac"] = 1.0
     return {"promoted": moved}
 
@@ -294,9 +309,15 @@ def _job(targets: list[str], push: bool, include_excluded: bool, stamp: str) -> 
             if target == "apk":
                 r["verify"] = _verify_apk(_stage("apk"))
             r.update(_promote(target, stamp))
+            fin = BUILD / TARGETS[target]["final"]
+            if not fin.is_file():
+                raise RuntimeError(f"build/{TARGETS[target]['final']} missing after promote.")
+            r["artifact"] = _file_info(fin)
             _save_history(target, r["secs"])
             r["secs"] = round(r["secs"], 1)
             result["targets"][target] = r
+        if not result.get("targets"):
+            raise RuntimeError("Export finished but no build artifacts were updated.")
         STATE["ok"] = True
     except Exception as err:  # noqa: BLE001
         STATE["ok"] = False

@@ -3446,6 +3446,7 @@ async function fetchHitPreview() {
   });
   if (seq !== hitPreviewSeq) return;
   state.hitPreview = res && res.box ? { fid, clipId, kind, id: fr.id, pad, box: res.box } : null;
+  syncRangeHud();
   draw();
 }
 
@@ -3523,13 +3524,16 @@ async function refreshHitAreasScoped(scope, opts = {}) {
     if (s === "character") state.clipCache = {};
     else if (state.clipCache) delete state.clipCache[clipCacheKey(fid, clipId, kind)];
     adoptClipResponse(res, fid, clipId, kind);
+    patchOpenClipBoxes(fid, clipId, kind, res);
     if (s !== "cel" && res && (res.frames || (res.clip && res.clip.frames))) {
       markAutofitSeen(fid, clipId, kind, res.frames || res.clip.frames);
     }
     state.hitPreview = null;
     state.boxes.on = true;
     if ($("show-boxes")) $("show-boxes").checked = true;
-    afterClip(false);
+    syncRangeHud();
+    draw();
+    if (typeof afterClip === "function") afterClip(false, { keepRev: true });
     if (opts.quiet) {
       // Quiet auto fit (Extend let-go): no toast.
     } else if (s === "character") {
@@ -9182,8 +9186,10 @@ function bindGlobal() {
     ex.addEventListener("input", () => {
       const v = Math.max(0, Math.min(40, Math.round(Number(ex.value) || 0)));
       if ($("hit-extend-v")) $("hit-extend-v").textContent = `${v}%`;
+      if ($("box-extend-note")) $("box-extend-note").textContent = `${v}%`;
       setHitExtend(v);
       queueHitPreview();
+      draw();
     });
     // AUTO: letting go of Extend re-fits You + hit right away (quiet). All moves
     // still needs the gold button (it asks first); here it does this move.

@@ -114,7 +114,15 @@
   function finishedText(p) {
     if (!p.ok) return `Exe/apk update stopped: ${p.error || "unknown error"} (old builds kept)`;
     const r = (p.result && p.result.targets) || {};
-    const parts = Object.keys(r).map((t) => `syndicate.${t} ✓ (${secs(r[t].secs)})`);
+    const keys = Object.keys(r);
+    if (!keys.length) return "Export reported success but no build\\syndicate.exe / .apk was promoted — check build\\export_*_studio.log.";
+    const bad = keys.filter((t) => !(r[t].promoted && r[t].promoted.length) && !r[t].artifact);
+    if (bad.length) return `Export did not replace build\\syndicate.${bad.join(" / syndicate.")} — see build\\ logs. Old builds kept.`;
+    const parts = keys.map((t) => {
+      const art = r[t].artifact;
+      const when = art && art.when ? ` · ${art.when}` : "";
+      return `syndicate.${t} ✓ (${secs(r[t].secs)}${when})`;
+    });
     return `Done: ${parts.join(", ")} in build\\ – old copies kept as .bak_${p.stamp}. Total ${secs(p.elapsed)}.`;
   }
 
@@ -128,8 +136,9 @@
         if (st.sawRunning && p.started) {
           clearInterval(st.timer); st.timer = null; st.sawRunning = false;
           const msg = finishedText(p);
-          showBox(p, msg, !!p.ok);
-          say(msg, !!p.ok);
+          const ok = !!p.ok && !/did not replace|no build\\\\syndicate/.test(msg);
+          showBox(Object.assign({}, p, { ok }), msg, ok);
+          say(msg, ok);
           if (g("build-msg")) g("build-msg").textContent = msg;
         }
       } catch {}

@@ -36,16 +36,27 @@
     zoom: saved.zoom2 === undefined ? "fit" : (saved.zoom2 === "fit" ? "fit" : (Number(saved.zoom2) || "fit")),
     view: { z: 1, cx: 256, cy: 256 },
     bodyLive: null, drag: null, saveT: 0, dirty: false,
-    // fx_scale_move_20261031: "all" = drag / arrows / scale edit the whole move's FX,
-    // "frame" = only the FX frame on screen. odirty / xdirty = pin / scale-move unsaved.
-    scope: saved.scope === "frame" ? "frame" : "all", odirty: false, xdirty: false, saveSeq: 0,
+    // fx_scale_move_20261031: "effect" = whole FX clip (all cels of this _sig/_plate),
+    // "frame" = only the FX frame on screen. On the move view, Place FX follows Studio
+    // Apply To (This cel / This move) instead of duplicating scope controls.
+    scope: saved.scope === "frame" ? "frame" : "effect", odirty: false, xdirty: false, saveSeq: 0,
+    fxBox: null, hitSyncT: 0,
   };
   window.fxPin = P;
   const persist = () => {
     try {
-      localStorage.setItem(LS, JSON.stringify({ onBody: P.onBody, showFx: P.showFx, showBody: P.showBody, placeBody: P.placeBody, zoom2: P.zoom, scope: P.scope }));
+      localStorage.setItem(LS, JSON.stringify({ onBody: P.onBody, showFx: P.showFx, showBody: P.showBody, placeBody: P.placeBody, zoom2: P.zoom, scope: P.scope === "frame" ? "frame" : "effect" }));
     } catch (_) {}
   };
+
+  /** Shared with move Apply To when Place FX is on the body move. */
+  function fxScopeMode() {
+    if (isBodyView() && P.placeBody && typeof applyScope === "function") {
+      return applyScope() === "cel" ? "frame" : "effect";
+    }
+    return P.scope === "frame" ? "frame" : "effect";
+  }
+  P.fxScopeMode = fxScopeMode;
 
   const isFxView = () => state.kind === "fx" && SUF.test(String(state.clipId || ""));
   const isBodyView = () => state.kind !== "fx" && !!state.clipId;
@@ -222,6 +233,46 @@
     if (flipOn()) x0 = C - (x0 + w);
     return { x0, y0, x1: x0 + w, y1: y0 + h };
   }
+
+  function fxXformBox(fimg, C, fr) {
+    const r = fxRect(fimg, C, fr);
+    if (!r) return null;
+    const pts = [
+      { x: r.x0, y: r.y0 },
+      { x: r.x1, y: r.y0 },
+      { x: r.x1, y: r.y1 },
+      { x: r.x0, y: r.y1 },
+    ];
+    return { pts, rect: r, pin: { x: bo()[0], y: bo()[1] } };
+  }
+
+  function fxXformHit(pt, box) {
+    if (!box) return null;
+    const near = (p, rad) => p && Math.hypot(pt.x - p.x, pt.y - p.y) <= rad;
+    const names = ["nw", "ne", "se", "sw"];
+    for (let i = 0; i < 4; i++) {
+      if (near(box.pts[i], 13)) return names[i];
+    }
+    const r = box.rect;
+    if (pt.x >= r.x0 && pt.x <= r.x1 && pt.y >= r.y0 && pt.y <= r.y1) return "move";
+    return null;
+  }
+
+  function drawFxXform(ctx, box) {
+    if (!box) return;
+    ctx.save();
+    ctx.strokeStyle = "#edc261";
+    ctx.lineWidth = 2.4;
+    ctx.beginPath();
+    ctx.moveTo(box.pts[0].x, box.pts[0].y);
+    box.pts.forEach((p, i) => { if (i) ctx.lineTo(p.x, p.y); });
+    ctx.closePath();
+    ctx.stroke();
+    ctx.fillStyle = "#fff0b8";
+    box.pts.forEach((p) => ctx.fillRect(p.x - 5, p.y - 5, 10, 10));
+    ctx.restore();
+    P.fxBox = box;
+  }
   function computeView(C, fimg, fr) {
     if (P.zoom !== "fit") return { z: Number(P.zoom) || 1, cx: C / 2, cy: C / 2 };
     const r = fxRect(fimg, C, fr);
@@ -265,6 +316,7 @@
       ctx.save();
       if (!p.shown) ctx.globalAlpha = 0.35;
       paintFx(ctx, fimg, C, p.ff[p.fi]);
+      if (placing()) drawFxXform(ctx, fxXformBox(fimg, C, p.ff[p.fi]));
       ctx.restore();
     }
     ctx.strokeStyle = "rgba(237,194,97,0.55)";
@@ -300,7 +352,7 @@
     const o = org();
     const t1 = `FX ON BODY  body ${P.info.body_clip} cel ${p.bLive + 1}/${p.nb}  +  ${P.info.fx_clip} ${p.fLive + 1}/${p.nf}`;
     const pl0 = place(p.ff[p.fi]);
-    const t2 = `origin [${o[0]}, ${o[1]}]${pl0.v[0] || pl0.v[1] ? ` frame +[${pl0.v[0]}, ${pl0.v[1]}]` : ""}  scale ${pct(pl0.s)}  drag / arrows move, wheel / + - scale (${P.scope === "frame" ? "this frame" : "whole move"})${p.shown ? "" : "  (this FX frame never shows in game at this body length)"}`;
+    const t2 = `origin [${o[0]}, ${o[1]}]${pl0.v[0] || pl0.v[1] ? ` frame +[${pl0.v[0]}, ${pl0.v[1]}]` : ""}  scale ${pct(pl0.s)}  drag / handles / wheel scale (${fxScopeMode() === "frame" ? "this frame" : "whole effect"})${p.shown ? "" : "  (this FX frame never shows in game at this body length)"}`;
     ctx.fillText(t1, 10, C - 26);
     ctx.fillText(t2, 10, C - 11);
     if (!bimg && P.showBody) { ctx.fillStyle = "rgba(255,140,120,0.9)"; ctx.fillText(P.other ? "Loading body cel..." : `No body cels for ${P.info.body_clip}`, 10, 18); }
@@ -393,34 +445,18 @@
       const over2 = r2 ? Math.max(-r2.x0, r2.x1 - C2, -r2.y0, r2.y1 - C2) : 0;
       ctx.save();
       ctx.setTransform(1, 0, 0, 1, 0, 0);
-      // mudjaw_fx_view_20261030: with Place FX on, zoom the WHOLE move view out (body,
-      // ghost, ruler and all) until the full FX fits, and draw the FX at game size - so the
-      // spot you drag it to is exactly where the fight draws it.
-      const v = P.placeBody ? computeView(C2, fimg, fr2) : { z: 1, cx: C2 / 2, cy: C2 / 2 };
-      if (v.z !== 1) {
-        const snap = document.createElement("canvas");
-        snap.width = canvas.width; snap.height = canvas.height;
-        snap.getContext("2d").drawImage(canvas, 0, 0);
-        ctx.clearRect(0, 0, C2, C2);
-        ctx.fillStyle = "#0b0e14";
-        ctx.fillRect(0, 0, C2, C2);
-        ctx.save();
-        ctx.translate(C2 / 2, C2 / 2); ctx.scale(v.z, v.z); ctx.translate(-v.cx, -v.cy);
-        ctx.drawImage(snap, 0, 0, canvas.width, canvas.height, 0, 0, C2, C2);
-        ctx.strokeStyle = "rgba(237,194,97,0.25)"; ctx.strokeRect(0, 0, C2, C2);
-        paintFx(ctx, fimg, C2, fr2);
-        ctx.restore();
-        P.bview = v;
-      } else {
-        paintFx(ctx, fimg, C2, fr2);
-      }
+      // studio_fx_stable_view_20261103: draw FX at true game size on top of the move
+      // view without shrinking the whole stage (WYSIWYG vs Godot; large plates may clip).
+      paintFx(ctx, fimg, C2, fr2);
+      if (placing()) drawFxXform(ctx, fxXformBox(fimg, C2, fr2));
       ctx.font = "600 11px Segoe UI, sans-serif";
       ctx.fillStyle = "rgba(237,194,97,0.9)";
-      ctx.fillText(`+ ${P.info.fx_clip} ${p.fLive + 1}/${p.nf}  origin [${org()[0]}, ${org()[1]}]  scale ${pct(place(fr2).s)}  game size${v.z !== 1 ? ` (view ${Math.round(v.z * 100)}%)` : ""}${P.placeBody ? "  drag to move FX" : ""}`, 10, 18);
-      if (over2 > 8 && v.z === 1) {
+      const scopeNote = fxScopeMode() === "frame" ? "this frame" : "whole effect";
+      ctx.fillText(`+ ${P.info.fx_clip} ${p.fLive + 1}/${p.nf}  origin [${org()[0]}, ${org()[1]}]  scale ${pct(place(fr2).s)}  game size  (${scopeNote})${P.placeBody ? "  drag / handles move + scale FX" : ""}`, 10, 18);
+      if (over2 > 8) {
         ctx.font = "700 12px Segoe UI, sans-serif";
         ctx.fillStyle = "rgba(255,90,90,0.97)";
-        ctx.fillText(`FX runs ${Math.round(over2)}px past this view - tick "Place FX" to see the whole FX at game size.`, 10, C2 - 32); // above the Ghost label
+        ctx.fillText(`FX extends ${Math.round(over2)}px past this view - still drawn in-game at full size.`, 10, C2 - 32);
       }
       ctx.restore();
     }
@@ -457,21 +493,23 @@
     const dx = flipOn() ? -dxScreen : dxScreen;
     const fr = base && base.fr !== undefined ? base.fr : curFxFrame();
     const k = (base && base.s) || place(fr).s || 1;
-    if (P.scope === "frame" && fr) {
+    if (fxScopeMode() === "frame" && fr) {
       const v0 = (base && base.v) || frameXf(fr);
       setFrameXf(fr, [v0[0] - dx / k, v0[1] - dyScreen / k, v0[2]]);
       P.xdirty = true; P.dirty = true;
+      queueFxHitLive();
       return;
     }
     const o0 = (base && base.o) || org();
     P.info.origin = [Math.round(o0[0] - dx / k), Math.round(o0[1] - dyScreen / k)];
     P.odirty = true; P.dirty = true;
+    queueFxHitLive();
   }
-  // Scale the FX (whole move, or just the FX frame on screen) by factor f, or to an
+  // Scale the FX (whole effect, or just the FX frame on screen) by factor f, or to an
   // absolute value when abs is set. Scales around the pin, so the spot it comes from stays.
   function scaleFx(f, abs) {
     if (!P.info) return;
-    if (P.scope === "frame") {
+    if (fxScopeMode() === "frame") {
       const fr = curFxFrame();
       if (!fr) return;
       const v = frameXf(fr);
@@ -480,6 +518,47 @@
       P.info.fx_scale = r4(clampS(abs ? f : clipScale() * f));
     }
     P.xdirty = true; P.dirty = true;
+    queueFxHitLive();
+  }
+
+  function scaleFxFromDrag(pt, d) {
+    const fr = d.fr || curFxFrame();
+    if (!fr) return;
+    const pivot = d.pivot || d.oppCanvas;
+    if (!pivot) return;
+    const dist = Math.hypot(pt.x - pivot.x, pt.y - pivot.y);
+    const ratio = d.od > 4 ? dist / d.od : 1;
+    const next = clampS(d.os * ratio);
+    if (fxScopeMode() === "frame") {
+      const v = frameXf(fr);
+      setFrameXf(fr, [v[0], v[1], next]);
+    } else {
+      P.info.fx_scale = r4(next);
+    }
+    P.xdirty = true; P.dirty = true;
+    queueFxHitLive();
+  }
+
+  function queueFxHitLive() {
+    if (!ready() || !isBodyView() || !P.info?.body_clip) return;
+    clearTimeout(P.hitSyncT);
+    P.hitSyncT = setTimeout(() => { syncFxHitLive().catch(() => {}); }, 220);
+  }
+
+  async function syncFxHitLive() {
+    if (!ready() || !isBodyView() || !P.info?.body_clip) return;
+    if (!P.dirty && !P.odirty && !P.xdirty) return;
+    const fid = state.fid, key = P.key, bc = P.info.body_clip;
+    await save(false, { liveHit: true, quiet: true });
+    if (P.key !== key || (typeof clipTargetMatches === "function" && !clipTargetMatches(fid, bc, "clip"))) return;
+    try {
+      const res = await api("/api/fx-hit-sync", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ fighter: fid, clip: bc, pad: typeof hitExtend === "function" ? hitExtend() : undefined }),
+      });
+      if (typeof patchOpenClipBoxes === "function") patchOpenClipBoxes(fid, bc, "clip", res);
+    } catch (_) {}
   }
   P.scaleFx = scaleFx; // test hook
   function scheduleSave(ms = 350) {
@@ -494,7 +573,7 @@
     clearTimeout(P.saveT);
     P.saveT = setTimeout(() => { P.saveSoon = false; P.saveT = 0; save(); }, ms);
   }
-  async function save(reset = false) {
+  async function save(reset = false, opts = {}) {
     if (!P.info?.fx_clip || (!P.dirty && !reset)) return;
     const fid = state.fid, key = P.key;
     const body = { fighter: fid, clip: P.info.fx_clip };
@@ -517,37 +596,41 @@
         if (P.xdirty || keepDrag) { P.info.fx_scale = mine.fx_scale; P.info.frame_xf = mine.frame_xf; }
         P.drag = keepDrag;
       }
-      if (sentO || reset) {
-        toast(out?.saved_to_game
-          ? `${reset ? "Auto anchor" : "FX pin"} ${out.origin[0]}, ${out.origin[1]} saved to game (live).`
-          : `FX pin ${out.origin[0]}, ${out.origin[1]} saved. Push the FX to send it to the game.`);
-      } else if (sentX && !P.dirty) {
-        const xs = out?.xf_saved || {};
-        toast(xs.pushed
-          ? `FX scale ${pct(clampS(out.fx_scale))} saved to game (live)${xs.frames_live === false ? " - per-frame edits go live on the next Push (cel count changed)" : ""}.`
-          : `FX scale ${pct(clampS(out.fx_scale))} saved. Push the FX to send it to the game.`);
+      if (!opts.quiet) {
+        if (sentO || reset) {
+          toast(out?.saved_to_game
+            ? `${reset ? "Auto anchor" : "FX pin"} ${out.origin[0]}, ${out.origin[1]} saved to game (live).`
+            : `FX pin ${out.origin[0]}, ${out.origin[1]} saved. Push the FX to send it to the game.`);
+        } else if (sentX && !P.dirty) {
+          const xs = out?.xf_saved || {};
+          toast(xs.pushed
+            ? `FX scale ${pct(clampS(out.fx_scale))} saved to game (live)${xs.frames_live === false ? " - per-frame edits go live on the next Push (cel count changed)" : ""}.`
+            : `FX scale ${pct(clampS(out.fx_scale))} saved. Push the FX to send it to the game.`);
+        }
       }
       draw();
       // kumba_fx_hit_sync_20261029: the server re-synced the move's red HIT to the
       // FX at its new pin (draft + game, ~10% outside the FX). Pull the fresh boxes
       // into the open move so the hit area moves with the FX live.
-      try {
-        const bc = out?.body_clip || P.info?.body_clip;
-        if (bc) {
-          const res = await api("/api/fx-hit-sync", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ fighter: fid, clip: bc, pad: typeof hitExtend === "function" ? hitExtend() : undefined }),
-          });
-          if (state.clipCache && typeof clipCacheKey === "function") delete state.clipCache[clipCacheKey(fid, bc, "clip")];
-          if (typeof patchOpenClipBoxes === "function") patchOpenClipBoxes(fid, bc, "clip", res);
-          if (P.key === key && isFxView()) reloadOther();
-          if (res && res.fx_sig != null && state.clip && state.fid === fid && String(state.clipId) === String(bc)) {
-            state.clip.fx_sig = res.fx_sig;
-            if (typeof markAutofitSeen === "function") markAutofitSeen(fid, bc, "clip", state.clip.frames || []);
+      if (!opts.liveHit) {
+        try {
+          const bc = out?.body_clip || P.info?.body_clip;
+          if (bc) {
+            const res = await api("/api/fx-hit-sync", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ fighter: fid, clip: bc, pad: typeof hitExtend === "function" ? hitExtend() : undefined }),
+            });
+            if (state.clipCache && typeof clipCacheKey === "function") delete state.clipCache[clipCacheKey(fid, bc, "clip")];
+            if (typeof patchOpenClipBoxes === "function") patchOpenClipBoxes(fid, bc, "clip", res);
+            if (P.key === key && isFxView()) reloadOther();
+            if (res && res.fx_sig != null && state.clip && state.fid === fid && String(state.clipId) === String(bc)) {
+              state.clip.fx_sig = res.fx_sig;
+              if (typeof markAutofitSeen === "function") markAutofitSeen(fid, bc, "clip", state.clip.frames || []);
+            }
           }
-        }
-      } catch (e2) { console.warn("fx pin hit sync failed", e2); }
+        } catch (e2) { console.warn("fx pin hit sync failed", e2); }
+      }
     } catch (e) {
       toast(`FX pin not saved: ${e.message || e}`);
     }
@@ -598,22 +681,54 @@
   window.addEventListener("pointerdown", (e) => {
     const v = $("view");
     if (!v || e.target !== v || e.button !== 0) return;
-    if (!placing() && !grabsBodyFx(viewPoint(e))) return;
     const pt = viewPoint(e);
+    if (!placing() && !grabsBodyFx(pt)) return;
     // Leave the ruler strip to the height-mark tools when nothing is zoomed.
     if (ownRender() && (P.view?.z || 1) === 1 && pt.x < 26) return;
     e.preventDefault();
     e.stopImmediatePropagation();
     const fr0 = curFxFrame();
-    P.drag = { x: pt.x, y: pt.y, o: org().slice(), fr: fr0, v: frameXf(fr0), s: place(fr0).s, id: e.pointerId };
+    let fimg0 = null;
+    try {
+      const p0 = pair();
+      fimg0 = fxImg(p0.ff[p0.fi], isFxView());
+    } catch (_) { fimg0 = null; }
+    const xbox = placing() && fimg0 ? fxXformBox(fimg0, workCanvas(), fr0) : null;
+    const xhit = fxXformHit(pt, xbox);
+    const oppName = { nw: "se", ne: "sw", se: "nw", sw: "ne" };
+    if (xhit && xhit !== "move" && xbox) {
+      const opp = xbox.pts[["nw", "ne", "se", "sw"].indexOf(xhit)];
+      const oppName2 = oppName[xhit];
+      const oppIdx = ["nw", "ne", "se", "sw"].indexOf(oppName2);
+      P.drag = {
+        mode: "scale",
+        hit: xhit,
+        x: pt.x,
+        y: pt.y,
+        fr: fr0,
+        os: place(fr0).s,
+        od: Math.hypot(pt.x - opp.x, pt.y - opp.y),
+        pivot: { x: opp.x, y: opp.y },
+        oppCanvas: { x: opp.x, y: opp.y },
+        id: e.pointerId,
+      };
+    } else {
+      P.drag = { mode: "move", x: pt.x, y: pt.y, o: org().slice(), fr: fr0, v: frameXf(fr0), s: place(fr0).s, id: e.pointerId };
+    }
     try { v.setPointerCapture(e.pointerId); } catch (_) {}
   }, true);
   window.addEventListener("pointermove", (e) => {
     if (!P.drag) return;
     e.stopImmediatePropagation();
     const pt = viewPoint(e);
-    const z = ownRender() ? (P.view?.z || 1) : (P.bview?.z || 1);
-    moveBy((pt.x - P.drag.x) / z, (pt.y - P.drag.y) / z, P.drag);
+    const z = ownRender() ? (P.view?.z || 1) : 1;
+    if (P.drag.mode === "scale") {
+      scaleFxFromDrag(pt, P.drag);
+      scheduleSaveSoon(180);
+    } else {
+      moveBy((pt.x - P.drag.x) / z, (pt.y - P.drag.y) / z, P.drag);
+      scheduleSaveSoon(220);
+    }
     draw();
   }, true);
   const endDrag = (e) => {
@@ -707,7 +822,7 @@
           <select data-k="zoom" title="Fit = whole FX as the game draws it"><option value="fit">Fit</option><option value="1">100%</option><option value="0.75">75%</option><option value="0.5">50%</option><option value="0.35">35%</option><option value="0.25">25%</option></select></div>
         <div class="row"><span data-v="origin"></span></div>
         <div class="row" title="Where drag / arrows / scale go"><span>Apply to</span>
-          <label><input type="radio" name="fxpin-scope" data-k="scope" value="all" ${P.scope !== "frame" ? "checked" : ""}/> Whole move</label>
+          <label><input type="radio" name="fxpin-scope" data-k="scope" value="effect" ${P.scope !== "frame" ? "checked" : ""}/> Whole effect</label>
           <label><input type="radio" name="fxpin-scope" data-k="scope" value="frame" ${P.scope === "frame" ? "checked" : ""}/> This frame</label></div>
         <div class="row nudge"><button data-s="${1 / 1.1}" title="Smaller (Shift = fine)">&minus;</button>
           <input type="range" data-k="scale" min="10" max="400" step="1" value="100" title="FX scale %"/>
@@ -723,17 +838,17 @@
         <div class="row"><label><input type="checkbox" data-k="showFx" ${P.showFx ? "checked" : ""}/> Show FX</label>
           <label><input type="checkbox" data-k="placeBody" ${P.placeBody ? "checked" : ""}/> Place FX</label></div>
         ${P.placeBody && P.showFx ? `<div class="row nudge"><button data-n="-1,0">&#8592;</button><button data-n="0,-1">&#8593;</button><button data-n="0,1">&#8595;</button><button data-n="1,0">&#8594;</button></div>
-        <div class="note">Drag on the stage moves the FX (not the body) while Place FX is on.</div>` : `<div class="note">Grab the FX itself to move it (saves to the game). Tick Place FX to drag it from anywhere.</div>`}
+        <div class="note">Uses <b>Apply to</b> on the move panel (This cel / This move). Corner handles scale like the move transform.</div>` : `<div class="note">Grab the FX itself to move it (saves to the game). Tick Place FX to drag it from anywhere.</div>`}
         <div class="row"><span data-v="origin"></span></div>
         ${P.showFx ? `
-        <div class="row" title="Where drag / arrows / scale go"><span>Apply to</span>
-          <label><input type="radio" name="fxpin-scope" data-k="scope" value="all" ${P.scope !== "frame" ? "checked" : ""}/> Whole move</label>
-          <label><input type="radio" name="fxpin-scope" data-k="scope" value="frame" ${P.scope === "frame" ? "checked" : ""}/> This frame</label></div>
+        ${!P.placeBody ? `<div class="row" title="Where drag / arrows / scale go"><span>Apply to</span>
+          <label><input type="radio" name="fxpin-scope" data-k="scope" value="effect" ${P.scope !== "frame" ? "checked" : ""}/> Whole effect</label>
+          <label><input type="radio" name="fxpin-scope" data-k="scope" value="frame" ${P.scope === "frame" ? "checked" : ""}/> This frame</label></div>` : ""}
         <div class="row nudge"><button data-s="${1 / 1.1}" title="Smaller (Shift = fine)">&minus;</button>
           <input type="range" data-k="scale" min="10" max="400" step="1" value="100" title="FX scale %"/>
           <button data-s="1.1" title="Bigger (Shift = fine)">+</button></div>
         <div class="row"><span data-v="scale"></span></div>
-        <div class="row"><button data-a="scale1" title="Back to 100% (whole move, or this frame's own scale)">100%</button>
+        <div class="row"><button data-a="scale1" title="Back to 100% (whole effect, or this frame's own scale)">100%</button>
           <button data-a="framereset" title="Drop this frame's own move + scale">Reset frame</button>
           <button data-a="clearframes" title="Drop every per-frame move + scale of this FX">Clear frames</button></div>` : ""}
         <div class="row"><button data-a="auto">Auto</button><button data-a="fx" title="Open the FX clip drawn on this move's body">Open FX on body</button></div>
@@ -748,11 +863,12 @@
       const fr = p ? p.ff[p.fi] : curFxFrame();
       const v = frameXf(fr), tot = clipScale() * v[2];
       const fi = p ? `${p.fLive + 1}/${p.nf}` : "";
-      sv.textContent = P.scope === "frame"
+      const mode = fxScopeMode();
+      sv.textContent = mode === "frame"
         ? `FX frame ${fi}: ${pct(v[2])}${v[0] || v[1] ? ` +[${v[0]}, ${v[1]}]` : ""} (on screen ${pct(tot)})`
-        : `Whole move: ${pct(clipScale())}${Math.abs(tot - clipScale()) > 1e-4 || v[0] || v[1] ? ` (frame ${fi} has its own: ${pct(tot)})` : ""}`;
+        : `Whole effect: ${pct(clipScale())}${Math.abs(tot - clipScale()) > 1e-4 || v[0] || v[1] ? ` (frame ${fi} on screen: ${pct(tot)})` : ""}`;
       const sr = hud.querySelector('[data-k="scale"]');
-      if (sr && document.activeElement !== sr) sr.value = String(Math.round((P.scope === "frame" ? v[2] : clipScale()) * 100));
+      if (sr && document.activeElement !== sr) sr.value = String(Math.round((mode === "frame" ? v[2] : clipScale()) * 100));
     }
     const bc = hud.querySelector('[data-k="bodycel"]');
     if (bc && p) {
@@ -767,7 +883,7 @@
     if (!k) return;
     if (k === "scale") return; // handled live on input
     if (k === "scope") {
-      P.scope = e.target.value === "frame" ? "frame" : "all";
+      P.scope = e.target.value === "frame" ? "frame" : "effect";
       persist();
       hudSig = "";
       draw();
