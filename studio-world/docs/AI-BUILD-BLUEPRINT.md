@@ -2,7 +2,8 @@
 
 **Audience:** Any AI engineer / agent implementing or extending Studio World.  
 **Use:** Paste this entire document as the primary system prompt / product bible. Prefer this over inferring from chat history.  
-**Canonical package today:** `studio-world/` inside `Cruz4/Syndicate-Fighting-Game` on branch `cursor/studio-world-integration-1759` (PR #2). Target eventual home: dedicated `Cruz4/Studio-World` repo via `scripts/split-into-studio-world-repo.sh`.
+**Canonical home:** [`Cruz4/Studio-World`](https://github.com/Cruz4/Studio-World) (dedicated repo).  
+**Seed / mirror:** `studio-world/` inside `Cruz4/Syndicate-Fighting-Game` on branch `cursor/studio-world-integration-1759` (PR #2) until the split is pushed. Use `scripts/split-into-studio-world-repo.sh` or agent push after the empty GitHub repo exists.
 
 ---
 

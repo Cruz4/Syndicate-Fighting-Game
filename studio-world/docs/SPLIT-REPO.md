@@ -2,21 +2,29 @@
 
 This keeps **Studio-4000**, **BAR/AKAsheet**, and **Syndicate-Fighting-Game** intact. You add a **new** repo; nothing is force-pushed into upstream product trees.
 
-## One command (your PC, logged into `gh`)
+**Preferred:** create an **empty** private repo on GitHub, then let the cloud agent push (or run the script below).
 
-From the **Syndicate** repo after merging PR #2 (or on branch `cursor/studio-world-integration-1759`):
+## Create the empty repo (required once)
+
+1. Open [github.com/new](https://github.com/new?owner=Cruz4&name=Studio-World&visibility=private)
+2. Owner **Cruz4**, name **`Studio-World`**, **Private**
+3. **Do not** check README / .gitignore / license
+4. Create repository
+
+Then either reply in the agent chat (“created”) so it can push, or run the one-command split on your PC.
+
+## One command (your PC, logged into `gh` as Cruz4)
+
+From the **Syndicate** repo on branch `cursor/studio-world-integration-1759`:
 
 ```bash
 chmod +x studio-world/scripts/split-into-studio-world-repo.sh
 ./studio-world/scripts/split-into-studio-world-repo.sh
 ```
 
-That creates **`Cruz4/Studio-World`** (private), copies `studio-world/` to the repo **root**, and pushes `main`.
+That creates **`Cruz4/Studio-World`** if missing (needs `gh` with create permission), copies `studio-world/` to the repo **root**, and pushes `main`.
 
-## Manual (GitHub website)
-
-1. GitHub → **New repository** → name **`Studio-World`** → private → **no** README/license.
-2. On your machine:
+## Manual push (if empty repo already exists)
 
 ```bash
 cd studio-world
@@ -27,7 +35,7 @@ git remote add origin https://github.com/Cruz4/Studio-World.git
 git push -u origin main
 ```
 
-Open **`client/`** in Godot from this new clone going forward.
+Open **`client/`** in Godot from the new clone going forward.
 
 ## After split
 
