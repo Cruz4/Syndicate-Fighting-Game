@@ -1,0 +1,164 @@
+[gd_scene load_steps=5 format=3 uid="uid://studioworld_apartment"]
+
+[ext_resource type="Script" path="res://scripts/apartment.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/hud.gd" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/character_visual.tscn" id="4"]
+
+[node name="Apartment" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Player" type="Node2D" parent="."]
+script = ExtResource("2")
+
+[node name="Sprite" type="Sprite2D" parent="Player"]
+
+[node name="CharacterVisual" parent="Player" instance=ExtResource("4")]
+
+[node name="Furni" type="Node2D" parent="."]
+
+[node name="Peers" type="Node2D" parent="."]
+
+[node name="HUD" type="CanvasLayer" parent="."]
+script = ExtResource("3")
+
+[node name="Margin" type="MarginContainer" parent="HUD"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 120.0
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+
+[node name="VBox" type="VBoxContainer" parent="HUD/Margin"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="HUD/Margin/VBox"]
+layout_mode = 2
+text = "Studio World — isometric studio (Coke / Habbo-style camera)"
+
+[node name="DoorRow" type="HBoxContainer" parent="HUD/Margin/VBox"]
+layout_mode = 2
+
+[node name="DoorLabel" type="Label" parent="HUD/Margin/VBox/DoorRow"]
+layout_mode = 2
+text = "Door: Open"
+
+[node name="CoinsLabel" type="Label" parent="HUD/Margin/VBox/DoorRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 2
+text = "Coins: —"
+
+[node name="Toast" type="Label" parent="HUD/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6, 0.95, 0.75, 1)
+
+[node name="ChatPanel" type="PanelContainer" parent="HUD"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -220.0
+offset_right = 360.0
+offset_bottom = -8.0
+
+[node name="VBox" type="VBoxContainer" parent="HUD/ChatPanel"]
+layout_mode = 2
+
+[node name="ChatLog" type="RichTextLabel" parent="HUD/ChatPanel/VBox"]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+bbcode_enabled = true
+scroll_following = true
+
+[node name="ChatInput" type="LineEdit" parent="HUD/ChatPanel/VBox"]
+layout_mode = 2
+placeholder_text = "Say something… (Enter)"
+
+[node name="KnockBanner" type="PanelContainer" parent="HUD"]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -160.0
+offset_top = 80.0
+offset_right = 160.0
+offset_bottom = 160.0
+
+[node name="VBox" type="VBoxContainer" parent="HUD/KnockBanner"]
+layout_mode = 2
+
+[node name="KnockLabel" type="Label" parent="HUD/KnockBanner/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Buttons" type="HBoxContainer" parent="HUD/KnockBanner/VBox"]
+layout_mode = 2
+alignment = 1
+
+[node name="Accept" type="Button" parent="HUD/KnockBanner/VBox/Buttons"]
+layout_mode = 2
+text = "Let in"
+
+[node name="Deny" type="Button" parent="HUD/KnockBanner/VBox/Buttons"]
+layout_mode = 2
+text = "Deny"
+
+[node name="PhonePanel" type="PanelContainer" parent="HUD"]
+visible = false
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -320.0
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="VBox" type="VBoxContainer" parent="HUD/PhonePanel"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HUD/PhonePanel/VBox"]
+layout_mode = 2
+text = "AKAsheet phone (Phase 4: WebView embed)"
+
+[node name="OpenAkasheet" type="Button" parent="HUD/PhonePanel/VBox"]
+layout_mode = 2
+text = "Open AKAsheet"
+
+[node name="ClosePhone" type="Button" parent="HUD/PhonePanel/VBox"]
+layout_mode = 2
+text = "Close (P)"
+
+[node name="ShopPanel" type="PanelContainer" parent="HUD"]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -340.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = 320.0
+
+[node name="VBox" type="VBoxContainer" parent="HUD/ShopPanel"]
+layout_mode = 2
+
+[node name="ShopTitle" type="Label" parent="HUD/ShopPanel/VBox"]
+layout_mode = 2
+text = "Studio shop (S to close)"
+
+[node name="ShopList" type="VBoxContainer" parent="HUD/ShopPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CloseShop" type="Button" parent="HUD/ShopPanel/VBox"]
+layout_mode = 2
+text = "Close shop"
+
+[connection signal="pressed" from="HUD/PhonePanel/VBox/OpenAkasheet" to="HUD" method="_on_open_akasheet_pressed"]
+[connection signal="pressed" from="HUD/PhonePanel/VBox/ClosePhone" to="HUD" method="_on_close_phone_pressed"]
+[connection signal="pressed" from="HUD/KnockBanner/VBox/Buttons/Accept" to="HUD" method="_on_knock_accept_pressed"]
+[connection signal="pressed" from="HUD/KnockBanner/VBox/Buttons/Deny" to="HUD" method="_on_knock_deny_pressed"]
+[connection signal="pressed" from="HUD/ShopPanel/VBox/CloseShop" to="HUD" method="_on_close_shop_pressed"]

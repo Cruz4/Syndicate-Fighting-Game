@@ -1,0 +1,7 @@
+{
+  "width": 8,
+  "height": 6,
+  "style": "isometric",
+  "note": "Tight studio room — Coke iso depth + 8×6 walk grid",
+  "coke_layout_ref": "IsoConstants DEFAULT_LG_* is 15×15; MVP uses small room"
+}

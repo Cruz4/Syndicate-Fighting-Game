@@ -1,0 +1,8 @@
+# Local mirrors of upstream product repos — never commit vendored code here.
+vendor/
+node_modules/
+client/assets/_downloads/
+client/assets/_unpack/
+client/assets/kenney/furniture_unpack/
+client/assets/kenney/chars_unpack/
+client/assets/kenney/*.zip
