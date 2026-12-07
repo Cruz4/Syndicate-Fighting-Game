@@ -13,6 +13,8 @@ There is **no** “send files first” step. All play assets are **already insid
 
 **Look:** default **isometric** room (Habbo/Coke-style camera, not top-down). Art is CC0 **Kenney iso furni** + **Screaming Brain** walls/floors — not original Coke/Habbo sprites. Engine behavior is ported from [Coke-Studios-Source](https://github.com/jtieri/Coke-Studios-Source); see [docs/COKE-STUDIOS-ENGINE.md](./docs/COKE-STUDIOS-ENGINE.md) and [docs/ART-QUALITY.md](./docs/ART-QUALITY.md).
 
+**Full product bible (hand to any AI):** [docs/AI-BUILD-BLUEPRINT.md](./docs/AI-BUILD-BLUEPRINT.md) — vision, coexistence with Studio 4000 + AKAsheet, constraints, phases, engine rules.
+
 ---
 
 ## What you do on the computer (only this)

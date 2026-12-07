@@ -1,5 +1,7 @@
 # Master prompt (agents)
 
+**Primary bible:** read and obey [`AI-BUILD-BLUEPRINT.md`](./AI-BUILD-BLUEPRINT.md) first (full product + coexistence + phases + constraints). This file is a short kickoff; the blueprint wins on conflicts.
+
 Copy everything below the line. Attach or clone vendor repos locally; do **not** modify them unless the task explicitly says “upstream PR”.
 
 ---
